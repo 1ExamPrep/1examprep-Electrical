@@ -17,7 +17,7 @@ description: 23 answers about the Georgia journeyman electrician exam and licens
 - 23 questions and answers about the Georgia journeyman electrician exam and license, compiled from our journeyman package descriptions.
 - Georgia electrical contractor exam preparation should be treated as open book, reference-based preparation. Candidates should follow the current PSI Candidate Information Bulletin and Board instructions for the exact reference rules that apply to their examination.
 - Georgia uses PSI as the testing vendor for electrical contractor examinations after applicants are approved by the Board to sit for the exam.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

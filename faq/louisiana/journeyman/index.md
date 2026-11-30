@@ -17,7 +17,7 @@ description: 28 answers about the Louisiana journeyman electrician exam and lice
 - 28 questions and answers about the Louisiana journeyman electrician exam and license, compiled from our journeyman package descriptions.
 - The Louisiana Electrical Statewide Examination is open book. Many local journeyman-level electrical exams are also prepared for as open-book, reference-based exams, but candidates should follow the exam instructions from the local authority or testing provider administering their exam.
 - Statewide electrical contractor licensing is regulated by the Louisiana State Licensing Board for Contractors. This is different from a local journeyman electrician credential.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

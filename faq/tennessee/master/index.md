@@ -17,7 +17,7 @@ description: 24 answers about the Tennessee master electrician exam and license:
 - 24 questions and answers about the Tennessee master electrician exam and license, compiled from our master package descriptions.
 - Yes. The Tennessee CE – Electrical Contractor examination is identified as an open book examination. Candidates must follow the exam provider’s rules for approved references, highlighting, underlining, indexing, permanent tabs, written notes, and loose or attached papers.
 - Tennessee electrical contractor licensing is regulated by the Tennessee Board for Licensing Contractors under the Tennessee Department of Commerce and Insurance.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

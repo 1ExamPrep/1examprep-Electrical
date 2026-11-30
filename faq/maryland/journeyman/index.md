@@ -17,7 +17,7 @@ description: 23 answers about the Maryland journeyman electrician exam and licen
 - 23 questions and answers about the Maryland journeyman electrician exam and license, compiled from our journeyman package descriptions.
 - Yes. The Maryland Journeyperson Electrician examination is open book with approved reference rules. Candidates should follow the current PSI instructions for code edition, tabs, notes, and exam-day procedures.
 - PSI Services LLC administers Maryland Master and Journeyperson Electrician examinations for the Maryland State Board of Electricians.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

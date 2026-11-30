@@ -17,7 +17,7 @@ description: 22 answers about the Mississippi journeyman electrician exam and li
 - 22 questions and answers about the Mississippi journeyman electrician exam and license, compiled from our journeyman package descriptions.
 - Mississippi contractor electrical exams are generally open book with approved references. Many local journeyman-level exams are also prepared for as NEC-based open-book exams, but candidates should follow the exam instructions from the local authority or testing provider administering their exam.
 - Mississippi State Board of Contractors examinations are administered through PSI after MSBOC determines the applicant’s eligibility to test.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

@@ -50,12 +50,13 @@ Because this product is based on the 2026 National Electrical Code, it gives stu
 
 ## What You Get
 
-- **Indiana Master Electrician Exam Prep and Study Guide:** A structured review resource designed to support Indiana master-level electrical exam preparation.
-- **Based on the 2026 National Electrical Code:** Study content built around current NEC-based electrical concepts, terminology, organization, and application.
-- **12 Practice Exams:** Multiple practice sets to help you review services, feeders, branch circuits, grounding and bonding, conductors, wiring methods, equipment, motors, generators, special occupancies, plan reading, and calculations.
-- **2 Full Final Exams:** Complete final review exams that help you evaluate readiness after completing your main study sessions.
-- **Flash Card Combo:** A convenient review tool for formulas, definitions, electrical terms, code concepts, safety reminders, and master-level exam topics.
-- **Practice-Oriented Study Structure:** A clear study flow that helps you move from topic review to repeated practice to final readiness checks.
+- **2026 Indiana Master Electrician Exam Prep and Practice Exams:** A focused study guide and practice exam resource for Indiana master electrician exam preparation.
+- **12 Practice Exams:** Multiple exam-style practice sets designed to help students build repetition, improve pacing, and identify weak areas.
+- **2 Full Final Exams:** Longer final exam-style reviews that help students practice under a more complete test-prep structure.
+- **2026 Master Electrician Exam Flash Cards & Cram Sheet:** Flash cards based on the 2026 National Electrical Code for active recall and quick review.
+- **Combo Study Format:** Study guide review, practice exams, final exams, and flash cards in one preparation package.
+- **Trusted by 50k Electricians:** A practical exam-prep option for electrical professionals who want organized, trade-focused preparation.
+-
 
 ## Exam Details
 

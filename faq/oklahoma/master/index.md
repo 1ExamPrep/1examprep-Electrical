@@ -17,7 +17,7 @@ description: 23 answers about the Oklahoma master electrician exam and license: 
 - 23 questions and answers about the Oklahoma master electrician exam and license, compiled from our master package descriptions.
 - Yes. The Oklahoma Unlimited Electrical Contractor examination is identified as an open book examination. Candidates must follow PSI rules for approved references, permanent tabs, highlighting, underlining, indexing, written notes, and additional papers.
 - Electrical licensing in Oklahoma is regulated by the Oklahoma Construction Industries Board.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

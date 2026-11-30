@@ -17,7 +17,7 @@ description: 17 answers about the Michigan master electrician exam and license: 
 - 17 questions and answers about the Michigan master electrician exam and license, compiled from our master package descriptions.
 - Michigan Master Electrician preparation should include open-book code navigation and reference-use practice. Candidates should follow the current Michigan and testing-provider instructions for the exact references, tabs, notes, calculators, and code edition allowed during testing.
 - PSI administers the Bureau of Construction Codes examination program for approved Michigan electrical candidates.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

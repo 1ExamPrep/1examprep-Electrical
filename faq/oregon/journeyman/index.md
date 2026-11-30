@@ -17,7 +17,7 @@ description: 30 answers about the Oregon journeyman electrician exam and license
 - 30 questions and answers about the Oregon journeyman electrician exam and license, compiled from our journeyman package descriptions.
 - Yes. The Oregon General Journeyman Electrician examination is administered as an open book examination with approved reference rules. Candidates should follow the current Oregon Building Codes Division and testing-provider instructions for allowed references, code edition, book condition, calculators, and exam-day procedures.
 - Oregon journeyman electrician licensing is administered by the Oregon Building Codes Division under the Department of Consumer and Business Services.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

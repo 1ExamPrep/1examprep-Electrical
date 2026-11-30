@@ -17,7 +17,7 @@ description: 22 answers about the Delaware master electrician exam and license: 
 - 22 questions and answers about the Delaware master electrician exam and license, compiled from our master package descriptions.
 - Yes. Delaware electrical licensing exams are open book and timed. Candidates must follow ProV’s reference rules for approved books, tabs, highlighting, underlining, notes, and exam-room materials.
 - Prov administers Delaware electrical licensing examinations for the Delaware Division of Professional Regulation.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

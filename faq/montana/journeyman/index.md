@@ -17,7 +17,7 @@ description: 23 answers about the Montana journeyman electrician exam and licens
 - 23 questions and answers about the Montana journeyman electrician exam and license, compiled from our journeyman package descriptions.
 - The Montana Journeyman Electrician exam is a code-based PSI examination with reference rules established by the Montana State Electrical Board and PSI. Candidates should follow the current exam information sheet, admission letter, and PSI instructions for allowed references and exam-day procedures.
 - PSI administers the examination for the Montana State Electrical Board after the applicant has been approved by the Board.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

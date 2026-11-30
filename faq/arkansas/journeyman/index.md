@@ -17,7 +17,7 @@ description: 22 answers about the Arkansas journeyman electrician exam and licen
 - 22 questions and answers about the Arkansas journeyman electrician exam and license, compiled from our journeyman package descriptions.
 - Yes. The Arkansas electrical candidate information bulletin states that the examinations administered through the program are open book and timed. Candidates must follow all reference material rules established by the testing provider.
 - Arkansas electrical licensing is administered through the Arkansas Department of Labor and Licensing and the Arkansas Board of Electrical Examiners.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

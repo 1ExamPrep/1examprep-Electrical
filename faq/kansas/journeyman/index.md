@@ -17,7 +17,7 @@ description: 25 answers about the Kansas journeyman electrician exam and license
 - 25 questions and answers about the Kansas journeyman electrician exam and license, compiled from our journeyman package descriptions.
 - Kansas Standard Journeyman Electrician exams commonly used for local licensing are open book and reference-based. Candidates should follow the official exam bulletin or local licensing instructions for the specific jurisdiction where they are applying.
 - Electrician licensing in Kansas is usually handled at the local level. Candidates should work with the local building department, contractor licensing office, city office, county office, or municipal authority for the area where they plan to work.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

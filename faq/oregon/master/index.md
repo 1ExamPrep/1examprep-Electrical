@@ -17,7 +17,7 @@ description: 23 answers about the Oregon master electrician exam and license: wh
 - 23 questions and answers about the Oregon master electrician exam and license, compiled from our master package descriptions.
 - Yes. Oregon electrical licensing examinations allow approved reference materials during testing, including the NEC with Oregon amendments, Oregon statutes and rules, and approved electrical reference books.
 - Oregon electrical licensing is regulated by the Oregon Building Codes Division under the Department of Consumer and Business Services.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

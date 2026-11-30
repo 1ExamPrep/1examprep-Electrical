@@ -14,7 +14,7 @@ Kansas · Journeyman · 2026 NEC
 
 2026 Kansas Journeyman Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams +2 Full Final Exams
 
-$99.95 (was $125.00) Save 20% [Buy now — go to checkout](https://1examprep.com/cart/45937089871929:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
+$109.95 (was $125.00) Save 12% [Buy now — go to checkout](https://1examprep.com/cart/45937089871929:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
@@ -22,7 +22,7 @@ $99.95 (was $125.00) Save 20% [Buy now — go to checkout](https://1examprep.com
 
 ## Key takeaways
 
-- Kansas journeyman Study Guide + Flash Cards: $99.95, down from $125.00 (save 20%).
+- Kansas journeyman Study Guide + Flash Cards: $109.95, down from $125.00 (save 12%).
 - 2 items in the box: Kansas Journeyman Electrician Exam Prep and Study Guide: 12 practice exams + 2 full final exams; Journeyman Electrician Exam Flash Cards.
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
@@ -53,7 +53,7 @@ The 2026 Kansas Journeyman Electrician Exam Prep and Study Guide + Flash Card Co
 - **2026 Kansas Journeyman Electrician Exam Prep and Study Guide:** A structured study resource for journeyman-level electrical review, Kansas local exam preparation, and NEC-based trade study.
 - **12 Practice Exams:** Multiple practice exam sets designed to help students build repetition, improve pacing, and identify weak subject areas.
 - **2 Full Final Exams:** Longer final exam-style reviews that help students practice under a more complete test-prep structure.
-- **2026 Journeyman Electrician Exam Flash Cards:** Flash cards based on the 2026 National Electrical Code for active recall, quick review, and daily study.
+- **2026 Journeyman Electrician Exam Flash Cards & Cram Sheet:** Flash cards based on the 2026 National Electrical Code for active recall, quick review, and daily study.
 - **Combo Study Format:** Study guide review, practice questions, full final exams, and flash card repetition in one preparation package.
 - **Trusted by 50k Electricians:** A practical study option for electrical professionals who want organized, trade-focused preparation.
 

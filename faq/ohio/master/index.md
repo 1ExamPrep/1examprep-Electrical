@@ -17,7 +17,7 @@ description: 22 answers about the Ohio master electrician exam and license: who 
 - 22 questions and answers about the Ohio master electrician exam and license, compiled from our master package descriptions.
 - Ohio electrical contractor exam preparation should include open-book code navigation and reference-use practice. Candidates should follow the current OCILB and testing-provider exam instructions for the exact references, tabs, notes, calculators, and code edition allowed during testing.
 - Ohio electrical contractor licensing is regulated by the Ohio Construction Industry Licensing Board, which is part of the Ohio Department of Commerce, Division of Industrial Compliance.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

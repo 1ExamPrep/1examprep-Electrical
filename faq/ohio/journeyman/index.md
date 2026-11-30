@@ -17,7 +17,7 @@ description: 23 answers about the Ohio journeyman electrician exam and license: 
 - 23 questions and answers about the Ohio journeyman electrician exam and license, compiled from our journeyman package descriptions.
 - Ohio electrical contractor examinations are open book with approved references. Many local journeyman-level exams are also prepared for as open-book, NEC-based exams, but candidates should follow the exact rules from the local authority or testing provider administering their exam.
 - Ohio electrical contractor licensing is regulated through the Ohio Construction Industry Licensing Board. Contractor licensing is separate from local journeyman credentialing.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

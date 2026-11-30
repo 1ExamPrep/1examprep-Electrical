@@ -14,7 +14,7 @@ Michigan · Master · 2026 NEC
 
 2026 Michigan Master Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams +2 Full Final Exams
 
-$99.95 (was $125.00) Save 20% [Buy now — go to checkout](https://1examprep.com/cart/45947438170169:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
+$109.95 (was $125.00) Save 12% [Buy now — go to checkout](https://1examprep.com/cart/45947438170169:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
@@ -22,7 +22,7 @@ $99.95 (was $125.00) Save 20% [Buy now — go to checkout](https://1examprep.com
 
 ## Key takeaways
 
-- Michigan master Study Guide + Flash Cards: $99.95, down from $125.00 (save 20%).
+- Michigan master Study Guide + Flash Cards: $109.95, down from $125.00 (save 12%).
 - 2 items in the box: Michigan Master Electrician Exam Prep and Study Guide: 12 practice exams + 2 full final exams; Master Electrician Exam Flash Cards.
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
@@ -52,12 +52,12 @@ Many experienced electricians already understand the work but still need a focus
 
 ## What You Get
 
-- **2026 Michigan Master Electrician Exam Prep and Study Guide:** A structured review resource designed to support master-level electrical exam preparation.
-- **Flash Card Combo:** A convenient review tool for electrical theory, formulas, definitions, NEC topics, Michigan rules, calculations, and exam-style recall.
-- **12 Practice Exams:** Multiple practice exams designed to help you build familiarity with Michigan Master Electrician exam-style questions.
-- **2 Full Final Exams:** Final exam-style practice to help you evaluate readiness after completing a broader review.
-- **Practice-Based Study Structure:** A preparation format that helps you identify weak areas, review missed topics, and improve through repetition.
-- **2026 NEC-Based Review:** Study support built around the 2026 National Electrical Code foundation stated in this product title.
+- **2026 Michigan Master Electrician Exam Prep and Practice Exams:** A focused study guide and practice exam resource for Michigan master electrician exam preparation.
+- **12 Practice Exams:** Multiple exam-style practice sets designed to help students build repetition, improve pacing, and identify weak areas.
+- **2 Full Final Exams:** Longer final exam-style reviews that help students practice under a more complete test-prep structure.
+- **2026 Master Electrician Exam Flash Cards & Cram Sheet:** Flash cards based on the 2026 National Electrical Code for active recall and quick review.
+- **Combo Study Format:** Study guide review, practice exams, final exams, and flash cards in one preparation package.
+- **Trusted by 50k Electricians:** A practical exam-prep option for electrical professionals who want organized, trade-focused preparation.
 
 ## Exam Details
 

@@ -17,7 +17,7 @@ description: 23 answers about the Missouri master electrician exam and license: 
 - 23 questions and answers about the Missouri master electrician exam and license, compiled from our master package descriptions.
 - Many Missouri master electrician and contractor exams are open book when administered through recognized contractor and trades testing programs. Candidates should follow the exact reference rules for the jurisdiction and exam they are taking.
 - The Missouri Office of Statewide Electrical Contractors regulates statewide electrical contractor licensing. This is separate from local individual master or journeyman electrician licensing.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

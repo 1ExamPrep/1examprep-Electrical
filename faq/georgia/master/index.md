@@ -17,7 +17,7 @@ description: 23 answers about the Georgia master electrician exam and license: w
 - 23 questions and answers about the Georgia master electrician exam and license, compiled from our master package descriptions.
 - Georgia electrical examinations allow certain listed references during the exam. Candidates may bring only the approved reference materials for their specific examination. References may be highlighted, underlined, or tabbed with permanent tabs, but handwritten notes, photocopied materials, and unapproved materials are not allowed.
 - Georgia electrical contractors are regulated by the Georgia State Board of Electrical Contractors under the Georgia Construction Industry Licensing Board.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

@@ -17,7 +17,7 @@ description: 22 answers about the Mississippi master electrician exam and licens
 - 22 questions and answers about the Mississippi master electrician exam and license, compiled from our master package descriptions.
 - Yes. The Mississippi Master Electrician exam is an open book test. Candidates are responsible for bringing their own approved references to the examination center.
 - Electrical contractor licensing is handled through the Mississippi State Board of Contractors. Contractor applicants follow the Board’s application, classification, testing, and licensing requirements.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

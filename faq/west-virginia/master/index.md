@@ -17,7 +17,7 @@ description: 25 answers about the West Virginia master electrician exam and lice
 - 25 questions and answers about the West Virginia master electrician exam and license, compiled from our master package descriptions.
 - West Virginia Master Electrician exam preparation should include open-book code navigation and reference-use practice. Candidates should follow the current West Virginia testing instructions for the exact references, tabs, notes, calculators, and code edition allowed during testing.
 - Electrician licensing in West Virginia is administered through the West Virginia State Fire Marshal’s Office, Regulatory and Licensing Division.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

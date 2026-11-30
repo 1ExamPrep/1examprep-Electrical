@@ -17,7 +17,7 @@ description: 25 answers about the Alaska master electrician exam and license: wh
 - 25 questions and answers about the Alaska master electrician exam and license, compiled from our master package descriptions.
 - Yes. PSI’s Alaska Electrical Administrators Candidate Information Bulletin lists approved reference materials that candidates may bring into the examination center. Candidates are responsible for bringing their own approved references and must follow PSI’s rules for highlighting, annotation, indexing, and tabs.
 - The Alaska Division of Corporations, Business and Professional Licensing staffs the electrical administrator program, and the Department of Commerce, Community, and Economic Development adopts regulations governing electrical administrators.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

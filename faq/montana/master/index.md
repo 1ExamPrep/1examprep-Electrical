@@ -17,7 +17,7 @@ description: 17 answers about the Montana master electrician exam and license: w
 - 17 questions and answers about the Montana master electrician exam and license, compiled from our master package descriptions.
 - Montana Master Electrician preparation should include open-book code navigation and reference-use practice. Candidates should follow the current Montana State Electrical Board and PSI exam instructions for the exact references, tabs, notes, calculators, and code edition allowed during testing.
 - PSI is the exam vendor for the Montana State Electrical Board. Applicants must be approved by the Board before registering for an exam.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

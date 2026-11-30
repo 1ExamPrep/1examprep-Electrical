@@ -14,7 +14,7 @@ Alabama · Journeyman · 2026 NEC
 
 2026 Alabama Journeyman Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams +2 Full Final Exams
 
-$99.95 (was $125.00) Save 20% [Buy now — go to checkout](https://1examprep.com/cart/45937033904185:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
+$109.95 (was $125.00) Save 12% [Buy now — go to checkout](https://1examprep.com/cart/45937033904185:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
@@ -22,7 +22,7 @@ $99.95 (was $125.00) Save 20% [Buy now — go to checkout](https://1examprep.com
 
 ## Key takeaways
 
-- Alabama journeyman Study Guide + Flash Cards: $99.95, down from $125.00 (save 20%).
+- Alabama journeyman Study Guide + Flash Cards: $109.95, down from $125.00 (save 12%).
 - 2 items in the box: Alabama Journeyman Electrician Exam Prep and Study Guide: 12 practice exams + 2 full final exams; Journeyman Electrician Exam Flash Cards.
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
@@ -53,7 +53,7 @@ Whether you are preparing after work, studying between jobs, reviewing before yo
 - **2023 Journeyman Electrician Contractor Exam Prep & Practice Exams:** A focused exam-prep resource for reviewing journeyman electrician concepts and practicing exam-style questions.
 - **12 Practice Exams:** Multiple practice exam sets designed to help students build repetition, improve pacing, and identify weak areas.
 - **2 Full Final Exams:** Longer final exam-style reviews that help students practice under a more complete test-prep structure.
-- **2026 Journeyman Electrician Flash Cards:** Quick-review flash cards based on the 2026 National Electrical Code (NEC) for active recall and repeated study.
+- **2026 Journeyman Electrician Flash Cards & Cram Sheet:** Quick-review flash cards based on the 2026 National Electrical Code (NEC) for active recall and repeated study.
 - **Study Guide Support:** Organized preparation content to help students review electrical trade topics and build a practical exam study routine.
 - **Combo Study Format:** Practice questions, final exams, study guide review, and flash card repetition in one preparation package.
 

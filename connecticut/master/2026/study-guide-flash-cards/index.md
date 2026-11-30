@@ -14,7 +14,7 @@ Connecticut · Master · 2026 NEC
 
 2026 Connecticut Master Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams +2 Full Final Exams
 
-$99.95 (was $125.00) Save 20% [Buy now — go to checkout](https://1examprep.com/cart/45947385413689:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
+$109.95 (was $125.00) Save 12% [Buy now — go to checkout](https://1examprep.com/cart/45947385413689:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
@@ -22,7 +22,7 @@ $99.95 (was $125.00) Save 20% [Buy now — go to checkout](https://1examprep.com
 
 ## Key takeaways
 
-- Connecticut master Study Guide + Flash Cards: $99.95, down from $125.00 (save 20%).
+- Connecticut master Study Guide + Flash Cards: $109.95, down from $125.00 (save 12%).
 - 2 items in the box: Connecticut Master Electrician Exam Prep and Study Guide: 12 practice exams + 2 full final exams; Master Electrician Exam Flash Cards.
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
@@ -50,12 +50,13 @@ Because this product is based on the 2026 National Electrical Code, it gives stu
 
 ## What You Get
 
-- **Connecticut Master Electrician Exam Prep and Study Guide:** A structured review resource designed to support Connecticut master-level electrical contractor exam preparation.
-- **Based on the 2026 National Electrical Code:** Study content built around current NEC-based electrical concepts, code organization, terminology, and application.
-- **12 Practice Exams:** Multiple practice sets to help you review services, feeders, branch circuits, grounding and bonding, conductors, raceways, boxes, motors, low voltage, fire alarm systems, overcurrent protection, high voltage, photovoltaics, and safety.
-- **2 Full Final Exams:** Complete final review exams that help you evaluate readiness after completing your main study sessions.
-- **Flash Card Combo:** A convenient review tool for formulas, definitions, electrical terms, code concepts, safety reminders, and exam-focused topics.
-- **Practice-Oriented Study Structure:** A clear study flow that helps you move from topic review to repeated practice to final readiness checks.
+- **2026 Connecticut Master Electrician Exam Prep and Practice Exams:** A focused study guide and practice exam resource for Connecticut master electrician exam preparation.
+- **12 Practice Exams:** Multiple exam-style practice sets designed to help students build repetition, improve pacing, and identify weak areas.
+- **2 Full Final Exams:** Longer final exam-style reviews that help students practice under a more complete test-prep structure.
+- **2026 Master Electrician Exam Flash Cards & Cram Sheet:** Flash cards based on the 2026 National Electrical Code for active recall and quick review.
+- **Combo Study Format:** Study guide review, practice exams, final exams, and flash cards in one preparation package.
+- **Trusted by 50k Electricians:** A practical exam-prep option for electrical professionals who want organized, trade-focused preparation.
+-
 
 ## Exam Details
 

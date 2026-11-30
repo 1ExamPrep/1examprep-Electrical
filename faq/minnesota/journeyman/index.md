@@ -17,7 +17,7 @@ description: 21 answers about the Minnesota journeyman electrician exam and lice
 - 21 questions and answers about the Minnesota journeyman electrician exam and license, compiled from our journeyman package descriptions.
 - Yes. The examination is reference-based. The Department provides the National Electrical Code, a Laws and Rules Booklet, and an electronic calculator for use during the examination. Personal reference materials are not allowed.
 - Minnesota electrical licensing is administered by the Minnesota Department of Labor and Industry.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

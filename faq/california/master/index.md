@@ -17,7 +17,7 @@ description: 20 answers about the California master electrician exam and license
 - 20 questions and answers about the California master electrician exam and license, compiled from our master package descriptions.
 - No. The California C-10 Electrical contractor examination is closed book. No reference materials may be used during the exam, and a calculator is provided when computation is required.
 - California electrician certification is administered through the Department of Industrial Relations, Division of Labor Standards Enforcement, Electrician Certification Unit.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

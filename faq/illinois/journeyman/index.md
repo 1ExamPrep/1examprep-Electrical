@@ -17,7 +17,7 @@ description: 22 answers about the Illinois journeyman electrician exam and licen
 - 22 questions and answers about the Illinois journeyman electrician exam and license, compiled from our journeyman package descriptions.
 - Many Illinois local electrical exams use open-book reference rules when listed by the local licensing authority or testing provider. Candidates should follow the current exam bulletin for the specific city, county, or municipality where they are testing.
 - Electrician licensing in Illinois is usually handled at the local level. Candidates should work with the local building department, electrical commission, licensing office, or municipal authority for the area where they plan to work.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

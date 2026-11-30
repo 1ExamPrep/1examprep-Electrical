@@ -17,7 +17,7 @@ description: 28 answers about the Wisconsin journeyman electrician exam and lice
 - 28 questions and answers about the Wisconsin journeyman electrician exam and license, compiled from our journeyman package descriptions.
 - Yes. Wisconsin’s DSPS Journeyman Electrician exam information states that the exam is open book. Candidates must follow the current DSPS and Pearson VUE rules for permitted reference materials, binders, tabs, printed notes, and prohibited items.
 - Electrician licensing in Wisconsin is administered by the Wisconsin Department of Safety and Professional Services.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

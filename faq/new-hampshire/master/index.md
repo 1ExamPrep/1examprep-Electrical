@@ -17,7 +17,7 @@ description: 18 answers about the New Hampshire master electrician exam and lice
 - 18 questions and answers about the New Hampshire master electrician exam and license, compiled from our master package descriptions.
 - Yes. New Hampshire electrical licensing examinations administered through Prov are open-book and timed. Candidates should follow the current New Hampshire and Prov exam instructions for the exact references, tabs, notes, calculators, and code edition allowed during testing.
 - New Hampshire electrician licensing examinations are administered through Prov for the New Hampshire Office of Professional Licensure and Certification and the New Hampshire Electricians’ Board.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

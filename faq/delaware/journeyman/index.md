@@ -17,7 +17,7 @@ description: 26 answers about the Delaware journeyman electrician exam and licen
 - 26 questions and answers about the Delaware journeyman electrician exam and license, compiled from our journeyman package descriptions.
 - Yes. The Delaware Candidate Information Bulletin identifies the electrical examinations as open book and timed. Candidates must follow the current reference material rules for highlighting, tabs, notes, and approved materials.
 - Delaware uses Prov, Inc. to administer required licensure examinations for the electrical trade after the Board approves the candidate to sit for the exam.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

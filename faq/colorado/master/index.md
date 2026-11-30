@@ -17,7 +17,7 @@ description: 19 answers about the Colorado master electrician exam and license: 
 - 19 questions and answers about the Colorado master electrician exam and license, compiled from our master package descriptions.
 - The Colorado Master Electrician exam uses provided reference material at the test center. The NEC book and Formula Page are provided during the exam, but candidates may not use outside materials or personal marked references.
 - The Colorado State Electrical Board within the Division of Professions and Occupations licenses, registers, and regulates electricians, apprentices, and electrical contractors in Colorado.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

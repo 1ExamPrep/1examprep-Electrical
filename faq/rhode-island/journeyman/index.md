@@ -17,7 +17,7 @@ description: 27 answers about the Rhode Island journeyman electrician exam and l
 - 27 questions and answers about the Rhode Island journeyman electrician exam and license, compiled from our journeyman package descriptions.
 - Rhode Island Journeyman Electrician exam preparation should include open-book code navigation and reference-use practice. Candidates should follow the current Rhode Island testing instructions for the exact references, tabs, notes, calculators, and code edition allowed during testing.
 - Rhode Island electrician licensing is handled through the Rhode Island Department of Labor and Training, Division of Workforce Regulation and Safety, Professional Regulations Unit.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

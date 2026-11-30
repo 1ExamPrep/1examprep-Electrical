@@ -17,7 +17,7 @@ description: 20 answers about the Minnesota master electrician exam and license:
 - 20 questions and answers about the Minnesota master electrician exam and license, compiled from our master package descriptions.
 - Yes. The Minnesota Master Electrician exam is an open-book examination. Candidates should follow the current Minnesota exam instructions for the exact references, tabs, notes, calculators, and code edition allowed during testing.
 - Minnesota electrical licensing is administered by the Minnesota Department of Labor and Industry.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

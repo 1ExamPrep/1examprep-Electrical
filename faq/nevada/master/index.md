@@ -17,7 +17,7 @@ description: 18 answers about the Nevada master electrician exam and license: wh
 - 18 questions and answers about the Nevada master electrician exam and license, compiled from our master package descriptions.
 - Yes. The published Nevada C-2 Electrical Contractor outline identifies the examination as open book and lists the National Electrical Code or National Electrical Code Handbook as allowed reference material. Candidates must follow the current PSI and Nevada State Contractors Board rules for approved references and exam-room materials.
 - Nevada contractor licensing is administered by the Nevada State Contractors Board.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

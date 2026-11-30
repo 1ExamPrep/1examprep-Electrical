@@ -17,7 +17,7 @@ description: 21 answers about the Florida journeyman electrician exam and licens
 - 21 questions and answers about the Florida journeyman electrician exam and license, compiled from our journeyman package descriptions.
 - Many Florida local electrical trade examinations are open book and timed, including Prov-administered local exams such as Miami-Dade County testing. Candidates should follow the official rules issued by the local jurisdiction and testing vendor for their specific exam.
 - State electrical contractor licensing is handled through the Florida Department of Business and Professional Regulation and the Electrical Contractors’ Licensing Board.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

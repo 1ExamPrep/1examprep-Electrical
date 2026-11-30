@@ -17,7 +17,7 @@ description: 24 answers about the Florida master electrician exam and license: w
 - 24 questions and answers about the Florida master electrician exam and license, compiled from our master package descriptions.
 - Yes. Florida electrical contractor certification examinations are open book. Candidates are responsible for bringing approved references and following all exam-room rules for books, tabs, notes, calculators, and markings.
 - Florida electrical contractor exams are scheduled through Pearson VUE after the candidate receives approval from the Florida Department of Business and Professional Regulation.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

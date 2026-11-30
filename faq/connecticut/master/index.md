@@ -17,7 +17,7 @@ description: 21 answers about the Connecticut master electrician exam and licens
 - 21 questions and answers about the Connecticut master electrician exam and license, compiled from our master package descriptions.
 - Yes. The Connecticut E-1 Unlimited Electrical Contractor examination is open book. Candidates are responsible for bringing approved references to the examination center and must follow PSI rules for reference materials.
 - PSI administers Connecticut occupational licensing examinations for the Connecticut Department of Consumer Protection. The state determines eligibility for examination.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

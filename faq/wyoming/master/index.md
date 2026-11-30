@@ -17,7 +17,7 @@ description: 23 answers about the Wyoming master electrician exam and license: w
 - 23 questions and answers about the Wyoming master electrician exam and license, compiled from our master package descriptions.
 - Wyoming Master Electrician exam preparation should include open-book code navigation and reference-use practice. Candidates should follow the current Wyoming testing instructions for the exact references, tabs, notes, calculators, and code edition allowed during testing.
 - Wyoming Master Electrician licensing is administered by the Department of Fire Prevention and Electrical Safety through the Wyoming State Fire Marshal’s Office.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

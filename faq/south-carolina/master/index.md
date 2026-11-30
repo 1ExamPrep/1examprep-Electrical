@@ -17,7 +17,7 @@ description: 30 answers about the South Carolina master electrician exam and lic
 - 30 questions and answers about the South Carolina master electrician exam and license, compiled from our master package descriptions.
 - Yes. South Carolina commercial contractor examinations are identified as open book examinations. Candidates must follow PSI rules for approved references, highlighting, underlining, indexing, permanent tabs, written notes, and additional papers.
 - Commercial electrical contractor licensing is regulated by the South Carolina Contractor’s Licensing Board, under the South Carolina Department of Labor, Licensing and Regulation.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

@@ -17,7 +17,7 @@ description: 29 answers about the Idaho journeyman electrician exam and license:
 - 29 questions and answers about the Idaho journeyman electrician exam and license, compiled from our journeyman package descriptions.
 - Yes. Idaho electrical examination information states that all electrical license exams are open book. Candidates may highlight books, tab different sections, and leave notes in reference material, but loose paper in reference material is not allowed.
 - Idaho’s electrical examination process is offered through PSI. Candidates should follow the current DOPL and PSI instructions for registration, scheduling, and exam rules.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

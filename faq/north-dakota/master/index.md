@@ -17,7 +17,7 @@ description: 21 answers about the North Dakota master electrician exam and licen
 - 21 questions and answers about the North Dakota master electrician exam and license, compiled from our master package descriptions.
 - North Dakota Master Electrician preparation should include open-book code navigation and reference-use practice. Candidates should follow the current North Dakota State Electrical Board exam instructions for the exact references, tabs, notes, calculators, wiring standards, and code edition allowed during testing.
 - Electrician licensing in North Dakota is regulated by the North Dakota State Electrical Board.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

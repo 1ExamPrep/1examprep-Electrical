@@ -17,7 +17,7 @@ description: 20 answers about the Alaska journeyman electrician exam and license
 - 20 questions and answers about the Alaska journeyman electrician exam and license, compiled from our journeyman package descriptions.
 - Yes. Alaska testing information lists the Electrical Journeyman exam as open book. Candidates should follow the current testing instructions for approved reference materials and exam-day procedures.
 - The Alaska Department of Labor and Workforce Development Mechanical Inspection Section issues electrical Certificates of Fitness, including the Electrician Journeyman classification.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

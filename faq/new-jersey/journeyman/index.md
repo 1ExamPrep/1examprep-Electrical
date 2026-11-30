@@ -17,7 +17,7 @@ description: 25 answers about the New Jersey journeyman electrician exam and lic
 - 25 questions and answers about the New Jersey journeyman electrician exam and license, compiled from our journeyman package descriptions.
 - Yes. The New Jersey Electrical Contractor examination is open book. The NEC reference for the electrical contractor examination is provided at the test center, and candidates may not use their own copy of the NEC during that examination.
 - New Jersey electrical licensing is regulated through the New Jersey Board of Examiners of Electrical Contractors under the Division of Consumer Affairs.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

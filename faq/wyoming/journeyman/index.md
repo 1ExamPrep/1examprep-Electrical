@@ -17,7 +17,7 @@ description: 20 answers about the Wyoming journeyman electrician exam and licens
 - 20 questions and answers about the Wyoming journeyman electrician exam and license, compiled from our journeyman package descriptions.
 - Yes. The Wyoming Journeyman Electrician exam is listed as an open book exam. Candidates should follow the current ICC, Pearson VUE, and Wyoming rules for approved references, code edition, tabs, notes, book format, and prohibited items.
 - Wyoming electrical licensing is handled through the Wyoming Department of Fire Prevention and Electrical Safety under the Wyoming State Fire Marshal’s Office.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

@@ -164,28 +164,28 @@ Master
 
 ### 2026 Master Electrician Exam Flash Cards 200+
 
-$49.00  to $99.00
+$49.00  to $109.00
 [Buy now](https://1examprep.com/cart/46290881314873:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 Journeyman
 
 ### 2026 Journeyman Electrician Exam Flash Cards 150+
 
-$49.00  to $99.00
+$49.00  to $109.00
 [Buy now](https://1examprep.com/cart/46290879545401:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 Journeyman
 
 ### 2026 Journeyman Electrician Exam Prep and Study Guide: 400+ Questions & Study Guide for the 2026 National Electrical Code
 
-$49.95  to $134.45
+$49.95  to $144.45
 [Buy now](https://1examprep.com/cart/45899853037625:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 Master
 
 ### 2026 Master Electrician Exam Prep and Study Guide: 12 Practice Exams +2 Full Final Exams to Help You Easily Pass the Exam
 
-$49.95  to $144.95
+$49.95  to $154.95
 [Buy now](https://1examprep.com/cart/45899895603257:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 All levels
@@ -194,6 +194,27 @@ All levels
 
 $49.95
 [Buy now](https://1examprep.com/cart/45253231935545:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
+
+All levels
+
+### 2026 Practical Calculations for Electrician Exam Study Flash Cards + Cram Sheet Combo
+
+$65.00  to $130.00
+[Buy now](https://1examprep.com/cart/51346224087097:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
+
+Journeyman
+
+### 2026 Journeyman Electrician Exam Study Flash Cards + Cram Sheet Combo
+
+$65.00  to $130.00
+[Buy now](https://1examprep.com/cart/51346256724025:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
+
+Master
+
+### 2026 Master Electrician Exam Study Flash Cards + Cram Sheet Combo
+
+$65.00  to $130.00
+[Buy now](https://1examprep.com/cart/51346262949945:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 Master
 

@@ -17,7 +17,7 @@ description: 30 answers about the Washington master electrician exam and license
 - 30 questions and answers about the Washington master electrician exam and license, compiled from our master package descriptions.
 - Yes. Washington electrical examinations are open book. Candidates must follow the current PSI and L&I rules for original copyrighted materials, RCW/WAC copies, calculators, permanent tabs, highlighting, underlining, written notes, and removable notes.
 - Washington Master Electrician certification is regulated by the Washington State Department of Labor and Industries.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

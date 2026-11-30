@@ -17,7 +17,7 @@ description: 23 answers about the Colorado journeyman electrician exam and licen
 - 23 questions and answers about the Colorado journeyman electrician exam and license, compiled from our journeyman package descriptions.
 - Yes. Colorado examination information identifies the exam as reference-based, with the National Electrical Code book and Formula Page provided at the test center for the applicable code cycle. Candidates may not bring or use other materials.
 - The Colorado State Electrical Board has contracted with PSI Services LLC to conduct the state electrical examination program.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

@@ -17,7 +17,7 @@ description: 23 answers about the Connecticut journeyman electrician exam and li
 - 23 questions and answers about the Connecticut journeyman electrician exam and license, compiled from our journeyman package descriptions.
 - Yes. The Connecticut E-2 Unlimited Electrical Journeyperson exam is listed as an open-book examination.
 - PSI Services LLC administers Connecticut electrical trades examinations for the Connecticut Department of Consumer Protection.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

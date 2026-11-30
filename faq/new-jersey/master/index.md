@@ -17,7 +17,7 @@ description: 19 answers about the New Jersey master electrician exam and license
 - 19 questions and answers about the New Jersey master electrician exam and license, compiled from our master package descriptions.
 - Yes. The New Jersey Electrical Contractor examination is identified as open book. The current PSI bulletin states that the NEC reference is provided at the test center and that candidates may not use their own copy of the NEC for that examination.
 - New Jersey electrical contractor licensing is administered through the New Jersey State Board of Examiners of Electrical Contractors.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

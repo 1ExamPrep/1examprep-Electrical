@@ -17,7 +17,7 @@ description: 20 answers about the Kansas master electrician exam and license: wh
 - 20 questions and answers about the Kansas master electrician exam and license, compiled from our master package descriptions.
 - Kansas master electrician exam preparation should include open-book code navigation, but candidates must follow the official rules issued by their local jurisdiction or testing agency. Allowed references, tabs, notes, calculators, and code editions may vary.
 - Licensing rules come from the state board; the questions below name it.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

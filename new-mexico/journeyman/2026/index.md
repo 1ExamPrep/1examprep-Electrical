@@ -3,7 +3,7 @@ title: New Mexico Journeyman Electrician Exam Prep (2026 NEC)
 url: https://passyourmasterelectricianexam.com/new-mexico/journeyman/2026/
 updated: 2026-11-30
 site: Pass Your Electrician Exam
-description: 2026 journeyman electrician exam prep for New Mexico: 5 packages from $99.95 to $399.95. Study guide, flash cards, 2026 NEC with tabs, calculations guide and.
+description: 2026 journeyman electrician exam prep for New Mexico: 5 packages from $109.95 to $399.95. Study guide, flash cards, 2026 NEC with tabs, calculations guide.
 ---
 
 # New Mexico. Journeyman. 2026 code.
@@ -14,11 +14,11 @@ Journeyman electrician exam prep for New Mexico, built on the 2026 National Elec
 
 ### How much does New Mexico journeyman electrician exam prep cost?
 
-New Mexico journeyman electrician exam prep runs from $99.95 to $399.95: Study Guide + Flash Cards $99.95; Study Guide + NEC with Tabs $249.95; Study Guide + Calculations + NEC $279.95; Super Combo $349.95; Ultimate Combo $399.95.
+New Mexico journeyman electrician exam prep runs from $109.95 to $399.95: Study Guide + Flash Cards $109.95; Study Guide + NEC with Tabs $249.95; Study Guide + Calculations + NEC $279.95; Super Combo $349.95; Ultimate Combo $399.95.
 
 ### Which New Mexico journeyman exam prep package should I choose?
 
-Pick by how much help you want. The Study Guide + Flash Cards at $99.95 is the lightest option, and the Ultimate Combo at $399.95 is the most complete, adding the NEC with tabs, flash cards and the online test success kit. Every package includes the 2026 journeyman study guide with 12 practice exams and 2 full-length final exams.
+Pick by how much help you want. The Study Guide + Flash Cards at $109.95 is the lightest option, and the Ultimate Combo at $399.95 is the most complete, adding the NEC with tabs, flash cards and the online test success kit. Every package includes the 2026 journeyman study guide with 12 practice exams and 2 full-length final exams.
 
 ### Which NEC edition are these New Mexico journeyman packages built on?
 
@@ -26,7 +26,7 @@ The 2026 National Electrical Code. If your state still tests on an earlier editi
 
 ## Key takeaways
 
-- 5 journeyman electrician exam prep packages for New Mexico, from $99.95 to $399.95, all built on the 2026 National Electrical Code.
+- 5 journeyman electrician exam prep packages for New Mexico, from $109.95 to $399.95, all built on the 2026 National Electrical Code.
 - Every package includes the 2026 New Mexico Journeyman study guide with 12 practice exams and 2 full-length final exams.
 - The Ultimate Combo at $399.95 is the most complete option, 19% below the $495.00 price of its parts.
 - Buy now goes straight to secure checkout; books ship from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
@@ -47,7 +47,7 @@ New Mexico · Journeyman · 2026
 
 2026 New Mexico Journeyman Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams + 2 Full Final Exams:…
 
-$99.95 (was $125.00) Save 20%
+$109.95 (was $125.00) Save 12%
 [Buy now](https://1examprep.com/cart/45937228709945:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com) · [What’s inside](https://passyourmasterelectricianexam.com/new-mexico/journeyman/2026/study-guide-flash-cards/)
 
 New Mexico · Journeyman · 2026
@@ -153,28 +153,28 @@ Master
 
 ### 2026 Master Electrician Exam Flash Cards 200+
 
-$49.00  to $99.00
+$49.00  to $109.00
 [Buy now](https://1examprep.com/cart/46290881314873:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 Journeyman
 
 ### 2026 Journeyman Electrician Exam Flash Cards 150+
 
-$49.00  to $99.00
+$49.00  to $109.00
 [Buy now](https://1examprep.com/cart/46290879545401:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 Journeyman
 
 ### 2026 Journeyman Electrician Exam Prep and Study Guide: 400+ Questions & Study Guide for the 2026 National Electrical Code
 
-$49.95  to $134.45
+$49.95  to $144.45
 [Buy now](https://1examprep.com/cart/45899853037625:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 Master
 
 ### 2026 Master Electrician Exam Prep and Study Guide: 12 Practice Exams +2 Full Final Exams to Help You Easily Pass the Exam
 
-$49.95  to $144.95
+$49.95  to $154.95
 [Buy now](https://1examprep.com/cart/45899895603257:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 All levels
@@ -183,6 +183,27 @@ All levels
 
 $49.95
 [Buy now](https://1examprep.com/cart/45253231935545:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
+
+All levels
+
+### 2026 Practical Calculations for Electrician Exam Study Flash Cards + Cram Sheet Combo
+
+$65.00  to $130.00
+[Buy now](https://1examprep.com/cart/51346224087097:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
+
+Journeyman
+
+### 2026 Journeyman Electrician Exam Study Flash Cards + Cram Sheet Combo
+
+$65.00  to $130.00
+[Buy now](https://1examprep.com/cart/51346256724025:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
+
+Master
+
+### 2026 Master Electrician Exam Study Flash Cards + Cram Sheet Combo
+
+$65.00  to $130.00
+[Buy now](https://1examprep.com/cart/51346262949945:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 Master
 

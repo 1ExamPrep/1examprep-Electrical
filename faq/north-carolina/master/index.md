@@ -17,7 +17,7 @@ description: 21 answers about the North Carolina master electrician exam and lic
 - 21 questions and answers about the North Carolina master electrician exam and license, compiled from our master package descriptions.
 - Yes. The North Carolina electrical contracting examinations are identified as open book examinations. Candidates must bring their own approved references and follow the Board’s rules for reference condition, annotations, permanent tabs, and exam-room materials.
 - Electrical contractors in North Carolina are regulated by the North Carolina State Board of Examiners of Electrical Contractors.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

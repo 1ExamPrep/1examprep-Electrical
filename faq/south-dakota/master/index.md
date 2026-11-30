@@ -17,7 +17,7 @@ description: 23 answers about the South Dakota master electrician exam and licen
 - 23 questions and answers about the South Dakota master electrician exam and license, compiled from our master package descriptions.
 - South Dakota Master Electrician exam preparation should include open-book code navigation and reference-use practice. Candidates should follow the current South Dakota Electrical Commission exam instructions for the exact references, tabs, notes, calculators, and code edition allowed during testing.
 - Electrical licensing in South Dakota is administered by the South Dakota Electrical Commission within the South Dakota Department of Labor and Regulation.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

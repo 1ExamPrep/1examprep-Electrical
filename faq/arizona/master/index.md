@@ -17,7 +17,7 @@ description: 27 answers about the Arizona master electrician exam and license: w
 - 27 questions and answers about the Arizona master electrician exam and license, compiled from our master package descriptions.
 - The NASCLA Electrical Contractor/Master Electrician exam pathway is open book. Arizona electrical trade exams also use approved reference materials according to the applicable PSI and state exam instructions. Candidates must follow the rules for the specific exam they are approved to take.
 - Arizona Registrar of Contractors examinations are administered through PSI for applicants taking Arizona ROC contractor exams.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

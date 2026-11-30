@@ -17,7 +17,7 @@ description: 17 answers about the Maine master electrician exam and license: who
 - 17 questions and answers about the Maine master electrician exam and license, compiled from our master package descriptions.
 - The current State of Maine candidate information bulletin states that electrician examinations are delivered in closed book format unless references are specifically marked as permitted. The Maine Master Electrician references are not marked as permitted in that bulletin.
 - Licensing rules come from the state board; the questions below name it.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

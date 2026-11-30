@@ -17,7 +17,7 @@ description: 23 answers about the New Mexico journeyman electrician exam and lic
 - 23 questions and answers about the New Mexico journeyman electrician exam and license, compiled from our journeyman package descriptions.
 - The EE-98J Part 1 Code examination is open book. The EE-98J Part 2 Theory examination is closed book. Candidates must follow current PSI rules for references, tabs, markings, calculators, and exam-room materials.
 - New Mexico journeyman electrical certification is regulated through the Construction Industries Division of the New Mexico Regulation and Licensing Department.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

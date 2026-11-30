@@ -17,7 +17,7 @@ description: 20 answers about the Kentucky journeyman electrician exam and licen
 - 20 questions and answers about the Kentucky journeyman electrician exam and license, compiled from our journeyman package descriptions.
 - Yes. Kentucky electrical examination information identifies the exams as open book and timed. Candidates should follow the current Kentucky and Prov rules for allowed references, tabs, notes, highlighting, calculators, and other test-day materials.
 - Kentucky electrical licensing is administered through the Commonwealth of Kentucky Department of Housing, Buildings and Construction.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

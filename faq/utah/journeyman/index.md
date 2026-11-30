@@ -17,7 +17,7 @@ description: 27 answers about the Utah journeyman electrician exam and license: 
 - 27 questions and answers about the Utah journeyman electrician exam and license, compiled from our journeyman package descriptions.
 - Yes. The Utah Journeyman Electrician written exam should be prepared for as an open-book, NEC-based exam under the current exam provider reference rules. Candidates should follow the current bulletin for approved references, tabs, calculators, markings, and prohibited materials.
 - Utah electrician licensing exams are handled through Prov under the Utah Division of Professional Licensing exam process.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

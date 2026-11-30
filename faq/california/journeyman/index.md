@@ -17,7 +17,7 @@ description: 21 answers about the California journeyman electrician exam and lic
 - 21 questions and answers about the California journeyman electrician exam and license, compiled from our journeyman package descriptions.
 - Yes. The California General Electrician exam is treated as an open book test because reference materials are available during the exam. Current exam preparation information identifies the references as provided at the testing center.
 - California electrician certification is administered by the Department of Industrial Relations, Division of Labor Standards Enforcement, Electrician Certification Unit.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

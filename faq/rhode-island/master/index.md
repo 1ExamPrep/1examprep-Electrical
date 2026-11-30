@@ -17,7 +17,7 @@ description: 24 answers about the Rhode Island master electrician exam and licen
 - 24 questions and answers about the Rhode Island master electrician exam and license, compiled from our master package descriptions.
 - The Rhode Island Master Electrician exam includes code-book-related preparation areas and no-book recall areas. Candidates should prepare for NEC reference use as well as direct recall of electrical theory, trade knowledge, and licensing rules.
 - Rhode Island electrical licensing is administered by the Rhode Island Department of Labor and Training, Division of Professional Regulation, through the Board of Examiners for Electricians.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

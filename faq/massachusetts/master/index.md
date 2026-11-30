@@ -17,7 +17,7 @@ description: 20 answers about the Massachusetts master electrician exam and lice
 - 20 questions and answers about the Massachusetts master electrician exam and license, compiled from our master package descriptions.
 - Massachusetts Master Electrician exam preparation should include open-book code navigation and reference-use practice. Candidates should follow the current Massachusetts testing instructions for the exact references, tabs, notes, calculators, and code edition allowed during testing.
 - Licensing rules come from the state board; the questions below name it.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

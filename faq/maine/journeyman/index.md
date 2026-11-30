@@ -17,7 +17,7 @@ description: 22 answers about the Maine journeyman electrician exam and license:
 - 22 questions and answers about the Maine journeyman electrician exam and license, compiled from our journeyman package descriptions.
 - Yes. Maine electrician examinations administered through Prov are delivered in open-book format. The candidate bulletin states that the allowed electrician exam book is the softcover National Electrical Code edition listed for the exam.
 - Maine’s electrical examination program is administered through Prov. Candidates should follow the current Maine and Prov instructions for scheduling, test-day rules, reference materials, and score reporting.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

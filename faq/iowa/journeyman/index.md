@@ -17,7 +17,7 @@ description: 24 answers about the Iowa journeyman electrician exam and license: 
 - 24 questions and answers about the Iowa journeyman electrician exam and license, compiled from our journeyman package descriptions.
 - Yes. Iowa electrical examination information identifies the exam as open book. Candidates should follow the current Iowa and PSI rules for allowed references, tabs, notes, highlighting, calculators, and other test-day materials.
 - Iowa electrical licensing is administered through the Iowa Department of Inspections, Appeals, and Licensing and the Iowa Electrical Examining Board.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

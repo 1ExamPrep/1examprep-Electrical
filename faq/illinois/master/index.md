@@ -17,7 +17,7 @@ description: 15 answers about the Illinois master electrician exam and license: 
 - 15 questions and answers about the Illinois master electrician exam and license, compiled from our master package descriptions.
 - Many Illinois municipal electrical exams are open book and use the National Electrical Code as a reference. Exam-room rules vary by jurisdiction, so candidates should follow the instructions for the exact local exam they are taking.
 - Licensing rules come from the state board; the questions below name it.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

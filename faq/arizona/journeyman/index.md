@@ -17,7 +17,7 @@ description: 21 answers about the Arizona journeyman electrician exam and licens
 - 21 questions and answers about the Arizona journeyman electrician exam and license, compiled from our journeyman package descriptions.
 - Arizona trade-specific contractor exams use PSI content outlines that identify exam references, and PSI construction testing supports secure open-book testing. Candidates should follow the current reference rules for the exact Arizona ROC classification being tested.
 - The Arizona Registrar of Contractors has contracted with PSI to conduct its trade examination program. PSI provides computer-based testing through examination centers and other approved testing formats.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

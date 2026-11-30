@@ -17,7 +17,7 @@ description: 25 answers about the Oklahoma journeyman electrician exam and licen
 - 25 questions and answers about the Oklahoma journeyman electrician exam and license, compiled from our journeyman package descriptions.
 - Yes. The Oklahoma Unlimited Journeyman Electrician examination is administered as an open book examination with approved reference rules. Candidates should follow the current Oklahoma Construction Industries Board and PSI instructions for allowed references, code edition, book condition, calculators, and exam-day procedures.
 - Oklahoma electrical licensing examinations are administered through PSI after the candidate is approved by the Oklahoma Construction Industries Board.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

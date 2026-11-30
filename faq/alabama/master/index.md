@@ -17,7 +17,7 @@ description: 28 answers about the Alabama master electrician exam and license: w
 - 28 questions and answers about the Alabama master electrician exam and license, compiled from our master package descriptions.
 - Yes. The Alabama electrical licensing examinations listed in the current candidate bulletin are open book and timed. Candidates should bring only authorized reference materials for the exam assigned to them.
 - Alabama electrical licensing exams are administered by Prov, Inc. for the Alabama Electrical Contractors Board.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

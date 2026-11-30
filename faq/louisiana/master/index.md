@@ -17,7 +17,7 @@ description: 19 answers about the Louisiana master electrician exam and license:
 - 19 questions and answers about the Louisiana master electrician exam and license, compiled from our master package descriptions.
 - Yes. The Louisiana Electrical Statewide Examination is identified as an open book examination. Candidates must follow the testing provider’s rules for approved references, permanent tabs, notes, highlighting, and materials brought into the exam room.
 - Licensing rules come from the state board; the questions below name it.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

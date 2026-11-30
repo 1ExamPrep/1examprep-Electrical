@@ -17,7 +17,7 @@ description: 24 answers about the North Carolina journeyman electrician exam and
 - 24 questions and answers about the North Carolina journeyman electrician exam and license, compiled from our journeyman package descriptions.
 - North Carolina electrical contractor examinations are open book with approved references. Many local journeyman-level exams are also prepared for as open-book, NEC-based exams, but candidates should follow the exact rules from the local authority or testing provider administering their exam.
 - Electrical contractor licensing is regulated through the North Carolina State Board of Examiners of Electrical Contractors. Contractor licensing is separate from local journeyman credentialing.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

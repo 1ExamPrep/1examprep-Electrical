@@ -17,7 +17,7 @@ description: 18 answers about the Alabama journeyman electrician exam and licens
 - 18 questions and answers about the Alabama journeyman electrician exam and license, compiled from our journeyman package descriptions.
 - Yes. The Alabama electrical examination bulletin identifies the exams in the program as open book and timed. Candidates should still practice code navigation before exam day because open-book testing requires speed, accuracy, and familiarity with authorized references.
 - The Alabama Electrical Contractors Board has contracted with Prov, Inc. to administer the licensing examination program for state licensed electrical contractors and electrical journeymen.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

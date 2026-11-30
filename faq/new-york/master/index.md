@@ -17,7 +17,7 @@ description: 20 answers about the New York master electrician exam and license: 
 - 20 questions and answers about the New York master electrician exam and license, compiled from our master package descriptions.
 - No. The New York City Master and Special Electrician written examination is a closed-book examination. Other New York jurisdictions may use different exam-room rules.
 - The New York City Master Electrician license is issued by the New York City Department of Buildings.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

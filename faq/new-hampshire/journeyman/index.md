@@ -17,7 +17,7 @@ description: 21 answers about the New Hampshire journeyman electrician exam and 
 - 21 questions and answers about the New Hampshire journeyman electrician exam and license, compiled from our journeyman package descriptions.
 - New Hampshire Journeyman Electrician exam preparation should include open-book code navigation and reference-use practice. Candidates should follow the current New Hampshire testing instructions for the exact references, tabs, notes, calculators, and code edition allowed during testing.
 - Prov administers the New Hampshire Journeyman Electrician examination for the New Hampshire Office of Professional Licensure and Certification and the State of New Hampshire Electrician Board.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

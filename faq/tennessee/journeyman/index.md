@@ -17,7 +17,7 @@ description: 31 answers about the Tennessee journeyman electrician exam and lice
 - 31 questions and answers about the Tennessee journeyman electrician exam and license, compiled from our journeyman package descriptions.
 - Yes. The Tennessee Limited Licensed Electrician exam administered by PSI is open book. Candidates are responsible for bringing approved references and must follow PSI rules for highlighting, underlining, indexing, tabs, and prohibited notes.
 - Electrical contractor licensing is regulated through the Tennessee Board for Licensing Contractors when contractor licensing requirements apply. Contractor licensing is separate from local journeyman credentialing.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

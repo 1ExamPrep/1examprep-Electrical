@@ -17,7 +17,7 @@ description: 25 answers about the Massachusetts journeyman electrician exam and 
 - 25 questions and answers about the Massachusetts journeyman electrician exam and license, compiled from our journeyman package descriptions.
 - Yes. The Massachusetts journeyman electrician examination is an open book test. Candidates may use approved references according to the current PSI Candidate Information Bulletin and Board rules.
 - The Massachusetts Journeyman Electrician exam is administered by PSI for candidates approved through the Board of State Examiners of Electricians.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

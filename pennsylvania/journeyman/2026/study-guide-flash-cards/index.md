@@ -53,7 +53,7 @@ The 2026 Pennsylvania Journeyman Electrician Exam Prep and Study Guide + Flash C
 - **2026 Pennsylvania Journeyman Electrician Exam Prep and Study Guide:** A structured study resource for Pennsylvania journeyman-level electrical review, local exam preparation, apprenticeship support, and NEC-based trade study.
 - **12 Practice Exams:** Multiple practice exam sets designed to help students build repetition, improve pacing, and identify weak subject areas.
 - **2 Full Final Exams:** Longer final exam-style reviews that help students practice under a more complete test-prep structure.
-- **Journeyman Electrician Flash Cards:** Flash cards for active recall, quick review, and daily study of electrical terms, calculations, code concepts, safety rules, and trade knowledge.
+- **Journeyman Electrician Flash Cards & Cram Sheet:** Flash cards for active recall, quick review, and daily study of electrical terms, calculations, code concepts, safety rules, and trade knowledge.
 - **Combo Study Format:** Study guide review, practice questions, full final exams, and flash card repetition in one preparation package.
 - **Trusted by 50k Electricians:** A practical study option for electrical professionals who want organized, trade-focused preparation.
 

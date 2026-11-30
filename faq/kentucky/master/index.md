@@ -17,7 +17,7 @@ description: 19 answers about the Kentucky master electrician exam and license: 
 - 19 questions and answers about the Kentucky master electrician exam and license, compiled from our master package descriptions.
 - Kentucky master electrician preparation should include open-book code navigation. Candidates should follow the current exam instructions for the exact references, tabs, notes, calculators, and code edition allowed during testing.
 - Kentucky electrical licensing examinations are administered through Prov, Inc. for the Commonwealth of Kentucky Electrical Licensing Division.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

@@ -17,7 +17,7 @@ description: 24 answers about the Nebraska master electrician exam and license: 
 - 24 questions and answers about the Nebraska master electrician exam and license, compiled from our master package descriptions.
 - Nebraska master electrician and electrical contractor preparation should include open-book code navigation and reference-use practice. Candidates should follow the current Nebraska State Electrical Division and PSI exam instructions for the exact references, tabs, notes, calculators, and code edition allowed during testing.
 - Electrical licensing in Nebraska is administered by the Nebraska State Electrical Division under the authority of the Nebraska State Electrical Board.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

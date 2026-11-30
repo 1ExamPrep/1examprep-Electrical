@@ -17,7 +17,7 @@ description: 19 answers about the Hawaii master electrician exam and license: wh
 - 19 questions and answers about the Hawaii master electrician exam and license, compiled from our master package descriptions.
 - Yes. Hawaii electrician examinations are identified as open book in the current candidate information bulletin. The examination center provides the listed reference material for the exam.
 - Hawaii electrician licensing is regulated by the Board of Electricians and Plumbers through the Department of Commerce and Consumer Affairs, Professional and Vocational Licensing Division.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

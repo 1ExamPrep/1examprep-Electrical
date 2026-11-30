@@ -17,7 +17,7 @@ description: 23 answers about the Hawaii journeyman electrician exam and license
 - 23 questions and answers about the Hawaii journeyman electrician exam and license, compiled from our journeyman package descriptions.
 - Yes. The current PSI Candidate Information Bulletin identifies the Hawaii Journey Worker Electrician examination as open book, with the National Electrical Code reference provided by the examination center.
 - Hawaii electrician licensing is administered through the Department of Commerce and Consumer Affairs, Professional and Vocational Licensing Division, Board of Electricians and Plumbers.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

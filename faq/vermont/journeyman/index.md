@@ -17,7 +17,7 @@ description: 24 answers about the Vermont journeyman electrician exam and licens
 - 24 questions and answers about the Vermont journeyman electrician exam and license, compiled from our journeyman package descriptions.
 - Yes. The Vermont Journeyman Electrician examination is prepared for as an open-book, NEC-based exam under the current exam provider reference rules. Candidates should follow the current bulletin for approved references, tabs, calculators, markings, and prohibited materials.
 - Vermont journeyman electrician licensing is handled through the Vermont Department of Public Safety, Division of Fire Safety.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

@@ -17,7 +17,7 @@ description: 24 answers about the Utah master electrician exam and license: who 
 - 24 questions and answers about the Utah master electrician exam and license, compiled from our master package descriptions.
 - Utah Master Electrician exam preparation should include open-book code navigation and reference-use practice. Candidates should follow the current Utah Division of Professional Licensing and testing-provider exam instructions for the exact references, tabs, notes, calculators, and code edition allowed during testing.
 - Utah Master Electrician licensing is regulated by the Utah Division of Professional Licensing under the Utah Department of Commerce.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 

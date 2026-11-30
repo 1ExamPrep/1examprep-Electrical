@@ -17,7 +17,7 @@ description: 23 answers about the Michigan journeyman electrician exam and licen
 - 23 questions and answers about the Michigan journeyman electrician exam and license, compiled from our journeyman package descriptions.
 - Yes. The Michigan Electrical Journeyman examination is open book with approved reference rules. Candidates should follow the current PSI instructions for allowed references, code edition, tabs, markings, and exam-day procedures.
 - The Michigan Electrical Journeyman exam is administered by PSI for candidates approved through the State of Michigan Bureau of Construction Codes.
-- Prep packages for this exam start at $99.95; every one includes the state study guide with 12 practice exams and 2 finals.
+- Prep packages for this exam start at $109.95; every one includes the state study guide with 12 practice exams and 2 finals.
 
 Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 
