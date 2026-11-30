@@ -83,8 +83,10 @@
     var html=products.map(function(x,i){
       var p=M[String(x.id)]; if(!p) return "";
       var v=(p.variants||[]).filter(function(v){return v.available!==false;})[0]||(p.variants||[])[0];
-      return '<article class="ai-card'+(i===0?" top":"")+'" data-id="'+esc(p.id)+'"><img src="'+esc(p.image)+'" alt="'+esc(p.tierName)+'" loading="lazy" width="88" height="88">'+
-        '<div>'+(i===0?'<span class="ai-badge">⭐ Best for you</span>':'<span class="ai-badge alt">Also good</span>')+'<h3>'+esc(p.tierName)+'</h3><small>'+esc((p.state||"Any state")+" · "+p.level)+'</small>'+
+      var link=esc(S.pathFor(p)), label=esc(p.tierName+" for "+(p.state||"any state")+" "+p.level+": see details");
+      /* photo and name both open the product page */
+      return '<article class="ai-card'+(i===0?" top":"")+'" data-id="'+esc(p.id)+'"><a class="ai-imglink" href="'+link+'" aria-label="'+label+'" tabindex="-1"><img src="'+esc(p.image)+'" alt="'+esc(p.tierName)+'" loading="lazy" width="88" height="88"></a>'+
+        '<div>'+(i===0?'<span class="ai-badge">⭐ Best for you</span>':'<span class="ai-badge alt">Also good</span>')+'<h3><a class="ai-title" href="'+link+'">'+esc(p.tierName)+'</a></h3><small>'+esc((p.state||"Any state")+" · "+p.level)+'</small>'+
         (x.why?'<p class="ai-why">'+esc(x.why)+'</p>':"")+
         '<div class="ai-row"><span class="ai-price">'+money(p.price)+'</span>'+(v?'<a class="btn btn-buy ai-btn" href="'+esc(cartUrl(v.id))+'" rel="noopener">Buy now</a>':"")+'<a class="ai-more" href="'+esc(S.pathFor(p))+'">See what’s inside</a></div></div></article>';
     }).join("");
@@ -257,6 +259,7 @@
     if(e.target.closest("[data-ai-back]")){chatMode(false);return;}
     if(e.target.closest("[data-ai-reset]")){if(greetRun){greetRun.stop=true;greetRun=null;} st=fresh();save();render(true);return;}
     var pick=e.target.closest("[data-pick]"); if(pick){ var kind=pick.closest("[data-kind]").getAttribute("data-kind"); choose(kind,pick.getAttribute("data-pick"),pick.getAttribute("data-label")); return; }
+    var view=e.target.closest(".ai-imglink,.ai-title,.ai-more"); if(view){ var c=view.closest(".ai-card"); track("ai_advisor_view_product",{product:c?c.getAttribute("data-id"):"",via:view.className}); return; }
     var chip=e.target.closest(".ai-chip"); if(chip){send(chip.textContent);}
   });
   /* opening search goes straight to Max. "Search instead" switches to the regular instant search. */
