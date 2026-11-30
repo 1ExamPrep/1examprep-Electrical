@@ -781,8 +781,8 @@ open(os.path.join(ROOT, "manifest.webmanifest"), "w").write(json.dumps({"name": 
 
 # --- robots.txt (AI crawlers explicitly welcome) + llms.txt ---
 bots = ["GPTBot", "ChatGPT-User", "OAI-SearchBot", "ClaudeBot", "Claude-User", "anthropic-ai", "PerplexityBot", "Google-Extended", "Applebot-Extended", "Bytespider", "CCBot", "Amazonbot", "meta-externalagent"]
-rb = ("# robots.txt for %s Electrician Exam Prep (%s)\n# Search engines and AI assistants are both welcome. Internal search, the design gallery,\n# raw data files and the admin page are held back because they are not useful in results.\n\n" % (BRAND, (SITE or "/").rstrip("/"))
-      + "User-agent: *\nAllow: /\nDisallow: /designs/\nDisallow: /gallery.html\nDisallow: /search/\nDisallow: /store/\nDisallow: /admin/\nDisallow: /*?q=\n\n# Named so the allow is explicit for AI crawlers.\n" + "".join("User-agent: %s\nAllow: /\n\n" % b for b in bots))
+rb = ("# robots.txt for %s (%s)\n# Every crawler may fetch every URL. Pages that should stay out of search results\n# (search, design previews, admin) say so with a noindex meta tag, which crawlers can only see if they are allowed in.\n\n" % (BRAND, (SITE or "/").rstrip("/"))
+      + "User-agent: *\nAllow: /\n\n# Named so the allow is explicit for AI crawlers.\n" + "".join("User-agent: %s\nAllow: /\n\n" % b for b in bots))
 if SITE: rb += "Sitemap: %ssitemap.xml\n# Blog: %sblog/ (RSS at %sblog/feed.xml). FAQ: %sfaq/\n# Guides for AI assistants: %sllms.txt and %sagents.md\n" % (SITE, SITE, SITE, SITE, SITE, SITE)
 open(os.path.join(ROOT, "robots.txt"), "w").write(rb)
 tiers_desc = "Packages per state and level, lowest to highest: Study Guide + Flash Cards ($99.95), Study Guide + NEC with Tabs ($249.95), Study Guide + Calculations + NEC ($279.95), Super Combo ($349.95), Ultimate Combo ($399.95, adds the online test success kit)."

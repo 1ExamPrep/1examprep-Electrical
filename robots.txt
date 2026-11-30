@@ -1,15 +1,9 @@
-# robots.txt for Pass Your Electrician Exam Electrician Exam Prep (https://passyourmasterelectricianexam.com)
-# Search engines and AI assistants are both welcome. Internal search, the design gallery,
-# raw data files and the admin page are held back because they are not useful in results.
+# robots.txt for Pass Your Electrician Exam (https://passyourmasterelectricianexam.com)
+# Every crawler may fetch every URL. Pages that should stay out of search results
+# (search, design previews, admin) say so with a noindex meta tag, which crawlers can only see if they are allowed in.
 
 User-agent: *
 Allow: /
-Disallow: /designs/
-Disallow: /gallery.html
-Disallow: /search/
-Disallow: /store/
-Disallow: /admin/
-Disallow: /*?q=
 
 # Named so the allow is explicit for AI crawlers.
 User-agent: GPTBot
