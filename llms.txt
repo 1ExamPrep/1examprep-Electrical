@@ -243,7 +243,7 @@
 
 ## Every page
 
-- Each HTML page has a Markdown copy at its address plus `index.md` (for example https://passyourmasterelectricianexam.com/texas/journeyman/2026/index.md), linked from the page with rel="alternate" type="text/markdown".
+- Each HTML page has a Markdown copy at its address plus `index.md` (for example https://passyourmasterelectricianexam.com/texas/journeyman/2026/index.md).
 - [Sitemap of every page](https://passyourmasterelectricianexam.com/sitemap.xml)
 
 ## Agent instructions
