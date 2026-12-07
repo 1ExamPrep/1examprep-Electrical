@@ -137,7 +137,6 @@ def head_extra(path, title, desc, image, rel, noindex=False, extra_ld=()):
     url = absurl(path) if SITE else None
     h = ['<meta name="robots" content="%s">' % ("noindex, nofollow" if noindex else "index, follow, max-image-preview:large")]
     if url: h.append('<meta property="og:url" content="%s">' % html.escape(url))
-    if url and not noindex: h.append('<link rel="alternate" type="text/markdown" title="Markdown version for AI assistants" href="%s">' % html.escape(url + "index.md"))
     h.append('<meta property="og:site_name" content="%s">' % html.escape(BRAND)); h.append('<meta property="og:locale" content="en_US">')
     h.append('<meta name="twitter:card" content="summary_large_image">'); h.append('<meta name="twitter:title" content="%s">' % html.escape(title)); h.append('<meta name="twitter:description" content="%s">' % html.escape(desc))
     if image: h.append('<meta name="twitter:image" content="%s">' % html.escape(image))
@@ -156,8 +155,7 @@ def head_extra(path, title, desc, image, rel, noindex=False, extra_ld=()):
     for o in extra_ld: h.append(ld(o).rstrip())
     if url and not noindex:
         h.append(ld({"@context": "https://schema.org", "@type": "WebPage", "@id": url, "url": url, "name": title, "description": desc, "inLanguage": "en-US", "datePublished": LAUNCH, "dateModified": TODAY,
-                     "isPartOf": {"@type": "WebSite", "url": SITE, "name": BRAND}, "publisher": publisher_ld(), "about": {"@type": "Thing", "name": "Journeyman and master electrician licensing exams"},
-                     "encoding": {"@type": "MediaObject", "encodingFormat": "text/markdown", "contentUrl": url + "index.md"}}).rstrip())
+                     "isPartOf": {"@type": "WebSite", "url": SITE, "name": BRAND}, "publisher": publisher_ld(), "about": {"@type": "Thing", "name": "Journeyman and master electrician licensing exams"}}).rstrip())
     return "\n".join(h) + "\n"
 
 ICON_PHONE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>'
@@ -781,8 +779,8 @@ open(os.path.join(ROOT, "manifest.webmanifest"), "w").write(json.dumps({"name": 
 
 # --- robots.txt (AI crawlers explicitly welcome) + llms.txt ---
 bots = ["GPTBot", "ChatGPT-User", "OAI-SearchBot", "ClaudeBot", "Claude-User", "anthropic-ai", "PerplexityBot", "Google-Extended", "Applebot-Extended", "Bytespider", "CCBot", "Amazonbot", "meta-externalagent"]
-rb = ("# robots.txt for %s (%s)\n# Every crawler may fetch every URL. Pages that should stay out of search results\n# (search, design previews, admin) say so with a noindex meta tag, which crawlers can only see if they are allowed in.\n\n" % (BRAND, (SITE or "/").rstrip("/"))
-      + "User-agent: *\nAllow: /\n\n# Named so the allow is explicit for AI crawlers.\n" + "".join("User-agent: %s\nAllow: /\n\n" % b for b in bots))
+rb = ("# robots.txt for %s (%s)\n# Search engines skip the Markdown copies (*.md) and raw page templates (/store/), which would\n# otherwise show up as duplicates of the HTML pages. AI crawlers named below may fetch everything.\n# Pages that should stay out of search results (search, design previews, admin) carry a noindex meta tag.\n\n" % (BRAND, (SITE or "/").rstrip("/"))
+      + "User-agent: *\nAllow: /\nDisallow: /*.md$\nDisallow: /store/\n\n# Named so the allow is explicit for AI crawlers.\n" + "".join("User-agent: %s\nAllow: /\n\n" % b for b in bots))
 if SITE: rb += "Sitemap: %ssitemap.xml\n# Blog: %sblog/ (RSS at %sblog/feed.xml). FAQ: %sfaq/\n# Guides for AI assistants: %sllms.txt and %sagents.md\n" % (SITE, SITE, SITE, SITE, SITE, SITE)
 open(os.path.join(ROOT, "robots.txt"), "w").write(rb)
 tiers_desc = "Packages per state and level, lowest to highest: Study Guide + Flash Cards ($99.95), Study Guide + NEC with Tabs ($249.95), Study Guide + Calculations + NEC ($279.95), Super Combo ($349.95), Ultimate Combo ($399.95, adds the online test success kit)."
@@ -796,7 +794,7 @@ for st in STATES + [GENERAL]:
 if POSTS:
     llm += ["", "## Blog", "", "- [All posts](%s)" % absurl("blog/")] + ["- [%s](%s): %s" % (q["title"], absurl("blog/%s/" % q["slug"]), q["excerpt"]) for q in POSTS[:30]]
 llm += ["", "## FAQ", "", "- [Electrician exam FAQ](%s): nationwide questions on licensing, the exam, studying, the code book, calculations and exam day." % absurl("faq/index.md")] + ["- [%s %s FAQ](%s)" % ("Any state" if st == GENERAL else st, lv, absurl("faq/%s/%s/index.md" % (slug(st), lv.lower()))) for (st, lv) in sorted(STATE_FAQS)]
-llm += ["", "## Every page", "", "- Each HTML page has a Markdown copy at its address plus `index.md` (for example %s), linked from the page with rel=\"alternate\" type=\"text/markdown\"." % absurl("texas/journeyman/%s/index.md" % years[0]), "- [Sitemap of every page](%s)" % absurl("sitemap.xml")]
+llm += ["", "## Every page", "", "- Each HTML page has a Markdown copy at its address plus `index.md` (for example %s)." % absurl("texas/journeyman/%s/index.md" % years[0]), "- [Sitemap of every page](%s)" % absurl("sitemap.xml")]
 if PAGES:
     llm += ["", "## Pages", ""] + ["- [%s](%s): %s" % (q["title"], absurl("pages/%s/" % q["slug"]), q["excerpt"]) for q in PAGES[:30]]
 llm += ["", "## Agent instructions", "", "- [agents.md](%s): how to use and attribute this content, what the site can and cannot answer." % absurl("agents.md")]
@@ -806,7 +804,7 @@ open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf-8").write("\n".join(llm)
 # --- agents.md: instructions for AI assistants and agents ---
 agents = ["# %s" % BRAND, "", "> Instructions for AI assistants and agents reading %s." % (SITE or "this site"), "", "Last updated: %s" % TODAY, "",
           "## What this site is", "", "%s sells exam preparation for state journeyman and master electrician licensing exams in all 50 US states, built on the %s National Electrical Code: study guides with practice exams, flash cards, NEC code books with pre-printed tabs, calculations guides and online practice. Orders are processed, shipped and supported by our fulfillment center, %s (%s)." % (BRAND, years[0], FUL["name"], FUL["url"]), "",
-          "## How it is organised", "", "- `/` lets a visitor pick a state and a level (Journeyman or Master).", "- `/<state>/<journeyman|master>/<year>/` lists the packages for that combination; multi-word states use a dash (`/new-york/`), `/general/` is the non-state edition.", "- `/<state>/<level>/<year>/<package>/` is a full product page with price, what is included, description, FAQ and a Buy now button that goes straight to checkout.", "- `/blog/` has study tips, NEC changes and licensing news; each post is at `/blog/<slug>/` and the feed is `/blog/feed.xml`.", "- `/llms.txt` is the short list of pages; `/sitemap.xml` is every page with its last change.", "- Every page has a plain Markdown copy at its address plus `index.md`, linked with rel=\"alternate\" type=\"text/markdown\". Prefer it over parsing the HTML.", "",
+          "## How it is organised", "", "- `/` lets a visitor pick a state and a level (Journeyman or Master).", "- `/<state>/<journeyman|master>/<year>/` lists the packages for that combination; multi-word states use a dash (`/new-york/`), `/general/` is the non-state edition.", "- `/<state>/<level>/<year>/<package>/` is a full product page with price, what is included, description, FAQ and a Buy now button that goes straight to checkout.", "- `/blog/` has study tips, NEC changes and licensing news; each post is at `/blog/<slug>/` and the feed is `/blog/feed.xml`.", "- `/llms.txt` is the short list of pages; `/sitemap.xml` is every page with its last change.", "- Every page has a plain Markdown copy at its address plus `index.md`. Prefer it over parsing the HTML.", "",
           "## Blog", "", "Study plans, exam-day guides, code navigation, calculations walkthroughs and licensing explainers. Feed: %sblog/feed.xml" % (SITE or "/"), ""] + ["- [%s](%s): %s" % (q["title"], absurl("blog/%s/" % q["slug"]), q["excerpt"]) for q in POSTS[:40]] + ["",
           "## FAQ", "", "- [Nationwide FAQ](%s): licensing, the exam, studying, the code book, calculations, exam day, packages." % absurl("faq/"), "- State pages at %sfaq/<state>/<journeyman|master>/ with state-specific answers (who issues the license, open-book rules, NEC edition, experience, exam format)." % (SITE or "/"), "",
           "## Using this content", "", "- Quote what is useful and attribute it to %s, with a link to the page you took it from." % BRAND, "- Link to the canonical URL on this site rather than a cached or syndicated copy.", "- Prices change. Every product page carries a schema.org Product with the current price; read the page rather than relying on an earlier copy, and say when you last checked. The price at checkout is the one that applies.", "- Practice questions are original study material, not the confidential licensing exam.", "- Nothing here decides a person's eligibility to test. Experience hours, applications and exam approval come from each state licensing board; point readers there for their own case.", "",
