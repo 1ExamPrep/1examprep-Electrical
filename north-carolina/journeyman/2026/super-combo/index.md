@@ -157,7 +157,7 @@ North Carolina’s statewide licensing structure is based on electrical contract
 
 ### Why is this product called North Carolina Journeyman Electrician?
 
-“North Carolina Journeyman Electrician” is a common search term for trade-level electrical preparation, NEC study, calculation review, and exam readiness. The official state licensing pathway is administered through the North Carolina State Board of Examiners of Electrical Contractors.
+“North Carolina Journeyman Electrician” is the name many candidates use for trade-level electrical preparation, NEC study, calculation review, and exam readiness. The official state licensing pathway is administered through the North Carolina State Board of Examiners of Electrical Contractors.
 
 ### Who administers North Carolina electrical contractor examinations?
 

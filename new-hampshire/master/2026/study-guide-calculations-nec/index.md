@@ -187,8 +187,6 @@ No. This package is for exam preparation. Candidates must still follow the appli
 
 No. No study product can guarantee a passing score or licensing approval. This combo provides organized study support, NEC review, calculation practice, and preparation structure.
 
-**Are you ready for the SEO metadata?**
-
 ## Other New Hampshire Master packages
 
 [**Study Guide + Flash Cards** 2026 New Hampshire Master Electrician Exam Prep and Study Gu… $109.95](https://passyourmasterelectricianexam.com/new-hampshire/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 New Hampshire Master Electrician Study Guide & National… $249.95](https://passyourmasterelectricianexam.com/new-hampshire/master/2026/study-guide-nec-tabs/) · [**Super Combo** 2026 New Hampshire Master Electrician + Electrician Calculat… $349.95](https://passyourmasterelectricianexam.com/new-hampshire/master/2026/super-combo/) · [**Ultimate Combo** 2026 New Hampshire Master Electrician Exam Prep Study Guides… $399.95](https://passyourmasterelectricianexam.com/new-hampshire/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/new-hampshire/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)

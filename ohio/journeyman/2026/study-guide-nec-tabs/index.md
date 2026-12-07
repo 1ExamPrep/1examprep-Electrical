@@ -35,7 +35,7 @@ Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 - National Electrical Code 2026 paperback
 - Pre-printed NEC tabs
 
-**Optional add-ons at checkout:** Study Guide + NEC & Tabs + Flash Cards [+$40]; Study Guide + NEC & Tabs + Flash Cards + Online Course [$90]. Pick one above and the price updates.
+**Optional add-ons at checkout:** Study Guide + NEC & Tabs + Flash Cards / Cram Sheet Combo [+$50]; Study Guide + NEC & Tabs + Flash Cards / Cram Sheet+ Online Course [$100]. Pick one above and the price updates.
 
 ## About this package
 

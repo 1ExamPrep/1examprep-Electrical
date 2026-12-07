@@ -100,7 +100,7 @@ Local Ohio requirements may include documented work experience, apprenticeship c
 
 For journeyman-level preparation, candidates should be ready to demonstrate knowledge of electrical theory, National Electrical Code application, wiring methods, services, feeders, branch circuits, grounding and bonding, conductors, overcurrent protection, motors, transformers, equipment, special installations, safety practices, and electrical calculations.
 
-This product uses “Ohio Journeyman Electrician” because it is a common search term for trade-level electrical preparation in Ohio. Candidates should still match their preparation to the official credential used by their local authority. The local credential may be called journeyman electrician, electrical contractor registration, electrical license, electrician registration, or another local classification.
+This product uses “Ohio Journeyman Electrician” because it is the name many candidates use for trade-level electrical preparation in Ohio. Candidates should still match their preparation to the official credential used by their local authority. The local credential may be called journeyman electrician, electrical contractor registration, electrical license, electrician registration, or another local classification.
 
 Study materials help candidates prepare, but licensing decisions are made by the applicable local authority or state board based on the applicant’s qualifications, documentation, exam results, and compliance with Ohio requirements.
 
@@ -153,7 +153,7 @@ Ohio does not issue one single statewide journeyman electrician license. Journey
 
 ### Why is this product called Ohio Journeyman Electrician?
 
-“Ohio Journeyman Electrician” is a common search term for trade-level electrical preparation in Ohio. Local jurisdictions may use different license titles, application paths, and examination requirements.
+“Ohio Journeyman Electrician” is the name many candidates use for trade-level electrical preparation in Ohio. Local jurisdictions may use different license titles, application paths, and examination requirements.
 
 ### Is the Ohio journeyman electrician exam open book?
 

@@ -186,8 +186,6 @@ Use the flash cards for daily active recall. Separate cards into topics you know
 
 No. This is an exam-prep product. Candidates must follow the Colorado Division of Professions and Occupations application process, experience documentation requirements, examination instructions, and State Electrical Board licensing rules.
 
-**Are you ready for the SEO metadata?**
-
 ## Other Colorado Journeyman packages
 
 [**Study Guide + NEC with Tabs** 2026 Colorado Journeyman Electrician Study Guide & National … $249.95](https://passyourmasterelectricianexam.com/colorado/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Colorado Journeyman Electrician + Electrician Calculati… $279.95](https://passyourmasterelectricianexam.com/colorado/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Colorado Journeyman Electrician + Electrician Calculati… $349.95](https://passyourmasterelectricianexam.com/colorado/journeyman/2026/super-combo/) · [**Ultimate Combo** 2026 Colorado Journeyman Electrician Exam Prep Study Guides … $399.95](https://passyourmasterelectricianexam.com/colorado/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/colorado/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)

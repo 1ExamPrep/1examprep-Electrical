@@ -104,7 +104,7 @@ Local Indiana electrical licensing requirements may include documented work expe
 
 For master electrician-level preparation, candidates should be ready to demonstrate advanced knowledge of electrical theory, National Electrical Code application, services, feeders, branch circuits, grounding and bonding, wiring methods, conductors, overcurrent protection, motors, transformers, equipment, special installations, safety practices, and electrical calculations. Local exams may also include local code amendments, contractor responsibilities, business rules, or permit procedures.
 
-This product uses the phrase “Indiana Master Electrician” because it is a common search term for advanced electrical exam preparation in Indiana. Candidates should still match the product to the official license title used by their local jurisdiction. The local license may be called master electrician, electrical contractor, journeyman electrician, supervising electrician, or another classification.
+This product uses the phrase “Indiana Master Electrician” because it is the name many candidates use for advanced electrical exam preparation in Indiana. Candidates should still match the product to the official license title used by their local jurisdiction. The local license may be called master electrician, electrical contractor, journeyman electrician, supervising electrician, or another classification.
 
 Because requirements are local, candidates should use the official local instructions for the final application and exam process. Study materials help candidates prepare, but the licensing authority determines eligibility, testing approval, license issuance, renewal, and work authorization.
 
@@ -157,7 +157,7 @@ Indiana does not have one single statewide master electrician license that appli
 
 ### Why is this product called Indiana Master Electrician?
 
-“Indiana Master Electrician” is a common search term for advanced electrical licensing exam preparation in Indiana. Local jurisdictions may use titles such as master electrician, electrical contractor, journeyman electrician, supervising electrician, or other local classifications.
+“Indiana Master Electrician” is the name many candidates use for advanced electrical licensing exam preparation in Indiana. Local jurisdictions may use titles such as master electrician, electrical contractor, journeyman electrician, supervising electrician, or other local classifications.
 
 ### Is the Indiana electrical exam open book?
 

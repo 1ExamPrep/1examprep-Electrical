@@ -98,7 +98,7 @@ Pennsylvania is different from many states because electrical licensing is not h
 
 Because Pennsylvania is locally regulated, candidates should review the official requirements for the jurisdiction where they plan to work. Important details may include required years of experience, documented hours, apprenticeship completion, classroom instruction, exam provider, approved references, code edition, passing score, application fee, renewal date, continuing education, insurance, bonding, and whether the license is recognized by another municipality.
 
-This product uses “Pennsylvania Journeyman Electrician” because it is a common search term for journeyman-level electrical preparation in Pennsylvania. Candidates should match their preparation to the official license title used by their local authority. The local credential may be called journeyman electrician, master electrician, electrical contractor, electrical trade license, registration, or another classification.
+This product uses “Pennsylvania Journeyman Electrician” because it is the name many candidates use for journeyman-level electrical preparation in Pennsylvania. Candidates should match their preparation to the official license title used by their local authority. The local credential may be called journeyman electrician, master electrician, electrical contractor, electrical trade license, registration, or another classification.
 
 For journeyman-level preparation, candidates should be ready to demonstrate knowledge of electrical theory, National Electrical Code application, wiring methods, services, feeders, branch circuits, grounding and bonding, conductors, overcurrent protection, motors, transformers, equipment, special installations, safety practices, and electrical calculations. Local exams may also include local code amendments, permit procedures, inspection requirements, and contractor responsibilities.
 
@@ -153,7 +153,7 @@ No. Pennsylvania does not issue one statewide journeyman electrician license. El
 
 ### Why is this product called Pennsylvania Journeyman Electrician?
 
-“Pennsylvania Journeyman Electrician” is a common search term for journeyman-level electrical preparation in Pennsylvania. Local jurisdictions may use journeyman electrician, master electrician, electrical contractor, trade license, registration, or other license titles.
+“Pennsylvania Journeyman Electrician” is the name many candidates use for journeyman-level electrical preparation in Pennsylvania. Local jurisdictions may use journeyman electrician, master electrician, electrical contractor, trade license, registration, or other license titles.
 
 ### Is the Pennsylvania journeyman electrician exam open book?
 

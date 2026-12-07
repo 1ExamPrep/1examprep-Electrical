@@ -129,7 +129,7 @@ Study areas include the NEC, Rhode Island electrical rules, electrical theory, w
 
 ### Does Rhode Island use the term journeyman or journeyperson electrician?
 
-Rhode Island licensing materials use the term Journeyperson Electrician. This product uses “Journeyman Electrician” because it is a common search term used by candidates preparing for the same level of electrical licensing.
+Rhode Island licensing materials use the term Journeyperson Electrician. This product uses “Journeyman Electrician” because it is the name many candidates use for the same level of electrical licensing.
 
 ### What study material does Rhode Island recommend for electrician exams?
 

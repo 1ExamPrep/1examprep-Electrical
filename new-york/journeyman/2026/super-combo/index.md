@@ -100,7 +100,7 @@ New York City has its own licensing system through the Department of Buildings a
 
 Because New York is locally regulated, candidates should review the official requirements for the jurisdiction where they plan to work. Important details may include required years of experience, documented hours, apprenticeship completion, classroom instruction, exam provider, approved references, code edition, passing score, application fee, renewal date, continuing education, insurance, bonding, and whether the license is recognized by another municipality.
 
-This product uses “New York Journeyman Electrician” because it is a common search term for journeyman-level electrical preparation in New York. Candidates should match their preparation to the official license title used by their local authority. The local credential may be called journeyman electrician, master electrician, electrical contractor, special electrician, limited electrician, or another classification.
+This product uses “New York Journeyman Electrician” because it is the name many candidates use for journeyman-level electrical preparation in New York. Candidates should match their preparation to the official license title used by their local authority. The local credential may be called journeyman electrician, master electrician, electrical contractor, special electrician, limited electrician, or another classification.
 
 Study materials help candidates prepare, but licensing decisions are made by the local authority based on the applicant’s qualifications, documentation, exam results, and compliance with local rules.
 
@@ -153,7 +153,7 @@ No. New York does not issue one statewide journeyman electrician license. Electr
 
 ### Why is this product called New York Journeyman Electrician?
 
-“New York Journeyman Electrician” is a common search term for journeyman-level electrical preparation in New York. Local jurisdictions may use journeyman, master, special electrician, limited electrician, electrical contractor, or other license titles.
+“New York Journeyman Electrician” is the name many candidates use for journeyman-level electrical preparation in New York. Local jurisdictions may use journeyman, master, special electrician, limited electrician, electrical contractor, or other license titles.
 
 ### Is the New York journeyman electrician exam open book?
 

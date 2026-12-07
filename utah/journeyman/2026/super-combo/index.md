@@ -191,8 +191,6 @@ Yes. Flash cards are useful for quick review of formulas, definitions, electrica
 
 Yes. This Super Combo is based on the 2026 National Electrical Code and includes the National Electrical Code 2026 Paperback with Tabs for study and code navigation practice.
 
-**Are you ready for the SEO metadata?**
-
 ## Other Utah Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 Utah Journeyman Electrician Exam Prep and Study Guide +… $109.95](https://passyourmasterelectricianexam.com/utah/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Utah Journeyman Electrician Study Guide & National Elec… $249.95](https://passyourmasterelectricianexam.com/utah/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Utah Journeyman Electrician + Electrician Calculations … $279.95](https://passyourmasterelectricianexam.com/utah/journeyman/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 Utah Journeyman Electrician Exam Prep Study Guides & Co… $399.95](https://passyourmasterelectricianexam.com/utah/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/utah/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)

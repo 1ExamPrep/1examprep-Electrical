@@ -98,7 +98,7 @@ Illinois is different from many states because electrician licensing is not hand
 
 In practical terms, Illinois candidates should treat licensing as a local process. A candidate who plans to work in Chicago must follow Chicago rules. A candidate who plans to work in another municipality must follow that municipality’s rules. Some areas may require a local license before pulling permits or performing electrical work, while others may recognize specific credentials from nearby jurisdictions.
 
-Local Illinois electrical license classifications may include apprentice, journeyman, master electrician, supervising electrician, electrical contractor, or other local titles. The title used in one city may not match the title used in another. This product uses “Illinois Master Electrician” because it is a common search term for advanced electrical licensing exam preparation in Illinois, but candidates should match their study and application process to the official local license title.
+Local Illinois electrical license classifications may include apprentice, journeyman, master electrician, supervising electrician, electrical contractor, or other local titles. The title used in one city may not match the title used in another. This product uses “Illinois Master Electrician” because it is the name many candidates use for advanced electrical licensing exam preparation in Illinois, but candidates should match their study and application process to the official local license title.
 
 Because municipal rules control licensing, candidates should verify the local code edition and reference list used for their exam. Some local examinations may be based on the National Electrical Code, while Chicago uses the Chicago Electrical Code reference specified for its Supervising Electrician examination. Candidates preparing with 2026 NEC materials can build strong NEC knowledge and code navigation skills, but local exam references should guide final exam-room preparation.
 
@@ -149,7 +149,7 @@ No. Illinois does not issue one statewide electrician license. Electrical licens
 
 ### Why is this product called Illinois Master Electrician?
 
-“Illinois Master Electrician” is a common search term for advanced electrical licensing exam preparation in Illinois. Local jurisdictions may use titles such as master electrician, supervising electrician, electrical contractor, or other local classifications.
+“Illinois Master Electrician” is the name many candidates use for advanced electrical licensing exam preparation in Illinois. Local jurisdictions may use titles such as master electrician, supervising electrician, electrical contractor, or other local classifications.
 
 ### Is the Illinois electrical exam open book?
 

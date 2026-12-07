@@ -149,7 +149,7 @@ This package includes the 2026 Rhode Island Journeyman Electrician Study Guide, 
 
 ### Does Rhode Island use the term journeyman or journeyperson electrician?
 
-Rhode Island licensing materials use the term Journeyperson Electrician. This product uses “Journeyman Electrician” because it is a common search term used by candidates preparing for the same level of electrical licensing.
+Rhode Island licensing materials use the term Journeyperson Electrician. This product uses “Journeyman Electrician” because it is the name many candidates use for the same level of electrical licensing.
 
 ### Who handles Rhode Island electrician licensing?
 

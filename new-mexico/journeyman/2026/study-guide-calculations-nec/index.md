@@ -183,8 +183,6 @@ Electrical calculations require repeated practice. The calculations guide helps 
 
 A strong study plan rotates between trade review, NEC navigation, New Mexico classification review, practical skill review, and calculation practice. Use the New Mexico study guide to focus your topic review, the calculations guide to build math confidence, and the NEC paperback to practice locating and applying code rules.
 
-**Are you ready for the SEO metadata?**
-
 ## Other New Mexico Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 New Mexico Journeyman Electrician Exam Prep and Study G… $109.95](https://passyourmasterelectricianexam.com/new-mexico/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 New Mexico Journeyman Electrician Study Guide & Nationa… $249.95](https://passyourmasterelectricianexam.com/new-mexico/journeyman/2026/study-guide-nec-tabs/) · [**Super Combo** 2026 New Mexico Journeyman Electrician + Electrician Calcula… $349.95](https://passyourmasterelectricianexam.com/new-mexico/journeyman/2026/super-combo/) · [**Ultimate Combo** 2026 New Mexico Journeyman Electrician Exam Prep Study Guide… $399.95](https://passyourmasterelectricianexam.com/new-mexico/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/new-mexico/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
