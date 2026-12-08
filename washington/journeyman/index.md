@@ -1,14 +1,14 @@
 ---
 title: Washington Journeyman Electrician License Requirements
 url: https://passyourmasterelectricianexam.com/washington/journeyman/
-updated: 2026-12-07
+updated: 2026-12-08
 site: Pass Your Electrician Exam
 description: How to get a Washington journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Washington](https://passyourmasterelectricianexam.com/washington/) /Journeyman
 
-Last updated December 7, 2026 7 min read
+Last updated December 8, 2026 7 min read
 
 # Washington journeyman electrician license: requirements and exam
 
@@ -21,7 +21,7 @@ To become a journeyman electrician in Washington, you apply through the Washingt
 - Washington’s PSI electrical certification bulletin states that candidates must score 70% to pass. Score reporting is provided after the computer-based exam, and unsuccessful candidates receive diagnostic information by examination type.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 7, 2026 · prices checked against the 1 Exam Prep store
+Updated December 8, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Washington journeyman electrician license at a glance

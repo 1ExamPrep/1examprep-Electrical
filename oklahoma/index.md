@@ -1,14 +1,14 @@
 ---
 title: Oklahoma Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/oklahoma/
-updated: 2026-12-07
+updated: 2026-12-08
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Oklahoma: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Oklahoma
 
-Last updated December 7, 2026 6 min read
+Last updated December 8, 2026 6 min read
 
 # Oklahoma electrician license: journeyman and master
 
@@ -21,7 +21,7 @@ Electrician licenses in Oklahoma are issued through the Oklahoma Construction In
 - Oklahoma requires 12,000 verifiable hours of on-the-job electrical construction experience, proof of 4,000 hours as a licensed Unlimited Electrical Journeyman, and 6,000 hours in commercial industrial work obtained while employed by a licensed Electrical Contractor.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 7, 2026 · prices checked against the 1 Exam Prep store
+Updated December 8, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Oklahoma journeyman vs master electrician license

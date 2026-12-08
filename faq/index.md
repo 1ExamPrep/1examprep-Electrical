@@ -1,7 +1,7 @@
 ---
 title: Electrician Exam FAQ: 64 Answers by Topic
 url: https://passyourmasterelectricianexam.com/faq/
-updated: 2026-12-07
+updated: 2026-12-08
 site: Pass Your Electrician Exam
 description: 64 answers about journeyman and master electrician exams, covering getting licensed, the exam itself, studying, the code book, calculations, exam day and.
 ---
@@ -19,7 +19,7 @@ description: 64 answers about journeyman and master electrician exams, covering 
 - Nearly every exam is open book for the code portion; the edition you bring must match the one in your state's candidate bulletin.
 - Six to eight weeks at about 90 minutes a day, split between code navigation, calculations and timed practice, is enough for most candidates.
 
-Updated December 7, 2026 · prices checked against the 1 Exam Prep store
+Updated December 8, 2026 · prices checked against the 1 Exam Prep store
 Getting licensed 4Getting licensed: more questions 5Getting licensed: more questions 1The exam itself 5The exam itself: more questions 5Studying 5Studying: more questions 5The code book 5The code book: more questions 3Calculations 4Calculations: more questions 4Exam day 6After the exam 5Packages and ordering 6Packages and ordering: more questions 1State by state 2273
 
 ## Getting licensed

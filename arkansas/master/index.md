@@ -1,14 +1,14 @@
 ---
 title: Arkansas Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/arkansas/master/
-updated: 2026-12-07
+updated: 2026-12-08
 site: Pass Your Electrician Exam
 description: How to get a Arkansas master electrician license: required experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Arkansas](https://passyourmasterelectricianexam.com/arkansas/) /Master
 
-Last updated December 7, 2026 6 min read
+Last updated December 8, 2026 6 min read
 
 # Arkansas master electrician license: requirements and exam
 
@@ -20,7 +20,7 @@ To become a master electrician in Arkansas, you apply through the Arkansas Board
 - Arkansas electrical exams are scored against a cut score of 70%. Candidates who achieve that score or higher receive a passing grade.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 7, 2026 · prices checked against the 1 Exam Prep store
+Updated December 8, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Arkansas master electrician license at a glance

@@ -1,7 +1,7 @@
 ---
 title: Journeyman Ultimate Combo (2026 NEC)
 url: https://passyourmasterelectricianexam.com/general/journeyman/2026/ultimate-combo/
-updated: 2026-12-07
+updated: 2026-12-08
 site: Pass Your Electrician Exam
 description: 2026 JOURNEYMAN ELECTRICIAN & ELECTRICIAN CALCULATIONS STUDY GUIDES + FLASH CARDS & NATIONAL ELECTRICAL CODE + TABS + ONLINE COURSE ULTIMATE COMBO (BASED ON.
 ---
@@ -28,7 +28,7 @@ The 2026 Journeyman Ultimate Combo prepares you for the journeyman electrician l
 - 1 optional add-on can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 7, 2026 · prices checked against the 1 Exam Prep store
+Updated December 8, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Ultimate Combo
 

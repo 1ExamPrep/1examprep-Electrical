@@ -1,14 +1,14 @@
 ---
 title: Illinois Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/illinois/
-updated: 2026-12-07
+updated: 2026-12-08
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Illinois: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Illinois
 
-Last updated December 7, 2026 4 min read
+Last updated December 8, 2026 4 min read
 
 # Illinois electrician license: journeyman and master
 
@@ -19,7 +19,7 @@ Electrician licenses in Illinois are issued through your city or county licensin
 - Licensing authority: your city or county licensing office.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 7, 2026 · prices checked against the 1 Exam Prep store
+Updated December 8, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Illinois journeyman vs master electrician license

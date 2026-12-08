@@ -1,14 +1,14 @@
 ---
 title: Massachusetts Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/massachusetts/
-updated: 2026-12-07
+updated: 2026-12-08
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Massachusetts: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Massachusetts
 
-Last updated December 7, 2026 6 min read
+Last updated December 8, 2026 6 min read
 
 # Massachusetts electrician license: journeyman and master
 
@@ -21,7 +21,7 @@ Electrician licenses in Massachusetts are issued through the Massachusetts Board
 - A licensed Journeyman Electrician applying for the Master Electrician license examination must document at least one year of experience as the holder of a Massachusetts Journeyman Electrician license while actively engaged in electrical work.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 7, 2026 · prices checked against the 1 Exam Prep store
+Updated December 8, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Massachusetts journeyman vs master electrician license

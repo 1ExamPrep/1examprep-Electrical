@@ -1,14 +1,14 @@
 ---
 title: North Dakota Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/north-dakota/
-updated: 2026-12-07
+updated: 2026-12-08
 site: Pass Your Electrician Exam
 description: How to get an electrician license in North Dakota: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /North Dakota
 
-Last updated December 7, 2026 5 min read
+Last updated December 8, 2026 5 min read
 
 # North Dakota electrician license: journeyman and master
 
@@ -21,7 +21,7 @@ Electrician licenses in North Dakota are issued through the North Dakota State E
 - A North Dakota master electrician applicant must have completed one year as a licensed journeyman and must have at least 2,000 hours of experience working as a licensed journeyman electrician under the supervision of a contracting master electrician or master of record.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 7, 2026 · prices checked against the 1 Exam Prep store
+Updated December 8, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. North Dakota journeyman vs master electrician license

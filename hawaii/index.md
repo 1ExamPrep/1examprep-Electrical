@@ -1,14 +1,14 @@
 ---
 title: Hawaii Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/hawaii/
-updated: 2026-12-07
+updated: 2026-12-08
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Hawaii: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Hawaii
 
-Last updated December 7, 2026 6 min read
+Last updated December 8, 2026 6 min read
 
 # Hawaii electrician license: journeyman and master
 
@@ -21,7 +21,7 @@ Electrician licenses in Hawaii are issued through the Hawaii Board of Electricia
 - Hawaii requires four years of experience as a licensed journey worker electrician or equivalent experience for the Supervising Electrician examination.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 7, 2026 · prices checked against the 1 Exam Prep store
+Updated December 8, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Hawaii journeyman vs master electrician license

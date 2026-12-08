@@ -1,14 +1,14 @@
 ---
 title: Alaska Journeyman Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/alaska/journeyman/
-updated: 2026-12-07
+updated: 2026-12-08
 site: Pass Your Electrician Exam
 description: How to get a Alaska journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Alaska](https://passyourmasterelectricianexam.com/alaska/) /Journeyman
 
-Last updated December 7, 2026 6 min read
+Last updated December 8, 2026 6 min read
 
 # Alaska journeyman electrician license: requirements and exam
 
@@ -20,7 +20,7 @@ To become a journeyman electrician in Alaska, you apply through the Alaska Depar
 - Alaska testing information states that a score of at least 70 percent is required for passing.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 7, 2026 · prices checked against the 1 Exam Prep store
+Updated December 8, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Alaska journeyman electrician license at a glance

@@ -1,14 +1,14 @@
 ---
 title: Michigan Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/michigan/
-updated: 2026-12-07
+updated: 2026-12-08
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Michigan: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Michigan
 
-Last updated December 7, 2026 6 min read
+Last updated December 8, 2026 6 min read
 
 # Michigan electrician license: journeyman and master
 
@@ -21,7 +21,7 @@ Electrician licenses in Michigan are issued through the Michigan Bureau of Const
 - Michigan master electrician applicants must meet the state’s age, experience, and journeyperson licensure requirements.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 7, 2026 · prices checked against the 1 Exam Prep store
+Updated December 8, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Michigan journeyman vs master electrician license

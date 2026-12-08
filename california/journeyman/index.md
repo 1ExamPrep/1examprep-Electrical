@@ -1,14 +1,14 @@
 ---
 title: California Journeyman Electrician License Requirements
 url: https://passyourmasterelectricianexam.com/california/journeyman/
-updated: 2026-12-07
+updated: 2026-12-08
 site: Pass Your Electrician Exam
 description: How to get a California journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[California](https://passyourmasterelectricianexam.com/california/) /Journeyman
 
-Last updated December 7, 2026 6 min read
+Last updated December 8, 2026 6 min read
 
 # California journeyman electrician license: requirements and exam
 
@@ -21,7 +21,7 @@ To become a journeyman electrician in California, you apply through the Californ
 - A minimum score of 70% is required to pass the California electrician certification examination.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 7, 2026 · prices checked against the 1 Exam Prep store
+Updated December 8, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. California journeyman electrician license at a glance

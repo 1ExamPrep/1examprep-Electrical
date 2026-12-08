@@ -1,14 +1,14 @@
 ---
 title: South Carolina Electrician License Guide
 url: https://passyourmasterelectricianexam.com/south-carolina/
-updated: 2026-12-07
+updated: 2026-12-08
 site: Pass Your Electrician Exam
 description: How to get an electrician license in South Carolina: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /South Carolina
 
-Last updated December 7, 2026 5 min read
+Last updated December 8, 2026 5 min read
 
 # South Carolina electrician license: journeyman and master
 
@@ -19,7 +19,7 @@ Electrician licenses in South Carolina are issued through the South Carolina Con
 - Licensing authority: South Carolina Contractor's Licensing Board.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 7, 2026 · prices checked against the 1 Exam Prep store
+Updated December 8, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. South Carolina journeyman vs master electrician license

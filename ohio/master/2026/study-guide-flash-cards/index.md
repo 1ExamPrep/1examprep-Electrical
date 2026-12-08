@@ -1,7 +1,7 @@
 ---
 title: Ohio Master Study Guide + Flash Cards (2026 NEC)
 url: https://passyourmasterelectricianexam.com/ohio/master/2026/study-guide-flash-cards/
-updated: 2026-12-07
+updated: 2026-12-08
 site: Pass Your Electrician Exam
 description: The 2026 Ohio Master Electrician Exam Prep and Study Guide + Flash Card Combo is designed for electricians preparing for Ohio master-level electrical.
 ---
@@ -28,7 +28,7 @@ The 2026 Ohio Master Study Guide + Flash Cards prepares you for the Ohio master 
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 7, 2026 · prices checked against the 1 Exam Prep store
+Updated December 8, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + Flash Cards
 
