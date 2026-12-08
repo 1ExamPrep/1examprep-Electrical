@@ -1,14 +1,14 @@
 ---
 title: Wisconsin Journeyman Electrician License Requirements
 url: https://passyourmasterelectricianexam.com/wisconsin/journeyman/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to get a Wisconsin journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Wisconsin](https://passyourmasterelectricianexam.com/wisconsin/) /Journeyman
 
-Last updated December 8, 2026 6 min read
+Last updated December 7, 2026 6 min read
 
 # Wisconsin journeyman electrician license: requirements and exam
 
@@ -20,7 +20,7 @@ To become a journeyman electrician in Wisconsin, you apply through the Wisconsin
 - The passing score for the Wisconsin Journeyman Electrician examination is 70%.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Wisconsin journeyman electrician license at a glance
@@ -31,7 +31,7 @@ On this page
 6. Can you bring the code book into the Wisconsin exam?
 7. How should you study for the Wisconsin journeyman exam?
 8. Which Wisconsin journeyman prep package fits?
-9. Wisconsin Journeyman electrician FAQ
+9. Wisconsin journeyman electrician FAQ
 10. Sources for this Wisconsin guide
 
 ## Wisconsin journeyman electrician license at a glance
@@ -115,7 +115,7 @@ Every Wisconsin journeyman package below includes the 2026 study guide with 12 p
 
 Compare them side by side on the [Wisconsin journeyman packages page](https://passyourmasterelectricianexam.com/wisconsin/journeyman/2026/).
 
-## Wisconsin Journeyman electrician FAQ
+## Wisconsin journeyman electrician FAQ
 
 Other questions Wisconsin journeyman candidates ask often, answered briefly from the same sources as the rest of this guide.
 

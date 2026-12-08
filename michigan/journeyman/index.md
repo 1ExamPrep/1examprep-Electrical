@@ -1,14 +1,14 @@
 ---
 title: Michigan Journeyman Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/michigan/journeyman/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to get a Michigan journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Michigan](https://passyourmasterelectricianexam.com/michigan/) /Journeyman
 
-Last updated December 8, 2026 6 min read
+Last updated December 7, 2026 6 min read
 
 # Michigan journeyman electrician license: requirements and exam
 
@@ -21,7 +21,7 @@ To become a journeyman electrician in Michigan, you apply through the Michigan B
 - The Michigan Electrical Journeyman exam is listed with a required passing score of 75%.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Michigan journeyman electrician license at a glance
@@ -32,7 +32,7 @@ On this page
 6. Can you bring the code book into the Michigan exam?
 7. How should you study for the Michigan journeyman exam?
 8. Which Michigan journeyman prep package fits?
-9. Michigan Journeyman electrician FAQ
+9. Michigan journeyman electrician FAQ
 10. Sources for this Michigan guide
 
 ## Michigan journeyman electrician license at a glance
@@ -116,7 +116,7 @@ Every Michigan journeyman package below includes the 2026 study guide with 12 pr
 
 Compare them side by side on the [Michigan journeyman packages page](https://passyourmasterelectricianexam.com/michigan/journeyman/2026/).
 
-## Michigan Journeyman electrician FAQ
+## Michigan journeyman electrician FAQ
 
 Other questions Michigan journeyman candidates ask often, answered briefly from the same sources as the rest of this guide.
 

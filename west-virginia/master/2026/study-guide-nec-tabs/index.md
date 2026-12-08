@@ -1,7 +1,7 @@
 ---
 title: West Virginia Master Study Guide + NEC with Tabs (2026 NEC)
 url: https://passyourmasterelectricianexam.com/west-virginia/master/2026/study-guide-nec-tabs/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: The 2026 West Virginia Master Electrician Study Guide & National Electrical Code Combo with Tabs is designed for electricians who want a focused.
 ---
@@ -28,7 +28,7 @@ The 2026 West Virginia Master Study Guide + NEC with Tabs prepares you for the W
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + NEC with Tabs
 

@@ -1,14 +1,14 @@
 ---
 title: Minnesota Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/minnesota/master/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to get a Minnesota master electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Minnesota](https://passyourmasterelectricianexam.com/minnesota/) /Master
 
-Last updated December 8, 2026 5 min read
+Last updated December 7, 2026 5 min read
 
 # Minnesota master electrician license: requirements and exam
 
@@ -21,7 +21,7 @@ To become a master electrician in Minnesota, you apply through the Minnesota Dep
 - The passing score for Minnesota electrical license examinations is 70%.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Minnesota master electrician license at a glance
@@ -32,7 +32,7 @@ On this page
 6. Can you bring the code book into the Minnesota exam?
 7. How should you study for the Minnesota master exam?
 8. Which Minnesota master prep package fits?
-9. Minnesota Master electrician FAQ
+9. Minnesota master electrician FAQ
 10. Sources for this Minnesota guide
 
 ## Minnesota master electrician license at a glance
@@ -116,7 +116,7 @@ Every Minnesota master package below includes the 2026 study guide with 12 pract
 
 Compare them side by side on the [Minnesota master packages page](https://passyourmasterelectricianexam.com/minnesota/master/2026/).
 
-## Minnesota Master electrician FAQ
+## Minnesota master electrician FAQ
 
 Other questions Minnesota master candidates ask often, answered briefly from the same sources as the rest of this guide.
 

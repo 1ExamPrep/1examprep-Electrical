@@ -1,14 +1,14 @@
 ---
 title: Tennessee Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/tennessee/master/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to get a Tennessee master electrician license: required experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Tennessee](https://passyourmasterelectricianexam.com/tennessee/) /Master
 
-Last updated December 8, 2026 6 min read
+Last updated December 7, 2026 6 min read
 
 # Tennessee master electrician license: requirements and exam
 
@@ -20,7 +20,7 @@ To become a master electrician in Tennessee, you apply through the Tennessee Boa
 - The Tennessee CE – Electrical Contractor examination requires a 73 percent score, which equals 73 correct items.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Tennessee master electrician license at a glance
@@ -31,7 +31,7 @@ On this page
 6. Can you bring the code book into the Tennessee exam?
 7. How should you study for the Tennessee master exam?
 8. Which Tennessee master prep package fits?
-9. Tennessee Master electrician FAQ
+9. Tennessee master electrician FAQ
 10. Sources for this Tennessee guide
 
 ## Tennessee master electrician license at a glance
@@ -115,7 +115,7 @@ Every Tennessee master package below includes the 2026 study guide with 12 pract
 
 Compare them side by side on the [Tennessee master packages page](https://passyourmasterelectricianexam.com/tennessee/master/2026/).
 
-## Tennessee Master electrician FAQ
+## Tennessee master electrician FAQ
 
 Other questions Tennessee master candidates ask often, answered briefly from the same sources as the rest of this guide.
 

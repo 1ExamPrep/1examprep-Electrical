@@ -1,14 +1,14 @@
 ---
 title: Wyoming Journeyman Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/wyoming/journeyman/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to get a Wyoming journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Wyoming](https://passyourmasterelectricianexam.com/wyoming/) /Journeyman
 
-Last updated December 8, 2026 6 min read
+Last updated December 7, 2026 6 min read
 
 # Wyoming journeyman electrician license: requirements and exam
 
@@ -21,7 +21,7 @@ To become a journeyman electrician in Wyoming, you apply through the Wyoming Dep
 - Wyoming journeyman electrician applicants must receive a passing grade of 70% on the examination.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Wyoming journeyman electrician license at a glance
@@ -32,7 +32,7 @@ On this page
 6. Can you bring the code book into the Wyoming exam?
 7. How should you study for the Wyoming journeyman exam?
 8. Which Wyoming journeyman prep package fits?
-9. Wyoming Journeyman electrician FAQ
+9. Wyoming journeyman electrician FAQ
 10. Sources for this Wyoming guide
 
 ## Wyoming journeyman electrician license at a glance
@@ -116,7 +116,7 @@ Every Wyoming journeyman package below includes the 2026 study guide with 12 pra
 
 Compare them side by side on the [Wyoming journeyman packages page](https://passyourmasterelectricianexam.com/wyoming/journeyman/2026/).
 
-## Wyoming Journeyman electrician FAQ
+## Wyoming journeyman electrician FAQ
 
 Other questions Wyoming journeyman candidates ask often, answered briefly from the same sources as the rest of this guide.
 

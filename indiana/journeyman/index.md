@@ -1,14 +1,14 @@
 ---
 title: Indiana Journeyman Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/indiana/journeyman/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to get a Indiana journeyman electrician license: required experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Indiana](https://passyourmasterelectricianexam.com/indiana/) /Journeyman
 
-Last updated December 8, 2026 5 min read
+Last updated December 7, 2026 5 min read
 
 # Indiana journeyman electrician license: requirements and exam
 
@@ -19,7 +19,7 @@ To become a journeyman electrician in Indiana, you apply through your city or co
 - The ICC National Standard Journeyman Electrician exam includes 80 multiple-choice questions.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Indiana journeyman electrician license at a glance
@@ -30,7 +30,7 @@ On this page
 6. Can you bring the code book into the Indiana exam?
 7. How should you study for the Indiana journeyman exam?
 8. Which Indiana journeyman prep package fits?
-9. Indiana Journeyman electrician FAQ
+9. Indiana journeyman electrician FAQ
 10. Sources for this Indiana guide
 
 ## Indiana journeyman electrician license at a glance
@@ -114,7 +114,7 @@ Every Indiana journeyman package below includes the 2026 study guide with 12 pra
 
 Compare them side by side on the [Indiana journeyman packages page](https://passyourmasterelectricianexam.com/indiana/journeyman/2026/).
 
-## Indiana Journeyman electrician FAQ
+## Indiana journeyman electrician FAQ
 
 Other questions Indiana journeyman candidates ask often, answered briefly from the same sources as the rest of this guide.
 

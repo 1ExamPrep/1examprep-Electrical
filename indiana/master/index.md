@@ -1,14 +1,14 @@
 ---
 title: Indiana Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/indiana/master/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to get a Indiana master electrician license: required experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Indiana](https://passyourmasterelectricianexam.com/indiana/) /Master
 
-Last updated December 8, 2026 6 min read
+Last updated December 7, 2026 6 min read
 
 # Indiana master electrician license: requirements and exam
 
@@ -20,7 +20,7 @@ To become a master electrician in Indiana, you apply through your city or county
 - Passing scores vary by jurisdiction and exam provider. Some master electrician exam formats require 75%, while local authorities may set their own passing requirements.
 - Prep packages from $99.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Indiana master electrician license at a glance
@@ -31,7 +31,7 @@ On this page
 6. Can you bring the code book into the Indiana exam?
 7. How should you study for the Indiana master exam?
 8. Which Indiana master prep package fits?
-9. Indiana Master electrician FAQ
+9. Indiana master electrician FAQ
 10. Sources for this Indiana guide
 
 ## Indiana master electrician license at a glance
@@ -117,7 +117,7 @@ Every Indiana master package below includes the 2026 study guide with 12 practic
 
 Compare them side by side on the [Indiana master packages page](https://passyourmasterelectricianexam.com/indiana/master/2026/).
 
-## Indiana Master electrician FAQ
+## Indiana master electrician FAQ
 
 Other questions Indiana master candidates ask often, answered briefly from the same sources as the rest of this guide.
 

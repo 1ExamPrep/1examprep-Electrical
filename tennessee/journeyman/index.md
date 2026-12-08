@@ -1,14 +1,14 @@
 ---
 title: Tennessee Journeyman Electrician License Requirements
 url: https://passyourmasterelectricianexam.com/tennessee/journeyman/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to get a Tennessee journeyman electrician license: required experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Tennessee](https://passyourmasterelectricianexam.com/tennessee/) /Journeyman
 
-Last updated December 8, 2026 6 min read
+Last updated December 7, 2026 6 min read
 
 # Tennessee journeyman electrician license: requirements and exam
 
@@ -20,7 +20,7 @@ To become a journeyman electrician in Tennessee, you apply through the Tennessee
 - The Tennessee LLE exam requires 72.5%, which equals 29 correct items.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Tennessee journeyman electrician license at a glance
@@ -31,7 +31,7 @@ On this page
 6. Can you bring the code book into the Tennessee exam?
 7. How should you study for the Tennessee journeyman exam?
 8. Which Tennessee journeyman prep package fits?
-9. Tennessee Journeyman electrician FAQ
+9. Tennessee journeyman electrician FAQ
 10. Sources for this Tennessee guide
 
 ## Tennessee journeyman electrician license at a glance
@@ -115,7 +115,7 @@ Every Tennessee journeyman package below includes the 2026 study guide with 12 p
 
 Compare them side by side on the [Tennessee journeyman packages page](https://passyourmasterelectricianexam.com/tennessee/journeyman/2026/).
 
-## Tennessee Journeyman electrician FAQ
+## Tennessee journeyman electrician FAQ
 
 Other questions Tennessee journeyman candidates ask often, answered briefly from the same sources as the rest of this guide.
 

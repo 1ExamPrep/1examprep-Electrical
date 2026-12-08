@@ -1,14 +1,14 @@
 ---
 title: Wyoming Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/wyoming/master/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to get a Wyoming master electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Wyoming](https://passyourmasterelectricianexam.com/wyoming/) /Master
 
-Last updated December 8, 2026 6 min read
+Last updated December 7, 2026 6 min read
 
 # Wyoming master electrician license: requirements and exam
 
@@ -20,7 +20,7 @@ To become a master electrician in Wyoming, you apply through the Wyoming Departm
 - The ICC Wyoming Electrical Contractor/Trades bulletin lists the Wyoming Master Electrician exam as 100 multiple-choice questions.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Wyoming master electrician license at a glance
@@ -31,7 +31,7 @@ On this page
 6. Can you bring the code book into the Wyoming exam?
 7. How should you study for the Wyoming master exam?
 8. Which Wyoming master prep package fits?
-9. Wyoming Master electrician FAQ
+9. Wyoming master electrician FAQ
 10. Sources for this Wyoming guide
 
 ## Wyoming master electrician license at a glance
@@ -117,7 +117,7 @@ Every Wyoming master package below includes the 2026 study guide with 12 practic
 
 Compare them side by side on the [Wyoming master packages page](https://passyourmasterelectricianexam.com/wyoming/master/2026/).
 
-## Wyoming Master electrician FAQ
+## Wyoming master electrician FAQ
 
 Other questions Wyoming master candidates ask often, answered briefly from the same sources as the rest of this guide.
 

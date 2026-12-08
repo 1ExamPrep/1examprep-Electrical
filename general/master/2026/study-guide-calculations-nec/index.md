@@ -1,7 +1,7 @@
 ---
 title: Master Study Guide + Calculations + NEC (2026 NEC)
 url: https://passyourmasterelectricianexam.com/general/master/2026/study-guide-calculations-nec/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: 2026 MASTER ELECTRICIAN & ELECTRICIAN CALCULATIONS STUDY GUIDES & NATIONAL ELECTRICAL CODE COMBO (BASED ON 2026 NATIONAL ELECTRICAL CODE) The 2026 Master.
 ---
@@ -28,7 +28,7 @@ The 2026 Master Study Guide + Calculations + NEC prepares you for the master ele
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + Calculations + NEC
 

@@ -1,14 +1,14 @@
 ---
 title: New York Journeyman Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/new-york/journeyman/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to get a New York journeyman electrician license: required experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[New York](https://passyourmasterelectricianexam.com/new-york/) /Journeyman
 
-Last updated December 8, 2026 6 min read
+Last updated December 7, 2026 6 min read
 
 # New York journeyman electrician license: requirements and exam
 
@@ -19,7 +19,7 @@ To become a journeyman electrician in New York, you apply through local licensin
 - The ICC National Standard Journeyman Electrician examination has 80 multiple-choice questions.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. New York journeyman electrician license at a glance
@@ -30,7 +30,7 @@ On this page
 6. Can you bring the code book into the New York exam?
 7. How should you study for the New York journeyman exam?
 8. Which New York journeyman prep package fits?
-9. New York Journeyman electrician FAQ
+9. New York journeyman electrician FAQ
 10. Sources for this New York guide
 
 ## New York journeyman electrician license at a glance
@@ -110,7 +110,7 @@ Every New York journeyman package below includes the 2026 study guide with 12 pr
 
 Compare them side by side on the [New York journeyman packages page](https://passyourmasterelectricianexam.com/new-york/journeyman/2026/).
 
-## New York Journeyman electrician FAQ
+## New York journeyman electrician FAQ
 
 Other questions New York journeyman candidates ask often, answered briefly from the same sources as the rest of this guide.
 

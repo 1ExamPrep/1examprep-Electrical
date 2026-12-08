@@ -1,14 +1,14 @@
 ---
 title: Missouri Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/missouri/master/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to get a Missouri master electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Missouri](https://passyourmasterelectricianexam.com/missouri/) /Master
 
-Last updated December 8, 2026 6 min read
+Last updated December 7, 2026 6 min read
 
 # Missouri master electrician license: requirements and exam
 
@@ -21,7 +21,7 @@ To become a master electrician in Missouri, you apply through the Missouri Offic
 - Missouri electrical exams listed through Prov are graded against a 70% passing score.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Missouri master electrician license at a glance
@@ -32,7 +32,7 @@ On this page
 6. Can you bring the code book into the Missouri exam?
 7. How should you study for the Missouri master exam?
 8. Which Missouri master prep package fits?
-9. Missouri Master electrician FAQ
+9. Missouri master electrician FAQ
 10. Sources for this Missouri guide
 
 ## Missouri master electrician license at a glance
@@ -116,7 +116,7 @@ Every Missouri master package below includes the 2026 study guide with 12 practi
 
 Compare them side by side on the [Missouri master packages page](https://passyourmasterelectricianexam.com/missouri/master/2026/).
 
-## Missouri Master electrician FAQ
+## Missouri master electrician FAQ
 
 Other questions Missouri master candidates ask often, answered briefly from the same sources as the rest of this guide.
 

@@ -1,14 +1,14 @@
 ---
 title: Washington Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/washington/master/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to get a Washington master electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Washington](https://passyourmasterelectricianexam.com/washington/) /Master
 
-Last updated December 8, 2026 6 min read
+Last updated December 7, 2026 6 min read
 
 # Washington master electrician license: requirements and exam
 
@@ -21,7 +21,7 @@ To become a master electrician in Washington, you apply through the Washington S
 - Washington requires candidates to pass each section of the examination with a score of 70% or greater.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Washington master electrician license at a glance
@@ -32,7 +32,7 @@ On this page
 6. Can you bring the code book into the Washington exam?
 7. How should you study for the Washington master exam?
 8. Which Washington master prep package fits?
-9. Washington Master electrician FAQ
+9. Washington master electrician FAQ
 10. Sources for this Washington guide
 
 ## Washington master electrician license at a glance
@@ -118,7 +118,7 @@ Every Washington master package below includes the 2026 study guide with 12 prac
 
 Compare them side by side on the [Washington master packages page](https://passyourmasterelectricianexam.com/washington/master/2026/).
 
-## Washington Master electrician FAQ
+## Washington master electrician FAQ
 
 Other questions Washington master candidates ask often, answered briefly from the same sources as the rest of this guide.
 

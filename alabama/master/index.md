@@ -1,14 +1,14 @@
 ---
 title: Alabama Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/alabama/master/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to get a Alabama master electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Alabama](https://passyourmasterelectricianexam.com/alabama/) /Master
 
-Last updated December 8, 2026 6 min read
+Last updated December 7, 2026 6 min read
 
 # Alabama master electrician license: requirements and exam
 
@@ -21,7 +21,7 @@ To become a master electrician in Alabama, you apply through the Alabama Electri
 - The candidate bulletin states that candidates must achieve a 75% score to pass the exams.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Alabama master electrician license at a glance
@@ -32,7 +32,7 @@ On this page
 6. Can you bring the code book into the Alabama exam?
 7. How should you study for the Alabama master exam?
 8. Which Alabama master prep package fits?
-9. Alabama Master electrician FAQ
+9. Alabama master electrician FAQ
 10. Sources for this Alabama guide
 
 ## Alabama master electrician license at a glance
@@ -120,7 +120,7 @@ Every Alabama master package below includes the 2026 study guide with 12 practic
 
 Compare them side by side on the [Alabama master packages page](https://passyourmasterelectricianexam.com/alabama/master/2026/).
 
-## Alabama Master electrician FAQ
+## Alabama master electrician FAQ
 
 Other questions Alabama master candidates ask often, answered briefly from the same sources as the rest of this guide.
 

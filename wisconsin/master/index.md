@@ -1,14 +1,14 @@
 ---
 title: Wisconsin Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/wisconsin/master/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to get a Wisconsin master electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Wisconsin](https://passyourmasterelectricianexam.com/wisconsin/) /Master
 
-Last updated December 8, 2026 6 min read
+Last updated December 7, 2026 6 min read
 
 # Wisconsin master electrician license: requirements and exam
 
@@ -20,7 +20,7 @@ To become a master electrician in Wisconsin, you apply through the Wisconsin Dep
 - Wisconsin DSPS identifies the Master Electrician exam passing score as 70 percent.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Wisconsin master electrician license at a glance
@@ -31,7 +31,7 @@ On this page
 6. Can you bring the code book into the Wisconsin exam?
 7. How should you study for the Wisconsin master exam?
 8. Which Wisconsin master prep package fits?
-9. Wisconsin Master electrician FAQ
+9. Wisconsin master electrician FAQ
 10. Sources for this Wisconsin guide
 
 ## Wisconsin master electrician license at a glance
@@ -113,7 +113,7 @@ Every Wisconsin master package below includes the 2026 study guide with 12 pract
 
 Compare them side by side on the [Wisconsin master packages page](https://passyourmasterelectricianexam.com/wisconsin/master/2026/).
 
-## Wisconsin Master electrician FAQ
+## Wisconsin master electrician FAQ
 
 Other questions Wisconsin master candidates ask often, answered briefly from the same sources as the rest of this guide.
 

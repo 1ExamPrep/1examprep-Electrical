@@ -1,14 +1,14 @@
 ---
 title: Mississippi Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/mississippi/master/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to get a Mississippi master electrician license: required experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Mississippi](https://passyourmasterelectricianexam.com/mississippi/) /Master
 
-Last updated December 8, 2026 6 min read
+Last updated December 7, 2026 6 min read
 
 # Mississippi master electrician license: requirements and exam
 
@@ -20,7 +20,7 @@ To become a master electrician in Mississippi, you apply through the Mississippi
 - The passing score for the MSBOC Master Electrician state-specific exam is 70%.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Mississippi master electrician license at a glance
@@ -31,7 +31,7 @@ On this page
 6. Can you bring the code book into the Mississippi exam?
 7. How should you study for the Mississippi master exam?
 8. Which Mississippi master prep package fits?
-9. Mississippi Master electrician FAQ
+9. Mississippi master electrician FAQ
 10. Sources for this Mississippi guide
 
 ## Mississippi master electrician license at a glance
@@ -115,7 +115,7 @@ Every Mississippi master package below includes the 2026 study guide with 12 pra
 
 Compare them side by side on the [Mississippi master packages page](https://passyourmasterelectricianexam.com/mississippi/master/2026/).
 
-## Mississippi Master electrician FAQ
+## Mississippi master electrician FAQ
 
 Other questions Mississippi master candidates ask often, answered briefly from the same sources as the rest of this guide.
 

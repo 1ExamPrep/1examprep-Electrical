@@ -1,14 +1,14 @@
 ---
 title: New Hampshire Journeyman Electrician License Requirements
 url: https://passyourmasterelectricianexam.com/new-hampshire/journeyman/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to get a New Hampshire journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[New Hampshire](https://passyourmasterelectricianexam.com/new-hampshire/) /Journeyman
 
-Last updated December 8, 2026 6 min read
+Last updated December 7, 2026 6 min read
 
 # New Hampshire journeyman electrician license: requirements and exam
 
@@ -21,7 +21,7 @@ To become a journeyman electrician in New Hampshire, you apply through the New H
 - The passing score for the New Hampshire Journeyman Electrician exam is commonly listed as 70%.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. New Hampshire journeyman electrician license at a glance
@@ -32,7 +32,7 @@ On this page
 6. Can you bring the code book into the New Hampshire exam?
 7. How should you study for the New Hampshire journeyman exam?
 8. Which New Hampshire journeyman prep package fits?
-9. New Hampshire Journeyman electrician FAQ
+9. New Hampshire journeyman electrician FAQ
 10. Sources for this New Hampshire guide
 
 ## New Hampshire journeyman electrician license at a glance
@@ -114,7 +114,7 @@ Every New Hampshire journeyman package below includes the 2026 study guide with 
 
 Compare them side by side on the [New Hampshire journeyman packages page](https://passyourmasterelectricianexam.com/new-hampshire/journeyman/2026/).
 
-## New Hampshire Journeyman electrician FAQ
+## New Hampshire journeyman electrician FAQ
 
 Other questions New Hampshire journeyman candidates ask often, answered briefly from the same sources as the rest of this guide.
 

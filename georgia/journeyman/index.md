@@ -1,14 +1,14 @@
 ---
 title: Georgia Journeyman Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/georgia/journeyman/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to get a Georgia journeyman electrician license: required experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Georgia](https://passyourmasterelectricianexam.com/georgia/) /Journeyman
 
-Last updated December 8, 2026 6 min read
+Last updated December 7, 2026 6 min read
 
 # Georgia journeyman electrician license: requirements and exam
 
@@ -20,7 +20,7 @@ To become a journeyman electrician in Georgia, you apply through the Georgia Sta
 - Georgia rules require a minimum score of 70 on the appropriate electrical contractor examination.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Georgia journeyman electrician license at a glance
@@ -31,7 +31,7 @@ On this page
 6. Can you bring the code book into the Georgia exam?
 7. How should you study for the Georgia journeyman exam?
 8. Which Georgia journeyman prep package fits?
-9. Georgia Journeyman electrician FAQ
+9. Georgia journeyman electrician FAQ
 10. Sources for this Georgia guide
 
 ## Georgia journeyman electrician license at a glance
@@ -113,7 +113,7 @@ Every Georgia journeyman package below includes the 2026 study guide with 12 pra
 
 Compare them side by side on the [Georgia journeyman packages page](https://passyourmasterelectricianexam.com/georgia/journeyman/2026/).
 
-## Georgia Journeyman electrician FAQ
+## Georgia journeyman electrician FAQ
 
 Other questions Georgia journeyman candidates ask often, answered briefly from the same sources as the rest of this guide.
 

@@ -1,14 +1,14 @@
 ---
 title: Wisconsin Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/wisconsin/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Wisconsin: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Wisconsin
 
-Last updated December 8, 2026 5 min read
+Last updated December 7, 2026 5 min read
 
 # Wisconsin electrician license: journeyman and master
 
@@ -21,7 +21,7 @@ Electrician licenses in Wisconsin are issued through the Wisconsin Department of
 - Wisconsin DSPS identifies qualifying experience as at least 10,000 hours of experience in installing, repairing, and maintaining electrical wiring during a period of at least 60 months, or at least 1,000 hours per year for at least seven years.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Wisconsin journeyman vs master electrician license

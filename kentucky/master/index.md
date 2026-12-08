@@ -1,14 +1,14 @@
 ---
 title: Kentucky Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/kentucky/master/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to get a Kentucky master electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Kentucky](https://passyourmasterelectricianexam.com/kentucky/) /Master
 
-Last updated December 8, 2026 6 min read
+Last updated December 7, 2026 6 min read
 
 # Kentucky master electrician license: requirements and exam
 
@@ -21,7 +21,7 @@ To become a master electrician in Kentucky, you apply through the Kentucky Depar
 - Passing the exam is one part of the licensing process.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Kentucky master electrician license at a glance
@@ -32,7 +32,7 @@ On this page
 6. Can you bring the code book into the Kentucky exam?
 7. How should you study for the Kentucky master exam?
 8. Which Kentucky master prep package fits?
-9. Kentucky Master electrician FAQ
+9. Kentucky master electrician FAQ
 10. Sources for this Kentucky guide
 
 ## Kentucky master electrician license at a glance
@@ -118,7 +118,7 @@ Every Kentucky master package below includes the 2026 study guide with 12 practi
 
 Compare them side by side on the [Kentucky master packages page](https://passyourmasterelectricianexam.com/kentucky/master/2026/).
 
-## Kentucky Master electrician FAQ
+## Kentucky master electrician FAQ
 
 Other questions Kentucky master candidates ask often, answered briefly from the same sources as the rest of this guide.
 
