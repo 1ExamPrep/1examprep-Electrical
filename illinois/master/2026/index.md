@@ -41,7 +41,7 @@ Buy now adds it to your cart and takes you straight to secure checkout, handled 
 
 Illinois · Master · 2026
 
-### Study Guide + Flash Cards
+### [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/illinois/master/2026/study-guide-flash-cards/)
 
 2026 Illinois Master Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams +2 Full Final Exams
 
@@ -52,7 +52,7 @@ $109.95 (was $125.00) Save 12%
 
 Illinois · Master · 2026
 
-### Study Guide + NEC with Tabs
+### [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/illinois/master/2026/study-guide-nec-tabs/)
 
 2026 Illinois Master Electrician Study Guide & National Electrical Code Combo with Tabs
 
@@ -63,7 +63,7 @@ $249.95 (was $350.00) Save 29%
 
 Illinois · Master · 2026
 
-### Study Guide + Calculations + NEC
+### [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/illinois/master/2026/study-guide-calculations-nec/)
 
 2026 Illinois Master Electrician + Electrician Calculations Study Guides & National Electrical Code Combo
 
@@ -74,7 +74,7 @@ $279.95 (was $315.00) Save 11%
 
 Illinois · Master · 2026
 
-### Super Combo
+### [Super Combo](https://passyourmasterelectricianexam.com/illinois/master/2026/super-combo/)
 
 2026 Illinois Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
 
@@ -85,7 +85,7 @@ $349.95 (was $395.00) Save 11%
 
 Illinois · Master · 2026
 
-### Ultimate Combo
+### [Ultimate Combo](https://passyourmasterelectricianexam.com/illinois/master/2026/ultimate-combo/)
 
 2026 Illinois Master Electrician Exam Prep Study Guides & Code Book Ultimate Combo
 
@@ -151,70 +151,70 @@ Not state-specific. Good for topping up a package you already own. For a complet
 
 Master
 
-### 2026 Master Electrician Exam Flash Cards 200+
+###
 
 $49.00  to $109.00
 [Buy now](https://1examprep.com/cart/46290881314873:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 Journeyman
 
-### 2026 Journeyman Electrician Exam Flash Cards 150+
+###
 
 $49.00  to $109.00
 [Buy now](https://1examprep.com/cart/46290879545401:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 Journeyman
 
-### 2026 Journeyman Electrician Exam Prep and Study Guide: 400+ Questions & Study Guide for the 2026 National Electrical Code
+###
 
 $49.95  to $144.45
 [Buy now](https://1examprep.com/cart/45899853037625:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 Master
 
-### 2026 Master Electrician Exam Prep and Study Guide: 12 Practice Exams +2 Full Final Exams to Help You Easily Pass the Exam
+###
 
 $49.95  to $154.95
 [Buy now](https://1examprep.com/cart/45899895603257:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 All levels
 
-### 2026 Practical Calculations for Electricians: Exam Questions & Study Guide for the 2026 National Electrical Code
+###
 
 $49.95
 [Buy now](https://1examprep.com/cart/45253231935545:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 All levels
 
-### 2026 Practical Calculations for Electrician Exam Study Flash Cards + Cram Sheet Combo
+###
 
 $65.00  to $130.00
 [Buy now](https://1examprep.com/cart/51346224087097:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 Journeyman
 
-### 2026 Journeyman Electrician Exam Study Flash Cards + Cram Sheet Combo
+###
 
 $65.00  to $130.00
 [Buy now](https://1examprep.com/cart/51346256724025:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 Master
 
-### 2026 Master Electrician Exam Study Flash Cards + Cram Sheet Combo
+###
 
 $65.00  to $130.00
 [Buy now](https://1examprep.com/cart/51346262949945:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 Master
 
-### 2026 Master Electrician Exam Questions and Study Guide - Online Test Success Kit
+###
 
 $99.45
 [Buy now](https://1examprep.com/cart/45264003694649:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 Journeyman
 
-### 2026 Journeyman Electrician Exam Questions and Study Guide - Online Test Success Kit
+###
 
 $99.45
 [Buy now](https://1examprep.com/cart/45264116875321:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)

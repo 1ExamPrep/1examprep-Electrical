@@ -197,18 +197,18 @@ def products_for(state, level, year):
 def card_html(p, href):
     c, n = float(p.get("compareAt") or 0), float(p["price"]); feat = p["tier"] == FEATURED
     save = ('<s class="pc-was">%s</s><span class="pc-save">Save %d%%</span>' % (money(c), round((c - n) / c * 100))) if c > n else ""
-    return ('<article class="pc%s" data-id="%s">%s<div class="pc-img"><img src="%s" alt="%s" loading="lazy"></div><div class="pc-body">'
-            '<span class="pc-tier">%s</span><h3 class="pc-name">%s</h3><p class="pc-sub">%s</p><p class="pc-desc">%s</p>'
+    return ('<article class="pc%s" data-id="%s">%s<a class="pc-img" href="%s" data-details="%s" tabindex="-1" aria-hidden="true"><img src="%s" alt="%s" loading="lazy"></a><div class="pc-body">'
+            '<span class="pc-tier">%s</span><h3 class="pc-name"><a class="pc-link" href="%s" data-details="%s">%s</a></h3><p class="pc-sub">%s</p><p class="pc-desc">%s</p>'
             '<div class="pc-price"><span class="pc-now">%s</span>%s</div>'
             '<div class="pc-actions"><a class="btn btn-buy" href="%s" rel="noopener">Buy now</a><a class="btn btn-details" href="%s" data-details="%s" data-tier="%s">What\u2019s inside</a></div></div></article>'
-            % (" pc--featured" if feat else "", p["id"], '<span class="pc-badge">Most complete</span>' if feat else "", html.escape(p["image"]), html.escape(clean_title(p["title"])),
-               html.escape("%s · %s · %s" % (p["state"] or "Any state", p["level"], p["year"])), html.escape(p["tierName"]), html.escape(clean_title(p["title"])), html.escape(" ".join(p["desc"].replace(p["title"], "").strip().split()[:22]) + "…"),
+            % (" pc--featured" if feat else "", p["id"], '<span class="pc-badge">Most complete</span>' if feat else "", href, p["id"], html.escape(p["image"]), html.escape(clean_title(p["title"])),
+               html.escape("%s · %s · %s" % (p["state"] or "Any state", p["level"], p["year"])), href, p["id"], html.escape(p["tierName"]), html.escape(clean_title(p["title"])), html.escape(" ".join(p["desc"].replace(p["title"], "").strip().split()[:22]) + "…"),
                money(n), save, cart(p["variants"][0]["id"]), href, p["id"], p["tierSlug"]))
 def singles_html():
     singles = sorted([p for p in CATALOG if not p["state"] and p["rank"] == 0], key=lambda p: float(p["price"]))
-    return "".join('<article class="sg" data-id="%s"><div class="pc-img"><img src="%s" alt="%s" loading="lazy"></div><div class="pc-body"><span class="pc-tier">%s</span><h3 class="pc-name">%s</h3><div class="pc-price"><span class="pc-now">%s</span>%s</div>'
+    return "".join('<article class="sg" data-id="%s"><div class="pc-img"><img src="%s" alt="%s" loading="lazy"></div><div class="pc-body"><span class="pc-tier">%s</span><h3 class="pc-name"><button type="button" class="pc-link" data-details="%s">%s</button></h3><div class="pc-price"><span class="pc-now">%s</span>%s</div>'
                    '<div class="pc-actions"><a class="btn btn-buy" href="%s" rel="noopener">Buy now</a><button class="btn btn-details" type="button" data-details="%s">What\u2019s inside</button></div></div></article>'
-                   % (p["id"], html.escape(p["image"]), html.escape(clean_title(p["title"])), "All levels" if p["level"] == "General" else p["level"], html.escape(clean_title(p["title"])), money(p["price"]),
+                   % (p["id"], html.escape(p["image"]), html.escape(clean_title(p["title"])), "All levels" if p["level"] == "General" else p["level"], p["id"], html.escape(clean_title(p["title"])), money(p["price"]),
                       ('<small style="color:var(--muted)"> to %s</small>' % money(p["maxPrice"])) if p.get("maxPrice") and p["maxPrice"] != p["price"] else "", cart(p["variants"][0]["id"]), p["id"]) for p in singles)
 def states_html(rel, year, level_first="journeyman"):
     items = []
