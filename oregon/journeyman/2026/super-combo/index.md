@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Oregon Journeyman Electrician Super Combo is a complete study bundle for electrical professionals preparing for Oregon journeyman-level electrical.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Oregon](https://passyourmasterelectricianexam.com/oregon/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/oregon/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/oregon/journeyman/2026/) /Super Combo
+[All states](https://passyourmasterelectricianexam.com/) /[Oregon](https://passyourmasterelectricianexam.com/oregon/) /[Journeyman](https://passyourmasterelectricianexam.com/oregon/journeyman/) /[2026](https://passyourmasterelectricianexam.com/oregon/journeyman/2026/) /Super Combo
 
 Oregon · Journeyman · 2026 NEC
 
 # Super Combo
 
 2026 Oregon Journeyman Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
-
 $349.95 (was $395.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46213818023993:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Oregon Journeyman Super Combo prepares you for the Oregon journeyman electrician licensing exam with the 2026 Oregon Journeyman Electrician Study Guide, 2026 Electrician Calculations Study Guide, 2026 Journeyman Electrician Exam Flash Cards, National Electrical Code 2026 paperback and pre-printed NEC tabs.
 
 ## Key takeaways
 
@@ -48,6 +49,8 @@ Oregon electrical licensing is administered through the Oregon Building Codes Di
 This Super Combo is designed for candidates who want one coordinated preparation package instead of separate resources that do not work together. The Oregon Journeyman Electrician Study Guide helps organize preparation around journeyman-level electrical topics. The Electrician Calculations Study Guide gives focused support for Ohm’s Law, formulas, load-related questions, conductor sizing, motor concepts, transformer concepts, voltage drop, and other math-based subjects. The 2026 NEC paperback with tabs helps candidates build code navigation skill. The 2026 Journeyman Electrician Flash Cards add quick review for formulas, definitions, NEC topics, electrical theory, and exam-style recall.
 
 Many Oregon journeyman electrician candidates already have hands-on experience from apprenticeship or supervised electrical work. That experience is important, but a licensing examination requires a different kind of readiness. Candidates must read questions carefully, identify the code topic being tested, use approved references efficiently, apply Oregon-specific rules when required, solve calculations, and manage time. A strong study plan helps turn field experience into test-ready knowledge.
+
+## About this package: more detail for the Oregon Journeyman Super Combo
 
 The included National Electrical Code 2026 Paperback with Tabs supports study by helping candidates practice movement through the NEC. Candidates can use it to review definitions, chapters, articles, tables, notes, exceptions, wiring methods, grounding and bonding rules, service requirements, feeder and branch circuit rules, conductor requirements, equipment rules, motors, special occupancies, and special equipment. Strong code familiarity is one of the most important skills for Oregon journeyman electrician preparation.
 
@@ -127,6 +130,8 @@ Grounding and bonding are important areas for Oregon journeyman exam preparation
 
 Wiring methods and materials should be studied consistently. Candidates should review conductors, cables, raceways, boxes, fittings, supports, conductor ampacity, insulation types, flexible wiring methods, underground wiring, and installation conditions. These topics appear frequently in electrical work and are central to NEC-based study.
 
+## Test Information and Study Materials: more detail for the Oregon Journeyman Super Combo
+
 Motors, transformers, controls, and equipment should also be part of the study routine. Candidates should review motor branch circuits, overload protection, short-circuit and ground-fault protection, disconnecting means, controllers, transformer sizing, transformer protection, luminaires, receptacles, switches, appliances, panelboards, and related installation requirements.
 
 Oregon-specific content should not be ignored. Candidates should include Oregon Electrical Specialty Code material, Oregon Revised Statutes, and Oregon Administrative Rules in their study plan. State-specific rules may affect licensing, installation requirements, inspection expectations, and exam questions.
@@ -187,6 +192,8 @@ Electrical calculations are important for journeyman-level preparation. The calc
 
 Yes. Flash cards are useful for quick review of formulas, definitions, electrical theory, safety concepts, NEC topics, Oregon rule reminders, and trade knowledge. They work well alongside longer study sessions and timed practice.
 
+## Frequently asked questions: more detail for the Oregon Journeyman Super Combo
+
 ### Is this Super Combo based on the 2026 NEC?
 
 Yes. This Super Combo is based on the 2026 National Electrical Code and includes the National Electrical Code 2026 Paperback with Tabs for study and code navigation practice.
@@ -194,6 +201,9 @@ Yes. This Super Combo is based on the 2026 National Electrical Code and includes
 ## Other Oregon Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 Oregon Journeyman Electrician Exam Prep and Study Guide… $109.95](https://passyourmasterelectricianexam.com/oregon/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Oregon Journeyman Electrician Study Guide & National El… $249.95](https://passyourmasterelectricianexam.com/oregon/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Oregon Journeyman Electrician + Electrician Calculation… $279.95](https://passyourmasterelectricianexam.com/oregon/journeyman/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 Oregon Journeyman Electrician Exam Prep Study Guides & … $399.95](https://passyourmasterelectricianexam.com/oregon/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/oregon/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Oregon journeyman license requirements](https://passyourmasterelectricianexam.com/oregon/journeyman/) · [Oregon electrician license overview](https://passyourmasterelectricianexam.com/oregon/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Oregon Building Codes Division](https://www.oregon.gov/bcd/)
 
 ### Same exam, other options
 [Oregon master Super Combo edition](https://passyourmasterelectricianexam.com/oregon/master/2026/) · [Any-state journeyman Super Combo](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

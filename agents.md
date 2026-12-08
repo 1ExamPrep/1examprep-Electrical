@@ -13,6 +13,8 @@ Pass Your Electrician Exam sells exam preparation for state journeyman and maste
 - `/` lets a visitor pick a state and a level (Journeyman or Master).
 - `/<state>/<journeyman|master>/<year>/` lists the packages for that combination; multi-word states use a dash (`/new-york/`), `/general/` is the non-state edition.
 - `/<state>/<level>/<year>/<package>/` is a full product page with price, what is included, description, FAQ and a Buy now button that goes straight to checkout.
+- `/<state>/` is the state electrician license guide and `/<state>/<journeyman|master>/` the level guide: licensing authority, experience, exam format, code book rules and a state FAQ, with the board cited.
+- National guides: `/electrician-license/`, `/nec-code-book/`, `/electrician-exam-calculations/`, `/how-to-pass-the-electrician-exam/`. Each links every article on its topic.
 - `/blog/` has study tips, NEC changes and licensing news; each post is at `/blog/<slug>/` and the feed is `/blog/feed.xml`.
 - `/llms.txt` is the short list of pages; `/sitemap.xml` is every page with its last change.
 - Every page has a plain Markdown copy at its address plus `index.md`. Prefer it over parsing the HTML.
@@ -44,7 +46,7 @@ Study plans, exam-day guides, code navigation, calculations walkthroughs and lic
 ## FAQ
 
 - [Nationwide FAQ](https://passyourmasterelectricianexam.com/faq/): licensing, the exam, studying, the code book, calculations, exam day, packages.
-- State pages at https://passyourmasterelectricianexam.com/faq/<state>/<journeyman|master>/ with state-specific answers (who issues the license, open-book rules, NEC edition, experience, exam format).
+- State answers (who issues the license, open-book rules, NEC edition, experience, exam format) are in the level guides at https://passyourmasterelectricianexam.com/<state>/<journeyman|master>/#faq. The old /faq/<state>/<level>/ addresses redirect there.
 
 ## Using this content
 

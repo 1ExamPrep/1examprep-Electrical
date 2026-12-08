@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: 2026 North Dakota Journeyman Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams + 2 Full Final Exams: Trusted by 50k Electricians.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[North Dakota](https://passyourmasterelectricianexam.com/north-dakota/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/north-dakota/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/north-dakota/journeyman/2026/) /Study Guide + Flash Cards
+[All states](https://passyourmasterelectricianexam.com/) /[North Dakota](https://passyourmasterelectricianexam.com/north-dakota/) /[Journeyman](https://passyourmasterelectricianexam.com/north-dakota/journeyman/) /[2026](https://passyourmasterelectricianexam.com/north-dakota/journeyman/2026/) /Study Guide + Flash Cards
 
 North Dakota · Journeyman · 2026 NEC
 
 # Study Guide + Flash Cards
 
 2026 North Dakota Journeyman Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams +2 Full Final Exams
-
 $109.95 (was $125.00) Save 12% [Buy now — go to checkout](https://1examprep.com/cart/45937266982969:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 North Dakota Journeyman Study Guide + Flash Cards prepares you for the North Dakota journeyman electrician licensing exam with the 2026 North Dakota Journeyman Electrician Exam Prep and Study Guide and 2026 Journeyman Electrician Exam Flash Cards. The price is $109.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -93,7 +94,9 @@ Additional experience credit may be allowed in limited areas. North Dakota ident
 
 After completing the required experience and training, the candidate applies through the North Dakota State Electrical Board. Once the application is reviewed and approved, the candidate receives an exam invitation and signs up for an available exam date. Passing the examination is part of the licensing process, but candidates must complete all Board requirements before the license is issued.
 
-This study guide and flash card combo supports the preparation stage of the licensing process. Students can use it while completing apprenticeship work, while documenting experience, before submitting the exam application, after receiving examination approval, or during final review before the scheduled exam date.
+## Licensing Steps: more detail for the North Dakota Journeyman Study Guide + Flash Cards
+
+The North Dakota Journeyman Study Guide + Flash Cards supports the preparation stage of the licensing process. Students can use it while completing apprenticeship work, while documenting experience, before submitting the exam application, after receiving examination approval, or during final review before the scheduled exam date.
 
 ## State Requirements
 
@@ -129,6 +132,8 @@ The 2026 North Dakota Journeyman Electrician Exam Prep and Study Guide + Flash C
 **Flash cards** support active recall. Journeyman electrician flash cards help students review definitions, calculations, electrical theory, wiring methods, conductors, materials, equipment, services, feeders, branch circuits, grounding and bonding, motors, special occupancies, special equipment, communication systems, North Dakota rule concepts, and fundamental electricity in a faster format.
 
 **Electrical theory and calculations** should receive consistent attention. Students should review voltage, current, resistance, power, Ohm’s Law, Watt’s Law, series circuits, parallel circuits, load calculations, conductor sizing, motor calculations, transformer concepts, voltage drop concepts, and the basic math skills needed for electrical work.
+
+## Test Information and Study Materials: more detail for the North Dakota Journeyman Study Guide + Flash Cards
 
 **Services, feeders, and branch circuits** are major areas of journeyman exam preparation. Students should understand how each system is defined, how conductors are selected, how overcurrent protection applies, and how grounding and bonding rules affect installation decisions.
 
@@ -188,6 +193,8 @@ The standard journeyman pathway requires 8,000 hours of experience registered as
 
 Use the 12 practice exams to test your knowledge, improve pacing, and identify weak areas. Review every missed question and return to the related study guide section, NEC topic, or North Dakota rule topic before moving forward.
 
+## Frequently asked questions: more detail for the North Dakota Journeyman Study Guide + Flash Cards
+
 ### How should I use the 2 full final exams?
 
 Use the full final exams after completing topic review and several practice exams. Take them in a focused setting, track time, review missed answers, and return to weak topics before test day.
@@ -203,6 +210,9 @@ No. This is an exam-prep product. Candidates must follow the North Dakota State 
 ## Other North Dakota Journeyman packages
 
 [**Study Guide + NEC with Tabs** 2026 North Dakota Journeyman Electrician Study Guide & Natio… $249.95](https://passyourmasterelectricianexam.com/north-dakota/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 North Dakota Journeyman Electrician + Electrician Calcu… $279.95](https://passyourmasterelectricianexam.com/north-dakota/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 North Dakota Journeyman Electrician + Electrician Calcu… $349.95](https://passyourmasterelectricianexam.com/north-dakota/journeyman/2026/super-combo/) · [**Ultimate Combo** 2026 North Dakota Journeyman Electrician Exam Prep Study Gui… $399.95](https://passyourmasterelectricianexam.com/north-dakota/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/north-dakota/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[North Dakota journeyman license requirements](https://passyourmasterelectricianexam.com/north-dakota/journeyman/) · [North Dakota electrician license overview](https://passyourmasterelectricianexam.com/north-dakota/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [North Dakota State Electrical Board](https://www.ndseb.com/)
 
 ### Same exam, other options
 [North Dakota master Study Guide + Flash Cards edition](https://passyourmasterelectricianexam.com/north-dakota/master/2026/) · [Any-state journeyman Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

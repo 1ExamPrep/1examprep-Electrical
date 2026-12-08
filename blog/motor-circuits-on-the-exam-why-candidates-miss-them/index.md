@@ -12,8 +12,7 @@ October 8, 2026 Pass Your Electrician Exam 3 min read
 
 # Motor Circuits on the Exam: Why Candidates Miss Them
 
-Motor questions use table currents for some things and nameplate currents for others, and the percentages change by device. The four-step method, a worked example and the traps.
-[calculations](https://passyourmasterelectricianexam.com/blog/tag/calculations/) · [NEC](https://passyourmasterelectricianexam.com/blog/tag/nec/) · [master](https://passyourmasterelectricianexam.com/blog/tag/master/) · [journeyman](https://passyourmasterelectricianexam.com/blog/tag/journeyman/)
+Motor questions use table currents for some things and nameplate currents for others, and the percentages change by device. The four-step method, a worked example and the traps. [calculations](https://passyourmasterelectricianexam.com/blog/tag/calculations/) · [NEC](https://passyourmasterelectricianexam.com/blog/tag/nec/) · [master](https://passyourmasterelectricianexam.com/blog/tag/master/) · [journeyman](https://passyourmasterelectricianexam.com/blog/tag/journeyman/)
 
 ## Key takeaways
 
@@ -25,6 +24,8 @@ Motor questions use table currents for some things and nameplate currents for ot
 Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 
 Article 430 breaks the habit most electricians bring to the exam: that one current number drives everything. For motors, two numbers matter, they come from different places, and each part of the circuit uses its own percentage. Once that is clear the questions are mechanical.
+
+Part of our [exam calculations guide](https://passyourmasterelectricianexam.com/electrician-exam-calculations/), which links every article on the topic.
 
 ## Two currents
 

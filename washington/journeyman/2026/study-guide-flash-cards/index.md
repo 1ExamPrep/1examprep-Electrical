@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: 2026 Washington Journeyman Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams + 2 Full Final Exams: Trusted by 50k Electricians The.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Washington](https://passyourmasterelectricianexam.com/washington/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/washington/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/washington/journeyman/2026/) /Study Guide + Flash Cards
+[All states](https://passyourmasterelectricianexam.com/) /[Washington](https://passyourmasterelectricianexam.com/washington/) /[Journeyman](https://passyourmasterelectricianexam.com/washington/journeyman/) /[2026](https://passyourmasterelectricianexam.com/washington/journeyman/2026/) /Study Guide + Flash Cards
 
 Washington · Journeyman · 2026 NEC
 
 # Study Guide + Flash Cards
 
 2026 Washington Journeyman Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams +2 Full Final Exams
-
 $109.95 (was $125.00) Save 12% [Buy now — go to checkout](https://1examprep.com/cart/45947359690809:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Washington Journeyman Study Guide + Flash Cards prepares you for the Washington journeyman electrician licensing exam with the 2026 Washington Journeyman Electrician Exam Prep and Study Guide and 2026 Journeyman Electrician Exam Flash Cards. The price is $109.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -45,6 +46,8 @@ This package includes a Washington journeyman electrician exam prep and study gu
 Washington journeyman electrician preparation requires more than reading the code book one time. Candidates need to understand electrical theory, recognize how code requirements apply, review Washington RCW and WAC requirements, work major load calculations accurately, and move efficiently through approved references during an open-book exam. The Washington 01 General exam is divided into separate sections, so students should prepare for NEC and theory, Washington codes, and major load calculations as connected but distinct study areas.
 
 The Washington 01 General Journey Level Electrician certificate is the broad journey-level electrical credential in Washington. A general journey level electrician may perform all types of electrical and telecommunications installations. Because Washington uses state certification requirements and a detailed examination structure, candidates should prepare with a study system that builds both code knowledge and exam discipline.
+
+## About this package: more detail for the Washington Journeyman Study Guide + Flash Cards
 
 The 2026 Washington Journeyman Electrician Exam Prep and Study Guide + Flash Card Combo is useful for electrical trainees preparing for 01 certification, registered apprentices completing the journey-level pathway, out-of-state electricians preparing for Washington testing, military applicants documenting qualifying experience, and students who want an organized electrical study system with practice exams, final exams, and flash cards in one package.
 
@@ -132,6 +135,8 @@ The 2026 Washington Journeyman Electrician Exam Prep and Study Guide + Flash Car
 
 **Wiring Methods** should receive steady attention because it is one of the larger listed areas in the Washington 01 General outline. Students should study raceways, cable assemblies, boxes, fittings, conductors, support rules, installation methods, and the NEC rules that affect field installation.
 
+## Test Information and Study Materials: more detail for the Washington Journeyman Study Guide + Flash Cards
+
 **Grounding, bonding, and overcurrent protection** are key areas for both safety and exam performance. Students should review grounding electrode systems, equipment grounding conductors, bonding jumpers, effective ground-fault current paths, service grounding, feeder grounding, overcurrent devices, conductor protection, and breaker and fuse concepts.
 
 **Washington Laws and Rules** should be studied as a separate category. RCW 19.28 and WAC 296-46B are part of the exam basis, and candidates should understand state certification requirements, electrical installation rules, administrative requirements, and Washington-specific language.
@@ -192,6 +197,8 @@ PSI administers Washington electrical certification examinations under contract 
 
 Use the 12 practice exams to test your knowledge, improve pacing, and identify weak areas. Review every missed question and return to the related study guide section, NEC topic, Washington rule, or calculation method before moving forward.
 
+## Frequently asked questions: more detail for the Washington Journeyman Study Guide + Flash Cards
+
 ### How should I use the flash cards?
 
 Use the flash cards for daily active recall. Separate cards into topics you know, topics you partly know, and topics that need more review. Study the weakest group most often.
@@ -203,6 +210,9 @@ No. This is an exam-prep product. Candidates must follow the Washington State De
 ## Other Washington Journeyman packages
 
 [**Study Guide + NEC with Tabs** 2026 Washington Journeyman Electrician Study Guide & Nationa… $249.95](https://passyourmasterelectricianexam.com/washington/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Washington Journeyman Electrician + Electrician Calcula… $279.95](https://passyourmasterelectricianexam.com/washington/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Washington Journeyman Electrician + Electrician Calcula… $349.95](https://passyourmasterelectricianexam.com/washington/journeyman/2026/super-combo/) · [**Ultimate Combo** 2026 Washington Journeyman Electrician Exam Prep Study Guide… $399.95](https://passyourmasterelectricianexam.com/washington/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/washington/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Washington journeyman license requirements](https://passyourmasterelectricianexam.com/washington/journeyman/) · [Washington electrician license overview](https://passyourmasterelectricianexam.com/washington/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Washington State Department of Labor & Industries](https://lni.wa.gov/licensing-permits/electrical/)
 
 ### Same exam, other options
 [Washington master Study Guide + Flash Cards edition](https://passyourmasterelectricianexam.com/washington/master/2026/) · [Any-state journeyman Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

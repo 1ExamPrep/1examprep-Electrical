@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: 2026 Alabama Journeyman Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams + 2 Full Final Exams: Trusted by 50k Electricians The.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Alabama](https://passyourmasterelectricianexam.com/alabama/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/alabama/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/alabama/journeyman/2026/) /Study Guide + Flash Cards
+[All states](https://passyourmasterelectricianexam.com/) /[Alabama](https://passyourmasterelectricianexam.com/alabama/) /[Journeyman](https://passyourmasterelectricianexam.com/alabama/journeyman/) /[2026](https://passyourmasterelectricianexam.com/alabama/journeyman/2026/) /Study Guide + Flash Cards
 
 Alabama · Journeyman · 2026 NEC
 
 # Study Guide + Flash Cards
 
 2026 Alabama Journeyman Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams +2 Full Final Exams
-
 $109.95 (was $125.00) Save 12% [Buy now — go to checkout](https://1examprep.com/cart/45937033904185:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Alabama Journeyman Study Guide + Flash Cards prepares you for the Alabama journeyman electrician licensing exam with the 2026 Alabama Journeyman Electrician Exam Prep and Study Guide and 2026 Journeyman Electrician Exam Flash Cards. The price is $109.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -120,6 +121,8 @@ The Alabama Electrical Journeyman exam includes a wide range of trade topics. St
 
 **Motors, overcurrent protection, raceways, boxes, wiring methods, and materials** are also key areas for review. These topics require both code awareness and practical trade understanding. A student who studies only definitions may struggle with applied questions, while a student who studies only field experience may miss exam-specific wording. This combo supports both knowledge review and application practice.
 
+## Test Information and Study Materials: more detail for the Alabama Journeyman Study Guide + Flash Cards
+
 **Safety information, fire detection and alarm systems, low voltage, illuminated signs, lighting, special occupancies, and special equipment** should not be ignored. Smaller categories can still affect exam performance, and repeated review helps students avoid losing points on topics they did not study thoroughly.
 
 ## How Pass Your Electrician Exam Helps You Reach Your Goal
@@ -183,6 +186,9 @@ No. This combo is a study product. Candidates must follow the Alabama Electrical
 ## Other Alabama Journeyman packages
 
 [**Study Guide + NEC with Tabs** 2026 Alabama Journeyman Electrician Study Guide & National E… $249.95](https://passyourmasterelectricianexam.com/alabama/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Alabama Journeyman Electrician + Electrician Calculatio… $279.95](https://passyourmasterelectricianexam.com/alabama/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Alabama Journeyman Electrician + Electrician Calculatio… $349.95](https://passyourmasterelectricianexam.com/alabama/journeyman/2026/super-combo/) · [**Ultimate Combo** 2026 Alabama Journeyman Electrician Exam Prep Study Guides &… $399.95](https://passyourmasterelectricianexam.com/alabama/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/alabama/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Alabama journeyman license requirements](https://passyourmasterelectricianexam.com/alabama/journeyman/) · [Alabama electrician license overview](https://passyourmasterelectricianexam.com/alabama/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Alabama Electrical Contractors Board](https://aecb.alabama.gov/)
 
 ### Same exam, other options
 [Alabama master Study Guide + Flash Cards edition](https://passyourmasterelectricianexam.com/alabama/master/2026/) · [Any-state journeyman Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

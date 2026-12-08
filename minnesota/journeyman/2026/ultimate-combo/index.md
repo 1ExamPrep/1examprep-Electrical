@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Minnesota Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo is built for candidates preparing for the Minnesota Class A.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Minnesota](https://passyourmasterelectricianexam.com/minnesota/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/minnesota/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/minnesota/journeyman/2026/) /Ultimate Combo
+[All states](https://passyourmasterelectricianexam.com/) /[Minnesota](https://passyourmasterelectricianexam.com/minnesota/) /[Journeyman](https://passyourmasterelectricianexam.com/minnesota/journeyman/) /[2026](https://passyourmasterelectricianexam.com/minnesota/journeyman/2026/) /Ultimate Combo
 
 Minnesota · Journeyman · 2026 NEC
 
 # Ultimate Combo
 
 2026 Minnesota Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo
-
 $399.95 (was $495.00) Save 19% [Buy now — go to checkout](https://1examprep.com/cart/46454036660281:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Minnesota Journeyman Ultimate Combo prepares you for the Minnesota journeyman electrician licensing exam with the 2026 Minnesota Journeyman Electrician Study Guide, 2026 Electrician Calculations Study Guide, National Electrical Code 2026 paperback with tabs, 2026 Journeyman Electrician Exam Flash Cards and 2026 Journeyman Electrician Exam Questions and Study Guide.
 
 ## Key takeaways
 
@@ -189,6 +190,9 @@ Minnesota requires a minimum total of 48 months of qualifying experience for the
 ## Other Minnesota Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 Minnesota Journeyman Electrician Exam Prep and Study Gu… $109.95](https://passyourmasterelectricianexam.com/minnesota/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Minnesota Journeyman Electrician Study Guide & National… $249.95](https://passyourmasterelectricianexam.com/minnesota/journeyman/2026/study-guide-nec-tabs/) · [**Super Combo** 2026 Minnesota Journeyman Electrician + Electrician Calculat… $349.95](https://passyourmasterelectricianexam.com/minnesota/journeyman/2026/super-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/minnesota/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Minnesota journeyman license requirements](https://passyourmasterelectricianexam.com/minnesota/journeyman/) · [Minnesota electrician license overview](https://passyourmasterelectricianexam.com/minnesota/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Minnesota Department of Labor and Industry](https://www.dli.mn.gov/)
 
 ### Same exam, other options
 [Minnesota master Ultimate Combo edition](https://passyourmasterelectricianexam.com/minnesota/master/2026/) · [Any-state journeyman Ultimate Combo](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

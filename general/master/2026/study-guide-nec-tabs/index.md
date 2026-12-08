@@ -13,12 +13,13 @@ Any state · Master · 2026 NEC
 # Study Guide + NEC with Tabs
 
 2026 Master Electrician Study Guide & National Electrical Code Combo with Tabs
-
 $249.95 (was $350.00) Save 29% [Buy now — go to checkout](https://1examprep.com/cart/45959096762425:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Master Study Guide + NEC with Tabs prepares you for the master electrician licensing exam with the 2026 Master Electrician Study Guide, National Electrical Code 2026 paperback and pre-printed NEC tabs. The price is $249.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -72,6 +73,9 @@ This set includes the NEC 2026 Code and the affixable tabs that go along with it
 
 ### From the blog
 [What to Expect on Electrician Exam Day, From Check-In to Your Score](https://passyourmasterelectricianexam.com/blog/what-to-expect-on-electrician-exam-day/) · [Journeyman vs Master Electrician Exam: What Actually Changes](https://passyourmasterelectricianexam.com/blog/journeyman-vs-master-electrician-exam-what-changes/) · [The NEC Articles That Carry Most of the Exam Questions](https://passyourmasterelectricianexam.com/blog/nec-articles-that-carry-most-exam-questions/)
+
+### Official source
+[NFPA 70, National Electrical Code](https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70)
 
 ### Also on this site
 [All blog posts](https://passyourmasterelectricianexam.com/blog/) · [Every state and level](https://passyourmasterelectricianexam.com/#states) · [Compare the five packages](https://passyourmasterelectricianexam.com/#compare)

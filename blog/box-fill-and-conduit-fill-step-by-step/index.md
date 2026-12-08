@@ -8,12 +8,11 @@ description: The two fill calculations on every exam, worked from the tables tha
 
 [Home](https://passyourmasterelectricianexam.com/) /[Blog](https://passyourmasterelectricianexam.com/blog/) /Box Fill and Conduit Fill, Step by Step
 
-October 9, 2026 Pass Your Electrician Exam 3 min read
+October 9, 2026 Pass Your Electrician Exam 4 min read
 
 # Box Fill and Conduit Fill, Step by Step
 
-The two fill calculations on every exam, worked from the tables that govern them: how to count conductors in a box under 314.16, and how to size a raceway with Chapter 9 Tables 1, 4 and 5.
-[calculations](https://passyourmasterelectricianexam.com/blog/tag/calculations/) · [NEC](https://passyourmasterelectricianexam.com/blog/tag/nec/)
+The two fill calculations on every exam, worked from the tables that govern them: how to count conductors in a box under 314.16, and how to size a raceway with Chapter 9 Tables 1, 4 and 5. [calculations](https://passyourmasterelectricianexam.com/blog/tag/calculations/) · [NEC](https://passyourmasterelectricianexam.com/blog/tag/nec/)
 
 ## Key takeaways
 
@@ -24,7 +23,9 @@ The two fill calculations on every exam, worked from the tables that govern them
 
 Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 
-Fill questions are gifts if you know the two tables and the counting rules, and a time sink if you try to reason them out from scratch. Here is each one as a procedure.
+Fill questions are gifts if you know the two tables and the counting rules, and a time sink if you try to reason them out from scratch. Box fill comes from NEC 314.16, where each 14 AWG conductor counts as 2.00 cubic inches, and conduit fill comes from Chapter 9, where three or more wires may fill 40 percent of the raceway. Each one is set out below as a procedure.
+
+Part of our [exam calculations guide](https://passyourmasterelectricianexam.com/electrician-exam-calculations/), which links every article on the topic.
 
 ## Box fill
 

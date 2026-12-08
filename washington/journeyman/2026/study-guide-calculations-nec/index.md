@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Washington Journeyman Electrician + Electrician Calculations Study Guides & National Electrical Code Combo is built for electrical professionals.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Washington](https://passyourmasterelectricianexam.com/washington/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/washington/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/washington/journeyman/2026/) /Study Guide + Calculations + NEC
+[All states](https://passyourmasterelectricianexam.com/) /[Washington](https://passyourmasterelectricianexam.com/washington/) /[Journeyman](https://passyourmasterelectricianexam.com/washington/journeyman/) /[2026](https://passyourmasterelectricianexam.com/washington/journeyman/2026/) /Study Guide + Calculations + NEC
 
 Washington · Journeyman · 2026 NEC
 
 # Study Guide + Calculations + NEC
 
 2026 Washington Journeyman Electrician + Electrician Calculations Study Guides & National Electrical Code Combo
-
 $279.95 (was $315.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46207425806393:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Washington Journeyman Study Guide + Calculations + NEC prepares you for the Washington journeyman electrician licensing exam with the 2026 Washington Journeyman Electrician Study Guide, 2026 Electrician Calculations Study Guide and National Electrical Code 2026 paperback. The price is $279.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -46,6 +47,8 @@ Washington’s general journey level electrician certification is one of the mos
 This Washington journeyman electrician study guide combo helps candidates organize preparation around the major areas that matter: NEC navigation, Washington laws and rules, grounding and bonding, overcurrent protection, wiring methods, services, motors, transformers, hazardous locations, special occupancies, electrical equipment, general trade knowledge, and electrical theory. The included calculations guide adds focused practice for math-heavy areas that can slow candidates down during testing, including current, voltage, resistance, power, load-related work, conductor sizing concepts, and formula-based problem solving.
 
 The 2026 Washington Journeyman Electrician Study Guide is designed to support targeted Washington exam review. The 2026 Electrician Calculations Study Guide helps candidates practice the problem-solving steps used in electrician licensing exams. The National Electrical Code 2026 Paperback supports code study, article navigation, table review, definitions, and professional electrical reference use. Together, these materials help candidates build a structured routine instead of studying from scattered notes or relying only on jobsite experience.
+
+## About this package: more detail for the Washington Journeyman Study Guide + Calculations + NEC
 
 Washington L&I notes that the electrical examination is not simply about memorization. Candidates need to be familiar with the reference materials used in the electrical industry. That makes consistent practice with code structure and reference navigation especially valuable. A strong candidate knows where major NEC articles are located, understands how Washington rules affect electrical work, and can move through exam questions without losing time searching aimlessly.
 
@@ -176,6 +179,8 @@ References may not be written in. Copyrighted materials may have highlighting an
 
 Candidates should study Revised Code of Washington Chapter 19.28 and Washington Administrative Code Chapter 296-46B because the Washington Codes section is based on state electrical laws and rules.
 
+## Frequently asked questions: more detail for the Washington Journeyman Study Guide + Calculations + NEC
+
 ### What are the Washington 01 journey level experience requirements?
 
 Washington’s in-state 01 journey level path lists 8,000 hours of work experience and 96 hours of basic classroom instruction. No more than 4,000 of the required work experience hours may be worked in 4,000-hour specialty categories.
@@ -195,6 +200,9 @@ Use the Washington Journeyman Electrician Study Guide to review 01 General exam 
 ## Other Washington Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 Washington Journeyman Electrician Exam Prep and Study G… $109.95](https://passyourmasterelectricianexam.com/washington/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Washington Journeyman Electrician Study Guide & Nationa… $249.95](https://passyourmasterelectricianexam.com/washington/journeyman/2026/study-guide-nec-tabs/) · [**Super Combo** 2026 Washington Journeyman Electrician + Electrician Calcula… $349.95](https://passyourmasterelectricianexam.com/washington/journeyman/2026/super-combo/) · [**Ultimate Combo** 2026 Washington Journeyman Electrician Exam Prep Study Guide… $399.95](https://passyourmasterelectricianexam.com/washington/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/washington/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Washington journeyman license requirements](https://passyourmasterelectricianexam.com/washington/journeyman/) · [Washington electrician license overview](https://passyourmasterelectricianexam.com/washington/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Washington State Department of Labor & Industries](https://lni.wa.gov/licensing-permits/electrical/)
 
 ### Same exam, other options
 [Washington master Study Guide + Calculations + NEC edition](https://passyourmasterelectricianexam.com/washington/master/2026/) · [Any-state journeyman Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

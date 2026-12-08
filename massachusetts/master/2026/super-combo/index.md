@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Massachusetts Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo is designed for.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Massachusetts](https://passyourmasterelectricianexam.com/massachusetts/master/2026/) /[Master](https://passyourmasterelectricianexam.com/massachusetts/master/2026/) /[2026](https://passyourmasterelectricianexam.com/massachusetts/master/2026/) /Super Combo
+[All states](https://passyourmasterelectricianexam.com/) /[Massachusetts](https://passyourmasterelectricianexam.com/massachusetts/) /[Master](https://passyourmasterelectricianexam.com/massachusetts/master/) /[2026](https://passyourmasterelectricianexam.com/massachusetts/master/2026/) /Super Combo
 
 Massachusetts · Master · 2026 NEC
 
 # Super Combo
 
 2026 Massachusetts Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
-
 $349.95 (was $395.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46213804785721:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Massachusetts Master Super Combo prepares you for the Massachusetts master electrician licensing exam with the 2026 Massachusetts Master Electrician Study Guide, 2026 Electrician Calculations Study Guide, 2026 Master Electrician Exam Flash Cards, National Electrical Code 2026 paperback and pre-printed NEC tabs.
 
 ## Key takeaways
 
@@ -49,7 +50,9 @@ This Super Combo helps candidates study from several directions. The 2026 Massac
 
 For many electricians, the challenge is not only knowing the trade. The challenge is applying that knowledge in the format of a timed, open book licensing exam. Questions may ask for a code rule, a calculation result, a state-specific requirement, a grounding method, a wiring method, a service requirement, a motor rule, a photovoltaic concept, or a business and law topic. A structured study package helps reduce scattered preparation and gives candidates a more practical way to review.
 
-This product is based on the 2026 National Electrical Code and is built for candidates who want updated NEC-based study materials. The tabbed NEC supports active code-book study, the study guides organize major exam areas, the calculations guide helps strengthen math skills, and the flash cards help reinforce key knowledge in short review sessions.
+## About this package: more detail for the Massachusetts Master Super Combo
+
+The Massachusetts Master Super Combo is based on the 2026 National Electrical Code and is built for candidates who want updated NEC-based study materials. The tabbed NEC supports active code-book study, the study guides organize major exam areas, the calculations guide helps strengthen math skills, and the flash cards help reinforce key knowledge in short review sessions.
 
 ## What You Get
 
@@ -172,6 +175,9 @@ This Super Combo is designed for electricians preparing for Massachusetts Master
 ## Other Massachusetts Master packages
 
 [**Study Guide + Flash Cards** 2026 Massachusetts Master Electrician Exam Prep and Study Gu… $109.95](https://passyourmasterelectricianexam.com/massachusetts/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Massachusetts Master Electrician Study Guide & National… $249.95](https://passyourmasterelectricianexam.com/massachusetts/master/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Massachusetts Master Electrician + Electrician Calculat… $279.95](https://passyourmasterelectricianexam.com/massachusetts/master/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 Massachusetts Master Electrician Exam Prep Study Guides… $399.95](https://passyourmasterelectricianexam.com/massachusetts/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/massachusetts/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Massachusetts master license requirements](https://passyourmasterelectricianexam.com/massachusetts/master/) · [Massachusetts electrician license overview](https://passyourmasterelectricianexam.com/massachusetts/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Massachusetts Board of State Examiners of Electricians](https://www.mass.gov/orgs/board-of-state-examiners-of-electricians)
 
 ### Same exam, other options
 [Massachusetts journeyman Super Combo edition](https://passyourmasterelectricianexam.com/massachusetts/journeyman/2026/super-combo/) · [Any-state master Super Combo](https://passyourmasterelectricianexam.com/general/master/2026/)

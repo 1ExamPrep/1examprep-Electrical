@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Wyoming Journeyman Electrician Study Guide & National Electrical Code Combo with Tabs is designed for electrical apprentices, working electricians.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Wyoming](https://passyourmasterelectricianexam.com/wyoming/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/wyoming/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/wyoming/journeyman/2026/) /Study Guide + NEC with Tabs
+[All states](https://passyourmasterelectricianexam.com/) /[Wyoming](https://passyourmasterelectricianexam.com/wyoming/) /[Journeyman](https://passyourmasterelectricianexam.com/wyoming/journeyman/) /[2026](https://passyourmasterelectricianexam.com/wyoming/journeyman/2026/) /Study Guide + NEC with Tabs
 
 Wyoming · Journeyman · 2026 NEC
 
 # Study Guide + NEC with Tabs
 
 2026 Wyoming Journeyman Electrician Study Guide & National Electrical Code Combo with Tabs
-
 $249.95 (was $350.00) Save 29% [Buy now — go to checkout](https://1examprep.com/cart/45967757869113:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Wyoming Journeyman Study Guide + NEC with Tabs prepares you for the Wyoming journeyman electrician licensing exam with the 2026 Wyoming Journeyman Electrician Study Guide, National Electrical Code 2026 paperback and pre-printed NEC tabs. The price is $249.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -48,6 +49,8 @@ The **2026 Wyoming Journeyman Electrician Study Guide** helps students organize 
 The **National Electrical Code 2026 Paperback with Tabs** gives students a code book for studying updated NEC language, article layout, definitions, tables, and installation requirements. The included tabs help organize major code sections so students can practice finding information faster during study sessions. For a timed electrical exam, familiarity with the code book can make a major difference because the candidate must know both what to look for and where to find it.
 
 Wyoming electrician licensing is handled through the Wyoming Department of Fire Prevention and Electrical Safety. Wyoming licenses apprentice electricians, journeyman electricians, master electricians, technicians, and contractors. This product supports the study portion of the Wyoming journeyman electrician path. It does not replace the state application, work-history documentation, examination approval, testing rules, or license issuance requirements.
+
+## About this package: more detail for the Wyoming Journeyman Study Guide + NEC with Tabs
 
 Wyoming’s current electrical exam bulletin lists the **385 Wyoming Journeyman Electrician** exam as an open book examination with 80 multiple-choice questions and a 4-hour time limit. The published reference information lists the 2023 National Electrical Code and Ugly’s Electrical Reference for the current exam. This product is based on the 2026 NEC and is useful for students who want to study updated code language, strengthen NEC navigation skills, and build a more organized preparation routine with the newer code edition.
 
@@ -112,6 +115,8 @@ Wyoming also requires classroom instruction for journeyman and master electricia
 Wyoming work experience must include residential, commercial, and industrial installation experience. No more than 75% of the time may be in any one category unless the Board waives that requirement in special circumstances. The state may also allow up to two years, or 4,000 hours, of credit toward work-history requirements for electrical school study exceeding the 576 hours of required classroom instruction.
 
 Wyoming has reciprocal journeyman electrician license agreements with several states. Reciprocity can exempt a qualified applicant from the exam, but it does not remove all licensing requirements. Applicants using reciprocity must meet Wyoming’s reciprocal licensing rules, including requirements related to the state of original licensure, examination score, license standing, and license history.
+
+## State Requirements: more detail for the Wyoming Journeyman Study Guide + NEC with Tabs
 
 Students should keep licensing compliance and exam preparation separate. This product helps with electrical study, NEC navigation, and exam-style preparation, while the candidate remains responsible for following Wyoming’s application process, documenting work history and classroom instruction, using approved exam references, and completing all licensing steps required by the state.
 
@@ -183,6 +188,9 @@ No. This product is a study resource. Passing depends on the candidate’s prepa
 ## Other Wyoming Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 Wyoming Journeyman Electrician Exam Prep and Study Guid… $109.95](https://passyourmasterelectricianexam.com/wyoming/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + Calculations + NEC** 2026 Wyoming Journeyman Electrician + Electrician Calculatio… $279.95](https://passyourmasterelectricianexam.com/wyoming/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Wyoming Journeyman Electrician + Electrician Calculatio… $349.95](https://passyourmasterelectricianexam.com/wyoming/journeyman/2026/super-combo/) · [**Ultimate Combo** 2026 Wyoming Journeyman Electrician Exam Prep Study Guides &… $399.95](https://passyourmasterelectricianexam.com/wyoming/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/wyoming/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Wyoming journeyman license requirements](https://passyourmasterelectricianexam.com/wyoming/journeyman/) · [Wyoming electrician license overview](https://passyourmasterelectricianexam.com/wyoming/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Wyoming Department of Fire Prevention and Electrical Safety](https://wsfm.wyo.gov/)
 
 ### Same exam, other options
 [Wyoming master Study Guide + NEC with Tabs edition](https://passyourmasterelectricianexam.com/wyoming/master/2026/) · [Any-state journeyman Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

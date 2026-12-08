@@ -8,7 +8,7 @@ description: 2026 master electrician exam prep for any state: 6 packages from $9
 
 # Any state. Master. 2026 code.
 
-Master electrician exam prep for any state, built on the 2026 National Electrical Code. Choose how much help you want, from the study guide alone to the Ultimate Combo.
+Master electrician exam prep for any state, built on the 2026 National Electrical Code. Choose how much help you want, from the study guide alone to the Ultimate Combo. Every package includes the 2026 study guide with 12 practice exams and 2 full-length final exams, and Buy now goes straight to secure checkout.
 
 ## Quick answers
 
@@ -132,7 +132,7 @@ Every package starts with the same core: the 2026 state study guide with twelve 
 
 If you already own the current code book with tabs, start with Study Guide + Flash Cards and add the calculations guide if arithmetic under time pressure worries you. If you own nothing yet, the Super Combo is the cheapest way to get the whole paper set, and the Ultimate Combo is the right call if you have more than four weeks before the test and want the online practice. People who fail usually fail on time, not knowledge, so the tabs and the timed practice matter more than the number of books.
 
-### Delivery and what happens after you buy
+## What happens after you buy?
 
 Buy now opens secure checkout at our fulfillment center, 1 Exam Prep. Printed books ship from there; online kits and courses arrive by email after purchase. Prices on this page are pulled from the fulfillment store and the price at checkout is the one that applies. Buying study material does not register you for an exam or make you eligible for one; the state licensing board handles applications, experience hours and scheduling, and the candidate bulletin it publishes tells you which code edition your test is written to.
 
@@ -322,6 +322,10 @@ Each page below lists the 2026 packages for that state and license level, from t
 - [What to Expect on Electrician Exam Day, From Check-In to Your Score](https://passyourmasterelectricianexam.com/blog/what-to-expect-on-electrician-exam-day/)
 - [Journeyman vs Master Electrician Exam: What Actually Changes](https://passyourmasterelectricianexam.com/blog/journeyman-vs-master-electrician-exam-what-changes/)
 - [The NEC Articles That Carry Most of the Exam Questions](https://passyourmasterelectricianexam.com/blog/nec-articles-that-carry-most-exam-questions/)
+
+### Official source
+
+- [NFPA 70, National Electrical Code](https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70)
 
 ### Also on this site
 

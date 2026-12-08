@@ -1,4 +1,5 @@
 ---
+metatitle: Apprentice to Journeyman: Documenting Hours and Applying
 title: From Apprentice to Journeyman: Documenting Your Hours and Applying to Test
 date: 2026-10-04
 author: Pass Your Electrician Exam

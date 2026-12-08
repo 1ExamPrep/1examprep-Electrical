@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Delaware Master Electrician Super Combo is built for electrical professionals preparing for the Delaware Master Electrician licensing examination.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Delaware](https://passyourmasterelectricianexam.com/delaware/master/2026/) /[Master](https://passyourmasterelectricianexam.com/delaware/master/2026/) /[2026](https://passyourmasterelectricianexam.com/delaware/master/2026/) /Super Combo
+[All states](https://passyourmasterelectricianexam.com/) /[Delaware](https://passyourmasterelectricianexam.com/delaware/) /[Master](https://passyourmasterelectricianexam.com/delaware/master/) /[2026](https://passyourmasterelectricianexam.com/delaware/master/2026/) /Super Combo
 
 Delaware · Master · 2026 NEC
 
 # Super Combo
 
 2026 Delaware Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
-
 $349.95 (was $395.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46213675843641:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Delaware Master Super Combo prepares you for the Delaware master electrician licensing exam with the 2026 Delaware Master Electrician Study Guide, 2026 Electrician Calculations Study Guide, 2026 Master Electrician Exam Flash Cards, National Electrical Code 2026 paperback and pre-printed NEC tabs.
 
 ## Key takeaways
 
@@ -121,6 +122,8 @@ Special conditions, special equipment, special occupancies, and communication sy
 
 The Electrician Calculations Study Guide is especially valuable because calculation questions can consume time during an exam. Candidates should practice formulas, load calculations, conductor sizing, voltage drop concepts, motor calculations, transformer calculations, amperage, wattage, resistance, and related math skills. The goal is to recognize the type of problem quickly, set up the calculation correctly, and avoid preventable errors.
 
+## Test Information and Study Materials: more detail for the Delaware Master Super Combo
+
 Flash cards are useful for shorter review sessions. They help candidates review formulas, definitions, code concepts, and trade terms through repetition. This is helpful for working electricians who need flexible study tools before work, after work, or between longer study blocks.
 
 A strong exam preparation plan should include regular study sessions, repeated code navigation, calculation drills, and review of weak areas. Candidates should practice under timed conditions so they become comfortable answering questions efficiently. The open-book format rewards candidates who know their references well and can use them without wasting time.
@@ -180,6 +183,9 @@ Yes. This Super Combo is based on the 2026 National Electrical Code and includes
 ## Other Delaware Master packages
 
 [**Study Guide + Flash Cards** 2026 Delaware Master Electrician Exam Prep and Study Guide +… $109.95](https://passyourmasterelectricianexam.com/delaware/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Delaware Master Electrician Study Guide & National Elec… $249.95](https://passyourmasterelectricianexam.com/delaware/master/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Delaware Master Electrician + Electrician Calculations … $279.95](https://passyourmasterelectricianexam.com/delaware/master/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 Delaware Master Electrician Exam Prep Study Guides & Co… $399.95](https://passyourmasterelectricianexam.com/delaware/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/delaware/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Delaware master license requirements](https://passyourmasterelectricianexam.com/delaware/master/) · [Delaware electrician license overview](https://passyourmasterelectricianexam.com/delaware/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Delaware Board of Electrical Examiners](https://dpr.delaware.gov/boards/electrician/)
 
 ### Same exam, other options
 [Delaware journeyman Super Combo edition](https://passyourmasterelectricianexam.com/delaware/journeyman/2026/super-combo/) · [Any-state master Super Combo](https://passyourmasterelectricianexam.com/general/master/2026/)

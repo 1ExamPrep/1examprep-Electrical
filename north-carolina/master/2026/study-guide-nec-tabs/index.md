@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 North Carolina Master Electrician Study Guide & National Electrical Code Combo with Tabs is designed for electricians preparing for North Carolina.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[North Carolina](https://passyourmasterelectricianexam.com/north-carolina/master/2026/) /[Master](https://passyourmasterelectricianexam.com/north-carolina/master/2026/) /[2026](https://passyourmasterelectricianexam.com/north-carolina/master/2026/) /Study Guide + NEC with Tabs
+[All states](https://passyourmasterelectricianexam.com/) /[North Carolina](https://passyourmasterelectricianexam.com/north-carolina/) /[Master](https://passyourmasterelectricianexam.com/north-carolina/master/) /[2026](https://passyourmasterelectricianexam.com/north-carolina/master/2026/) /Study Guide + NEC with Tabs
 
 North Carolina · Master · 2026 NEC
 
 # Study Guide + NEC with Tabs
 
 2026 North Carolina Master Electrician Study Guide & National Electrical Code Combo with Tabs
-
 $249.95 (was $350.00) Save 29% [Buy now — go to checkout](https://1examprep.com/cart/46016758677561:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 North Carolina Master Study Guide + NEC with Tabs prepares you for the North Carolina master electrician licensing exam with the 2026 North Carolina Master Electrician Study Guide, National Electrical Code 2026 paperback and pre-printed NEC tabs. The price is $249.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -47,7 +48,9 @@ This combo is built for students who want a structured, book-based way to prepar
 
 Electrical contractor and master-level exam preparation requires more than field experience. A candidate may understand how electrical work is performed on the job, but an exam requires careful reading, accurate code interpretation, calculation skill, and steady pacing. Students must be able to identify the topic being tested, connect the question to the correct NEC article or North Carolina rule, and apply the requirement under timed conditions. A tabbed NEC helps students build that skill during preparation.
 
-This product is a strong fit for North Carolina electricians preparing for Limited, Intermediate, or Unlimited electrical contractor licensing, experienced electricians building toward advanced qualification, qualifying individuals, business owners, electrical supervisors, and trade professionals who want updated study materials based on the 2026 NEC. It is also useful for electricians who want to strengthen long-term code knowledge for field work, supervision, inspections, permitting, estimating, and project planning.
+## About this package: more detail for the North Carolina Master Study Guide + NEC with Tabs
+
+The North Carolina Master Study Guide + NEC with Tabs is a strong fit for North Carolina electricians preparing for Limited, Intermediate, or Unlimited electrical contractor licensing, experienced electricians building toward advanced qualification, qualifying individuals, business owners, electrical supervisors, and trade professionals who want updated study materials based on the 2026 NEC. It is also useful for electricians who want to strengthen long-term code knowledge for field work, supervision, inspections, permitting, estimating, and project planning.
 
 ## What You Get
 
@@ -180,6 +183,8 @@ Tabs help students move more efficiently through the NEC during study. They make
 
 After passing, the candidate must complete the new license application for the desired classification, submit the required license fee, and complete the licensing process through the Board before the license is activated.
 
+## Frequently asked questions: more detail for the North Carolina Master Study Guide + NEC with Tabs
+
 ### FAQ: Who should use this North Carolina study guide and NEC combo?
 
 This combo is intended for North Carolina electrical contractor candidates, advanced electrical students, qualifying individuals, supervisors, business owners, and trade professionals preparing for Limited, Intermediate, or Unlimited electrical contractor study.
@@ -187,6 +192,9 @@ This combo is intended for North Carolina electrical contractor candidates, adva
 ## Other North Carolina Master packages
 
 [**Study Guide + Flash Cards** 2026 North Carolina Master Electrician Exam Prep and Study G… $109.95](https://passyourmasterelectricianexam.com/north-carolina/master/2026/study-guide-flash-cards/) · [**Study Guide + Calculations + NEC** 2026 North Carolina Master Electrician + Electrician Calcula… $279.95](https://passyourmasterelectricianexam.com/north-carolina/master/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 North Carolina Master Electrician + Electrician Calcula… $349.95](https://passyourmasterelectricianexam.com/north-carolina/master/2026/super-combo/) · [**Ultimate Combo** 2026 North Carolina Master Electrician Exam Prep Study Guide… $399.95](https://passyourmasterelectricianexam.com/north-carolina/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/north-carolina/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[North Carolina master license requirements](https://passyourmasterelectricianexam.com/north-carolina/master/) · [North Carolina electrician license overview](https://passyourmasterelectricianexam.com/north-carolina/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [North Carolina State Board of Examiners of Electrical Contractors](https://www.ncbeec.org/)
 
 ### Same exam, other options
 [North Carolina journeyman Study Guide + NEC with Tabs edition](https://passyourmasterelectricianexam.com/north-carolina/journeyman/2026/study-guide-nec-tabs/) · [Any-state master Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/general/master/2026/)

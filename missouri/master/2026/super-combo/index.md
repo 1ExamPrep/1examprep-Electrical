@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Missouri Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo is designed for.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Missouri](https://passyourmasterelectricianexam.com/missouri/master/2026/) /[Master](https://passyourmasterelectricianexam.com/missouri/master/2026/) /[2026](https://passyourmasterelectricianexam.com/missouri/master/2026/) /Super Combo
+[All states](https://passyourmasterelectricianexam.com/) /[Missouri](https://passyourmasterelectricianexam.com/missouri/) /[Master](https://passyourmasterelectricianexam.com/missouri/master/) /[2026](https://passyourmasterelectricianexam.com/missouri/master/2026/) /Super Combo
 
 Missouri · Master · 2026 NEC
 
 # Super Combo
 
 2026 Missouri Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
-
 $349.95 (was $395.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/45307333574713:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Missouri Master Super Combo prepares you for the Missouri master electrician licensing exam with the 2026 Missouri Master Electrician Study Guide, 2026 Electrician Calculations Study Guide, 2026 Master Electrician Exam Flash Cards, National Electrical Code 2026 paperback and pre-printed NEC tabs.
 
 ## Key takeaways
 
@@ -47,7 +48,9 @@ This Super Combo supports that preparation from several directions. The 2026 Mis
 
 For many electricians, the challenge is not the trade itself. The challenge is applying trade knowledge in a timed exam setting. Questions may test code navigation, electrical theory, grounding and bonding, wiring methods, overcurrent protection, services, feeders, branch circuits, equipment, motors, transformers, special occupancies, communications systems, safety, or calculations. A strong study routine helps candidates identify what the question is asking, locate the correct rule when references are allowed, and apply the requirement accurately.
 
-This product is based on the 2026 National Electrical Code and is built for candidates who want updated NEC-based study materials. The tabbed NEC supports code-book familiarity, the Missouri Master Electrician Study Guide organizes major exam areas, the Electrician Calculations Study Guide strengthens problem-solving practice, and the flash cards help keep key information fresh through short, repeated study sessions.
+## About this package: more detail for the Missouri Master Super Combo
+
+The Missouri Master Super Combo is based on the 2026 National Electrical Code and is built for candidates who want updated NEC-based study materials. The tabbed NEC supports code-book familiarity, the Missouri Master Electrician Study Guide organizes major exam areas, the Electrician Calculations Study Guide strengthens problem-solving practice, and the flash cards help keep key information fresh through short, repeated study sessions.
 
 ## What You Get
 
@@ -168,6 +171,9 @@ This Super Combo is designed for electricians preparing for Missouri master elec
 ## Other Missouri Master packages
 
 [**Study Guide + Flash Cards** 2026 Missouri Master Electrician Exam Prep and Study Guide +… $109.95](https://passyourmasterelectricianexam.com/missouri/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Missouri Master Electrician Study Guide & National Elec… $249.95](https://passyourmasterelectricianexam.com/missouri/master/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Missouri Master Electrician + Electrician Calculations … $279.95](https://passyourmasterelectricianexam.com/missouri/master/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 Missouri Master Electrician Exam Prep Study Guides & Co… $399.95](https://passyourmasterelectricianexam.com/missouri/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/missouri/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Missouri master license requirements](https://passyourmasterelectricianexam.com/missouri/master/) · [Missouri electrician license overview](https://passyourmasterelectricianexam.com/missouri/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Missouri Office of Statewide Electrical Contractors](https://pr.mo.gov/)
 
 ### Same exam, other options
 [Missouri journeyman Super Combo edition](https://passyourmasterelectricianexam.com/missouri/journeyman/2026/super-combo/) · [Any-state master Super Combo](https://passyourmasterelectricianexam.com/general/master/2026/)

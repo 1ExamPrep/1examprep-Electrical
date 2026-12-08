@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 North Carolina Journeyman Electrician Super Combo is a complete study bundle for electrical professionals building journeyman-level exam readiness.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[North Carolina](https://passyourmasterelectricianexam.com/north-carolina/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/north-carolina/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/north-carolina/journeyman/2026/) /Super Combo
+[All states](https://passyourmasterelectricianexam.com/) /[North Carolina](https://passyourmasterelectricianexam.com/north-carolina/) /[Journeyman](https://passyourmasterelectricianexam.com/north-carolina/journeyman/) /[2026](https://passyourmasterelectricianexam.com/north-carolina/journeyman/2026/) /Super Combo
 
 North Carolina · Journeyman · 2026 NEC
 
 # Super Combo
 
 2026 North Carolina Journeyman Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
-
 $349.95 (was $395.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46213815730233:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 North Carolina Journeyman Super Combo prepares you for the North Carolina journeyman electrician licensing exam with the 2026 North Carolina Journeyman Electrician Study Guide, 2026 Electrician Calculations Study Guide, 2026 Journeyman Electrician Exam Flash Cards, National Electrical Code 2026 paperback and pre-printed NEC tabs.
 
 ## Key takeaways
 
@@ -127,6 +128,8 @@ Grounding and bonding are important areas for journeyman-level and contractor-le
 
 Wiring methods and materials should be studied consistently. Candidates should review conductors, cables, raceways, boxes, fittings, supports, conductor ampacity, insulation types, flexible wiring methods, underground wiring, and installation conditions. These topics appear frequently in electrical work and are central to NEC-based study.
 
+## Test Information and Study Materials: more detail for the North Carolina Journeyman Super Combo
+
 Motors, transformers, controls, and equipment should also be part of the study routine. Candidates should review motor branch circuits, overload protection, short-circuit and ground-fault protection, disconnecting means, controllers, transformer sizing, transformer protection, luminaires, receptacles, switches, appliances, panelboards, and related installation requirements.
 
 North Carolina candidates should also study business, law, project management, Board rules, licensing law, permit requirements, and inspection requirements when preparing for the official electrical contracting exam. These topics matter because the state examination includes closed-book questions in areas outside the NEC.
@@ -183,6 +186,8 @@ Permanent tabs are allowed. Temporary tabs, Post-it notes, stapled tabs, and div
 
 No. Reference materials may be highlighted, underlined, and annotated before the examination session, but candidates may not write in the references during the exam.
 
+## Frequently asked questions: more detail for the North Carolina Journeyman Super Combo
+
 ### Why is the Electrician Calculations Study Guide included?
 
 Electrical calculations are important for journeyman-level and contractor-level preparation. The calculations guide helps candidates practice formulas, Ohm’s Law, load-related questions, conductor sizing, motor concepts, transformer concepts, and voltage drop.
@@ -194,6 +199,9 @@ Yes. This Super Combo is based on the 2026 National Electrical Code and includes
 ## Other North Carolina Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 North Carolina Journeyman Electrician Exam Prep and Stu… $109.95](https://passyourmasterelectricianexam.com/north-carolina/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 North Carolina Journeyman Electrician Study Guide & Nat… $249.95](https://passyourmasterelectricianexam.com/north-carolina/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 North Carolina Journeyman Electrician + Electrician Cal… $279.95](https://passyourmasterelectricianexam.com/north-carolina/journeyman/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 North Carolina Journeyman Electrician Exam Prep Study G… $399.95](https://passyourmasterelectricianexam.com/north-carolina/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/north-carolina/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[North Carolina journeyman license requirements](https://passyourmasterelectricianexam.com/north-carolina/journeyman/) · [North Carolina electrician license overview](https://passyourmasterelectricianexam.com/north-carolina/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [North Carolina State Board of Examiners of Electrical Contractors](https://www.ncbeec.org/)
 
 ### Same exam, other options
 [North Carolina master Super Combo edition](https://passyourmasterelectricianexam.com/north-carolina/master/2026/) · [Any-state journeyman Super Combo](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

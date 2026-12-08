@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Arizona Journeyman Electrician + Electrician Calculations Study Guides & National Electrical Code Combo is designed for electricians who want a.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Arizona](https://passyourmasterelectricianexam.com/arizona/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/arizona/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/arizona/journeyman/2026/) /Study Guide + Calculations + NEC
+[All states](https://passyourmasterelectricianexam.com/) /[Arizona](https://passyourmasterelectricianexam.com/arizona/) /[Journeyman](https://passyourmasterelectricianexam.com/arizona/journeyman/) /[2026](https://passyourmasterelectricianexam.com/arizona/journeyman/2026/) /Study Guide + Calculations + NEC
 
 Arizona · Journeyman · 2026 NEC
 
 # Study Guide + Calculations + NEC
 
 2026 Arizona Journeyman Electrician + Electrician Calculations Study Guides & National Electrical Code Combo
-
 $279.95 (was $315.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46207223201849:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Arizona Journeyman Study Guide + Calculations + NEC prepares you for the Arizona journeyman electrician licensing exam with the 2026 Arizona Journeyman Electrician Study Guide, 2026 Electrician Calculations Study Guide and National Electrical Code 2026 paperback. The price is $279.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -175,6 +176,8 @@ The Arizona C-11 Electrical Commercial content outline lists 110 questions and 2
 
 Electrical calculations require repeated practice. The calculations guide helps students work through formulas, load calculations, conductor sizing, voltage drop concepts, box fill, raceway fill, and other math-based topics used in electrical study and exam preparation.
 
+## Frequently asked questions: more detail for the Arizona Journeyman Study Guide + Calculations + NEC
+
 ### FAQ: How should I study with this combo?
 
 A strong study plan rotates between trade review, NEC navigation, and calculation practice. Use the Arizona study guide to organize electrical topics, the calculations guide to build math confidence, and the NEC paperback to practice locating and applying code rules.
@@ -182,6 +185,9 @@ A strong study plan rotates between trade review, NEC navigation, and calculatio
 ## Other Arizona Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 Arizona Journeyman Electrician Exam Prep and Study Guid… $109.95](https://passyourmasterelectricianexam.com/arizona/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Arizona Journeyman Electrician Study Guide & National E… $249.95](https://passyourmasterelectricianexam.com/arizona/journeyman/2026/study-guide-nec-tabs/) · [**Super Combo** 2026 Arizona Journeyman Electrician + Electrician Calculatio… $349.95](https://passyourmasterelectricianexam.com/arizona/journeyman/2026/super-combo/) · [**Ultimate Combo** 2026 Arizona Journeyman Electrician Exam Prep Study Guides &… $399.95](https://passyourmasterelectricianexam.com/arizona/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/arizona/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Arizona journeyman license requirements](https://passyourmasterelectricianexam.com/arizona/journeyman/) · [Arizona electrician license overview](https://passyourmasterelectricianexam.com/arizona/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Arizona Registrar of Contractors](https://roc.az.gov/)
 
 ### Same exam, other options
 [Arizona master Study Guide + Calculations + NEC edition](https://passyourmasterelectricianexam.com/arizona/master/2026/) · [Any-state journeyman Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

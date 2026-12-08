@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Montana Journeyman Electrician + Electrician Calculations Study Guides & National Electrical Code Combo is designed for electricians preparing for.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Montana](https://passyourmasterelectricianexam.com/montana/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/montana/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/montana/journeyman/2026/) /Study Guide + Calculations + NEC
+[All states](https://passyourmasterelectricianexam.com/) /[Montana](https://passyourmasterelectricianexam.com/montana/) /[Journeyman](https://passyourmasterelectricianexam.com/montana/journeyman/) /[2026](https://passyourmasterelectricianexam.com/montana/journeyman/2026/) /Study Guide + Calculations + NEC
 
 Montana · Journeyman · 2026 NEC
 
 # Study Guide + Calculations + NEC
 
 2026 Montana Journeyman Electrician + Electrician Calculations Study Guides & National Electrical Code Combo
-
 $279.95 (was $315.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46207346212921:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Montana Journeyman Study Guide + Calculations + NEC prepares you for the Montana journeyman electrician licensing exam with the 2026 Montana Journeyman Electrician Study Guide, 2026 Electrician Calculations Study Guide and National Electrical Code 2026 paperback. The price is $279.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -127,6 +128,8 @@ Calculation study should be active. Students should work problems by hand, write
 
 The National Electrical Code 2026 Paperback should be used throughout the study process. Students should practice locating definitions, article sections, tables, notes, and exceptions. They should also learn how related code topics connect. A conductor question may involve ampacity, adjustment factors, terminal temperature limitations, overcurrent protection, and equipment rules. A grounding question may involve grounding electrodes, bonding jumpers, equipment grounding conductors, services, and fault-current paths.
 
+## Test Information and Study Materials: more detail for the Montana Journeyman Study Guide + Calculations + NEC
+
 A balanced study schedule may rotate between trade review, NEC navigation, Montana rule review, and calculation practice. One session might focus on grounding and bonding. Another might focus on wiring methods and materials. Another might involve conductor sizing or box fill calculations. Another might involve services, feeders, motors, special occupancies, or communication systems. This rotation helps candidates prepare across the full range of journeyman-level electrical knowledge.
 
 Students should also include timed practice. Since the Montana Journeyman Electrician exam is administered through PSI and requires Board approval, candidates should become comfortable answering multiple-choice questions under exam-style conditions. Practice sessions should help candidates learn when to look up a rule, when to calculate, when to move forward, and how to manage the exam without spending too long on one question.
@@ -175,6 +178,8 @@ Montana’s current examination information states that exams are based on the 2
 
 Study areas include NEC knowledge, Montana electrical rules, applicable laws, electrical theory, wiring and protection, wiring methods and materials, equipment for general use, special occupancies, special equipment, special conditions, communication systems, grounding and bonding, conductors, services, feeders, motors, safety, and calculations.
 
+## Frequently asked questions: more detail for the Montana Journeyman Study Guide + Calculations + NEC
+
 ### FAQ: Why is the Electrician Calculations Study Guide important?
 
 Electrical calculations require repeated practice. The calculations guide helps students review formulas, work through problem steps, improve accuracy, and build confidence with math-based electrical questions.
@@ -186,6 +191,9 @@ A strong study plan rotates between trade review, NEC navigation, Montana rule r
 ## Other Montana Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 Montana Journeyman Electrician Exam Prep and Study Guid… $109.95](https://passyourmasterelectricianexam.com/montana/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Montana Journeyman Electrician Study Guide & National E… $249.95](https://passyourmasterelectricianexam.com/montana/journeyman/2026/study-guide-nec-tabs/) · [**Super Combo** 2026 Montana Journeyman Electrician + Electrician Calculatio… $349.95](https://passyourmasterelectricianexam.com/montana/journeyman/2026/super-combo/) · [**Ultimate Combo** 2026 Montana Journeyman Electrician Exam Prep Study Guides &… $399.95](https://passyourmasterelectricianexam.com/montana/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/montana/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Montana journeyman license requirements](https://passyourmasterelectricianexam.com/montana/journeyman/) · [Montana electrician license overview](https://passyourmasterelectricianexam.com/montana/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Montana State Electrical Board](https://boards.bsd.dli.mt.gov/electrical)
 
 ### Same exam, other options
 [Montana master Study Guide + Calculations + NEC edition](https://passyourmasterelectricianexam.com/montana/master/2026/) · [Any-state journeyman Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

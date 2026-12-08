@@ -12,8 +12,7 @@ October 14, 2026 Pass Your Electrician Exam 3 min read
 
 # Open-Book Exam: How to Use the Code Book Under a Clock
 
-Open book is where most candidates lose. A method for deciding what to look up, how to get to the right section in seconds, and how to read an exception without missing the condition.
-[NEC](https://passyourmasterelectricianexam.com/blog/tag/nec/) · [study tips](https://passyourmasterelectricianexam.com/blog/tag/study-tips/) · [exam format](https://passyourmasterelectricianexam.com/blog/tag/exam-format/)
+Open book is where most candidates lose. A method for deciding what to look up, how to get to the right section in seconds, and how to read an exception without missing the condition. [NEC](https://passyourmasterelectricianexam.com/blog/tag/nec/) · [study tips](https://passyourmasterelectricianexam.com/blog/tag/study-tips/) · [exam format](https://passyourmasterelectricianexam.com/blog/tag/exam-format/)
 
 ## Key takeaways
 
@@ -25,6 +24,8 @@ Open book is where most candidates lose. A method for deciding what to look up, 
 Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 
 An open-book exam feels like a gift until you are 40 questions in with half the time gone. The book does not answer questions for you; it answers them for people who already know where to look. This post is about becoming one of those people.
+
+Part of our [NEC code book guide](https://passyourmasterelectricianexam.com/nec-code-book/), which links every article on the topic.
 
 ## Three kinds of questions
 

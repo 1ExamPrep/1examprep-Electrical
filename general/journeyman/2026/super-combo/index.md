@@ -13,12 +13,13 @@ Any state · Journeyman · 2026 NEC
 # Super Combo
 
 2026 Journeyman Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code +Tabs Super Combo
-
 $349.95 (was $395.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46213727846457:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Journeyman Super Combo prepares you for the journeyman electrician licensing exam with the 2026 Journeyman Electrician Study Guide, 2026 Electrician Calculations Study Guide, 2026 Journeyman Electrician Exam Flash Cards, National Electrical Code 2026 paperback and pre-printed NEC tabs. The price is $349.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -69,6 +70,8 @@ What’s confidence-boosting, exam-prepping, and career-advancing? The ultimate 
 - What’s the right way to calculate voltage drop with the help of the 2026 NEC Handbook?
 - How do you ace a closed-book Journeyman Electrician Exam?
 
+## 2026 JOURNEYMAN ELECTRICIAN & ELECTRICIAN CALCULATIONS STUDY GUIDES + FLASH CARDS & NATIONAL ELECTRICAL CODE + TABS SUPER COMBO (BASED ON 2026 NATIONAL ELECTRICAL CODE): more detail for the Journeyman Super Combo
+
 Electricians face complex challenges every day, especially during their Journeyman and Master Electrician Exam. Their knowledge, skills, and problem-solving abilities are put to the ultimate test. Even seasoned professionals can find exam preparation overwhelming.
 
 This guide is designed to simplify even the most complex calculations, helping you feel confident and fully prepared for exam day.
@@ -103,6 +106,9 @@ This set includes the NEC 2026 Code and the affixable tabs that go along with it
 
 ### From the blog
 [What to Expect on Electrician Exam Day, From Check-In to Your Score](https://passyourmasterelectricianexam.com/blog/what-to-expect-on-electrician-exam-day/) · [How to Study for the Journeyman Electrician Exam: A 6-Week Plan](https://passyourmasterelectricianexam.com/blog/how-to-study-for-the-journeyman-electrician-exam/) · [How the Journeyman Electrician Exam Is Structured](https://passyourmasterelectricianexam.com/blog/how-the-journeyman-electrician-exam-is-structured/)
+
+### Official source
+[NFPA 70, National Electrical Code](https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70)
 
 ### Also on this site
 [All blog posts](https://passyourmasterelectricianexam.com/blog/) · [Every state and level](https://passyourmasterelectricianexam.com/#states) · [Compare the five packages](https://passyourmasterelectricianexam.com/#compare)

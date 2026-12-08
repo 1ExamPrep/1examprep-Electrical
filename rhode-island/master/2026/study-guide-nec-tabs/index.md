@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Rhode Island Master Electrician Study Guide & National Electrical Code Combo with Tabs is designed for electricians preparing for Rhode Island.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Rhode Island](https://passyourmasterelectricianexam.com/rhode-island/master/2026/) /[Master](https://passyourmasterelectricianexam.com/rhode-island/master/2026/) /[2026](https://passyourmasterelectricianexam.com/rhode-island/master/2026/) /Study Guide + NEC with Tabs
+[All states](https://passyourmasterelectricianexam.com/) /[Rhode Island](https://passyourmasterelectricianexam.com/rhode-island/) /[Master](https://passyourmasterelectricianexam.com/rhode-island/master/) /[2026](https://passyourmasterelectricianexam.com/rhode-island/master/2026/) /Study Guide + NEC with Tabs
 
 Rhode Island · Master · 2026 NEC
 
 # Study Guide + NEC with Tabs
 
 2026 Rhode Island Master Electrician Study Guide & National Electrical Code Combo with Tabs
-
 $249.95 (was $350.00) Save 29% [Buy now — go to checkout](https://1examprep.com/cart/46020702208057:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Rhode Island Master Study Guide + NEC with Tabs prepares you for the Rhode Island master electrician licensing exam with the 2026 Rhode Island Master Electrician Study Guide, National Electrical Code 2026 paperback and pre-printed NEC tabs. The price is $249.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -180,6 +181,8 @@ Tabs help students move more efficiently through the NEC during study. They make
 
 Yes. The 2026 NEC is useful for updated code-cycle study, reference-navigation practice, calculations, and long-term electrical knowledge. Candidates should use the official state-approved NEC edition required for their scheduled exam.
 
+## Frequently asked questions: more detail for the Rhode Island Master Study Guide + NEC with Tabs
+
 ### FAQ: Who should use this Rhode Island study guide and NEC combo?
 
 This combo is intended for Rhode Island electricians preparing for master-level electrical study, electrical contractor licensing, journeyperson-to-contractor advancement, electrical supervision, and structured NEC-based review.
@@ -187,6 +190,9 @@ This combo is intended for Rhode Island electricians preparing for master-level 
 ## Other Rhode Island Master packages
 
 [**Study Guide + Flash Cards** 2026 Rhode Island Master Electrician Exam Prep and Study Gui… $109.95](https://passyourmasterelectricianexam.com/rhode-island/master/2026/study-guide-flash-cards/) · [**Study Guide + Calculations + NEC** 2026 Rhode Island Master Electrician + Electrician Calculati… $279.95](https://passyourmasterelectricianexam.com/rhode-island/master/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Rhode Island Master Electrician + Electrician Calculati… $349.95](https://passyourmasterelectricianexam.com/rhode-island/master/2026/super-combo/) · [**Ultimate Combo** 2026 Rhode Island Master Electrician Exam Prep Study Guides … $399.95](https://passyourmasterelectricianexam.com/rhode-island/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/rhode-island/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Rhode Island master license requirements](https://passyourmasterelectricianexam.com/rhode-island/master/) · [Rhode Island electrician license overview](https://passyourmasterelectricianexam.com/rhode-island/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Rhode Island Department of Labor and Training](https://dlt.ri.gov/)
 
 ### Same exam, other options
 [Rhode Island journeyman Study Guide + NEC with Tabs edition](https://passyourmasterelectricianexam.com/rhode-island/journeyman/2026/study-guide-nec-tabs/) · [Any-state master Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/general/master/2026/)

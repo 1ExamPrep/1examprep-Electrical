@@ -6,7 +6,7 @@ excerpt: The two fill calculations on every exam, worked from the tables that go
 tags: calculations, NEC
 takeaways: Box fill counts conductors by 314.16(B): each conductor entering the box, all grounds as one, all internal clamps as one, each device as two of its largest conductor. | Volume per conductor comes from Table 314.16(B): 2.00 cubic inches for 14 AWG, 2.25 for 12, 2.50 for 10. | Conduit fill is 40 percent for three or more conductors per Chapter 9 Table 1; add Table 5 conductor areas and pick the raceway from Table 4. | Annex C gives the same answer as Tables 4 and 5 when all conductors are one size and type, and is faster.
 ---
-Fill questions are gifts if you know the two tables and the counting rules, and a time sink if you try to reason them out from scratch. Here is each one as a procedure.
+Fill questions are gifts if you know the two tables and the counting rules, and a time sink if you try to reason them out from scratch. Box fill comes from NEC 314.16, where each 14 AWG conductor counts as 2.00 cubic inches, and conduit fill comes from Chapter 9, where three or more wires may fill 40 percent of the raceway. Each one is set out below as a procedure.
 
 ## Box fill
 

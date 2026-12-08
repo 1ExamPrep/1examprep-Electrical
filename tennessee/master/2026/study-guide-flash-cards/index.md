@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Tennessee Master Electrician Exam Prep and Study Guide + Flash Card Combo is designed for electricians preparing for Tennessee master-level.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Tennessee](https://passyourmasterelectricianexam.com/tennessee/master/2026/) /[Master](https://passyourmasterelectricianexam.com/tennessee/master/2026/) /[2026](https://passyourmasterelectricianexam.com/tennessee/master/2026/) /Study Guide + Flash Cards
+[All states](https://passyourmasterelectricianexam.com/) /[Tennessee](https://passyourmasterelectricianexam.com/tennessee/) /[Master](https://passyourmasterelectricianexam.com/tennessee/master/) /[2026](https://passyourmasterelectricianexam.com/tennessee/master/2026/) /Study Guide + Flash Cards
 
 Tennessee · Master · 2026 NEC
 
 # Study Guide + Flash Cards
 
 2026 Tennessee Master Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams +2 Full Final Exams
-
 $109.95 (was $125.00) Save 12% [Buy now — go to checkout](https://1examprep.com/cart/45958981582905:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Tennessee Master Study Guide + Flash Cards prepares you for the Tennessee master electrician licensing exam with the 2026 Tennessee Master Electrician Exam Prep and Study Guide and 2026 Master Electrician Exam Flash Cards. The price is $109.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -47,6 +48,8 @@ This package includes **12 practice exams** plus **2 full final exams**, giving 
 The flash card component adds flexible active-recall training. Flash cards are useful for reviewing definitions, formulas, electrical theory, NEC terminology, wiring methods, grounding concepts, conductor rules, box fill, raceway fill, motor topics, OSHA safety terms, contractor licensing vocabulary, and high-value exam areas. For working electricians, flash cards make it easier to study consistently even when a full practice exam does not fit into the day.
 
 Tennessee contractor licensing is regulated by the Tennessee Board for Licensing Contractors, which operates under the Tennessee Department of Commerce and Insurance. A contractor’s license is required before contracting, bidding, or negotiating a price whenever the total cost of the project is $25,000 or more. This requirement applies to many types of construction work, including electrical work.
+
+## About this package: more detail for the Tennessee Master Study Guide + Flash Cards
 
 Tennessee does not use one single statewide “Master Electrician” license label in the same way every state does. For statewide electrical contracting, candidates commonly prepare for the **CE - Electrical Contractor** classification. This classification covers the installation, alteration, repair, maintenance, and testing of electrical systems serving residential, commercial, and industrial buildings. This product supports master-level Tennessee electrical contractor preparation with NEC-based study, practice exams, flash card review, and final exam-style readiness checks.
 
@@ -166,6 +169,8 @@ Business and Law preparation is important because Tennessee contractor applicant
 
 The 12 practice exams in this combo are designed to help you build familiarity with exam-style questions over time. After each practice exam, review missed questions carefully. Missed questions show where your next study session should focus. If you miss a wiring and protection question, return to the related NEC Article. If you miss a motors question, review motors and controls. If you miss a safety question, return to OSHA safety review. If you miss a business-law question, return to the Tennessee contractor law and business topic being tested.
 
+## Test Information and Study Materials: more detail for the Tennessee Master Study Guide + Flash Cards
+
 The 2 full final exams are best used after completing a broader review of the study guide and flash cards. Treat each final exam as a readiness checkpoint. Work through the questions in a focused setting, monitor your pacing, and review the results afterward. This helps identify whether you are ready for longer testing conditions and where final review time should go.
 
 The flash cards support active recall, which is valuable even for open-book testing. Strong recall helps you save time and avoid unnecessary searching. Flash cards can help reinforce definitions, formulas, Article topics, electrical theory concepts, calculation methods, Tennessee contractor terms, OSHA language, and exam-specific vocabulary.
@@ -224,6 +229,8 @@ The required passing score is 73%.
 
 Yes. Tennessee contractor applicants are required to take the Tennessee Contractor Business and Law exam. The exam contains 50 questions and allows 2 hours.
 
+## Frequently asked questions: more detail for the Tennessee Master Study Guide + Flash Cards
+
 ### What references are approved for the Tennessee CE - Electrical Contractor exam?
 
 Approved references include NFPA 70 - National Electrical Code, Ugly’s Electrical References, OSHA 29 CFR 1926, and American Electrician’s Handbook. Candidates should use the exact editions listed in the current exam bulletin for their scheduled exam.
@@ -243,6 +250,9 @@ No. This product is designed to support preparation through structured study, pr
 ## Other Tennessee Master packages
 
 [**Study Guide + NEC with Tabs** 2026 Tennessee Master Electrician Study Guide & National Ele… $249.95](https://passyourmasterelectricianexam.com/tennessee/master/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Tennessee Master Electrician + Electrician Calculations… $279.95](https://passyourmasterelectricianexam.com/tennessee/master/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Tennessee Master Electrician + Electrician Calculations… $349.95](https://passyourmasterelectricianexam.com/tennessee/master/2026/super-combo/) · [**Ultimate Combo** 2026 Tennessee Master Electrician Exam Prep Study Guides & C… $399.95](https://passyourmasterelectricianexam.com/tennessee/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/tennessee/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Tennessee master license requirements](https://passyourmasterelectricianexam.com/tennessee/master/) · [Tennessee electrician license overview](https://passyourmasterelectricianexam.com/tennessee/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Tennessee Board for Licensing Contractors](https://www.tn.gov/commerce/regboards/contractors.html)
 
 ### Same exam, other options
 [Tennessee journeyman Study Guide + Flash Cards edition](https://passyourmasterelectricianexam.com/tennessee/journeyman/2026/study-guide-flash-cards/) · [Any-state master Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/general/master/2026/)

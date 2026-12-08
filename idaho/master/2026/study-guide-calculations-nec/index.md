@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Idaho Master Electrician + Electrician Calculations Study Guides & National Electrical Code Combo is designed for electricians preparing for Idaho.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Idaho](https://passyourmasterelectricianexam.com/idaho/master/2026/) /[Master](https://passyourmasterelectricianexam.com/idaho/master/2026/) /[2026](https://passyourmasterelectricianexam.com/idaho/master/2026/) /Study Guide + Calculations + NEC
+[All states](https://passyourmasterelectricianexam.com/) /[Idaho](https://passyourmasterelectricianexam.com/idaho/) /[Master](https://passyourmasterelectricianexam.com/idaho/master/) /[2026](https://passyourmasterelectricianexam.com/idaho/master/2026/) /Study Guide + Calculations + NEC
 
 Idaho · Master · 2026 NEC
 
 # Study Guide + Calculations + NEC
 
 2026 Idaho Master Electrician + Electrician Calculations Study Guides & National Electrical Code Combo
-
 $279.95 (was $315.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46207250759737:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Idaho Master Study Guide + Calculations + NEC prepares you for the Idaho master electrician licensing exam with the 2026 Idaho Master Electrician Study Guide, 2026 Electrician Calculations Study Guide and National Electrical Code 2026 paperback. The price is $279.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -140,6 +141,8 @@ NEC Chapter 4 study should include equipment for general use, including flexible
 
 Electrical calculations should be practiced repeatedly. Students should work on load calculations, conductor ampacity, voltage drop concepts, box fill, raceway fill, service and feeder sizing, motor calculations, transformer calculations, grounding conductor sizing, and overcurrent protection. A dependable calculation routine helps reduce mistakes: read the question carefully, identify the topic, locate the controlling rule or table, set up the calculation, solve it, and check whether the question asks for a minimum, maximum, adjusted value, or final selection.
 
+## Test Information and Study Materials: more detail for the Idaho Master Study Guide + Calculations + NEC
+
 The 2026 Electrician Calculations Study Guide supports this part of preparation by helping students build speed, accuracy, and confidence with calculation-based questions. Many calculation mistakes happen because the candidate uses the wrong table, misses a condition in the question, rounds too early, or chooses an answer before confirming what the question is asking.
 
 The 2026 Idaho Master Electrician Study Guide supports broader exam-topic review. Master electrician questions often require candidates to connect multiple code areas in one problem. A question may involve conductor sizing, overcurrent protection, grounding, equipment requirements, wiring method rules, or special conditions. Organized study materials help students move through the content with a clearer plan.
@@ -201,6 +204,9 @@ No. This product is a study-material combo designed to support Idaho electrical 
 ## Other Idaho Master packages
 
 [**Study Guide + Flash Cards** 2026 Idaho Master Electrician Exam Prep and Study Guide + Fl… $99.95](https://passyourmasterelectricianexam.com/idaho/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Idaho Master Electrician Study Guide & National Electri… $249.95](https://passyourmasterelectricianexam.com/idaho/master/2026/study-guide-nec-tabs/) · [**Super Combo** 2026 Idaho Master Electrician + Electrician Calculations Stu… $349.95](https://passyourmasterelectricianexam.com/idaho/master/2026/super-combo/) · [**Ultimate Combo** 2026 Idaho Master Electrician Exam Prep Study Guides & Code … $399.95](https://passyourmasterelectricianexam.com/idaho/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/idaho/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Idaho master license requirements](https://passyourmasterelectricianexam.com/idaho/master/) · [Idaho electrician license overview](https://passyourmasterelectricianexam.com/idaho/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Idaho Division of Occupational and Professional Licenses](https://dopl.idaho.gov/)
 
 ### Same exam, other options
 [Idaho journeyman Study Guide + Calculations + NEC edition](https://passyourmasterelectricianexam.com/idaho/journeyman/2026/study-guide-calculations-nec/) · [Any-state master Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/general/master/2026/)

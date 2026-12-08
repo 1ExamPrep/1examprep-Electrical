@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Mississippi Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo is designed for.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Mississippi](https://passyourmasterelectricianexam.com/mississippi/master/2026/) /[Master](https://passyourmasterelectricianexam.com/mississippi/master/2026/) /[2026](https://passyourmasterelectricianexam.com/mississippi/master/2026/) /Super Combo
+[All states](https://passyourmasterelectricianexam.com/) /[Mississippi](https://passyourmasterelectricianexam.com/mississippi/) /[Master](https://passyourmasterelectricianexam.com/mississippi/master/) /[2026](https://passyourmasterelectricianexam.com/mississippi/master/2026/) /Super Combo
 
 Mississippi · Master · 2026 NEC
 
 # Super Combo
 
 2026 Mississippi Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
-
 $349.95 (was $395.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46213807865913:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Mississippi Master Super Combo prepares you for the Mississippi master electrician licensing exam with the 2026 Mississippi Master Electrician Study Guide, 2026 Electrician Calculations Study Guide, 2026 Master Electrician Exam Flash Cards, National Electrical Code 2026 paperback and pre-printed NEC tabs.
 
 ## Key takeaways
 
@@ -49,7 +50,9 @@ This Super Combo supports that preparation from several directions. The 2026 Mis
 
 For many electricians, the challenge is not knowing the trade. The challenge is applying that knowledge in the format of a timed exam. Questions may test a code rule, a calculation method, a wiring method, a service requirement, a grounding concept, a conductor rule, a motor topic, a safety rule, or a general electrical principle. This Super Combo helps candidates study with more structure instead of relying on scattered notes or last-minute review.
 
-This product is based on the 2026 National Electrical Code and is built for candidates who want updated NEC-based study materials. The tabbed NEC supports active code-book study, the Mississippi Master Electrician Study Guide organizes major exam areas, the Electrician Calculations Study Guide helps strengthen math skills, and the flash cards help keep key information fresh through short, repeated study sessions.
+## About this package: more detail for the Mississippi Master Super Combo
+
+The Mississippi Master Super Combo is based on the 2026 National Electrical Code and is built for candidates who want updated NEC-based study materials. The tabbed NEC supports active code-book study, the Mississippi Master Electrician Study Guide organizes major exam areas, the Electrician Calculations Study Guide helps strengthen math skills, and the flash cards help keep key information fresh through short, repeated study sessions.
 
 ## What You Get
 
@@ -170,6 +173,9 @@ This Super Combo is designed for electricians preparing for Mississippi master e
 ## Other Mississippi Master packages
 
 [**Study Guide + Flash Cards** 2026 Mississippi Master Electrician Exam Prep and Study Guid… $109.95](https://passyourmasterelectricianexam.com/mississippi/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Mississippi Master Electrician Study Guide & National E… $249.95](https://passyourmasterelectricianexam.com/mississippi/master/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Mississippi Master Electrician + Electrician Calculatio… $279.95](https://passyourmasterelectricianexam.com/mississippi/master/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 Mississippi Master Electrician Exam Prep Study Guides &… $399.95](https://passyourmasterelectricianexam.com/mississippi/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/mississippi/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Mississippi master license requirements](https://passyourmasterelectricianexam.com/mississippi/master/) · [Mississippi electrician license overview](https://passyourmasterelectricianexam.com/mississippi/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Mississippi State Board of Contractors](https://www.msboc.us/)
 
 ### Same exam, other options
 [Mississippi journeyman Super Combo edition](https://passyourmasterelectricianexam.com/mississippi/journeyman/2026/super-combo/) · [Any-state master Super Combo](https://passyourmasterelectricianexam.com/general/master/2026/)

@@ -17,12 +17,12 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav"><div class="wrap">
   <a class="brand" href="{{HOME}}" id="homeLink" aria-label="{{BRAND}} home">{{WORDMARK}}</a>
-  <nav class="nav-links" aria-label="Main"><a href="{{LEVEL_URL}}">All {{STATE}} {{LEVEL}} packages</a><a href="#included">What's included</a><a href="#details">Details</a><a href="{{HOME}}faq/">FAQ</a><a href="{{HOME}}blog/">Blog</a></nav>
+  <nav class="nav-links" aria-label="Main"><a href="{{LEVEL_URL}}">All {{STATE}} {{LEVEL}} packages</a><a href="#included">What's included</a><a href="#details">Details</a><a href="{{HOME}}electrician-license/">License guide</a><a href="{{HOME}}faq/">FAQ</a><a href="{{HOME}}blog/">Blog</a></nav>
   {{NAV_TOOLS}}
 </div></header>
 
 <main class="wrap" id="main">
-  <p class="crumb" aria-label="Breadcrumb"><a href="{{HOME}}">All states</a><span>/</span><a href="{{LEVEL_URL}}">{{STATE}}</a><span>/</span><a href="{{LEVEL_URL}}">{{LEVEL}}</a><span>/</span><a href="{{LEVEL_URL}}">{{YEAR}}</a><span>/</span>{{TIER_NAME}}</p>
+  <p class="crumb" aria-label="Breadcrumb"><a href="{{HOME}}">All states</a><span>/</span><a href="{{STATE_GUIDE_URL}}">{{STATE}}</a><span>/</span><a href="{{LEVEL_GUIDE_URL}}">{{LEVEL}}</a><span>/</span><a href="{{LEVEL_URL}}">{{YEAR}}</a><span>/</span>{{TIER_NAME}}</p>
 
   <section class="pdp-top" aria-labelledby="h1">
     <div class="gallery" id="gallery">
@@ -32,7 +32,7 @@
     <div class="buybox">
       <span class="pc-tier">{{STATE}} · {{LEVEL}} · {{YEAR}} NEC</span>
       <h1 class="pdp-h1" id="h1">{{TIER_NAME}}</h1>
-      <p class="pdp-sub">{{H1}}</p>
+      <div class="pdp-sub">{{H1}}</div>
       <div class="pdp-price"><span class="pc-now" id="pNow">{{PRICE}}</span>{{COMPARE_HTML}}</div>
       <form class="variants" id="variants">{{VARIANTS_HTML}}</form>
       <a class="btn btn-buy btn-buy--lg" id="buyBtn" href="{{BUY_URL}}" rel="noopener">Buy now — go to checkout</a>
@@ -44,6 +44,7 @@
     </div>
   </section>
 
+  <p class="pdp-lead">{{PRODUCT_LEAD}}</p>
   {{TAKEAWAYS_HTML}}
   <section class="pdp-grid" aria-labelledby="included">
     <div>

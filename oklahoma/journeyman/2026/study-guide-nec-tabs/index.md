@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: 2026 Oklahoma Journeyman Electrician Study Guide & National Electrical Code Combo with Tabs The 2026 Oklahoma Journeyman Electrician Study Guide & National.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Oklahoma](https://passyourmasterelectricianexam.com/oklahoma/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/oklahoma/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/oklahoma/journeyman/2026/) /Study Guide + NEC with Tabs
+[All states](https://passyourmasterelectricianexam.com/) /[Oklahoma](https://passyourmasterelectricianexam.com/oklahoma/) /[Journeyman](https://passyourmasterelectricianexam.com/oklahoma/journeyman/) /[2026](https://passyourmasterelectricianexam.com/oklahoma/journeyman/2026/) /Study Guide + NEC with Tabs
 
 Oklahoma · Journeyman · 2026 NEC
 
 # Study Guide + NEC with Tabs
 
 2026 Oklahoma Journeyman Electrician Study Guide & National Electrical Code Combo with Tabs
-
 $249.95 (was $350.00) Save 29% [Buy now — go to checkout](https://1examprep.com/cart/45960265465913:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Oklahoma Journeyman Study Guide + NEC with Tabs prepares you for the Oklahoma journeyman electrician licensing exam with the 2026 Oklahoma Journeyman Electrician Study Guide, National Electrical Code 2026 paperback and pre-printed NEC tabs. The price is $249.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -173,6 +174,8 @@ A journeyman electrician may perform electrical work within the licensed categor
 
 This combo is built around the 2026 NEC. Candidates should confirm that the 2026 NEC is the code edition required by the Oklahoma Construction Industries Board or the testing vendor before test day.
 
+## Frequently asked questions: more detail for the Oklahoma Journeyman Study Guide + NEC with Tabs
+
 ### Does this combo guarantee that I will pass the exam?
 
 No. This combo supports study, code navigation, and exam preparation. Passing depends on the candidate’s preparation, knowledge, test performance, and compliance with the requirements of the licensing authority.
@@ -180,6 +183,9 @@ No. This combo supports study, code navigation, and exam preparation. Passing de
 ## Other Oklahoma Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 Oklahoma Journeyman Electrician Exam Prep and Study Gui… $109.95](https://passyourmasterelectricianexam.com/oklahoma/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + Calculations + NEC** 2026 Oklahoma Journeyman Electrician + Electrician Calculati… $279.95](https://passyourmasterelectricianexam.com/oklahoma/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Oklahoma Journeyman Electrician + Electrician Calculati… $349.95](https://passyourmasterelectricianexam.com/oklahoma/journeyman/2026/super-combo/) · [**Ultimate Combo** 2026 Oklahoma Journeyman Electrician Exam Prep Study Guides … $399.95](https://passyourmasterelectricianexam.com/oklahoma/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/oklahoma/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Oklahoma journeyman license requirements](https://passyourmasterelectricianexam.com/oklahoma/journeyman/) · [Oklahoma electrician license overview](https://passyourmasterelectricianexam.com/oklahoma/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Oklahoma Construction Industries Board](https://oklahoma.gov/cib.html)
 
 ### Same exam, other options
 [Oklahoma master Study Guide + NEC with Tabs edition](https://passyourmasterelectricianexam.com/oklahoma/master/2026/) · [Any-state journeyman Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

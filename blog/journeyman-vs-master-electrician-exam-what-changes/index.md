@@ -12,8 +12,7 @@ October 15, 2026 Pass Your Electrician Exam 3 min read
 
 # Journeyman vs Master Electrician Exam: What Actually Changes
 
-The master exam is not the journeyman exam with harder questions. It adds services, load calculations, transformers, design and supervision, and in many states a business and law section.
-[master](https://passyourmasterelectricianexam.com/blog/tag/master/) · [journeyman](https://passyourmasterelectricianexam.com/blog/tag/journeyman/) · [exam format](https://passyourmasterelectricianexam.com/blog/tag/exam-format/)
+The master exam is not the journeyman exam with harder questions. It adds services, load calculations, transformers, design and supervision, and in many states a business and law section. [master](https://passyourmasterelectricianexam.com/blog/tag/master/) · [journeyman](https://passyourmasterelectricianexam.com/blog/tag/journeyman/) · [exam format](https://passyourmasterelectricianexam.com/blog/tag/exam-format/)
 
 ## Key takeaways
 
@@ -25,6 +24,8 @@ The master exam is not the journeyman exam with harder questions. It adds servic
 Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 
 Candidates who passed the journeyman exam a few years ago often assume the master exam is the same test with more difficult questions. It is a different test. The subject list is longer, the calculations are heavier, and in many states there is a whole section the journeyman exam never touched. Here is what changes.
+
+Part of our [electrician licensing guide](https://passyourmasterelectricianexam.com/electrician-license/), which links every article on the topic.
 
 ## What stays the same
 

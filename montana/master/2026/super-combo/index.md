@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Montana Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo is designed for.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Montana](https://passyourmasterelectricianexam.com/montana/master/2026/) /[Master](https://passyourmasterelectricianexam.com/montana/master/2026/) /[2026](https://passyourmasterelectricianexam.com/montana/master/2026/) /Super Combo
+[All states](https://passyourmasterelectricianexam.com/) /[Montana](https://passyourmasterelectricianexam.com/montana/) /[Master](https://passyourmasterelectricianexam.com/montana/master/) /[2026](https://passyourmasterelectricianexam.com/montana/master/2026/) /Super Combo
 
 Montana · Master · 2026 NEC
 
 # Super Combo
 
 2026 Montana Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
-
 $349.95 (was $395.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46213809504313:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Montana Master Super Combo prepares you for the Montana master electrician licensing exam with the 2026 Montana Master Electrician Study Guide, 2026 Electrician Calculations Study Guide, 2026 Master Electrician Exam Flash Cards, National Electrical Code 2026 paperback and pre-printed NEC tabs.
 
 ## Key takeaways
 
@@ -49,7 +50,9 @@ This Super Combo supports that process from several directions. The 2026 Montana
 
 For many electricians, the challenge is not knowing the work. The challenge is applying that knowledge in a timed exam setting. Questions may test code navigation, electrical theory, major load calculations, trade knowledge, layout decisions, print reading, or state licensing rules. This Super Combo helps candidates study with a structured system instead of relying on scattered notes, random practice, or last-minute code reading.
 
-This product is based on the 2026 National Electrical Code and is built for candidates who want updated NEC-based study materials. The tabbed NEC supports active code-book study, the Montana Master Electrician Study Guide organizes major exam areas, the Electrician Calculations Study Guide strengthens problem-solving practice, and the flash cards help keep important material fresh through short, repeated study sessions.
+## About this package: more detail for the Montana Master Super Combo
+
+The Montana Master Super Combo is based on the 2026 National Electrical Code and is built for candidates who want updated NEC-based study materials. The tabbed NEC supports active code-book study, the Montana Master Electrician Study Guide organizes major exam areas, the Electrician Calculations Study Guide strengthens problem-solving practice, and the flash cards help keep important material fresh through short, repeated study sessions.
 
 ## What You Get
 
@@ -172,6 +175,9 @@ This Super Combo is designed for electricians preparing for Montana Master Elect
 ## Other Montana Master packages
 
 [**Study Guide + Flash Cards** 2026 Montana Master Electrician Exam Prep and Study Guide + … $109.95](https://passyourmasterelectricianexam.com/montana/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Montana Master Electrician Study Guide & National Elect… $249.95](https://passyourmasterelectricianexam.com/montana/master/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Montana Master Electrician + Electrician Calculations S… $279.95](https://passyourmasterelectricianexam.com/montana/master/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 Montana Master Electrician Exam Prep Study Guides & Cod… $399.95](https://passyourmasterelectricianexam.com/montana/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/montana/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Montana master license requirements](https://passyourmasterelectricianexam.com/montana/master/) · [Montana electrician license overview](https://passyourmasterelectricianexam.com/montana/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Montana State Electrical Board](https://boards.bsd.dli.mt.gov/electrical)
 
 ### Same exam, other options
 [Montana journeyman Super Combo edition](https://passyourmasterelectricianexam.com/montana/journeyman/2026/super-combo/) · [Any-state master Super Combo](https://passyourmasterelectricianexam.com/general/master/2026/)

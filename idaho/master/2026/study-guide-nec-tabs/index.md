@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Idaho Master Electrician Study Guide & National Electrical Code Combo with Tabs is designed for electricians preparing for Idaho master electrician.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Idaho](https://passyourmasterelectricianexam.com/idaho/master/2026/) /[Master](https://passyourmasterelectricianexam.com/idaho/master/2026/) /[2026](https://passyourmasterelectricianexam.com/idaho/master/2026/) /Study Guide + NEC with Tabs
+[All states](https://passyourmasterelectricianexam.com/) /[Idaho](https://passyourmasterelectricianexam.com/idaho/) /[Master](https://passyourmasterelectricianexam.com/idaho/master/) /[2026](https://passyourmasterelectricianexam.com/idaho/master/2026/) /Study Guide + NEC with Tabs
 
 Idaho · Master · 2026 NEC
 
 # Study Guide + NEC with Tabs
 
 2026 Idaho Master Electrician Study Guide & National Electrical Code Combo with Tabs
-
 $249.95 (was $350.00) Save 29% [Buy now — go to checkout](https://1examprep.com/cart/45967766323257:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Idaho Master Study Guide + NEC with Tabs prepares you for the Idaho master electrician licensing exam with the 2026 Idaho Master Electrician Study Guide, National Electrical Code 2026 paperback and pre-printed NEC tabs. The price is $249.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -47,6 +48,8 @@ The **2026 Idaho Master Electrician Study Guide** helps students organize review
 
 This product is a strong fit for experienced Idaho journeyman electricians, master electrician candidates, electrical supervisors, electrical contractors, and trade professionals who want a book-based study combo built around the 2026 NEC. It is also useful for electricians who want to strengthen long-term code knowledge, improve reference lookup speed, and review electrical topics in a more organized way.
 
+## About this package: more detail for the Idaho Master Study Guide + NEC with Tabs
+
 The tabbed NEC is especially helpful for students who want to practice the real skill of code use. Open book exams do not reward slow searching. They reward candidates who can identify the topic, move to the correct part of the code, read the rule carefully, and apply it correctly. Studying with a tabbed code book can make this process more familiar before exam day and help students develop a repeatable system for finding the information they need.
 
 ## What You Get
@@ -67,6 +70,8 @@ For initial licensure as an Idaho Electrical Master, applicants must have held a
 The Idaho Electrical Master exam is listed as a **4-hour** exam. The current Idaho Electrical Exam Information Bulletin identifies the **Master Electrician passing score as 75%**. The exam includes multiple-choice questions and may also include true/false questions. The bulletin states that exam answers should be based on the approved references for the exam rather than only on long-time field practice.
 
 The Idaho Electrical Master exam breakdown lists **100 total questions**. The listed subject breakdown includes Intro, Chapter 1, Chapter 2, Chapter 3, Chapter 4, Chapter 5, Chapter 6, Chapter 7, Chapter 8, Chapter 9, and Calculations. For the Master exam, the breakdown includes 4 questions from Intro, 4 from Chapter 1, 20 from Chapter 2, 20 from Chapter 3, 20 from Chapter 4, 10 from Chapter 5, 5 from Chapter 6, 7 from Chapter 7, 2 from Chapter 8, 2 from Chapter 9, and 6 calculation questions.
+
+## Exam Details: more detail for the Idaho Master Study Guide + NEC with Tabs
 
 Students preparing with this **2026 Idaho Master Electrician Study Guide & National Electrical Code Combo with Tabs** should build a study plan that reflects the full exam outline. Strong preparation includes reviewing electrical fundamentals, working calculations, studying major NEC chapters, practicing reference lookup, and learning how to apply code requirements to realistic exam-style questions.
 
@@ -177,6 +182,9 @@ This combo is intended for experienced Idaho journeyman electricians, master ele
 ## Other Idaho Master packages
 
 [**Study Guide + Flash Cards** 2026 Idaho Master Electrician Exam Prep and Study Guide + Fl… $99.95](https://passyourmasterelectricianexam.com/idaho/master/2026/study-guide-flash-cards/) · [**Study Guide + Calculations + NEC** 2026 Idaho Master Electrician + Electrician Calculations Stu… $279.95](https://passyourmasterelectricianexam.com/idaho/master/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Idaho Master Electrician + Electrician Calculations Stu… $349.95](https://passyourmasterelectricianexam.com/idaho/master/2026/super-combo/) · [**Ultimate Combo** 2026 Idaho Master Electrician Exam Prep Study Guides & Code … $399.95](https://passyourmasterelectricianexam.com/idaho/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/idaho/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Idaho master license requirements](https://passyourmasterelectricianexam.com/idaho/master/) · [Idaho electrician license overview](https://passyourmasterelectricianexam.com/idaho/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Idaho Division of Occupational and Professional Licenses](https://dopl.idaho.gov/)
 
 ### Same exam, other options
 [Idaho journeyman Study Guide + NEC with Tabs edition](https://passyourmasterelectricianexam.com/idaho/journeyman/2026/study-guide-nec-tabs/) · [Any-state master Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/general/master/2026/)

@@ -1,5 +1,5 @@
 ---
-title: What to Expect on Electrician Exam Day, From Check-In to Your Score
+title: Electrician Exam Day: What to Expect, Check-In to Score
 url: https://passyourmasterelectricianexam.com/blog/what-to-expect-on-electrician-exam-day/
 updated: 2026-12-07
 site: Pass Your Electrician Exam
@@ -12,8 +12,7 @@ October 17, 2026 Pass Your Electrician Exam 4 min read
 
 # What to Expect on Electrician Exam Day, From Check-In to Your Score
 
-A walk through the day itself: what to bring, what the check-in looks like, how the testing room works, how to pace the clock, and what happens to your result afterwards.
-[exam day](https://passyourmasterelectricianexam.com/blog/tag/exam-day/) · [journeyman](https://passyourmasterelectricianexam.com/blog/tag/journeyman/) · [master](https://passyourmasterelectricianexam.com/blog/tag/master/)
+A walk through the day itself: what to bring, what the check-in looks like, how the testing room works, how to pace the clock, and what happens to your result afterwards. [exam day](https://passyourmasterelectricianexam.com/blog/tag/exam-day/) · [journeyman](https://passyourmasterelectricianexam.com/blog/tag/journeyman/) · [master](https://passyourmasterelectricianexam.com/blog/tag/master/)
 
 ## Key takeaways
 
@@ -25,6 +24,8 @@ A walk through the day itself: what to bring, what the check-in looks like, how 
 Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 
 Most candidates know the code better than they know the testing centre. The day has its own rules, and losing ten minutes to a surprise at the front desk is a bad way to start a timed exam. Here is how it runs at the computer-based centres that most states use, so nothing about the room is new to you.
+
+Part of our [how to pass the exam guide](https://passyourmasterelectricianexam.com/how-to-pass-the-electrician-exam/), which links every article on the topic.
 
 ## The week before
 

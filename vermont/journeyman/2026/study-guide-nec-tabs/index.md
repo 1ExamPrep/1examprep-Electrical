@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Vermont Journeyman Electrician Study Guide & National Electrical Code Combo with Tabs is designed for apprentices, working electricians, and.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Vermont](https://passyourmasterelectricianexam.com/vermont/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/vermont/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/vermont/journeyman/2026/) /Study Guide + NEC with Tabs
+[All states](https://passyourmasterelectricianexam.com/) /[Vermont](https://passyourmasterelectricianexam.com/vermont/) /[Journeyman](https://passyourmasterelectricianexam.com/vermont/journeyman/) /[2026](https://passyourmasterelectricianexam.com/vermont/journeyman/2026/) /Study Guide + NEC with Tabs
 
 Vermont · Journeyman · 2026 NEC
 
 # Study Guide + NEC with Tabs
 
 2026 Vermont Journeyman Electrician Study Guide & National Electrical Code Combo with Tabs
-
 $249.95 (was $350.00) Save 29% [Buy now — go to checkout](https://1examprep.com/cart/45967740928057:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Vermont Journeyman Study Guide + NEC with Tabs prepares you for the Vermont journeyman electrician licensing exam with the 2026 Vermont Journeyman Electrician Study Guide, National Electrical Code 2026 paperback and pre-printed NEC tabs. The price is $249.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -171,6 +172,9 @@ No. This product is a study resource. Passing depends on the candidate’s prepa
 ## Other Vermont Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 Vermont Journeyman Electrician Exam Prep and Study Guid… $109.95](https://passyourmasterelectricianexam.com/vermont/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + Calculations + NEC** 2026 Vermont Journeyman Electrician + Electrician Calculatio… $279.95](https://passyourmasterelectricianexam.com/vermont/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Vermont Journeyman Electrician + Electrician Calculatio… $349.95](https://passyourmasterelectricianexam.com/vermont/journeyman/2026/super-combo/) · [**Ultimate Combo** 2026 Vermont Journeyman Electrician Exam Prep Study Guides &… $399.95](https://passyourmasterelectricianexam.com/vermont/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/vermont/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Vermont journeyman license requirements](https://passyourmasterelectricianexam.com/vermont/journeyman/) · [Vermont electrician license overview](https://passyourmasterelectricianexam.com/vermont/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Vermont Division of Fire Safety](https://firesafety.vermont.gov/)
 
 ### Same exam, other options
 [Vermont master Study Guide + NEC with Tabs edition](https://passyourmasterelectricianexam.com/vermont/master/2026/) · [Any-state journeyman Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

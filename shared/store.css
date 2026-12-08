@@ -553,3 +553,16 @@ footer{padding:2.5rem 0;color:var(--muted);font-size:.88rem}
 
 /* reviews page */
 .reviews-embed{margin:18px 0 24px;min-height:120px}.reviews-embed iframe{display:block;width:100%;min-width:100%;border:0}.reviews-fallback{font-size:.95em;opacity:.8}
+/* guide pages (state and level license guides, national pillars) */
+.guidepage .toc{max-width:760px;margin:0 0 2rem;padding:1rem 1.25rem;border:1px solid var(--line);border-radius:var(--radius);background:var(--card)}
+.guidepage .toc .toc-h{font:700 .8rem var(--font-body);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 .5rem}
+.guidepage .toc ol{margin:0;padding-left:1.2rem;columns:2;column-gap:2rem;line-height:1.6}
+@media (max-width:720px){.guidepage .toc ol{columns:1}}
+.guidepage .post-body table caption{caption-side:top;text-align:left;font-weight:700;padding:0 0 .5rem}
+.guidepage .post-body .faq details{border-bottom:1px solid var(--line);padding:.6rem 0}
+.guidepage .post-body .faq summary{cursor:pointer;font-weight:600}
+.guidepage .post-body .faq p{margin:.5rem 0 0}
+.guidepage .post-body{overflow-x:auto}
+.pillar-link{font-size:.95rem;padding:.6rem .9rem;border-left:4px solid var(--accent);background:var(--card);border-radius:.4rem}
+.guide-cols h2.h3like{font-family:var(--font-display);font-size:1.1rem;letter-spacing:-.01em;margin:1.4rem 0 .5rem;text-transform:none;text-align:left}
+.pdp-lead{max-width:760px;margin:1.75rem 0 0;font-size:1.05rem;line-height:1.6}

@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: 2026 North Carolina Journeyman Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams + 2 Full Final Exams: Trusted by 50k Electricians.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[North Carolina](https://passyourmasterelectricianexam.com/north-carolina/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/north-carolina/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/north-carolina/journeyman/2026/) /Study Guide + Flash Cards
+[All states](https://passyourmasterelectricianexam.com/) /[North Carolina](https://passyourmasterelectricianexam.com/north-carolina/) /[Journeyman](https://passyourmasterelectricianexam.com/north-carolina/journeyman/) /[2026](https://passyourmasterelectricianexam.com/north-carolina/journeyman/2026/) /Study Guide + Flash Cards
 
 North Carolina · Journeyman · 2026 NEC
 
 # Study Guide + Flash Cards
 
 2026 North Carolina Journeyman Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams +2 Full Final Exams
-
 $109.95 (was $125.00) Save 12% [Buy now — go to checkout](https://1examprep.com/cart/45937255317561:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 North Carolina Journeyman Study Guide + Flash Cards prepares you for the North Carolina journeyman electrician licensing exam with the 2026 North Carolina Journeyman Electrician Exam Prep and Study Guide and 2026 Journeyman Electrician Exam Flash Cards. The price is $109.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -45,6 +46,8 @@ This package includes a North Carolina journeyman electrician exam prep and stud
 North Carolina journeyman electrician preparation is different from states that issue one uniform statewide journeyman electrician license. North Carolina’s statewide electrical licensing structure is focused on electrical contractor licensing through the North Carolina State Board of Examiners of Electrical Contractors. Individual journeyman-level recognition, local cards, employer requirements, apprenticeship advancement, or municipal requirements may depend on the local authority, training program, or employer involved. Because of that structure, students should prepare for strong journeyman-level electrical knowledge while also following the requirements of the jurisdiction, school, apprenticeship program, employer, or licensing authority connected to their specific goal.
 
 Even with local differences, journeyman-level electrical preparation usually requires a strong working knowledge of the National Electrical Code, electrical theory, installation methods, safety rules, formulas, service equipment, feeders, branch circuits, grounding, bonding, conductor sizing, wiring methods, motors, controls, transformers, lighting, alarms, communication systems, raceways, boxes, and troubleshooting concepts. This combo helps students build that foundation with multiple study tools instead of relying on one review method.
+
+## About this package: more detail for the North Carolina Journeyman Study Guide + Flash Cards
 
 The 2026 North Carolina Journeyman Electrician Exam Prep and Study Guide + Flash Card Combo is useful for apprentices preparing for advancement, electrical workers studying for a local North Carolina journeyman-level exam, candidates strengthening NEC knowledge before moving toward contractor-level licensing, and students who want an organized electrical study system with practice exams, full final exams, and flash cards in one package.
 
@@ -132,6 +135,8 @@ The 2026 North Carolina Journeyman Electrician Exam Prep and Study Guide + Flash
 
 **Electrical theory and calculations** support the practical side of the trade. Students should understand voltage, current, resistance, power, circuits, Ohm’s Law, Watt’s Law, load calculations, conductor sizing concepts, motor calculations, transformer concepts, voltage drop concepts, and the basic principles that appear in electrical work and exam questions.
 
+## Test Information and Study Materials: more detail for the North Carolina Journeyman Study Guide + Flash Cards
+
 **Wiring methods and materials** should receive steady attention because these topics are central to journeyman-level electrical work. Students should study conductor types, cable uses, raceway applications, box concepts, installation methods, fittings, materials, and the way NEC rules apply to field conditions.
 
 **Wiring and protection** is another important study area. Students should review overcurrent protection, grounding and bonding, conductor protection, service equipment, feeders, branch circuits, required outlets, GFCI protection, AFCI protection, and the relationship between code rules and safe electrical installation.
@@ -184,6 +189,8 @@ No. A North Carolina electrical contractor license is connected to contracting a
 
 Students should review electrical theory, NEC navigation, calculations, wiring methods, conductors, raceways, boxes, services, feeders, branch circuits, grounding and bonding, overcurrent protection, motors, controls, transformers, lighting, safety, fire alarm systems, communication systems, special occupancies, special equipment, and local amendments when required.
 
+## Frequently asked questions: more detail for the North Carolina Journeyman Study Guide + Flash Cards
+
 ### What reference book should I study?
 
 The National Electrical Code is the primary reference for NEC-based electrical exam preparation. Students pursuing contractor-level licensing should also review North Carolina Electrical Contractors Licensing Law, NFPA 72 when applicable, and the NASCLA Contractors Guide to Business, Law and Project Management: North Carolina Electrical Edition.
@@ -207,6 +214,9 @@ No. This is an exam-prep product. Candidates must follow the application process
 ## Other North Carolina Journeyman packages
 
 [**Study Guide + NEC with Tabs** 2026 North Carolina Journeyman Electrician Study Guide & Nat… $249.95](https://passyourmasterelectricianexam.com/north-carolina/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 North Carolina Journeyman Electrician + Electrician Cal… $279.95](https://passyourmasterelectricianexam.com/north-carolina/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 North Carolina Journeyman Electrician + Electrician Cal… $349.95](https://passyourmasterelectricianexam.com/north-carolina/journeyman/2026/super-combo/) · [**Ultimate Combo** 2026 North Carolina Journeyman Electrician Exam Prep Study G… $399.95](https://passyourmasterelectricianexam.com/north-carolina/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/north-carolina/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[North Carolina journeyman license requirements](https://passyourmasterelectricianexam.com/north-carolina/journeyman/) · [North Carolina electrician license overview](https://passyourmasterelectricianexam.com/north-carolina/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [North Carolina State Board of Examiners of Electrical Contractors](https://www.ncbeec.org/)
 
 ### Same exam, other options
 [North Carolina master Study Guide + Flash Cards edition](https://passyourmasterelectricianexam.com/north-carolina/master/2026/) · [Any-state journeyman Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

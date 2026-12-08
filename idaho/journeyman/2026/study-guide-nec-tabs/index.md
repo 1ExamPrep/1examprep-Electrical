@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: Prepare for the Idaho journeyman electrician exam with a focused printed study combo designed for electrical code review, trade knowledge reinforcement, and.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Idaho](https://passyourmasterelectricianexam.com/idaho/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/idaho/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/idaho/journeyman/2026/) /Study Guide + NEC with Tabs
+[All states](https://passyourmasterelectricianexam.com/) /[Idaho](https://passyourmasterelectricianexam.com/idaho/) /[Journeyman](https://passyourmasterelectricianexam.com/idaho/journeyman/) /[2026](https://passyourmasterelectricianexam.com/idaho/journeyman/2026/) /Study Guide + NEC with Tabs
 
 Idaho · Journeyman · 2026 NEC
 
 # Study Guide + NEC with Tabs
 
 2026 Idaho Journeyman Electrician Study Guide & National Electrical Code Combo with Tabs
-
 $249.95 (was $350.00) Save 29% [Buy now — go to checkout](https://1examprep.com/cart/45959411597369:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Idaho Journeyman Study Guide + NEC with Tabs prepares you for the Idaho journeyman electrician licensing exam with the 2026 Idaho Journeyman Electrician Study Guide, National Electrical Code 2026 paperback and pre-printed NEC tabs. The price is $249.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -169,6 +170,8 @@ Yes. This combo includes the National Electrical Code 2026 Paperback with Tabs a
 
 Yes. Idaho rules require continuing education for journeymen and master electricians during the renewal cycle, including Idaho Electrical Code training and additional approved code-related, industry-related, or independent study hours.
 
+## Frequently asked questions: more detail for the Idaho Journeyman Study Guide + NEC with Tabs
+
 ### Does this product guarantee that I will pass the exam?
 
 No. No study guide, code book, or exam preparation product can guarantee a passing score, licensing approval, Board approval, or a specific exam result. This combo is designed to support organized preparation and stronger electrical code review.
@@ -176,6 +179,9 @@ No. No study guide, code book, or exam preparation product can guarantee a passi
 ## Other Idaho Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 Idaho Journeyman Electrician Exam Prep and Study Guide … $109.95](https://passyourmasterelectricianexam.com/idaho/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + Calculations + NEC** 2026 Idaho Journeyman Electrician + Electrician Calculations… $279.95](https://passyourmasterelectricianexam.com/idaho/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Idaho Journeyman Electrician + Electrician Calculations… $349.95](https://passyourmasterelectricianexam.com/idaho/journeyman/2026/super-combo/) · [**Ultimate Combo** 2026 Idaho Journeyman Electrician Exam Prep Study Guides & C… $399.95](https://passyourmasterelectricianexam.com/idaho/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/idaho/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Idaho journeyman license requirements](https://passyourmasterelectricianexam.com/idaho/journeyman/) · [Idaho electrician license overview](https://passyourmasterelectricianexam.com/idaho/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Idaho Division of Occupational and Professional Licenses](https://dopl.idaho.gov/)
 
 ### Same exam, other options
 [Idaho master Study Guide + NEC with Tabs edition](https://passyourmasterelectricianexam.com/idaho/master/2026/) · [Any-state journeyman Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

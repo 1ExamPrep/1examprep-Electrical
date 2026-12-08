@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Washington Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo is designed for.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Washington](https://passyourmasterelectricianexam.com/washington/master/2026/) /[Master](https://passyourmasterelectricianexam.com/washington/master/2026/) /[2026](https://passyourmasterelectricianexam.com/washington/master/2026/) /Super Combo
+[All states](https://passyourmasterelectricianexam.com/) /[Washington](https://passyourmasterelectricianexam.com/washington/) /[Master](https://passyourmasterelectricianexam.com/washington/master/) /[2026](https://passyourmasterelectricianexam.com/washington/master/2026/) /Super Combo
 
 Washington · Master · 2026 NEC
 
 # Super Combo
 
 2026 Washington Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
-
 $349.95 (was $395.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46213832278073:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Washington Master Super Combo prepares you for the Washington master electrician licensing exam with the 2026 Washington Master Electrician Study Guide, 2026 Electrician Calculations Study Guide, 2026 Master Electrician Exam Flash Cards, National Electrical Code 2026 paperback and pre-printed NEC tabs.
 
 ## Key takeaways
 
@@ -49,7 +50,9 @@ This Super Combo supports that preparation from several directions. The 2026 Was
 
 For many electricians, the challenge is not understanding electrical work in the field. The challenge is applying that knowledge in the format of a multi-section licensing exam while using references efficiently, managing time, reading code language carefully, and working calculations accurately. A question may test a code rule, a calculation method, a Washington law or rule, a wiring method, a service requirement, a grounding and bonding topic, a conductor rule, a motor topic, a special occupancy rule, or a theory concept. This Super Combo helps candidates study with a structured system instead of relying on scattered notes, random practice, or last-minute code reading.
 
-This product is based on the 2026 National Electrical Code and is built for candidates who want updated NEC-based study materials. The tabbed NEC supports active code-book study, the Washington Master Electrician Study Guide organizes major exam areas, the Electrician Calculations Study Guide strengthens problem-solving practice, and the flash cards help keep important material fresh through short, repeated study sessions.
+## About this package: more detail for the Washington Master Super Combo
+
+The Washington Master Super Combo is based on the 2026 National Electrical Code and is built for candidates who want updated NEC-based study materials. The tabbed NEC supports active code-book study, the Washington Master Electrician Study Guide organizes major exam areas, the Electrician Calculations Study Guide strengthens problem-solving practice, and the flash cards help keep important material fresh through short, repeated study sessions.
 
 ## What You Get
 
@@ -70,7 +73,9 @@ The passing score for Washington electrical examinations is 70 percent. Candidat
 
 The 01-General Master Electrician content outline includes NEC 90 Introduction, NEC 100-110 General Requirements, NEC 200-225 and 280-285 Wiring and Protection, NEC 230 Services, NEC 240 Overcurrent Protection, NEC 250 Grounding and Bonding, NEC 300-398 Wiring Methods, NEC 400-427 and 455-480 Electrical Equipment, NEC 430-450 Motors, HVAC, Generators and Transformers, NEC 490 Equipment Over 600 Volts, NEC 500-516 Hazardous Locations, NEC 517-590 Special Occupancies, NEC 600-695 Special Equipment, NEC 700-702 Emergency and Standby Systems, NEC 705-780 Special Conditions, NEC 800-830 Communication Systems, Washington Laws and Rules, Major Load Calculations, and General Trade Knowledge and Theory.
 
-This exam structure shows why candidates need a balanced study plan. Washington master electrician preparation requires code knowledge, Washington RCW and WAC familiarity, theory review, calculation accuracy, and time management. The Washington Master Electrician Study Guide helps organize the broad review, the Electrician Calculations Study Guide supports math-based preparation, the NEC 2026 paperback with tabs helps build code familiarity during study, and the Master Electrician Flash Cards reinforce key material through repetition.
+## Exam Details: more detail for the Washington Master Super Combo
+
+The exam structure shows why candidates need a balanced study plan. Washington master electrician preparation requires code knowledge, Washington RCW and WAC familiarity, theory review, calculation accuracy, and time management. The Washington Master Electrician Study Guide helps organize the broad review, the Electrician Calculations Study Guide supports math-based preparation, the NEC 2026 paperback with tabs helps build code familiarity during study, and the Master Electrician Flash Cards reinforce key material through repetition.
 
 ## Open Book Test
 
@@ -95,6 +100,8 @@ The candidate applies to L&I for the master electrician examination. The online 
 After approval, the candidate schedules the examination through PSI. Washington’s PSI bulletin states that candidates have one year from the approval date to pass all required sections of the examination. Candidates who fail must wait 14 days before retesting. After a third failed attempt, the candidate must wait 3 months from the last failed date before each future attempt.
 
 After passing the required master electrician examination, the master electrician certificate replaces the candidate’s existing electrical certification for the same certification. A Washington master electrician cannot carry both an electrician and master electrician certificate for the same certification. The initial certificate period depends on the date the exam is passed and the candidate’s birthdate, and master electrician certificates must be renewed every three years.
+
+## Licensing Steps: more detail for the Washington Master Super Combo
 
 When a master electrician is assigned as the designated administrator or master electrician for an electrical contractor, the master electrician accepts responsibility to help ensure the electrical contractor complies with Washington electrical laws and rules. Assigned master electricians must notify L&I within 10 days of any change in assignment status.
 
@@ -181,6 +188,8 @@ Washington electrical examinations require a 70 percent passing score.
 
 To qualify for the general journey level master electrician exam, a candidate must be certified as a general journey level electrician by L&I for at least 4 years.
 
+## Frequently asked questions: more detail for the Washington Master Super Combo
+
 ### FAQ: Who should use this Super Combo?
 
 This Super Combo is designed for electricians preparing for Washington master electrician certification study based on the 2026 NEC, especially candidates who want study guides, calculation practice, a tabbed NEC book, and flash cards in one organized package.
@@ -188,6 +197,9 @@ This Super Combo is designed for electricians preparing for Washington master el
 ## Other Washington Master packages
 
 [**Study Guide + Flash Cards** 2026 Washington Master Electrician Exam Prep and Study Guide… $109.95](https://passyourmasterelectricianexam.com/washington/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Washington Master Electrician Study Guide & National El… $249.95](https://passyourmasterelectricianexam.com/washington/master/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Washington Master Electrician + Electrician Calculation… $279.95](https://passyourmasterelectricianexam.com/washington/master/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 Washington Master Electrician Exam Prep Study Guides & … $399.95](https://passyourmasterelectricianexam.com/washington/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/washington/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Washington master license requirements](https://passyourmasterelectricianexam.com/washington/master/) · [Washington electrician license overview](https://passyourmasterelectricianexam.com/washington/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Washington State Department of Labor & Industries](https://lni.wa.gov/licensing-permits/electrical/)
 
 ### Same exam, other options
 [Washington journeyman Super Combo edition](https://passyourmasterelectricianexam.com/washington/journeyman/2026/super-combo/) · [Any-state master Super Combo](https://passyourmasterelectricianexam.com/general/master/2026/)

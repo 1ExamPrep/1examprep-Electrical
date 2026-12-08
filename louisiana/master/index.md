@@ -1,0 +1,192 @@
+---
+title: Louisiana Master Electrician License: Requirements & Exam
+url: https://passyourmasterelectricianexam.com/louisiana/master/
+updated: 2026-12-07
+site: Pass Your Electrician Exam
+description: How to get a Louisiana master electrician license: required experience, the exam format, code book rules and prep packages for the 2026 NEC.
+---
+
+[Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Louisiana](https://passyourmasterelectricianexam.com/louisiana/) /Master
+
+Last updated December 7, 2026 6 min read
+
+# Louisiana master electrician license: requirements and exam
+
+To become a master electrician in Louisiana, you apply through the Louisiana State Licensing Board for Contractors. Master and contractor licenses usually require 12,000 hours or more of experience, or several years as a licensed journeyman, and many boards want part of it in a supervisory role.. The listed minimum passing score is 70%.
+
+## Key takeaways
+
+- Published PSI information for the Louisiana Electrical Statewide Examination lists 100 questions, a minimum passing score of 70 percent, and 240 minutes of testing time.
+- The listed minimum passing score is 70%.
+- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
+On this page
+
+1. Louisiana master electrician license at a glance
+2. Who issues the Louisiana master electrician license?
+3. How much experience do you need for the Louisiana master license?
+4. How do you get approved to take the Louisiana master exam?
+5. What is on the Louisiana master electrician exam?
+6. Can you bring the code book into the Louisiana exam?
+7. How should you study for the Louisiana master exam?
+8. Which Louisiana master prep package fits?
+9. Louisiana Master electrician FAQ
+10. Sources for this Louisiana guide
+
+## Louisiana master electrician license at a glance
+
+The table below pulls together the Louisiana master electrician facts candidates ask about most, from experience hours to the pass mark. Every row is explained in its own section further down the page.
+
+Louisiana master electrician license at a glance
+Licensing authority | [Louisiana State Licensing Board for Contractors](https://lslbc.gov/)
+Experience | Usually 12,000 hours or years as a journeyman; confirm with the board.
+Exam vendor | Named in the candidate bulletin
+Questions | Published PSI information for the Louisiana Electrical Statewide Examination lists 100 questions, a minimum passing score of 70 percent, and 240 minutes of testing time.
+Time allowed | The Louisiana Electrical Statewide exam allows 240 minutes of testing time.
+Passing score | The listed minimum passing score is 70%.
+Code book | The Louisiana Electrical Statewide Examination is identified as an open book examination. Candidates must follow the testing provider’s rules for approved references, permanent tabs, notes, highlighting, and materials brought into the exam room.
+Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+
+## Who issues the Louisiana master electrician license?
+
+Louisiana master electrician licensing runs through the [Louisiana State Licensing Board for Contractors](https://lslbc.gov/).
+
+Louisiana statewide contractor licensing is handled by the Louisiana State Licensing Board for Contractors, while journeyman and master electrician credentials may be handled at the local parish or municipal level. Electricians should follow the licensing path that applies to their work and location.
+
+Louisiana electrical contractor licensing is handled at the state level, while individual journeyman and master electrician credentials are commonly issued by local parishes or municipalities. Candidates should confirm the requirements for the jurisdiction where they plan to work.
+
+## How much experience do you need for the Louisiana master license?
+
+Experience is the first gate for any Louisiana master electrician applicant.
+
+Master and contractor licenses usually require 12,000 hours or more of experience, or several years as a licensed journeyman, and many boards want part of it in a supervisory role.
+
+Keep pay stubs, employer letters and apprenticeship records as you go. Boards verify hours, and a missing employer signature is the most common reason an application is sent back. Our guide to documenting hours walks through it.
+
+## How do you get approved to take the Louisiana master exam?
+
+Getting from application to exam seat in Louisiana follows six steps for most master candidates.
+
+1. Confirm the exact license you need with the [Louisiana State Licensing Board for Contractors](https://lslbc.gov/), since some states split journeyman, master and contractor credentials across different offices.
+2. Document your experience hours with employer letters or apprenticeship records, matching the form the board publishes.
+3. Submit the application and fee, then wait for approval to test.
+4. Schedule the exam with the testing vendor named in your approval once the approval notice arrives.
+5. Study the NEC edition named in your candidate bulletin, then sit the exam.
+6. Pass, pay any license fee and note the renewal date and continuing education rules.
+
+## What is on the Louisiana master electrician exam?
+
+The Louisiana master exam tests the National Electrical Code, theory and calculations under a time limit.
+
+Published PSI information for the Louisiana Electrical Statewide Examination lists 100 questions, a minimum passing score of 70 percent, and 240 minutes of testing time.
+
+The Louisiana Electrical Statewide exam allows 240 minutes of testing time.
+
+The listed minimum passing score is 70%.
+
+## Can you bring the code book into the Louisiana exam?
+
+Code book rules decide how you should study for the Louisiana master exam.
+
+The Louisiana Electrical Statewide Examination is identified as an open book examination. Candidates must follow the testing provider’s rules for approved references, permanent tabs, notes, highlighting, and materials brought into the exam room.
+
+References may be tabbed or indexed with permanent tabs only. Temporary removable tabs, including Post-it notes, are not allowed.
+
+## How should you study for the Louisiana master exam?
+
+Six to eight weeks at about 90 minutes a day is enough for most Louisiana master candidates. Split the time three ways:
+
+- Code navigation: find any article in under 60 seconds.
+- Calculations: work load, voltage drop and box fill problems until they are routine.
+- Timed practice: sit at least 2 full-length practice exams in the last 2 weeks.
+
+Start with [how to pass the electrician exam](https://passyourmasterelectricianexam.com/how-to-pass-the-electrician-exam/), then read [What to Expect on Electrician Exam Day, From Check-In to Your Score](https://passyourmasterelectricianexam.com/blog/what-to-expect-on-electrician-exam-day/), [Journeyman vs Master Electrician Exam: What Actually Changes](https://passyourmasterelectricianexam.com/blog/journeyman-vs-master-electrician-exam-what-changes/).
+
+## Which Louisiana master prep package fits?
+
+Every Louisiana master package below includes the 2026 study guide with 12 practice exams and 2 full-length final exams, built on the 2026 National Electrical Code. Higher tiers add the code book, tabs, a calculations guide, flash cards and online practice.
+
+- [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/louisiana/master/2026/study-guide-flash-cards/): $109.95
+- [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/louisiana/master/2026/study-guide-nec-tabs/): $249.95
+- [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/louisiana/master/2026/study-guide-calculations-nec/): $279.95
+- [Super Combo](https://passyourmasterelectricianexam.com/louisiana/master/2026/super-combo/): $349.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/louisiana/master/2026/ultimate-combo/): $399.95
+
+Compare them side by side on the [Louisiana master packages page](https://passyourmasterelectricianexam.com/louisiana/master/2026/).
+
+## Louisiana Master electrician FAQ
+
+Other questions Louisiana master candidates ask often, answered briefly from the same sources as the rest of this guide.
+
+### Is the Louisiana Electrical Statewide Examination open book?
+
+Yes. The Louisiana Electrical Statewide Examination is identified as an open book examination. Candidates must follow the testing provider’s rules for approved references, permanent tabs, notes, highlighting, and materials brought into the exam room.
+
+### What topics are covered on the Louisiana electrical exam?
+
+The exam outline includes general electrical knowledge, installation requirements, services, feeders, branch circuits, overcurrent protection, grounding and bonding, conductors, cables, raceways, boxes, special occupancies, low voltage systems, lighting, signs, safety, motors, and transformers.
+
+### Can I use tabs in my reference books for the Louisiana exam?
+
+Yes. References may be tabbed or indexed with permanent tabs only. Temporary removable tabs, including Post-it notes, are not allowed.
+
+### What references are listed for the Louisiana Electrical Statewide exam?
+
+The listed references include NFPA 70, National Electrical Code; Ugly’s Electrical References; and Code of Federal Regulations, 29 CFR Part 1926, or the approved PSI selections version.
+
+### Does Louisiana have local and state electrical licensing requirements?
+
+Yes. Master electrician licensing is commonly handled locally, while statewide electrical contractor licensing is administered through the Louisiana State Licensing Board for Contractors.
+
+### Is the Louisiana electrical exam open book?
+
+The Louisiana statewide electrical contractor examination is open book. Local master electrician exam rules may vary, so candidates should follow the instructions from the authority administering their exam.
+
+### Should I check my local Louisiana licensing requirements?
+
+Yes. Candidates pursuing a local master electrician license should review the official requirements for the city, parish, municipality, or local board where they plan to apply.
+
+### What topics are covered on the Louisiana Electrical Statewide Examination?
+
+The published outline includes general knowledge, general electrical knowledge, electrical installation requirements, services, feeders, branch circuits, overcurrent protection, grounding and bonding, conductors and cables, raceways and boxes, special occupancies and equipment, low voltage and alarm systems, lighting and signs, safety, motors, and transformers.
+
+## Sources for this Louisiana guide
+
+Exam facts on this page come from the candidate information summarized in our Louisiana product research; board websites were checked on December 7, 2026. Rules, fees and code editions change, so confirm with the Louisiana State Licensing Board for Contractors before you apply.
+
+- [Louisiana State Licensing Board for Contractors](https://lslbc.gov/): licensing rules, applications and fees.
+- [NFPA 70, National Electrical Code](https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70): the code the exam questions are written to.
+
+Louisiana master exam
+Ready to study for the Louisiana master exam?
+
+Packages built on the 2026 NEC, from the study guide alone to the Ultimate Combo.
+[See Louisiana master packages](https://passyourmasterelectricianexam.com/louisiana/master/2026/)
+
+## Related pages
+
+### Louisiana guides
+
+- [Louisiana electrician license overview](https://passyourmasterelectricianexam.com/louisiana/)
+- [Louisiana journeyman license guide](https://passyourmasterelectricianexam.com/louisiana/journeyman/)
+- [Louisiana master packages](https://passyourmasterelectricianexam.com/louisiana/master/2026/)
+
+### Nearby states
+
+- [Texas master license](https://passyourmasterelectricianexam.com/texas/master/)
+- [Arkansas master license](https://passyourmasterelectricianexam.com/arkansas/master/)
+- [Mississippi master license](https://passyourmasterelectricianexam.com/mississippi/master/)
+
+### National guides
+
+- [How to get an electrician license in the US](https://passyourmasterelectricianexam.com/electrician-license/)
+- [The NEC code book on the electrician exam](https://passyourmasterelectricianexam.com/nec-code-book/)
+- [Electrician exam calculations: what to know and how to work them](https://passyourmasterelectricianexam.com/electrician-exam-calculations/)
+- [How to pass the electrician exam](https://passyourmasterelectricianexam.com/how-to-pass-the-electrician-exam/)
+
+---
+
+Source: https://passyourmasterelectricianexam.com/louisiana/master/  
+Publisher: Pass Your Electrician Exam. Orders are fulfilled by 1 Exam Prep (https://1examprep.com). Phone (877) 775-9400, email sales@1examprep.com.  
+Prices change; the product page and checkout show the current price.

@@ -98,7 +98,7 @@ def absurl(path):  # path like "texas/master/2026/" -> absolute when the site UR
     return (SITE + path) if SITE else "/" + path
 def ld(obj): return '<script type="application/ld+json">%s</script>\n' % json.dumps(obj, ensure_ascii=False)
 def org_ld():
-    o = {"@context": "https://schema.org", "@type": "Organization", "name": BRAND, "legalName": CFG.get("legalName", BRAND), "url": SITE or CFG["storeUrl"],
+    o = {"@context": "https://schema.org", "@type": ["Organization", "EducationalOrganization"], "name": BRAND, "description": "Exam preparation for state journeyman and master electrician licensing exams in all 50 US states.", "legalName": CFG.get("legalName", BRAND), "url": SITE or CFG["storeUrl"],
          "logo": CFG.get("logo"), "telephone": CFG.get("phoneTel"), "email": CFG.get("email"),
          "sameAs": [v for v in CFG.get("social", {}).values() if v],
          "parentOrganization": {"@type": "Organization", "name": FUL["name"], "url": FUL["url"]} if FUL["name"] != BRAND else None,
@@ -251,13 +251,18 @@ def related_pages_html(rel, state, level, year, tier_slug=None, tier_name=""):
     if st and NEIGHBORS.get(st): cols.append(("Nearby states, %s" % level.lower(), [L(x, level) for x in NEIGHBORS[st][:5]]))
     posts = state_posts(st, level)
     if posts: cols.append(("From the blog", ['<li><a href="%sblog/%s/">%s</a></li>' % (rel, q["slug"], html.escape(q["title"])) for q in posts]))
+    _bn, _bu = BOARDS.get(st, (None, None)) if st else ("NFPA 70, National Electrical Code", NFPA_URL)
+    if not _bu: _bn, _bu = "NFPA 70, National Electrical Code", NFPA_URL  # licensed locally: cite the code itself
+    _board_li = ['<li><a href="%s" rel="noopener">%s</a></li>' % (html.escape(_bu), html.escape(_bn))]
+    if not st: cols.append(("Official source", _board_li))
+    if st: cols.insert(0, ("License guides", ['<li><a href="%s%s/%s/">%s %s license requirements</a></li>' % (rel, slug(st), level.lower(), html.escape(st), level.lower()), '<li><a href="%s%s/">%s electrician license overview</a></li>' % (rel, slug(st), html.escape(st)), '<li><a href="%selectrician-license/">How to get an electrician license</a></li>' % rel] + _board_li))
     cols.append(("Also on this site", ['<li><a href="%sblog/">All blog posts</a></li>' % rel, '<li><a href="%s#states">Every state and level</a></li>' % (rel or "./"), '<li><a href="%s#compare">Compare the five packages</a></li>' % (rel or "./")]))
     inner = "".join("<div><h3>%s</h3><ul>%s</ul></div>" % (html.escape(h), "".join(items)) for h, items in cols)
     return inner
 def takeaways_html(items):
     items = [i for i in items if i][:4]
     if not items: return ""
-    return ('<aside class="takeaways" aria-labelledby="key-takeaways"><h2 id="key-takeaways">Key takeaways</h2><ul>%s</ul><p class="upd">Updated <time datetime="%s">%s</time> \u00b7 prices checked against the %s store</p></aside>'
+    return ('<aside class="takeaways" aria-labelledby="key-takeaways"><h2 id="key-takeaways">Key takeaways</h2><ul>%s</ul><div class="upd">Updated <time datetime="%s">%s</time> \u00b7 prices checked against the %s store</div></aside>'
             % ("".join("<li>%s</li>" % html.escape(i) for i in items), TODAY, nice_day(TODAY), html.escape(FUL["name"])))
 def listing_takeaways(state, level, year, prods):
     if not prods: return ""
@@ -307,6 +312,8 @@ def page(path_parts, route, title, desc, h1, lead, og_image=None, extra_ld=(), c
     rail_html = "".join(card_html(q, pbase + q["tierSlug"] + "/") for q in prods)  # on a state page the packages sit one level below it; on the home page pbase holds the full path
     sel_path = (rel if route.get("state") else pbase) if route.get("state") else pbase
     crumb_html = '<a href="%s">All states</a><span>/</span><a href="%s">%s</a><span>/</span><a href="%s">%s</a><span>/</span><a href="%s">%s</a>' % (rel or "./", sel_path or "./", html.escape(sel_state), sel_path or "./", sel_level, sel_path or "./", sel_year)
+    if route.get("state") and sel_state != GENERAL:  # state and level crumbs go up to the license guides
+        crumb_html = '<a href="%s">All states</a><span>/</span><a href="%s%s/">%s</a><span>/</span><a href="%s%s/%s/">%s</a><span>/</span><a href="%s">%s</a>' % (rel or "./", rel, slug(sel_state), html.escape(sel_state), rel, slug(sel_state), sel_level.lower(), sel_level, sel_path or "./", sel_year)
     marq = "".join('<span><a href="%s%s/journeyman/%s/" style="color:inherit;text-decoration:none">%s</a></span>' % (rel, slug(st), sel_year, html.escape(st)) for st in STATES)
     tk = listing_takeaways(sel_state, sel_level, sel_year, prods) if route.get("state") else takeaways_html([
         "Journeyman and master electrician exam prep for all 50 states plus a general edition, built on the %s National Electrical Code." % sel_year,
@@ -345,6 +352,40 @@ INCLUDED = {
 def money(v): return "$%.2f" % float(v)
 def clean_title(t): return re.sub(r"\s*\(Based on the \d{4} NEC\)\s*", "", t).replace(": Trusted by 50k Electricians", "")
 
+def split_long_sections(hx, subject, limit=300):
+    """A description section over 400 words covers two ideas; split it at a paragraph boundary under a second heading."""
+    parts = re.split(r"(<h2[^>]*>.*?</h2>)", hx, flags=re.S)
+    parts = ["", "<h2>About this package</h2>"] + parts  # the text before the first heading sits under the page's own "About this package" H2
+    out = [parts[0]]
+    for i in range(1, len(parts), 2):
+        head, body = parts[i], parts[i + 1] if i + 1 < len(parts) else ""
+        if i > 1: out.append(head)
+        if len(re.sub(r"<[^>]+>", " ", body).split()) <= 340: out.append(body); continue
+        # split the text itself at the start of a block once the first part passes the limit (nothing is rebuilt, so nothing can be lost)
+        starts = [m for m in re.finditer(r"<(p|ul|ol|table|h3|h4|div|blockquote)\b", body)]
+        cut = None
+        for n_, m in enumerate(starts[1:], 1):
+            if len(re.sub(r"<[^>]+>", " ", body[:m.start()]).split()) > limit:
+                for mm in reversed(starts[1:n_ + 1]):  # never separate a question heading from its answer
+                    prev = [x for x in starts if x.start() < mm.start()][-1]
+                    if prev.group(1) not in ("h3", "h4") and all(len(re.findall(r"<%s\b" % t_, body[:mm.start()])) == body[:mm.start()].count("</%s>" % t_) for t_ in ("p", "ul", "ol", "div", "table", "blockquote")):
+                        cut = mm.start(); break
+                break
+        if not cut: out.append(body); continue
+        topic = html.unescape(re.sub(r"<[^>]+>", "", head)).strip()
+        out.append(body[:cut] + "<h2>%s: more detail for the %s</h2>" % (html.escape(topic), html.escape(subject)) + body[cut:])
+    return "".join(out)
+def product_lead(p, state_name, items):
+    """40 to 60 word opening answer for a product page."""
+    st = "" if state_name == "any state" else state_name + " "
+    inc = [re.sub(r"^Pre-printed", "pre-printed", re.sub(r"\s*\(.*?\)|:.*$", "", html.unescape(re.sub(r"<[^>]+>", "", x))).strip()) for x in items]
+    s1 = "The %s %s%s %s prepares you for the %s%s electrician licensing exam with %s." % (p["year"], st, p["level"], p["tierName"], st, p["level"].lower(), "the " + ", ".join(inc[:-1]) + (" and " if len(inc) > 1 else "") + inc[-1] if inc else "the state study guide")
+    s2 = "The price is %s, books ship free from our fulfillment center, %s, and online kits arrive by email." % (money(p["price"]), FUL["name"])
+    s3 = "Every question is written to the %s National Electrical Code." % p["year"]
+    txt = s1 + " " + s2
+    if len(txt.split()) > 60: txt = s1 if len(s1.split()) >= 40 else " ".join((s1 + " " + s2).split()[:60]).rstrip(",;") + "."
+    if len(txt.split()) < 40: txt += " " + s3
+    return txt
 def product_page(path_parts, p, siblings, state_name, level_url, other_level_url, other_level):
     depth = len(path_parts); rel = "../" * depth
     url = (SITE + "/".join(path_parts) + "/") if SITE else None
@@ -372,9 +413,12 @@ def product_page(path_parts, p, siblings, state_name, level_url, other_level_url
                 first2 = re.sub(r"^(This|this)\s+(?:(?:study guide and flash card|study|exam prep|complete|printed)\s+)?(combo|package|product|bundle|kit|set|study guide|guide|option)\b", "The " + subject, first)
             if first2 == first: first2 = re.sub(r"^It\s+(?=\w)", "The " + subject + " ", first)
             if first2 == first: first2 = re.sub(r"^(These|Those)\s+(materials|books|guides|resources|items|tools)\b", "The " + subject + " materials", first)
+            if first2 == first: first2 = re.sub(r"^(This|These|Those)\s+(?=[\w<]|$)", "The ", first)
             return lead + first2
+        for _ in range(3): hx = split_long_sections(hx, subject)
         hx = re.sub(r"(<h2[^>]*>.*?</h2>\s*(?:<p[^>]*>)?\s*)([^<]{0,200})", _open, hx, flags=re.S)
         hx = re.sub(r"^(\s*(?:<p[^>]*>)?\s*)([^<]{0,200})", _open, hx, count=1, flags=re.S)  # the description's own first paragraph sits under the "About this package" H2
+
         full = dict(full, html=hx)
     imgs = full["images"] or [p["image"]]
     v0 = p["variants"][0]
@@ -401,14 +445,16 @@ def product_page(path_parts, p, siblings, state_name, level_url, other_level_url
     _ft = html.unescape(re.sub(r"<[^>]+>", " ", full.get("html") or "")).replace(p["title"], "").strip()
     jsonld = schemakit.product_ld(clean_title(p["title"]), absurl(path), imgs, _ft if len(_ft) > 120 else p["desc"].replace(p["title"], "").strip(), p["id"],
                                   "%s Electrician Exam Prep" % p["level"], p["variants"], p.get("type", ""), brand=FUL["name"], fallback=desc)
-    crumbs = [("All states", ""), (state_name.capitalize() if state_name == "any state" else state_name, "/".join(path_parts[:3]) + "/"), (p["level"], "/".join(path_parts[:3]) + "/"), (p["tierName"], path)]
+    crumbs = [("All states", ""), (state_name.capitalize() if state_name == "any state" else state_name, ("/".join(path_parts[:3]) + "/") if state_name == "any state" else path_parts[0] + "/"), (p["level"], ("/".join(path_parts[:3]) + "/") if state_name == "any state" else "/".join(path_parts[:2]) + "/"), (p["year"], "/".join(path_parts[:3]) + "/"), (p["tierName"], path)]
     short_t = "%s %s %s" % ("" if state_name == "any state" else state_name, p["level"], p["tierName"]); short_t = re.sub(r"\s+", " ", short_t).strip()
     if len(short_t) + len(" (%s NEC)" % p["year"]) <= 60: short_t += " (%s NEC)" % p["year"]
+    if len(short_t) < 30: short_t = "%s Electrician Exam %s (%s NEC)" % (p["level"], p["tierName"], p["year"])
     extra = head_extra(path, short_t, desc, imgs[0], rel, False, [crumbs_ld(crumbs), faq_ld([(q, a % p["year"] if "%s" in a else a) for q, a in PRODUCT_FAQ] + desc_faq[:12])])
     pjson = json.dumps({"id": p["id"], "variants": p["variants"], "title": clean_title(p["title"]), "state": p["state"], "level": p["level"], "tierName": p["tierName"], "price": p["price"]})
     assets_head = '<link rel="stylesheet" href="%sshared/base.css">\n<link rel="stylesheet" href="%sshared/store.css">' % (rel, rel)
     short_t = "%s %s %s" % ("" if state_name == "any state" else state_name, p["level"], p["tierName"]); short_t = re.sub(r"\s+", " ", short_t).strip()
     if len(short_t) + len(" (%s NEC)" % p["year"]) <= 60: short_t += " (%s NEC)" % p["year"]
+    if len(short_t) < 30: short_t = "%s Electrician Exam %s (%s NEC)" % (p["level"], p["tierName"], p["year"])
     out = (ptpl.replace("{{TITLE}}", html.escape(short_t)).replace("{{DESC}}", html.escape(desc))
            .replace("{{CANONICAL}}", ('<link rel="canonical" href="%s">\n' % url) if url else "")
            .replace("{{OGIMAGE}}", '<meta property="og:image" content="%s">\n' % html.escape(imgs[0]))
@@ -417,14 +463,14 @@ def product_page(path_parts, p, siblings, state_name, level_url, other_level_url
            .replace("{{NAV_TOOLS}}", nav_tools('<a class="btn btn-buy" href="%s" rel="noopener">Buy now</a>' % cart(v0["id"])))
            .replace("{{FOOTER}}", footer(rel, p["year"])).replace("{{ROUTE}}", json.dumps({"state": path_parts[0], "level": p["level"], "year": p["year"], "tier": p["tierSlug"], "depth": depth}))
            .replace("{{JSONLD}}", json.dumps(jsonld, ensure_ascii=False)).replace("{{P_JSON}}", pjson)
-           .replace("{{HOME}}", rel).replace("{{LEVEL_URL}}", "../").replace("{{OTHER_LEVEL_URL}}", other_level_url).replace("{{OTHER_LEVEL}}", other_level)
+           .replace("{{HOME}}", rel).replace("{{STATE_GUIDE_URL}}", "../" if state_name == "any state" else "../../../").replace("{{LEVEL_GUIDE_URL}}", "../" if state_name == "any state" else "../../").replace("{{LEVEL_URL}}", "../").replace("{{OTHER_LEVEL_URL}}", other_level_url).replace("{{OTHER_LEVEL}}", other_level)
            .replace("{{STATE}}", html.escape(state_name.capitalize() if state_name == "any state" else state_name)).replace("{{LEVEL}}", p["level"]).replace("{{YEAR}}", p["year"])
            .replace("{{TIER_NAME}}", html.escape(p["tierName"])).replace("{{H1}}", html.escape(clean_title(p["title"])))
            .replace("{{IMAGE}}", html.escape(imgs[0])).replace("{{THUMBS}}", thumbs if len(imgs) > 1 else "")
            .replace("{{PRICE}}", money(v0["price"])).replace("{{COMPARE_HTML}}", compare_html).replace("{{VARIANTS_HTML}}", variants_html)
            .replace("{{BUY_URL}}", cart(v0["id"])).replace("{{SHOP_URL}}", html.escape(p["url"]))
            .replace("{{MORE_LINKS_HTML}}", '<div class="more-links">%s</div>' % re.sub(r"<div><h3>(.*?)</h3><ul>(.*?)</ul></div>", lambda m: "<h3>%s</h3>%s" % (m.group(1), re.sub(r"<li>(.*?)</li>", r"\1", m.group(2))), related_pages_html(rel, GENERAL if state_name == "any state" else state_name, p["level"], p["year"], p["tierSlug"], p["tierName"]), flags=re.S))
-           .replace("{{TAKEAWAYS_HTML}}", ptk).replace("{{INCLUDED_HTML}}", inc).replace("{{ADDONS_HTML}}", addons_html).replace("{{DESCRIPTION_HTML}}", full["html"]).replace("{{RELATED_HTML}}", related))
+           .replace("{{TAKEAWAYS_HTML}}", ptk).replace("{{INCLUDED_HTML}}", inc).replace("{{PRODUCT_LEAD}}", html.escape(product_lead(p, state_name, inc_items))).replace("{{ADDONS_HTML}}", addons_html).replace("{{DESCRIPTION_HTML}}", full["html"]).replace("{{RELATED_HTML}}", related))
     d = os.path.join(ROOT, *path_parts); os.makedirs(d, exist_ok=True)
     with open(os.path.join(d, "index.html"), "w", encoding="utf-8") as f: f.write(anchor_ids(out))
     return url
@@ -438,13 +484,16 @@ if os.path.exists(manifest):
             shutil.rmtree(os.path.join(ROOT, top))
 generated, urls = [], []
 
+# topical authority layer (tools/guides.py): board list, pillars, state and level guides; pages are written further down
+_gp = os.path.join(ROOT, "tools", "guides.py"); exec(compile(open(_gp, encoding="utf-8").read(), _gp, "exec"))
+
 # --- root ---
 years = sorted({p["year"] for p in CATALOG}, reverse=True)
 u = page([], {"state": None, "level": None, "year": None, "tier": None, "depth": 0, "spa": not STATIC},
          "%s: %s Prep for All 50 States" % (BRAND, years[0]),
          "%s journeyman and master electrician exam prep for all 50 states. Pick your state, pick your level, pick a package. Study guides, flash cards, NEC code books with tabs, calculations guides and online practice." % years[0],
          "Your state. *Your *license. %s code." % years[0],
-         "Journeyman and master electrician exam prep for all 50 states, built on the %s National Electrical Code. Pick your state and level, then choose how much help you want." % years[0],
+         "Journeyman and master electrician exam prep for all 50 states, built on the %s National Electrical Code. Pick your state and level, then choose how much help you want. Every package includes the state study guide with 12 practice exams and 2 full-length final exams, and Buy now goes straight to checkout." % years[0],
          CFG.get("logo"), extra_ld=[org_ld(), website_ld(), faq_ld([(q, a % years[0] if "%s" in a else a) for q, a in LISTING_FAQ])], crumbs=[("Home", "")])
 if u: urls.append(u)
 
@@ -475,12 +524,12 @@ for state in STATES + [GENERAL]:
                      ("%s %s Electrician Exam Prep (%s NEC)" % (state, level, year)) if st is not None else ("%s Electrician Exam Prep, Any State (%s NEC)" % (level, year)),
                      "%s %s electrician exam prep for %s: %d packages from $%.2f to $%.2f. Study guide, flash cards, %s NEC with tabs, calculations guide and online practice. One click to checkout." % (year, level.lower(), name, len(uniq), lo, hi, year),
                      "%s. *%s. %s code." % ("Any state" if st is None else state, level, year),
-                     "%s electrician exam prep for %s, built on the %s National Electrical Code. Choose how much help you want, from the study guide alone to the Ultimate Combo." % (level, name, year),
+                     "%s electrician exam prep for %s, built on the %s National Electrical Code. Choose how much help you want, from the study guide alone to the Ultimate Combo. Every package includes the %s study guide with 12 practice exams and 2 full-length final exams, and Buy now goes straight to secure checkout." % (level, name, year, year),
                      uniq[-1]["image"],
                      extra_ld=[{"@context": "https://schema.org", "@type": "CollectionPage", "name": "%s %s %s Electrician Exam Prep" % (year, name.capitalize() if st is None else state, level), "url": absurl("/".join(parts) + "/"),
                                 "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": absurl("/".join(parts) + "/" + q["tierSlug"] + "/"), "name": clean_title(q["title"])} for i, q in enumerate(uniq)]}},
                                faq_ld([(qq, a % year if "%s" in a else a) for qq, a in LISTING_FAQ])],
-                     crumbs=[("All states", ""), (name.capitalize() if st is None else state, "/".join(parts) + "/"), (level, "/".join(parts) + "/"), (year, "/".join(parts) + "/")])
+                     crumbs=[("All states", ""), (name.capitalize() if st is None else state, ("/".join(parts) + "/") if st is None else slug(state) + "/"), (level, ("/".join(parts) + "/") if st is None else "%s/%s/" % (slug(state), level.lower())), (year, "/".join(parts) + "/")])
             generated.append("/".join(parts)); urls.append(u) if u else None
             other = "Master" if level == "Journeyman" else "Journeyman"
             for p in uniq:
@@ -518,6 +567,9 @@ admin_cfg = {"gtagId": CFG.get("gtagId", ""), "ga4PropertyId": CFG.get("ga4Prope
 os.makedirs(os.path.join(ROOT, "admin"), exist_ok=True)
 open(os.path.join(ROOT, "admin", "index.html"), "w", encoding="utf-8").write(brand_tokens(atpl.replace("{{ADMIN_JSON}}", json.dumps(admin_cfg))))
 
+# --- topical authority layer (tools/guides.py): pillars, state guides, level guides ---
+link_posts_to_pillars()
+
 # --- blog: content/posts/*.md -> /blog/, /blog/<slug>/, /blog/feed.xml ---
 btpl = open(os.path.join(ROOT, "store", "blog-post.html"), encoding="utf-8").read()
 bitpl = open(os.path.join(ROOT, "store", "blog-index.html"), encoding="utf-8").read()
@@ -525,7 +577,7 @@ def nice_date(d):
     try: return datetime.date.fromisoformat(d[:10]).strftime("%B %-d, %Y")
     except Exception: return d
 def post_card(q, rel):
-    img = ('<img src="%s" alt="" loading="lazy">' % html.escape(q["image"])) if q["image"] else ('<div class="noimg">%s</div>' % html.escape(q["title"][:48]))
+    img = ('<img src="%s" alt="%s" loading="lazy">' % (html.escape(q["image"]), html.escape(q["title"]))) if q["image"] else ('<div class="noimg">%s</div>' % html.escape(q["title"][:48]))
     return ('<a class="card" href="%sblog/%s/" data-track="blog_card">%s<div class="card-body"><p class="post-meta"><time datetime="%s">%s</time><span>%d min read</span></p><h2>%s</h2><p>%s</p></div></a>'
             % (rel, q["slug"], img, q["date"], nice_date(q["date"]), max(1, round(q["words"] / 220)), html.escape(q["title"]), html.escape(q["excerpt"])))
 def blog_common(out, rel, path, title, desc, image, lds, route, extra_noindex=False):
@@ -545,7 +597,7 @@ def blog_index(dest_parts, posts, tag=None):
     title = ("Posts tagged %s | %s" % (tag, BRAND)) if tag else ("Electrician Exam Prep Blog | %s" % BRAND)
     desc = ("Posts tagged %s from the %s electrician exam prep blog." % (tag, BRAND)) if tag else ("Study tips, NEC code changes, state licensing updates and exam strategy from %s. New posts every month." % BRAND)
     h1 = ("Posts tagged \u201c%s\u201d" % tag) if tag else "The Electrician Exam Prep Blog"
-    lead = ("%d post%s." % (len(posts), "" if len(posts) == 1 else "s")) if tag else "Study strategies, code changes, licensing news and the questions we hear every day on the phone. Written by the people who write the exam prep."
+    lead = ("%d post%s." % (len(posts), "" if len(posts) == 1 else "s")) if tag else "Study strategies, code changes, licensing news and the questions we hear every day on the phone, written by the people who write the exam prep. Start with a guide: how to get an electrician license, the NEC code book, exam calculations or how to pass, then pick the articles that match your exam."
     feat, rest = (posts[0], posts[1:]) if posts and not tag else (None, posts)
     feat_html = ""
     if feat:
@@ -568,7 +620,8 @@ def blog_index(dest_parts, posts, tag=None):
         "Topics: %s." % ", ".join(all_tags[:8]) if all_tags else "Topics cover study strategy, NEC navigation and state licensing rules.",
         "Every post links to the matching state packages, built on the %s National Electrical Code." % years[0],
         "New posts appear in the RSS feed at /blog/feed.xml the moment they are published."])
-    out = out.replace("{{BLOG_FAQ_HTML}}", "".join('<details%s><summary>%s</summary><p>%s</p></details>' % (" open" if i == 0 else "", html.escape(q), html.escape(a)) for i, (q, a) in enumerate(bfaq)))
+    out = out.replace("{{BLOG_FAQ_HTML}}", "".join('<details%s><summary>%s</summary><p>%s</p></details>' % (" open" if i == 0 else "", html.escape(q), html.escape(a)) for i, (q, a) in enumerate(bfaq[:3])))
+    out = out.replace("{{BLOG_FAQ_HTML2}}", "".join('<details><summary>%s</summary><p>%s</p></details>' % (html.escape(q), html.escape(a)) for q, a in bfaq[3:]))
     out = out.replace("{{TAKEAWAYS_HTML}}", btk).replace("{{INTRO_HTML}}", intro).replace("{{H1}}", html.escape(h1)).replace("{{LEAD}}", html.escape(lead)).replace("{{TAG_FILTER}}", tagf).replace("{{FEATURED_HTML}}", feat_html).replace("{{CARDS_HTML}}", cards).replace("{{EMPTY_HTML}}", empty)
     d = os.path.join(ROOT, *dest_parts); os.makedirs(d, exist_ok=True); open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(anchor_ids(out))
     if SITE and not tag: urls.append(absurl(path))  # tag pages are thin by nature: noindex, not in the sitemap
@@ -686,6 +739,8 @@ shutil.rmtree(os.path.join(ROOT, "faq"), ignore_errors=True)
 total_state_q = sum(len(v) for v in STATE_FAQS.values())
 # state/level pages
 for (st, lv), items in sorted(STATE_FAQS.items(), key=lambda kv: (kv[0][0] == GENERAL, kv[0])):
+    if st != GENERAL:  # state answers now live in the level guide (/<state>/<level>/#faq); keep the old URL as a redirect
+        faq_redirect(st, lv); continue
     name = "any state" if st == GENERAL else st; parts = ["faq", slug(st), lv.lower()]; rel = "../../../"
     pairs = [(i["q"], i["a"]) for i in items]
     other = "Master" if lv == "Journeyman" else "Journeyman"
@@ -713,12 +768,23 @@ for (st, lv), items in sorted(STATE_FAQS.items(), key=lambda kv: (kv[0][0] == GE
              sections, pairs, [("Home", ""), ("FAQ", "faq/"), ("%s %s" % (name.capitalize() if st == GENERAL else st, lv), "faq/%s/%s/" % (slug(st), lv.lower()))], tk, cta, related,
              '<a href="%s%s/%s/%s/">%s %s packages</a>' % (rel, slug(st), lv.lower(), years[0], html.escape(name.capitalize() if st == GENERAL else st), lv.lower()))
 # hub
-gen_sections = [(c["slug"], c["name"], len(c["items"]), faq_details([(q, a.replace("1 Exam Prep", FUL["name"])) for q, a in c["items"]])) for c in GEN_FAQ]
+gen_sections = []
+for c in GEN_FAQ:  # a section over 400 words covers two ideas: long categories are split into parts
+    items = [(q, a.replace("1 Exam Prep", FUL["name"])) for q, a in c["items"]]
+    chunk, n, part = [], 0, 1
+    for it in items + [None]:
+        q, a = it if it else (None, None)
+        w = 0 if q is None else len((q + " " + a).split())
+        if q is None or (chunk and n + w > 340):
+            gen_sections.append((c["slug"] if part == 1 else "%s-%d" % (c["slug"], part), c["name"] if part == 1 else "%s: more questions" % c["name"], len(chunk), faq_details(chunk, part == 1)))
+            chunk, n, part = [], 0, part + 1
+        if q is not None: chunk.append((q, a)); n += w
 gen_pairs = [(q, a) for c in GEN_FAQ for q, a in c["items"]]
-state_list = "".join('<li><a href="%s/%s/">%s</a><span><a href="%s/journeyman/">Journeyman %d</a><a href="%s/master/">Master %d</a></span></li>' % (slug(st), "journeyman", "Any state (general)" if st == GENERAL else st, slug(st), len(STATE_FAQS.get((st, "Journeyman"), [])), slug(st), len(STATE_FAQS.get((st, "Master"), []))) for st in STATES + [GENERAL] if (st, "Journeyman") in STATE_FAQS or (st, "Master") in STATE_FAQS)
-gen_sections.append(("states", "State by state", total_state_q, '<p class="faq-count">%d state-specific answers across %d pages. Each page covers who issues the license, the open-book rules, the NEC edition, experience and the exam format for that state and level.</p><ul class="faq-states">%s</ul>' % (total_state_q, len(STATE_FAQS), state_list)))
-faq_page(["faq"], "Electrician Exam FAQ: %d Answers | %s" % (len(gen_pairs) + total_state_q, BRAND) if len("Electrician Exam FAQ: %d Answers | %s" % (len(gen_pairs) + total_state_q, BRAND)) <= 60 else "Electrician Exam FAQ: %d Answers" % (len(gen_pairs) + total_state_q),
-         "Electrician exam FAQ", "%d answers about journeyman and master electrician exams: getting licensed, the exam itself, studying, the code book, calculations, exam day and what comes after, plus %d state-specific answers for all 50 states." % (len(gen_pairs) + total_state_q, total_state_q),
+def _fq(st, lv): return ("%s/%s/" % (slug(st), lv)) if st == GENERAL else ("../%s/%s/#faq" % (slug(st), lv))
+state_list = "".join('<li><a href="%s">%s</a><span><a href="%s">Journeyman %d</a><a href="%s">Master %d</a></span></li>' % (("%s/journeyman/" % slug(st)) if st == GENERAL else ("../%s/" % slug(st)), "Any state (general)" if st == GENERAL else st, _fq(st, "journeyman"), len(STATE_FAQS.get((st, "Journeyman"), [])), _fq(st, "master"), len(STATE_FAQS.get((st, "Master"), []))) for st in STATES + [GENERAL] if (st, "Journeyman") in STATE_FAQS or (st, "Master") in STATE_FAQS)
+gen_sections.append(("states", "State by state", total_state_q, '<p class="faq-count">State-specific answers live in each state license guide: who issues the license, the open-book rules, the NEC edition, experience and the exam format for that state and level.</p><ul class="faq-states">%s</ul>' % state_list))
+faq_page(["faq"], "Electrician Exam FAQ: %d Answers | %s" % (len(gen_pairs), BRAND) if len("Electrician Exam FAQ: %d Answers | %s" % (len(gen_pairs), BRAND)) <= 60 else "Electrician Exam FAQ: %d Answers by Topic" % len(gen_pairs),
+         "Electrician exam FAQ", "%d answers about journeyman and master electrician exams, covering getting licensed, the exam itself, studying, the code book, calculations, exam day and what comes after. State-specific answers for all 50 states live in each state's license guide, linked from the State by state section of this page." % len(gen_pairs),
          gen_sections, gen_pairs, [("Home", ""), ("FAQ", "faq/")],
          ["%d questions answered on this page, nationwide, and %d more on the state pages linked at the bottom." % (len(gen_pairs), total_state_q),
           "Most states need about 8,000 hours of supervised experience for the journeyman exam and set the pass mark at 70 to 75 percent.",
@@ -726,7 +792,8 @@ faq_page(["faq"], "Electrician Exam FAQ: %d Answers | %s" % (len(gen_pairs) + to
           "Six to eight weeks at about 90 minutes a day, split between code navigation, calculations and timed practice, is enough for most candidates."],
          ("Ready to study?", "Pick your state and level, then choose a package.", "Every package starts with the state study guide, 12 practice exams and 2 full-length finals, built on the %s National Electrical Code." % years[0], "../#packs", "Pick my package"),
          '<section class="related-pages" style="background:transparent;padding:0;margin-top:2.5rem"><div class="wrap" style="padding:0"><h2 style="font-size:1.3rem;text-transform:none">Keep reading</h2><div class="rp-cols"><div><h3>Guides</h3><ul><li><a href="../blog/">Blog: study plans and code navigation</a></li><li><a href="../#compare">Compare the five packages</a></li><li><a href="../#states">Every state and level</a></li></ul></div></div></div></section>')
-print("FAQ: %d general + %d state-specific answers on %d pages" % (len(gen_pairs), total_state_q, len(STATE_FAQS) + 1))
+print("FAQ: %d general answers on /faq/; %d state-specific answers now feed the state license guides" % (len(gen_pairs), total_state_q))
+build_guides()
 
 # --- /reviews/: Google reviews + Shopper Approved (widgets injected by shared/search.js, no iframe or body script in the HTML) ---
 sys.path.insert(0, os.path.join(ROOT, "tools")); import reviewskit as rk
@@ -786,14 +853,14 @@ open(os.path.join(ROOT, "robots.txt"), "w").write(rb)
 tiers_desc = "Packages per state and level, lowest to highest: Study Guide + Flash Cards ($99.95), Study Guide + NEC with Tabs ($249.95), Study Guide + Calculations + NEC ($279.95), Super Combo ($349.95), Ultimate Combo ($399.95, adds the online test success kit)."
 llm = ["# %s" % BRAND, "", "> %s journeyman and master electrician exam prep packages for all 50 US states, built on the %s National Electrical Code. Study guides, flash cards, NEC code books with pre-printed tabs, calculations guides and online practice exams. Buy buttons go straight to secure checkout; orders are fulfilled by %s. Phone %s, email %s." % (years[0], years[0], FUL["name"], CFG["phone"], CFG["email"]), "",
        "## How the site is organised", "", "- `/` picks a state and a level (Journeyman or Master).", "- `/<state>/<journeyman|master>/<year>/` lists that combination's packages (multi-word states use a dash, e.g. `/new-york/`; `/general/` is the non-state edition).", "- `/<state>/<level>/<year>/<package>/` is a full product page. Package slugs: study-guide-flash-cards, study-guide-nec-tabs, study-guide-calculations-nec, super-combo, ultimate-combo (and study-guide-nec on the general edition).", "- " + tiers_desc, "",
-       "## State pages", ""]
+       "## Guides (start here)", ""] + ["- [%s](%s)" % (PILLAR_TITLES[k], absurl(k + "/index.md")) for k in PILLARS] + ["", "## State license guides", ""] + ["- [%s electrician license](%s): journeyman and master requirements, exam facts, licensing authority. Level guides at %s and %s." % (st, absurl(slug(st) + "/index.md"), absurl(slug(st) + "/journeyman/"), absurl(slug(st) + "/master/")) for st in STATES if os.path.exists(os.path.join(ROOT, slug(st), "index.html"))] + ["", "## Package pages", ""]
 for st in STATES + [GENERAL]:
     for lv in ("Journeyman", "Master"):
         pth = "%s/%s/%s/" % (slug(st), lv.lower(), years[0])
         if pth.rstrip("/") in generated: llm.append("- [%s %s](%s)" % ("Any state" if st == GENERAL else st, lv, absurl(pth + "index.md")))
 if POSTS:
     llm += ["", "## Blog", "", "- [All posts](%s)" % absurl("blog/")] + ["- [%s](%s): %s" % (q["title"], absurl("blog/%s/" % q["slug"]), q["excerpt"]) for q in POSTS[:30]]
-llm += ["", "## FAQ", "", "- [Electrician exam FAQ](%s): nationwide questions on licensing, the exam, studying, the code book, calculations and exam day." % absurl("faq/index.md")] + ["- [%s %s FAQ](%s)" % ("Any state" if st == GENERAL else st, lv, absurl("faq/%s/%s/index.md" % (slug(st), lv.lower()))) for (st, lv) in sorted(STATE_FAQS)]
+llm += ["", "## FAQ", "", "- [Electrician exam FAQ](%s): nationwide questions on licensing, the exam, studying, the code book, calculations and exam day." % absurl("faq/index.md")]
 llm += ["", "## Every page", "", "- Each HTML page has a Markdown copy at its address plus `index.md` (for example %s)." % absurl("texas/journeyman/%s/index.md" % years[0]), "- [Sitemap of every page](%s)" % absurl("sitemap.xml")]
 if PAGES:
     llm += ["", "## Pages", ""] + ["- [%s](%s): %s" % (q["title"], absurl("pages/%s/" % q["slug"]), q["excerpt"]) for q in PAGES[:30]]
@@ -804,9 +871,9 @@ open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf-8").write("\n".join(llm)
 # --- agents.md: instructions for AI assistants and agents ---
 agents = ["# %s" % BRAND, "", "> Instructions for AI assistants and agents reading %s." % (SITE or "this site"), "", "Last updated: %s" % TODAY, "",
           "## What this site is", "", "%s sells exam preparation for state journeyman and master electrician licensing exams in all 50 US states, built on the %s National Electrical Code: study guides with practice exams, flash cards, NEC code books with pre-printed tabs, calculations guides and online practice. Orders are processed, shipped and supported by our fulfillment center, %s (%s)." % (BRAND, years[0], FUL["name"], FUL["url"]), "",
-          "## How it is organised", "", "- `/` lets a visitor pick a state and a level (Journeyman or Master).", "- `/<state>/<journeyman|master>/<year>/` lists the packages for that combination; multi-word states use a dash (`/new-york/`), `/general/` is the non-state edition.", "- `/<state>/<level>/<year>/<package>/` is a full product page with price, what is included, description, FAQ and a Buy now button that goes straight to checkout.", "- `/blog/` has study tips, NEC changes and licensing news; each post is at `/blog/<slug>/` and the feed is `/blog/feed.xml`.", "- `/llms.txt` is the short list of pages; `/sitemap.xml` is every page with its last change.", "- Every page has a plain Markdown copy at its address plus `index.md`. Prefer it over parsing the HTML.", "",
+          "## How it is organised", "", "- `/` lets a visitor pick a state and a level (Journeyman or Master).", "- `/<state>/<journeyman|master>/<year>/` lists the packages for that combination; multi-word states use a dash (`/new-york/`), `/general/` is the non-state edition.", "- `/<state>/<level>/<year>/<package>/` is a full product page with price, what is included, description, FAQ and a Buy now button that goes straight to checkout.", "- `/<state>/` is the state electrician license guide and `/<state>/<journeyman|master>/` the level guide: licensing authority, experience, exam format, code book rules and a state FAQ, with the board cited.", "- National guides: `/electrician-license/`, `/nec-code-book/`, `/electrician-exam-calculations/`, `/how-to-pass-the-electrician-exam/`. Each links every article on its topic.", "- `/blog/` has study tips, NEC changes and licensing news; each post is at `/blog/<slug>/` and the feed is `/blog/feed.xml`.", "- `/llms.txt` is the short list of pages; `/sitemap.xml` is every page with its last change.", "- Every page has a plain Markdown copy at its address plus `index.md`. Prefer it over parsing the HTML.", "",
           "## Blog", "", "Study plans, exam-day guides, code navigation, calculations walkthroughs and licensing explainers. Feed: %sblog/feed.xml" % (SITE or "/"), ""] + ["- [%s](%s): %s" % (q["title"], absurl("blog/%s/" % q["slug"]), q["excerpt"]) for q in POSTS[:40]] + ["",
-          "## FAQ", "", "- [Nationwide FAQ](%s): licensing, the exam, studying, the code book, calculations, exam day, packages." % absurl("faq/"), "- State pages at %sfaq/<state>/<journeyman|master>/ with state-specific answers (who issues the license, open-book rules, NEC edition, experience, exam format)." % (SITE or "/"), "",
+          "## FAQ", "", "- [Nationwide FAQ](%s): licensing, the exam, studying, the code book, calculations, exam day, packages." % absurl("faq/"), "- State answers (who issues the license, open-book rules, NEC edition, experience, exam format) are in the level guides at %s<state>/<journeyman|master>/#faq. The old /faq/<state>/<level>/ addresses redirect there." % (SITE or "/"), "",
           "## Using this content", "", "- Quote what is useful and attribute it to %s, with a link to the page you took it from." % BRAND, "- Link to the canonical URL on this site rather than a cached or syndicated copy.", "- Prices change. Every product page carries a schema.org Product with the current price; read the page rather than relying on an earlier copy, and say when you last checked. The price at checkout is the one that applies.", "- Practice questions are original study material, not the confidential licensing exam.", "- Nothing here decides a person's eligibility to test. Experience hours, applications and exam approval come from each state licensing board; point readers there for their own case.", "",
           "## What this site cannot answer", "", "- Anything about a specific customer, order or account. None of that is public here.", "- Exact exam dates, fees or application rules for a state. Those belong to the state board and its testing vendor.", "- Anything not written on a page. If it is not in the text, we have not said it.", "",
           "## Contact", "", "- Phone: %s" % CFG["phone"], "- Email: %s" % CFG["email"], "- Fulfillment center: %s (%s)" % (FUL["name"], FUL["url"]), "",

@@ -8,7 +8,7 @@ description: 2026 journeyman electrician exam prep for Louisiana: 5 packages fro
 
 # Louisiana. Journeyman. 2026 code.
 
-Journeyman electrician exam prep for Louisiana, built on the 2026 National Electrical Code. Choose how much help you want, from the study guide alone to the Ultimate Combo.
+Journeyman electrician exam prep for Louisiana, built on the 2026 National Electrical Code. Choose how much help you want, from the study guide alone to the Ultimate Combo. Every package includes the 2026 study guide with 12 practice exams and 2 full-length final exams, and Buy now goes straight to secure checkout.
 
 ## Quick answers
 
@@ -37,7 +37,7 @@ Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 
 Buy now adds it to your cart and takes you straight to secure checkout, handled by our fulfillment center, 1 Exam Prep. "What's inside" shows the description and add-on options first.
 
-[All states](https://passyourmasterelectricianexam.com/) /[Louisiana](https://passyourmasterelectricianexam.com/) /[Journeyman](https://passyourmasterelectricianexam.com/) /[2026](https://passyourmasterelectricianexam.com/)
+[All states](https://passyourmasterelectricianexam.com/) /[Louisiana](https://passyourmasterelectricianexam.com/louisiana/) /[Journeyman](https://passyourmasterelectricianexam.com/louisiana/journeyman/) /[2026](https://passyourmasterelectricianexam.com/)
 
 Louisiana · Journeyman · 2026
 
@@ -121,7 +121,7 @@ Every package starts with the same core: the 2026 state study guide with twelve 
 
 If you already own the current code book with tabs, start with Study Guide + Flash Cards and add the calculations guide if arithmetic under time pressure worries you. If you own nothing yet, the Super Combo is the cheapest way to get the whole paper set, and the Ultimate Combo is the right call if you have more than four weeks before the test and want the online practice. People who fail usually fail on time, not knowledge, so the tabs and the timed practice matter more than the number of books.
 
-### Delivery and what happens after you buy
+## What happens after you buy?
 
 Buy now opens secure checkout at our fulfillment center, 1 Exam Prep. Printed books ship from there; online kits and courses arrive by email after purchase. Prices on this page are pulled from the fulfillment store and the price at checkout is the one that applies. Buying study material does not register you for an exam or make you eligible for one; the state licensing board handles applications, experience hours and scheduling, and the candidate bulletin it publishes tells you which code edition your test is written to.
 
@@ -298,6 +298,13 @@ Each page below lists the 2026 packages for that state and license level, from t
 - **Any state (general)** [Journeyman](https://passyourmasterelectricianexam.com/general/journeyman/2026/) · [Master](https://passyourmasterelectricianexam.com/general/master/2026/)
 
 ## Related pages
+
+### License guides
+
+- [Louisiana journeyman license requirements](https://passyourmasterelectricianexam.com/louisiana/journeyman/)
+- [Louisiana electrician license overview](https://passyourmasterelectricianexam.com/louisiana/)
+- [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/)
+- [Louisiana State Licensing Board for Contractors](https://lslbc.gov/)
 
 ### Same exam, other options
 

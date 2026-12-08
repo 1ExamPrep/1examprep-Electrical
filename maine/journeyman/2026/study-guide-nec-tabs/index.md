@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: Prepare for the Maine journeyman electrician exam with a focused printed study combo designed for electrical code review, trade knowledge reinforcement, and.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Maine](https://passyourmasterelectricianexam.com/maine/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/maine/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/maine/journeyman/2026/) /Study Guide + NEC with Tabs
+[All states](https://passyourmasterelectricianexam.com/) /[Maine](https://passyourmasterelectricianexam.com/maine/) /[Journeyman](https://passyourmasterelectricianexam.com/maine/journeyman/) /[2026](https://passyourmasterelectricianexam.com/maine/journeyman/2026/) /Study Guide + NEC with Tabs
 
 Maine · Journeyman · 2026 NEC
 
 # Study Guide + NEC with Tabs
 
 2026 Maine Journeyman Electrician Study Guide & National Electrical Code Combo with Tabs
-
 $249.95 (was $350.00) Save 29% [Buy now — go to checkout](https://1examprep.com/cart/45960114536505:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Maine Journeyman Study Guide + NEC with Tabs prepares you for the Maine journeyman electrician licensing exam with the 2026 Maine Journeyman Electrician Study Guide, National Electrical Code 2026 paperback and pre-printed NEC tabs. The price is $249.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -169,6 +170,8 @@ A tabbed NEC can make study sessions more organized by helping candidates locate
 
 Yes. This combo includes the National Electrical Code 2026 Paperback with Tabs along with the 2026 Maine Journeyman Electrician Study Guide.
 
+## Frequently asked questions: more detail for the Maine Journeyman Study Guide + NEC with Tabs
+
 ### Is a Maine journeyman electrician license the same as a master electrician license?
 
 No. A journeyman electrician license supports qualified electrical installation work while employed under the proper licensing structure. A master electrician license is a higher-level credential with additional requirements and responsibilities.
@@ -180,6 +183,9 @@ No. No study guide, code book, or exam preparation product can guarantee a passi
 ## Other Maine Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 Maine Journeyman Electrician Exam Prep and Study Guide … $109.95](https://passyourmasterelectricianexam.com/maine/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + Calculations + NEC** 2026 Maine Journeyman Electrician + Electrician Calculations… $279.95](https://passyourmasterelectricianexam.com/maine/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Maine Journeyman Electrician + Electrician Calculations… $349.95](https://passyourmasterelectricianexam.com/maine/journeyman/2026/super-combo/) · [**Ultimate Combo** 2026 Maine Journeyman Electrician Exam Prep Study Guides & C… $399.95](https://passyourmasterelectricianexam.com/maine/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/maine/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Maine journeyman license requirements](https://passyourmasterelectricianexam.com/maine/journeyman/) · [Maine electrician license overview](https://passyourmasterelectricianexam.com/maine/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Maine Electricians' Examining Board](https://www.maine.gov/pfr/professionallicensing/professions/electricians/licensing)
 
 ### Same exam, other options
 [Maine master Study Guide + NEC with Tabs edition](https://passyourmasterelectricianexam.com/maine/master/2026/) · [Any-state journeyman Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

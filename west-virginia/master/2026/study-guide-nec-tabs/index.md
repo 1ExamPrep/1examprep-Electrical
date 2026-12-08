@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 West Virginia Master Electrician Study Guide & National Electrical Code Combo with Tabs is designed for electricians who want a focused.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[West Virginia](https://passyourmasterelectricianexam.com/west-virginia/master/2026/) /[Master](https://passyourmasterelectricianexam.com/west-virginia/master/2026/) /[2026](https://passyourmasterelectricianexam.com/west-virginia/master/2026/) /Study Guide + NEC with Tabs
+[All states](https://passyourmasterelectricianexam.com/) /[West Virginia](https://passyourmasterelectricianexam.com/west-virginia/) /[Master](https://passyourmasterelectricianexam.com/west-virginia/master/) /[2026](https://passyourmasterelectricianexam.com/west-virginia/master/2026/) /Study Guide + NEC with Tabs
 
 West Virginia · Master · 2026 NEC
 
 # Study Guide + NEC with Tabs
 
 2026 West Virginia Master Electrician Study Guide & National Electrical Code Combo with Tabs
-
 $249.95 (was $350.00) Save 29% [Buy now — go to checkout](https://1examprep.com/cart/46021829197881:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 West Virginia Master Study Guide + NEC with Tabs prepares you for the West Virginia master electrician licensing exam with the 2026 West Virginia Master Electrician Study Guide, National Electrical Code 2026 paperback and pre-printed NEC tabs. The price is $249.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -48,6 +49,8 @@ The study guide is built for candidates preparing for West Virginia Master Elect
 This package is especially helpful for electricians who want a physical study setup instead of relying only on scattered notes or online searches. The study guide gives structure to the preparation process, while the National Electrical Code book provides the primary code reference used throughout electrical training and professional practice. The tabs help reduce wasted time when moving between articles, tables, definitions, and major code sections.
 
 West Virginia electrical licensing is administered through the West Virginia State Fire Marshal’s Office, Regulatory and Licensing Division. The state’s published 2026 electrical exam update states that, as of January 1, 2026, West Virginia electrical examinations are based on the 2023 edition of NFPA 70, National Electrical Code, and that the Master, Journeyman, and Single Family Dwelling exams contain 50 multiple-choice questions valued at two points each. This product is based on the 2026 National Electrical Code and is best suited for customers who specifically want the 2026 NEC edition paired with the West Virginia Master Electrician Study Guide.
+
+## About this package: more detail for the West Virginia Master Study Guide + NEC with Tabs
 
 For electricians building long-term code knowledge, the 2026 NEC can be valuable as a current code reference for continued learning, future code-cycle awareness, and broader electrical study. This combo gives students a direct way to practice reading code language, following article structure, and reinforcing the habits needed for code-based electrical work.
 
@@ -166,6 +169,9 @@ Yes. This package is well suited for self-paced study because it combines a stru
 ## Other West Virginia Master packages
 
 [**Study Guide + Flash Cards** 2026 West Virginia Master Electrician Exam Prep and Study Gu… $109.95](https://passyourmasterelectricianexam.com/west-virginia/master/2026/study-guide-flash-cards/) · [**Study Guide + Calculations + NEC** 2026 West Virginia Master Electrician + Electrician Calculat… $279.95](https://passyourmasterelectricianexam.com/west-virginia/master/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 West Virginia Master Electrician + Electrician Calculat… $349.95](https://passyourmasterelectricianexam.com/west-virginia/master/2026/super-combo/) · [**Ultimate Combo** 2026 West Virginia Master Electrician Exam Prep Study Guides… $399.95](https://passyourmasterelectricianexam.com/west-virginia/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/west-virginia/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[West Virginia master license requirements](https://passyourmasterelectricianexam.com/west-virginia/master/) · [West Virginia electrician license overview](https://passyourmasterelectricianexam.com/west-virginia/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [West Virginia State Fire Marshal's Office](https://firemarshal.wv.gov/)
 
 ### Same exam, other options
 [West Virginia journeyman Study Guide + NEC with Tabs edition](https://passyourmasterelectricianexam.com/west-virginia/journeyman/2026/study-guide-nec-tabs/) · [Any-state master Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/general/master/2026/)

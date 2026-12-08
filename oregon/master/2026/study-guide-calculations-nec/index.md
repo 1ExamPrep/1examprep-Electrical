@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Oregon Master Electrician + Electrician Calculations Study Guides & National Electrical Code Combo is designed for electricians who want a focused.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Oregon](https://passyourmasterelectricianexam.com/oregon/master/2026/) /[Master](https://passyourmasterelectricianexam.com/oregon/master/2026/) /[2026](https://passyourmasterelectricianexam.com/oregon/master/2026/) /Study Guide + Calculations + NEC
+[All states](https://passyourmasterelectricianexam.com/) /[Oregon](https://passyourmasterelectricianexam.com/oregon/) /[Master](https://passyourmasterelectricianexam.com/oregon/master/) /[2026](https://passyourmasterelectricianexam.com/oregon/master/2026/) /Study Guide + Calculations + NEC
 
 Oregon · Master · 2026 NEC
 
 # Study Guide + Calculations + NEC
 
 2026 Oregon Master Electrician + Electrician Calculations Study Guides & National Electrical Code Combo
-
 $279.95 (was $315.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46207396282425:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Oregon Master Study Guide + Calculations + NEC prepares you for the Oregon master electrician licensing exam with the 2026 Oregon Master Electrician Study Guide, 2026 Electrician Calculations Study Guide and National Electrical Code 2026 paperback. The price is $279.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -48,6 +49,8 @@ Oregon electrical licensing is administered through the Oregon Building Codes Di
 Although this product uses “Master Electrician” language for search and study-package clarity, Oregon’s higher-level electrical license title is commonly the **General Supervising Electrician** license rather than a general statewide “master electrician” license title. Candidates should confirm the exact Oregon license classification they are pursuing before applying or testing. This combo is built for serious master-level electrical study, supervising electrician preparation, NEC-based review, and calculation-heavy exam practice.
 
 Electrical supervising and master-level exam preparation requires more than jobsite experience. A candidate may understand electrical work in the field, but licensing exams require careful reading, accurate code interpretation, fast reference navigation, time management, and consistent calculation habits. This combo supports that preparation by pairing an Oregon-focused electrical study guide with a dedicated electrician calculations guide and the 2026 NEC paperback.
+
+## About this package: more detail for the Oregon Master Study Guide + Calculations + NEC
 
 The Oregon Master Electrician Study Guide helps organize review around supervising-level electrical concepts, NEC-based exam topics, Oregon code awareness, and trade knowledge commonly tested on electrical exams. The Electrician Calculations Study Guide gives candidates added support with electrical math, Ohm’s Law, load calculations, conductor sizing, box fill, raceway fill, motor calculations, transformer calculations, service calculations, feeder calculations, demand factors, and NEC table use. The National Electrical Code 2026 Paperback gives candidates a current code-cycle reference for studying definitions, article structure, tables, notes, exceptions, and electrical requirements directly from the code book.
 
@@ -133,6 +136,8 @@ Important calculation topics may include Ohm’s Law, branch-circuit calculation
 
 Oregon candidates should also study law and rule material connected to electrical licensing and electrical work. Supervising-level responsibility is not limited to code lookup. Candidates should understand licensing rules, supervision responsibilities, work categories, code compliance expectations, and the role of the Oregon Building Codes Division in licensing and enforcement.
 
+## Test Information and Study Materials: more detail for the Oregon Master Study Guide + Calculations + NEC
+
 Timed practice is also useful. Open-book exams still require pacing, and searching the code book can take more time than expected. Candidates should practice answering questions steadily, marking difficult questions for review when the testing format allows, and avoiding long delays on a single problem. The goal is to build both knowledge and test-day efficiency.
 
 Using all three included materials together creates a stronger preparation routine. The NEC paperback builds code familiarity. The Oregon Master Electrician Study Guide supports exam-focused electrical review. The Electrician Calculations Study Guide strengthens calculation confidence. This combination gives candidates a more organized path than studying from unrelated materials or relying only on jobsite experience.
@@ -192,6 +197,9 @@ No. No study product can guarantee a passing score or licensing approval. This c
 ## Other Oregon Master packages
 
 [**Study Guide + Flash Cards** 2026 Oregon Master Electrician Exam Prep and Study Guide + F… $109.95](https://passyourmasterelectricianexam.com/oregon/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Oregon Master Electrician Study Guide & National Electr… $249.95](https://passyourmasterelectricianexam.com/oregon/master/2026/study-guide-nec-tabs/) · [**Super Combo** 2026 Oregon Master Electrician + Electrician Calculations St… $349.95](https://passyourmasterelectricianexam.com/oregon/master/2026/super-combo/) · [**Ultimate Combo** 2026 Oregon Master Electrician Exam Prep Study Guides & Code… $399.95](https://passyourmasterelectricianexam.com/oregon/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/oregon/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Oregon master license requirements](https://passyourmasterelectricianexam.com/oregon/master/) · [Oregon electrician license overview](https://passyourmasterelectricianexam.com/oregon/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Oregon Building Codes Division](https://www.oregon.gov/bcd/)
 
 ### Same exam, other options
 [Oregon journeyman Study Guide + Calculations + NEC edition](https://passyourmasterelectricianexam.com/oregon/journeyman/2026/study-guide-calculations-nec/) · [Any-state master Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/general/master/2026/)

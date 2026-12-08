@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Indiana Master Electrician Study Guide & National Electrical Code Combo with Tabs is designed for electricians preparing for Indiana master-level.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Indiana](https://passyourmasterelectricianexam.com/indiana/master/2026/) /[Master](https://passyourmasterelectricianexam.com/indiana/master/2026/) /[2026](https://passyourmasterelectricianexam.com/indiana/master/2026/) /Study Guide + NEC with Tabs
+[All states](https://passyourmasterelectricianexam.com/) /[Indiana](https://passyourmasterelectricianexam.com/indiana/) /[Master](https://passyourmasterelectricianexam.com/indiana/master/) /[2026](https://passyourmasterelectricianexam.com/indiana/master/2026/) /Study Guide + NEC with Tabs
 
 Indiana · Master · 2026 NEC
 
 # Study Guide + NEC with Tabs
 
 2026 Indiana Master Electrician Study Guide & National Electrical Code Combo with Tabs
-
 $249.95 (was $350.00) Save 29% [Buy now — go to checkout](https://1examprep.com/cart/45973983723577:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Indiana Master Study Guide + NEC with Tabs prepares you for the Indiana master electrician licensing exam with the 2026 Indiana Master Electrician Study Guide, National Electrical Code 2026 paperback and pre-printed NEC tabs. The price is $249.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -47,7 +48,9 @@ This combo is built for that kind of preparation. The **2026 Indiana Master Elec
 
 Master electrician study is not just about reading a code book. Candidates must learn how to identify what a question is asking, locate the correct article or table, interpret the code language, work calculations accurately, and manage time under exam conditions. The tabbed NEC helps students build familiarity with the layout of the code book so that study sessions become more productive. A student who practices with the NEC regularly can move more confidently between definitions, wiring and protection rules, wiring methods, equipment rules, special occupancies, tables, and calculation sections.
 
-This product is a strong fit for experienced electricians, electrical supervisors, contractor applicants, municipal license candidates, and trade professionals preparing for Indiana master-level electrical exams. It is also useful for students who want to strengthen long-term NEC knowledge for field work, estimating, project supervision, permit compliance, and electrical code interpretation.
+## About this package: more detail for the Indiana Master Study Guide + NEC with Tabs
+
+The Indiana Master Study Guide + NEC with Tabs is a strong fit for experienced electricians, electrical supervisors, contractor applicants, municipal license candidates, and trade professionals preparing for Indiana master-level electrical exams. It is also useful for students who want to strengthen long-term NEC knowledge for field work, estimating, project supervision, permit compliance, and electrical code interpretation.
 
 ## What You Get
 
@@ -160,6 +163,9 @@ This combo is intended for experienced electricians, electrical supervisors, mun
 ## Other Indiana Master packages
 
 [**Study Guide + Flash Cards** 2026 Indiana Master Electrician Exam Prep and Study Guide + … $99.95](https://passyourmasterelectricianexam.com/indiana/master/2026/study-guide-flash-cards/) · [**Study Guide + Calculations + NEC** 2026 Indiana Master Electrician + Electrician Calculations S… $279.95](https://passyourmasterelectricianexam.com/indiana/master/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Indiana Master Electrician + Electrician Calculations S… $349.95](https://passyourmasterelectricianexam.com/indiana/master/2026/super-combo/) · [**Ultimate Combo** 2026 Indiana Master Electrician Exam Prep Study Guides & Cod… $399.95](https://passyourmasterelectricianexam.com/indiana/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/indiana/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Indiana master license requirements](https://passyourmasterelectricianexam.com/indiana/master/) · [Indiana electrician license overview](https://passyourmasterelectricianexam.com/indiana/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [NFPA 70, National Electrical Code](https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70)
 
 ### Same exam, other options
 [Indiana journeyman Study Guide + NEC with Tabs edition](https://passyourmasterelectricianexam.com/indiana/journeyman/2026/study-guide-nec-tabs/) · [Any-state master Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/general/master/2026/)

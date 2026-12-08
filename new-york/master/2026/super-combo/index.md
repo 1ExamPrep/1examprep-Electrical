@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 New York Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo is designed for.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[New York](https://passyourmasterelectricianexam.com/new-york/master/2026/) /[Master](https://passyourmasterelectricianexam.com/new-york/master/2026/) /[2026](https://passyourmasterelectricianexam.com/new-york/master/2026/) /Super Combo
+[All states](https://passyourmasterelectricianexam.com/) /[New York](https://passyourmasterelectricianexam.com/new-york/) /[Master](https://passyourmasterelectricianexam.com/new-york/master/) /[2026](https://passyourmasterelectricianexam.com/new-york/master/2026/) /Super Combo
 
 New York · Master · 2026 NEC
 
 # Super Combo
 
 2026 New York Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
-
 $349.95 (was $395.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46213814386745:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 New York Master Super Combo prepares you for the New York master electrician licensing exam with the 2026 New York Master Electrician Study Guide, 2026 Electrician Calculations Study Guide, 2026 Master Electrician Exam Flash Cards, National Electrical Code 2026 paperback and pre-printed NEC tabs.
 
 ## Key takeaways
 
@@ -49,7 +50,9 @@ This Super Combo supports candidates who want a stronger study system for master
 
 For many electricians, the challenge is not understanding electrical work in the field. The challenge is applying that knowledge in the format of a timed licensing examination. A question may test a code rule, a calculation method, a wiring method, a service requirement, a grounding and bonding topic, a conductor rule, a raceway requirement, a special occupancy provision, a special equipment rule, a communications system, or a local administrative requirement. This Super Combo helps candidates study with a more structured system instead of relying on scattered notes, random practice, or last-minute code reading.
 
-This product is based on the 2026 National Electrical Code and is built for candidates who want updated NEC-based study materials. The tabbed NEC supports active code-book study, the New York Master Electrician Study Guide organizes major exam areas, the Electrician Calculations Study Guide strengthens problem-solving practice, and the flash cards help keep important material fresh through short, repeated study sessions.
+## About this package: more detail for the New York Master Super Combo
+
+The New York Master Super Combo is based on the 2026 National Electrical Code and is built for candidates who want updated NEC-based study materials. The tabbed NEC supports active code-book study, the New York Master Electrician Study Guide organizes major exam areas, the Electrician Calculations Study Guide strengthens problem-solving practice, and the flash cards help keep important material fresh through short, repeated study sessions.
 
 ## What You Get
 
@@ -123,6 +126,8 @@ For closed book preparation, study in two stages. First, use the NEC and study g
 
 For flash card study, use short sessions throughout the week. Flash cards can help reinforce formulas, definitions, code concepts, and common electrical terms. They are useful before work, during breaks, after a longer study block, or as final review. Flash cards should not replace full study sessions, but they help strengthen recall and recognition.
 
+## Test Information and Study Materials: more detail for the New York Master Super Combo
+
 The 2026 New York Master Electrician Study Guide helps organize broad exam review, the calculations guide supports problem-solving, the NEC 2026 paperback with tabs supports code navigation study, and the flash cards help reinforce key material. Together, these materials create a more complete study system for New York master electrician preparation.
 
 ## How Pass Your Electrician Exam Helps You Reach Your Goal
@@ -171,6 +176,8 @@ The written examination outline includes Wiring and Protection; Wiring Methods, 
 
 Calculation practice is important because master electrician exams can include branch circuit calculations, feeder calculations, service calculations, conduit fill, load calculations, conductor sizing, motor calculations, transformer calculations, electrical theory, and other math-based topics. A dedicated calculations study guide helps candidates practice these skills consistently.
 
+## Frequently asked questions: more detail for the New York Master Super Combo
+
 ### FAQ: Who should use this Super Combo?
 
 This Super Combo is designed for electricians preparing for New York master electrician study based on the 2026 NEC, especially candidates who want study guides, calculation practice, a tabbed NEC book, and flash cards in one organized package.
@@ -178,6 +185,9 @@ This Super Combo is designed for electricians preparing for New York master elec
 ## Other New York Master packages
 
 [**Study Guide + Flash Cards** 2026 New York Master Electrician Exam Prep and Study Guide +… $109.95](https://passyourmasterelectricianexam.com/new-york/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 New York Master Electrician Study Guide & National Elec… $249.95](https://passyourmasterelectricianexam.com/new-york/master/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 New York Master Electrician + Electrician Calculations … $279.95](https://passyourmasterelectricianexam.com/new-york/master/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 New York Master Electrician Exam Prep Study Guides & Co… $399.95](https://passyourmasterelectricianexam.com/new-york/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/new-york/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[New York master license requirements](https://passyourmasterelectricianexam.com/new-york/master/) · [New York electrician license overview](https://passyourmasterelectricianexam.com/new-york/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [local licensing offices (in New York City, the Department of Buildings)](https://www.nyc.gov/site/buildings/index.page)
 
 ### Same exam, other options
 [New York journeyman Super Combo edition](https://passyourmasterelectricianexam.com/new-york/journeyman/2026/super-combo/) · [Any-state master Super Combo](https://passyourmasterelectricianexam.com/general/master/2026/)

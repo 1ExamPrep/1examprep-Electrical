@@ -1,4 +1,5 @@
 ---
+metatitle: Electrician Exam Day: What to Expect, Check-In to Score
 title: What to Expect on Electrician Exam Day, From Check-In to Your Score
 date: 2026-10-17
 author: Pass Your Electrician Exam

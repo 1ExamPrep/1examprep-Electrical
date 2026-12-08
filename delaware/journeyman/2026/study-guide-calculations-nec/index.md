@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Delaware Journeyman Electrician + Electrician Calculations Study Guides & National Electrical Code Combo is designed for electricians preparing for.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Delaware](https://passyourmasterelectricianexam.com/delaware/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/delaware/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/delaware/journeyman/2026/) /Study Guide + Calculations + NEC
+[All states](https://passyourmasterelectricianexam.com/) /[Delaware](https://passyourmasterelectricianexam.com/delaware/) /[Journeyman](https://passyourmasterelectricianexam.com/delaware/journeyman/) /[2026](https://passyourmasterelectricianexam.com/delaware/journeyman/2026/) /Study Guide + Calculations + NEC
 
 Delaware · Journeyman · 2026 NEC
 
 # Study Guide + Calculations + NEC
 
 2026 Delaware Journeyman Electrician + Electrician Calculations Study Guides & National Electrical Code Combo
-
 $279.95 (was $315.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46207237980217:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Delaware Journeyman Study Guide + Calculations + NEC prepares you for the Delaware journeyman electrician licensing exam with the 2026 Delaware Journeyman Electrician Study Guide, 2026 Electrician Calculations Study Guide and National Electrical Code 2026 paperback. The price is $279.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -131,6 +132,8 @@ The National Electrical Code 2026 Paperback should be used throughout the study 
 
 A balanced study schedule may rotate between trade review, NEC navigation, and calculation practice. One session might focus on wiring methods and materials. Another might focus on motors and controls. Another might involve plan reading. Another might involve calculation practice or locating equipment rules in the NEC. This rotation helps students prepare across the full exam outline instead of becoming comfortable with only one subject area.
 
+## Test Information and Study Materials: more detail for the Delaware Journeyman Study Guide + Calculations + NEC
+
 Students should also include timed practice. Since the Delaware Journeyperson Electrician exam is timed and open book, pacing matters. Practice sessions should help candidates learn when to look up a rule, when to calculate, when to move forward, and how to manage the exam without spending too long on one question.
 
 ## How Pass Your Electrician Exam Helps You Reach Your Goal
@@ -188,6 +191,9 @@ A strong study plan rotates between trade review, NEC navigation, and calculatio
 ## Other Delaware Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 Delaware Journeyman Electrician Exam Prep and Study Gui… $109.95](https://passyourmasterelectricianexam.com/delaware/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Delaware Journeyman Electrician Study Guide & National … $249.95](https://passyourmasterelectricianexam.com/delaware/journeyman/2026/study-guide-nec-tabs/) · [**Super Combo** 2026 Delaware Journeyman Electrician + Electrician Calculati… $349.95](https://passyourmasterelectricianexam.com/delaware/journeyman/2026/super-combo/) · [**Ultimate Combo** 2026 Delaware Journeyman Electrician Exam Prep Study Guides … $399.95](https://passyourmasterelectricianexam.com/delaware/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/delaware/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Delaware journeyman license requirements](https://passyourmasterelectricianexam.com/delaware/journeyman/) · [Delaware electrician license overview](https://passyourmasterelectricianexam.com/delaware/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Delaware Board of Electrical Examiners](https://dpr.delaware.gov/boards/electrician/)
 
 ### Same exam, other options
 [Delaware master Study Guide + Calculations + NEC edition](https://passyourmasterelectricianexam.com/delaware/master/2026/) · [Any-state journeyman Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

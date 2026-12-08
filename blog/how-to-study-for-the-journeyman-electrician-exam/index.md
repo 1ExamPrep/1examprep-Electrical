@@ -1,5 +1,5 @@
 ---
-title: How to Study for the Journeyman Electrician Exam: A 6-Week Plan
+title: How to Study for the Journeyman Electrician Exam: 6 Weeks
 url: https://passyourmasterelectricianexam.com/blog/how-to-study-for-the-journeyman-electrician-exam/
 updated: 2026-12-07
 site: Pass Your Electrician Exam
@@ -12,8 +12,7 @@ October 16, 2026 Pass Your Electrician Exam 4 min read
 
 # How to Study for the Journeyman Electrician Exam: A 6-Week Plan
 
-Most people fail the journeyman exam on time, not knowledge. Here is a six-week plan that trains you to find answers in the code book fast, with a calculations block every week.
-[journeyman](https://passyourmasterelectricianexam.com/blog/tag/journeyman/) · [study tips](https://passyourmasterelectricianexam.com/blog/tag/study-tips/) · [NEC](https://passyourmasterelectricianexam.com/blog/tag/nec/)
+Most people fail the journeyman exam on time, not knowledge. Here is a six-week plan that trains you to find answers in the code book fast, with a calculations block every week. [journeyman](https://passyourmasterelectricianexam.com/blog/tag/journeyman/) · [study tips](https://passyourmasterelectricianexam.com/blog/tag/study-tips/) · [NEC](https://passyourmasterelectricianexam.com/blog/tag/nec/)
 
 ## Key takeaways
 
@@ -25,6 +24,8 @@ Most people fail the journeyman exam on time, not knowledge. Here is a six-week 
 Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 
 Most people who fail the journeyman exam do not fail because they don't know electrical work. They fail because the clock runs out while they are flipping through the code book. The exam is open book, and that is the trap: it tempts you to look everything up. The people who pass know roughly where the answer lives before they open the book.
+
+Part of our [how to pass the exam guide](https://passyourmasterelectricianexam.com/how-to-pass-the-electrician-exam/), which links every article on the topic.
 
 This plan is built around that one skill. Six weeks, five or six days a week, about ninety minutes a day. If you have more time, stretch each phase; if you have less, keep the order and cut the practice volume, not the code drills.
 

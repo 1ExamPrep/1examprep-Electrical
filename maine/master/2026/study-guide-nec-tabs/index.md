@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Maine Master Electrician Study Guide & National Electrical Code Combo with Tabs is designed for electricians preparing for Maine Master Electrician.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Maine](https://passyourmasterelectricianexam.com/maine/master/2026/) /[Master](https://passyourmasterelectricianexam.com/maine/master/2026/) /[2026](https://passyourmasterelectricianexam.com/maine/master/2026/) /Study Guide + NEC with Tabs
+[All states](https://passyourmasterelectricianexam.com/) /[Maine](https://passyourmasterelectricianexam.com/maine/) /[Master](https://passyourmasterelectricianexam.com/maine/master/) /[2026](https://passyourmasterelectricianexam.com/maine/master/2026/) /Study Guide + NEC with Tabs
 
 Maine · Master · 2026 NEC
 
 # Study Guide + NEC with Tabs
 
 2026 Maine Master Electrician Study Guide & National Electrical Code Combo with Tabs
-
 $249.95 (was $350.00) Save 29% [Buy now — go to checkout](https://1examprep.com/cart/45974011150393:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Maine Master Study Guide + NEC with Tabs prepares you for the Maine master electrician licensing exam with the 2026 Maine Master Electrician Study Guide, National Electrical Code 2026 paperback and pre-printed NEC tabs. The price is $249.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -47,7 +48,9 @@ This combo is built for students who want a book-based study system instead of s
 
 Master electrician preparation requires more than field experience. A candidate may know how to perform electrical work in the field, but the exam requires careful reading, subject recognition, and the ability to connect a question to the correct rule or concept. Students should be prepared to review electrical theory, code organization, conductor rules, overcurrent protection, grounding and bonding, wiring methods, equipment requirements, special occupancies, and communication system basics.
 
-This product is a strong fit for Maine journeyman electricians preparing for advancement, master electrician candidates, electrical supervisors, contractor-minded professionals, and experienced electricians who want updated code-cycle study based on the 2026 NEC. It is also useful for electricians who want to strengthen long-term code knowledge for field work, permitting, supervision, inspections, estimating, and electrical project planning.
+## About this package: more detail for the Maine Master Study Guide + NEC with Tabs
+
+The Maine Master Study Guide + NEC with Tabs is a strong fit for Maine journeyman electricians preparing for advancement, master electrician candidates, electrical supervisors, contractor-minded professionals, and experienced electricians who want updated code-cycle study based on the 2026 NEC. It is also useful for electricians who want to strengthen long-term code knowledge for field work, permitting, supervision, inspections, estimating, and electrical project planning.
 
 ## What You Get
 
@@ -180,6 +183,9 @@ This combo is intended for Maine master electrician candidates, journeyman elect
 ## Other Maine Master packages
 
 [**Study Guide + Flash Cards** 2026 Maine Master Electrician Exam Prep and Study Guide + Fl… $109.95](https://passyourmasterelectricianexam.com/maine/master/2026/study-guide-flash-cards/) · [**Study Guide + Calculations + NEC** 2026 Maine Master Electrician + Electrician Calculations Stu… $279.95](https://passyourmasterelectricianexam.com/maine/master/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Maine Master Electrician + Electrician Calculations Stu… $349.95](https://passyourmasterelectricianexam.com/maine/master/2026/super-combo/) · [**Ultimate Combo** 2026 Maine Master Electrician Exam Prep Study Guides & Code … $399.95](https://passyourmasterelectricianexam.com/maine/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/maine/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Maine master license requirements](https://passyourmasterelectricianexam.com/maine/master/) · [Maine electrician license overview](https://passyourmasterelectricianexam.com/maine/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Maine Electricians' Examining Board](https://www.maine.gov/pfr/professionallicensing/professions/electricians/licensing)
 
 ### Same exam, other options
 [Maine journeyman Study Guide + NEC with Tabs edition](https://passyourmasterelectricianexam.com/maine/journeyman/2026/study-guide-nec-tabs/) · [Any-state master Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/general/master/2026/)

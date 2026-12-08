@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Wyoming Journeyman Electrician Super Combo is a complete study bundle for electrical professionals preparing for the Wyoming Journeyman Electrician.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Wyoming](https://passyourmasterelectricianexam.com/wyoming/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/wyoming/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/wyoming/journeyman/2026/) /Super Combo
+[All states](https://passyourmasterelectricianexam.com/) /[Wyoming](https://passyourmasterelectricianexam.com/wyoming/) /[Journeyman](https://passyourmasterelectricianexam.com/wyoming/journeyman/) /[2026](https://passyourmasterelectricianexam.com/wyoming/journeyman/2026/) /Super Combo
 
 Wyoming · Journeyman · 2026 NEC
 
 # Super Combo
 
 2026 Wyoming Journeyman Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
-
 $349.95 (was $395.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46213841453113:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Wyoming Journeyman Super Combo prepares you for the Wyoming journeyman electrician licensing exam with the 2026 Wyoming Journeyman Electrician Study Guide, 2026 Electrician Calculations Study Guide, 2026 Journeyman Electrician Exam Flash Cards, National Electrical Code 2026 paperback and pre-printed NEC tabs.
 
 ## Key takeaways
 
@@ -48,6 +49,8 @@ Wyoming electrician licensing is administered through the Wyoming Department of 
 This Super Combo is designed for candidates who want one coordinated preparation package instead of separate resources that do not work together. The Wyoming Journeyman Electrician Study Guide helps organize journeyman-level electrical topics into a practical study path. The Electrician Calculations Study Guide gives focused support for formulas, Ohm’s Law, conductor sizing, load calculations, motor concepts, transformer concepts, voltage drop, and other math-based subjects. The 2026 NEC paperback with tabs helps candidates build code navigation skill. The 2026 Journeyman Electrician Flash Cards add quick review for formulas, definitions, NEC topics, electrical theory, and trade knowledge.
 
 Many Wyoming journeyman electrician candidates already have hands-on experience from apprenticeship, supervised electrical wiring work, residential installations, commercial projects, industrial work, service calls, or maintenance. Field experience is valuable, but the licensing exam requires a different type of preparation. Candidates must read questions carefully, identify the code subject being tested, locate the correct rule, apply electrical theory, solve calculations, and manage time during a timed exam.
+
+## About this package: more detail for the Wyoming Journeyman Super Combo
 
 The included National Electrical Code 2026 Paperback with Tabs supports study by helping candidates practice movement through the NEC. Candidates can use it to review definitions, general requirements, wiring and protection, wiring methods, grounding and bonding, conductor rules, overcurrent protection, motors, transformers, equipment, special occupancies, special equipment, emergency systems, communication systems, and calculation-related tables. Strong NEC familiarity is one of the most important skills for Wyoming journeyman electrician exam preparation.
 
@@ -127,6 +130,8 @@ Grounding and bonding are important areas for Wyoming journeyman preparation. Ca
 
 Wiring methods and materials should be studied consistently. Candidates should review conductors, cables, raceways, boxes, fittings, supports, conductor ampacity, insulation types, flexible wiring methods, underground wiring, cabinets, panelboards, switchboards, and installation conditions. These subjects appear frequently in journeyman-level electrical work and are central to NEC-based study.
 
+## Test Information and Study Materials: more detail for the Wyoming Journeyman Super Combo
+
 Motors, generators, controls, and equipment should also be part of the study routine. Candidates should review motor branch circuits, overload protection, short-circuit and ground-fault protection, disconnecting means, controllers, generator requirements, transformer sizing, transformer protection, luminaires, receptacles, switches, appliances, panelboards, and related installation requirements.
 
 Special occupancies, special equipment, and special conditions should not be ignored. Candidates should review hazardous locations, health care facilities, emergency systems, standby systems, swimming pools, agricultural buildings, mobile homes, RV parks, data processing equipment, fire alarm systems, low-voltage systems, and similar topics when they appear in the exam outline or study materials.
@@ -187,6 +192,8 @@ Candidates should study NEC navigation, electrical theory, general knowledge, se
 
 Wyoming exam information currently identifies the 2023 National Electrical Code as the code edition used for testing. This Super Combo is based on the 2026 NEC for current-code study and navigation practice.
 
+## Frequently asked questions: more detail for the Wyoming Journeyman Super Combo
+
 ### Why is the Electrician Calculations Study Guide included?
 
 Electrical calculations are important for Wyoming journeyman-level preparation. The calculations guide helps candidates practice formulas, Ohm’s Law, conductor sizing, load calculations, motor concepts, transformer concepts, voltage drop, and related math topics.
@@ -202,6 +209,9 @@ Yes. This Super Combo is based on the 2026 National Electrical Code and includes
 ## Other Wyoming Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 Wyoming Journeyman Electrician Exam Prep and Study Guid… $109.95](https://passyourmasterelectricianexam.com/wyoming/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Wyoming Journeyman Electrician Study Guide & National E… $249.95](https://passyourmasterelectricianexam.com/wyoming/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Wyoming Journeyman Electrician + Electrician Calculatio… $279.95](https://passyourmasterelectricianexam.com/wyoming/journeyman/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 Wyoming Journeyman Electrician Exam Prep Study Guides &… $399.95](https://passyourmasterelectricianexam.com/wyoming/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/wyoming/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Wyoming journeyman license requirements](https://passyourmasterelectricianexam.com/wyoming/journeyman/) · [Wyoming electrician license overview](https://passyourmasterelectricianexam.com/wyoming/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Wyoming Department of Fire Prevention and Electrical Safety](https://wsfm.wyo.gov/)
 
 ### Same exam, other options
 [Wyoming master Super Combo edition](https://passyourmasterelectricianexam.com/wyoming/master/2026/) · [Any-state journeyman Super Combo](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

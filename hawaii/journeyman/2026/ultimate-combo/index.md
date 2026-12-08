@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Hawaii Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo is built for candidates preparing for the Hawaii Journey Worker.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Hawaii](https://passyourmasterelectricianexam.com/hawaii/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/hawaii/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/hawaii/journeyman/2026/) /Ultimate Combo
+[All states](https://passyourmasterelectricianexam.com/) /[Hawaii](https://passyourmasterelectricianexam.com/hawaii/) /[Journeyman](https://passyourmasterelectricianexam.com/hawaii/journeyman/) /[2026](https://passyourmasterelectricianexam.com/hawaii/journeyman/2026/) /Ultimate Combo
 
 Hawaii · Journeyman · 2026 NEC
 
 # Ultimate Combo
 
 2026 Hawaii Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo
-
 $399.95 (was $495.00) Save 19% [Buy now — go to checkout](https://1examprep.com/cart/46454000746553:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Hawaii Journeyman Ultimate Combo prepares you for the Hawaii journeyman electrician licensing exam with the 2026 Hawaii Journeyman Electrician Study Guide, 2026 Electrician Calculations Study Guide, National Electrical Code 2026 paperback with tabs, 2026 Journeyman Electrician Exam Flash Cards and 2026 Journeyman Electrician Exam Questions and Study Guide.
 
 ## Key takeaways
 
@@ -175,6 +176,8 @@ No. For the Hawaii Journey Worker Electrician exam, the NEC reference material i
 
 Hawaii requires at least five years, but not less than 10,000 hours, of residential or commercial wiring experience, along with 240 hours of electrical academic coursework accepted by a University of Hawaii Community College offering an appropriate program of study.
 
+## Frequently asked questions: more detail for the Hawaii Journeyman Ultimate Combo
+
 ### Does the Hawaii electrician license allow me to contract electrical work?
 
 No. The electrician license does not allow a person to contract to perform electrical work. Electrical contracting requires the proper contractor license under Hawaii contractor licensing law.
@@ -182,6 +185,9 @@ No. The electrician license does not allow a person to contract to perform elect
 ## Other Hawaii Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 Hawaii Journeyman Electrician Exam Prep and Study Guide… $109.95](https://passyourmasterelectricianexam.com/hawaii/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Hawaii Journeyman Electrician Study Guide & National El… $249.95](https://passyourmasterelectricianexam.com/hawaii/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Hawaii Journeyman Electrician + Electrician Calculation… $279.95](https://passyourmasterelectricianexam.com/hawaii/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Hawaii Journeyman Electrician + Electrician Calculation… $349.95](https://passyourmasterelectricianexam.com/hawaii/journeyman/2026/super-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/hawaii/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Hawaii journeyman license requirements](https://passyourmasterelectricianexam.com/hawaii/journeyman/) · [Hawaii electrician license overview](https://passyourmasterelectricianexam.com/hawaii/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Hawaii Board of Electricians and Plumbers](https://cca.hawaii.gov/pvl/boards/electrician/)
 
 ### Same exam, other options
 [Hawaii master Ultimate Combo edition](https://passyourmasterelectricianexam.com/hawaii/master/2026/) · [Any-state journeyman Ultimate Combo](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

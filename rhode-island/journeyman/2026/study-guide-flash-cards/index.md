@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: 2026 Rhode Island Journeyman Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams + 2 Full Final Exams: Trusted by 50k Electricians.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Rhode Island](https://passyourmasterelectricianexam.com/rhode-island/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/rhode-island/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/rhode-island/journeyman/2026/) /Study Guide + Flash Cards
+[All states](https://passyourmasterelectricianexam.com/) /[Rhode Island](https://passyourmasterelectricianexam.com/rhode-island/) /[Journeyman](https://passyourmasterelectricianexam.com/rhode-island/journeyman/) /[2026](https://passyourmasterelectricianexam.com/rhode-island/journeyman/2026/) /Study Guide + Flash Cards
 
 Rhode Island · Journeyman · 2026 NEC
 
 # Study Guide + Flash Cards
 
 2026 Rhode Island Journeyman Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams +2 Full Final Exams
-
 $109.95 (was $125.00) Save 12% [Buy now — go to checkout](https://1examprep.com/cart/45947337932857:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Rhode Island Journeyman Study Guide + Flash Cards prepares you for the Rhode Island journeyman electrician licensing exam with the 2026 Rhode Island Journeyman Electrician Exam Prep and Study Guide and 2026 Journeyman Electrician Exam Flash Cards. The price is $109.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -130,6 +131,8 @@ The 2026 Rhode Island Journeyman Electrician Exam Prep and Study Guide + Flash C
 
 **Electrical theory and calculations** should receive consistent attention. Students should review voltage, current, resistance, power, Ohm’s Law, Watt’s Law, series circuits, parallel circuits, load calculations, conductor sizing, motor calculations, transformer concepts, voltage drop concepts, and the basic math skills needed for electrical work.
 
+## Test Information and Study Materials: more detail for the Rhode Island Journeyman Study Guide + Flash Cards
+
 **Services, feeders, and branch circuits** are major areas of journeyperson exam preparation. Students should understand how each system is defined, how conductors are selected, how overcurrent protection applies, and how grounding and bonding rules affect installation decisions.
 
 **Wiring methods and materials** should receive steady review because these topics are central to journeyman-level electrical work. Students should study conductor types, raceway applications, cable assemblies, box rules, fittings, enclosures, installation conditions, and common NEC rules that affect field installations.
@@ -184,6 +187,8 @@ The Rhode Island Department of Labor and Training recommends the current Nationa
 
 Rhode Island journeyperson candidates commonly prepare through apprenticeship, supervised electrical work, and related classroom instruction. Applicants should document qualifying experience and follow the current Rhode Island Department of Labor and Training application instructions.
 
+## Frequently asked questions: more detail for the Rhode Island Journeyman Study Guide + Flash Cards
+
 ### How should I use the practice exams?
 
 Use the 12 practice exams to test your knowledge, improve pacing, and identify weak areas. Review every missed question and return to the related study guide section, NEC topic, calculation method, or trade concept before moving forward.
@@ -203,6 +208,9 @@ No. This is an exam-prep product. Candidates must follow the Rhode Island Depart
 ## Other Rhode Island Journeyman packages
 
 [**Study Guide + NEC with Tabs** 2026 Rhode Island Journeyman Electrician Study Guide & Natio… $249.95](https://passyourmasterelectricianexam.com/rhode-island/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Rhode Island Journeyman Electrician + Electrician Calcu… $279.95](https://passyourmasterelectricianexam.com/rhode-island/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Rhode Island Journeyman Electrician + Electrician Calcu… $349.95](https://passyourmasterelectricianexam.com/rhode-island/journeyman/2026/super-combo/) · [**Ultimate Combo** 2026 Rhode Island Journeyman Electrician Exam Prep Study Gui… $399.95](https://passyourmasterelectricianexam.com/rhode-island/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/rhode-island/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Rhode Island journeyman license requirements](https://passyourmasterelectricianexam.com/rhode-island/journeyman/) · [Rhode Island electrician license overview](https://passyourmasterelectricianexam.com/rhode-island/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Rhode Island Department of Labor and Training](https://dlt.ri.gov/)
 
 ### Same exam, other options
 [Rhode Island master Study Guide + Flash Cards edition](https://passyourmasterelectricianexam.com/rhode-island/master/2026/) · [Any-state journeyman Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

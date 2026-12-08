@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 New York Master Electrician Study Guide & National Electrical Code Combo with Tabs is designed for electricians preparing for New York master-level.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[New York](https://passyourmasterelectricianexam.com/new-york/master/2026/) /[Master](https://passyourmasterelectricianexam.com/new-york/master/2026/) /[2026](https://passyourmasterelectricianexam.com/new-york/master/2026/) /Study Guide + NEC with Tabs
+[All states](https://passyourmasterelectricianexam.com/) /[New York](https://passyourmasterelectricianexam.com/new-york/) /[Master](https://passyourmasterelectricianexam.com/new-york/master/) /[2026](https://passyourmasterelectricianexam.com/new-york/master/2026/) /Study Guide + NEC with Tabs
 
 New York · Master · 2026 NEC
 
 # Study Guide + NEC with Tabs
 
 2026 New York Master Electrician Study Guide & National Electrical Code Combo with Tabs
-
 $249.95 (was $350.00) Save 29% [Buy now — go to checkout](https://1examprep.com/cart/46016691601465:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 New York Master Study Guide + NEC with Tabs prepares you for the New York master electrician licensing exam with the 2026 New York Master Electrician Study Guide, National Electrical Code 2026 paperback and pre-printed NEC tabs. The price is $249.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -176,6 +177,9 @@ This combo is intended for New York electricians preparing for master-level elec
 ## Other New York Master packages
 
 [**Study Guide + Flash Cards** 2026 New York Master Electrician Exam Prep and Study Guide +… $109.95](https://passyourmasterelectricianexam.com/new-york/master/2026/study-guide-flash-cards/) · [**Study Guide + Calculations + NEC** 2026 New York Master Electrician + Electrician Calculations … $279.95](https://passyourmasterelectricianexam.com/new-york/master/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 New York Master Electrician + Electrician Calculations … $349.95](https://passyourmasterelectricianexam.com/new-york/master/2026/super-combo/) · [**Ultimate Combo** 2026 New York Master Electrician Exam Prep Study Guides & Co… $399.95](https://passyourmasterelectricianexam.com/new-york/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/new-york/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[New York master license requirements](https://passyourmasterelectricianexam.com/new-york/master/) · [New York electrician license overview](https://passyourmasterelectricianexam.com/new-york/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [local licensing offices (in New York City, the Department of Buildings)](https://www.nyc.gov/site/buildings/index.page)
 
 ### Same exam, other options
 [New York journeyman Study Guide + NEC with Tabs edition](https://passyourmasterelectricianexam.com/new-york/journeyman/2026/study-guide-nec-tabs/) · [Any-state master Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/general/master/2026/)

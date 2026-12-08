@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Nevada Journeyman Electrician Super Combo is a complete study bundle for electrical professionals preparing for Nevada journeyman electrician-level.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Nevada](https://passyourmasterelectricianexam.com/nevada/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/nevada/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/nevada/journeyman/2026/) /Super Combo
+[All states](https://passyourmasterelectricianexam.com/) /[Nevada](https://passyourmasterelectricianexam.com/nevada/) /[Journeyman](https://passyourmasterelectricianexam.com/nevada/journeyman/) /[2026](https://passyourmasterelectricianexam.com/nevada/journeyman/2026/) /Super Combo
 
 Nevada · Journeyman · 2026 NEC
 
 # Super Combo
 
 2026 Nevada Journeyman Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
-
 $349.95 (was $395.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46213811142713:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Nevada Journeyman Super Combo prepares you for the Nevada journeyman electrician licensing exam with the 2026 Nevada Journeyman Electrician Study Guide, 2026 Electrician Calculations Study Guide, 2026 Journeyman Electrician Exam Flash Cards, National Electrical Code 2026 paperback and pre-printed NEC tabs.
 
 ## Key takeaways
 
@@ -49,6 +50,8 @@ This Super Combo is designed for candidates who want one coordinated preparation
 
 Many journeyman electrician candidates already have hands-on experience in the trade. That experience is valuable, but an electrical examination requires a different type of readiness. A candidate must be able to read the question carefully, recognize the topic being tested, locate the correct code rule, interpret the language, solve calculations, and select the best answer within the exam time limit. A strong study plan helps turn field experience into test-ready knowledge.
 
+## About this package: more detail for the Nevada Journeyman Super Combo
+
 The included National Electrical Code 2026 Paperback with Tabs supports study by helping candidates practice movement through the NEC. Candidates can use it to review definitions, chapters, articles, tables, notes, exceptions, wiring methods, grounding and bonding rules, service requirements, feeder and branch circuit rules, conductor requirements, equipment rules, and special installations. Strong code familiarity is one of the most important skills for an open-book electrician exam.
 
 ## What You Get
@@ -71,6 +74,8 @@ General knowledge may include electrical theory, general electrical load calcula
 Branch circuits and conductors may include branch circuit calculations, overcurrent protection, conductor rules, required outlets, GFCI protection, AFCI protection, and equipment grounding. Wiring methods and materials may include raceway installations, underground wiring methods, boxes, enclosures, cabinets, panelboards, switchboards, clearance and guarding, flexible cords, and cables.
 
 Equipment and devices may include luminaires, receptacles, switches, appliances, utilization equipment, heating and cooling equipment, and related installation requirements. Control devices may include switches, disconnects, and controllers. Motors and generators may include motor circuits, generator concepts, equipment protection, and related NEC requirements. Special occupancies, equipment, and conditions may include pools, mobile home and RV parks, data processing equipment, emergency systems, fire alarm systems, signaling systems, and other specialized installations.
+
+## Exam Details: more detail for the Nevada Journeyman Super Combo
 
 Because Nevada electrical testing may depend on the examination code selected in the ICC catalog and the requirements of the electrical qualification program or jurisdiction involved, candidates should follow the current exam listing and application instructions for their specific testing path. This Super Combo is based on the 2026 National Electrical Code for candidates who want 2026 NEC-based study materials, current code navigation practice, and journeyman-level review.
 
@@ -126,6 +131,8 @@ Services and service equipment should receive careful attention. Candidates shou
 Branch circuits and conductors are major journeyman-level topics. Candidates should study branch circuit ratings, conductor ampacity, adjustment factors, correction factors, overcurrent protection, required outlets, GFCI protection, AFCI protection, equipment grounding, and conductor installation requirements. These topics are common in both field work and exam preparation.
 
 Wiring methods and materials should be studied thoroughly. Candidates should review raceways, underground wiring methods, boxes, enclosures, cabinets, panelboards, switchboards, flexible cords, cables, supports, fittings, clearance, guarding, and wiring protection. This is one of the largest topic areas on the National Standard Journeyman Electrician exam.
+
+## Test Information and Study Materials: more detail for the Nevada Journeyman Super Combo
 
 Motors, generators, and control devices also require focused preparation. Candidates should review motor circuits, disconnecting means, overload protection, short-circuit and ground-fault protection, controllers, switches, disconnects, generators, and related installation requirements. These questions may combine code rules with electrical theory and calculations.
 
@@ -183,6 +190,8 @@ Electrical calculations are important for journeyman-level preparation. The calc
 
 Yes. Flash cards are useful for quick review of formulas, definitions, electrical theory, safety concepts, NEC topics, and trade knowledge. They work well alongside longer study sessions and timed practice.
 
+## Frequently asked questions: more detail for the Nevada Journeyman Super Combo
+
 ### Is this Super Combo based on the 2026 NEC?
 
 Yes. This Super Combo is based on the 2026 National Electrical Code and includes the National Electrical Code 2026 Paperback with Tabs for study and code navigation practice.
@@ -190,6 +199,9 @@ Yes. This Super Combo is based on the 2026 National Electrical Code and includes
 ## Other Nevada Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 Nevada Journeyman Electrician Exam Prep and Study Guide… $109.95](https://passyourmasterelectricianexam.com/nevada/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Nevada Journeyman Electrician Study Guide & National El… $249.95](https://passyourmasterelectricianexam.com/nevada/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Nevada Journeyman Electrician + Electrician Calculation… $279.95](https://passyourmasterelectricianexam.com/nevada/journeyman/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 Nevada Journeyman Electrician Exam Prep Study Guides & … $399.95](https://passyourmasterelectricianexam.com/nevada/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/nevada/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Nevada journeyman license requirements](https://passyourmasterelectricianexam.com/nevada/journeyman/) · [Nevada electrician license overview](https://passyourmasterelectricianexam.com/nevada/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Nevada State Contractors Board](https://www.nvcontractorsboard.com/)
 
 ### Same exam, other options
 [Nevada master Super Combo edition](https://passyourmasterelectricianexam.com/nevada/master/2026/) · [Any-state journeyman Super Combo](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

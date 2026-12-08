@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Arkansas Master Electrician Exam Prep Study Guides & Code Book Ultimate Combo is built for electricians who want a complete, organized study package.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Arkansas](https://passyourmasterelectricianexam.com/arkansas/master/2026/) /[Master](https://passyourmasterelectricianexam.com/arkansas/master/2026/) /[2026](https://passyourmasterelectricianexam.com/arkansas/master/2026/) /Ultimate Combo
+[All states](https://passyourmasterelectricianexam.com/) /[Arkansas](https://passyourmasterelectricianexam.com/arkansas/) /[Master](https://passyourmasterelectricianexam.com/arkansas/master/) /[2026](https://passyourmasterelectricianexam.com/arkansas/master/2026/) /Ultimate Combo
 
 Arkansas · Master · 2026 NEC
 
 # Ultimate Combo
 
 2026 Arkansas Master Electrician Exam Prep Study Guides & Code Book Ultimate Combo
-
 $399.95 (was $495.00) Save 19% [Buy now — go to checkout](https://1examprep.com/cart/46453982363705:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Arkansas Master Ultimate Combo prepares you for the Arkansas master electrician licensing exam with the 2026 Arkansas Master Electrician Study Guide, 2026 Electrician Calculations Study Guide, National Electrical Code 2026 paperback with tabs, 2026 Master Electrician Exam Flash Cards and 2026 Master Electrician Exam Questions and Study Guide.
 
 ## Key takeaways
 
@@ -156,6 +157,9 @@ The Arkansas Master Electrician exam is timed and open book, so reference speed 
 ## Other Arkansas Master packages
 
 [**Study Guide + Flash Cards** 2026 Arkansas Master Electrician Exam Prep and Study Guide +… $109.95](https://passyourmasterelectricianexam.com/arkansas/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Arkansas Master Electrician Study Guide & National Elec… $249.95](https://passyourmasterelectricianexam.com/arkansas/master/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Arkansas Master Electrician + Electrician Calculations … $279.95](https://passyourmasterelectricianexam.com/arkansas/master/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Arkansas Master Electrician + Electrician Calculations … $349.95](https://passyourmasterelectricianexam.com/arkansas/master/2026/super-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/arkansas/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Arkansas master license requirements](https://passyourmasterelectricianexam.com/arkansas/master/) · [Arkansas electrician license overview](https://passyourmasterelectricianexam.com/arkansas/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Arkansas Board of Electrical Examiners](https://labor.arkansas.gov/labor/code-enforcement/electrical-inspection-and-licensing/)
 
 ### Same exam, other options
 [Arkansas journeyman Ultimate Combo edition](https://passyourmasterelectricianexam.com/arkansas/journeyman/2026/ultimate-combo/) · [Any-state master Ultimate Combo](https://passyourmasterelectricianexam.com/general/master/2026/)

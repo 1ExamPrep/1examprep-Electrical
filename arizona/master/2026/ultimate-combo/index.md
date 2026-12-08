@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Arizona Master Electrician Exam Prep Study Guides & Code Book Ultimate Combo is built for experienced electricians, qualifying parties, and.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Arizona](https://passyourmasterelectricianexam.com/arizona/master/2026/) /[Master](https://passyourmasterelectricianexam.com/arizona/master/2026/) /[2026](https://passyourmasterelectricianexam.com/arizona/master/2026/) /Ultimate Combo
+[All states](https://passyourmasterelectricianexam.com/) /[Arizona](https://passyourmasterelectricianexam.com/arizona/) /[Master](https://passyourmasterelectricianexam.com/arizona/master/) /[2026](https://passyourmasterelectricianexam.com/arizona/master/2026/) /Ultimate Combo
 
 Arizona · Master · 2026 NEC
 
 # Ultimate Combo
 
 2026 Arizona Master Electrician Exam Prep Study Guides & Code Book Ultimate Combo
-
 $399.95 (was $495.00) Save 19% [Buy now — go to checkout](https://1examprep.com/cart/46453980921913:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Arizona Master Ultimate Combo prepares you for the Arizona master electrician licensing exam with the 2026 Arizona Master Electrician Study Guide, 2026 Electrician Calculations Study Guide, National Electrical Code 2026 paperback with tabs, 2026 Master Electrician Exam Flash Cards and 2026 Master Electrician Exam Questions and Study Guide.
 
 ## Key takeaways
 
@@ -182,6 +183,8 @@ The Arizona R-11 Electrical Residential and C-11 Electrical Commercial content o
 
 Important study areas include general electrical knowledge, service feeders and branch circuits, grounding and bonding, conductors and cables, raceways and boxes, special occupancies and equipment, devices, motors, low voltage, lighting, fire detection and alarm systems, safety, overcurrent protection, and photovoltaics.
 
+## Frequently asked questions: more detail for the Arizona Master Ultimate Combo
+
 ### Does this combo include electrical calculation practice?
 
 Yes. The 2026 Electrician Calculations Study Guide is included to help candidates practice electrical math, formula setup, load calculations, and problem-solving methods.
@@ -193,6 +196,9 @@ This package is designed for experienced electricians, qualifying parties, and e
 ## Other Arizona Master packages
 
 [**Study Guide + Flash Cards** 2026 Arizona Master Electrician Exam Prep and Study Guide + … $109.95](https://passyourmasterelectricianexam.com/arizona/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Arizona Master Electrician Study Guide & National Elect… $249.95](https://passyourmasterelectricianexam.com/arizona/master/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Arizona Master Electrician + Electrician Calculations S… $279.95](https://passyourmasterelectricianexam.com/arizona/master/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Arizona Master Electrician + Electrician Calculations S… $349.95](https://passyourmasterelectricianexam.com/arizona/master/2026/super-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/arizona/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Arizona master license requirements](https://passyourmasterelectricianexam.com/arizona/master/) · [Arizona electrician license overview](https://passyourmasterelectricianexam.com/arizona/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Arizona Registrar of Contractors](https://roc.az.gov/)
 
 ### Same exam, other options
 [Arizona journeyman Ultimate Combo edition](https://passyourmasterelectricianexam.com/arizona/journeyman/2026/ultimate-combo/) · [Any-state master Ultimate Combo](https://passyourmasterelectricianexam.com/general/master/2026/)

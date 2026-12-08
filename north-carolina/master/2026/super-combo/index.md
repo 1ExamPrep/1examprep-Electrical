@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 North Carolina Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo is designed.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[North Carolina](https://passyourmasterelectricianexam.com/north-carolina/master/2026/) /[Master](https://passyourmasterelectricianexam.com/north-carolina/master/2026/) /[2026](https://passyourmasterelectricianexam.com/north-carolina/master/2026/) /Super Combo
+[All states](https://passyourmasterelectricianexam.com/) /[North Carolina](https://passyourmasterelectricianexam.com/north-carolina/) /[Master](https://passyourmasterelectricianexam.com/north-carolina/master/) /[2026](https://passyourmasterelectricianexam.com/north-carolina/master/2026/) /Super Combo
 
 North Carolina · Master · 2026 NEC
 
 # Super Combo
 
 2026 North Carolina Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
-
 $349.95 (was $395.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46213816057913:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 North Carolina Master Super Combo prepares you for the North Carolina master electrician licensing exam with the 2026 North Carolina Master Electrician Study Guide, 2026 Electrician Calculations Study Guide, 2026 Master Electrician Exam Flash Cards, National Electrical Code 2026 paperback and pre-printed NEC tabs.
 
 ## Key takeaways
 
@@ -49,7 +50,9 @@ This Super Combo supports that preparation from several directions. The 2026 Nor
 
 For many electricians, the challenge is not understanding the work in the field. The challenge is applying that knowledge in the format of a timed licensing examination. A question may test a code rule, a calculation method, a wiring method, a service requirement, a grounding and bonding topic, a conductor rule, a fire alarm concept, a plan-reading detail, an estimating issue, or a North Carolina licensing rule. This Super Combo helps candidates study with a more structured system instead of relying on scattered notes, random practice, or last-minute code reading.
 
-This product is based on the 2026 National Electrical Code and is built for candidates who want updated NEC-based study materials. The tabbed NEC supports active code-book study, the North Carolina Master Electrician Study Guide organizes major exam areas, the Electrician Calculations Study Guide strengthens problem-solving practice, and the flash cards help keep important material fresh through short, repeated study sessions.
+## About this package: more detail for the North Carolina Master Super Combo
+
+The North Carolina Master Super Combo is based on the 2026 National Electrical Code and is built for candidates who want updated NEC-based study materials. The tabbed NEC supports active code-book study, the North Carolina Master Electrician Study Guide organizes major exam areas, the Electrician Calculations Study Guide strengthens problem-solving practice, and the flash cards help keep important material fresh through short, repeated study sessions.
 
 ## What You Get
 
@@ -178,6 +181,8 @@ The North Carolina examination handbook lists the National Electrical Code as a 
 
 The exam may include National Electrical Code content, analysis of electrical plans and specifications, estimating of electrical installations, fundamentals of electrical work and equipment, electrical contractors licensing law, Board rules, and contractor business, law, and project management concepts.
 
+## Frequently asked questions: more detail for the North Carolina Master Super Combo
+
 ### FAQ: Why is calculation practice important for this exam?
 
 Calculation practice is important because electrical exams can include load calculations, conductor sizing, branch circuit work, service and feeder calculations, box fill, raceway fill, motor calculations, transformer calculations, electrical theory, and other math-based topics. A dedicated calculations study guide helps candidates practice these skills consistently.
@@ -189,6 +194,9 @@ This Super Combo is designed for electricians preparing for North Carolina elect
 ## Other North Carolina Master packages
 
 [**Study Guide + Flash Cards** 2026 North Carolina Master Electrician Exam Prep and Study G… $109.95](https://passyourmasterelectricianexam.com/north-carolina/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 North Carolina Master Electrician Study Guide & Nationa… $249.95](https://passyourmasterelectricianexam.com/north-carolina/master/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 North Carolina Master Electrician + Electrician Calcula… $279.95](https://passyourmasterelectricianexam.com/north-carolina/master/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 North Carolina Master Electrician Exam Prep Study Guide… $399.95](https://passyourmasterelectricianexam.com/north-carolina/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/north-carolina/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[North Carolina master license requirements](https://passyourmasterelectricianexam.com/north-carolina/master/) · [North Carolina electrician license overview](https://passyourmasterelectricianexam.com/north-carolina/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [North Carolina State Board of Examiners of Electrical Contractors](https://www.ncbeec.org/)
 
 ### Same exam, other options
 [North Carolina journeyman Super Combo edition](https://passyourmasterelectricianexam.com/north-carolina/journeyman/2026/super-combo/) · [Any-state master Super Combo](https://passyourmasterelectricianexam.com/general/master/2026/)

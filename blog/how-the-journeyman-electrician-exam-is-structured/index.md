@@ -12,8 +12,7 @@ October 16, 2026 Pass Your Electrician Exam 4 min read
 
 # How the Journeyman Electrician Exam Is Structured
 
-Question counts, time limits, the content outline, how the pass mark works, and which code articles carry most of the weight on a typical state journeyman exam.
-[journeyman](https://passyourmasterelectricianexam.com/blog/tag/journeyman/) · [exam format](https://passyourmasterelectricianexam.com/blog/tag/exam-format/)
+Question counts, time limits, the content outline, how the pass mark works, and which code articles carry most of the weight on a typical state journeyman exam. [journeyman](https://passyourmasterelectricianexam.com/blog/tag/journeyman/) · [exam format](https://passyourmasterelectricianexam.com/blog/tag/exam-format/)
 
 ## Key takeaways
 
@@ -25,6 +24,8 @@ Question counts, time limits, the content outline, how the pass mark works, and 
 Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 
 Every state writes its own journeyman exam, but they are more alike than different because they are built on the same code and, in most states, delivered by the same handful of testing vendors. If you know the shape of a typical exam you can plan your study around it, then adjust for the details in your own state's candidate bulletin.
+
+Part of our [how to pass the exam guide](https://passyourmasterelectricianexam.com/how-to-pass-the-electrician-exam/), which links every article on the topic.
 
 ## The basics
 

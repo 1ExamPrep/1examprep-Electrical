@@ -8,7 +8,7 @@ description: 2026 journeyman and master electrician exam prep for all 50 states.
 
 # Your state. Your license. 2026 code.
 
-Journeyman and master electrician exam prep for all 50 states, built on the 2026 National Electrical Code. Pick your state and level, then choose how much help you want.
+Journeyman and master electrician exam prep for all 50 states, built on the 2026 National Electrical Code. Pick your state and level, then choose how much help you want. Every package includes the state study guide with 12 practice exams and 2 full-length final exams, and Buy now goes straight to checkout.
 
 ## Key takeaways
 
@@ -107,7 +107,7 @@ Every package starts with the same core: the 2026 state study guide with twelve 
 
 If you already own the current code book with tabs, start with Study Guide + Flash Cards and add the calculations guide if arithmetic under time pressure worries you. If you own nothing yet, the Super Combo is the cheapest way to get the whole paper set, and the Ultimate Combo is the right call if you have more than four weeks before the test and want the online practice. People who fail usually fail on time, not knowledge, so the tabs and the timed practice matter more than the number of books.
 
-### Delivery and what happens after you buy
+## What happens after you buy?
 
 Buy now opens secure checkout at our fulfillment center, 1 Exam Prep. Printed books ship from there; online kits and courses arrive by email after purchase. Prices on this page are pulled from the fulfillment store and the price at checkout is the one that applies. Buying study material does not register you for an exam or make you eligible for one; the state licensing board handles applications, experience hours and scheduling, and the candidate bulletin it publishes tells you which code edition your test is written to.
 
@@ -284,6 +284,13 @@ Each page below lists the 2026 packages for that state and license level, from t
 - **Any state (general)** [Journeyman](https://passyourmasterelectricianexam.com/general/journeyman/2026/) · [Master](https://passyourmasterelectricianexam.com/general/master/2026/)
 
 ## Related pages
+
+### License guides
+
+- [Texas journeyman license requirements](https://passyourmasterelectricianexam.com/texas/journeyman/)
+- [Texas electrician license overview](https://passyourmasterelectricianexam.com/texas/)
+- [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/)
+- [Texas Department of Licensing and Regulation (TDLR)](https://www.tdlr.texas.gov/electricians/elec.htm)
 
 ### Same exam, other options
 

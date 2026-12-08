@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Maryland Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo is designed for.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Maryland](https://passyourmasterelectricianexam.com/maryland/master/2026/) /[Master](https://passyourmasterelectricianexam.com/maryland/master/2026/) /[2026](https://passyourmasterelectricianexam.com/maryland/master/2026/) /Super Combo
+[All states](https://passyourmasterelectricianexam.com/) /[Maryland](https://passyourmasterelectricianexam.com/maryland/) /[Master](https://passyourmasterelectricianexam.com/maryland/master/) /[2026](https://passyourmasterelectricianexam.com/maryland/master/2026/) /Super Combo
 
 Maryland · Master · 2026 NEC
 
 # Super Combo
 
 2026 Maryland Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
-
 $349.95 (was $395.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46213794267193:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Maryland Master Super Combo prepares you for the Maryland master electrician licensing exam with the 2026 Maryland Master Electrician Study Guide, 2026 Electrician Calculations Study Guide, 2026 Master Electrician Exam Flash Cards, National Electrical Code 2026 paperback and pre-printed NEC tabs.
 
 ## Key takeaways
 
@@ -49,7 +50,9 @@ This Super Combo supports that type of preparation from several angles. The 2026
 
 For many electricians, the challenge is not a lack of field knowledge. The challenge is applying that knowledge in the format of a timed licensing exam. Questions may test a definition, a calculation, a wiring method, a service requirement, a conductor rule, a grounding and bonding concept, a special occupancy rule, or a code article that must be located and read carefully. This Super Combo helps you study in a more organized way so you are not relying on scattered notes, random practice, or last-minute review.
 
-This product is based on the 2026 National Electrical Code and is built for candidates who want updated NEC-based study materials. The tabbed NEC helps support reference study and code navigation practice, while the study guides and flash cards give you additional structure for review. Together, these materials help create a more complete preparation system for Maryland Master Electrician study.
+## About this package: more detail for the Maryland Master Super Combo
+
+The Maryland Master Super Combo is based on the 2026 National Electrical Code and is built for candidates who want updated NEC-based study materials. The tabbed NEC helps support reference study and code navigation practice, while the study guides and flash cards give you additional structure for review. Together, these materials help create a more complete preparation system for Maryland Master Electrician study.
 
 ## What You Get
 
@@ -179,6 +182,9 @@ This Super Combo is designed for electricians preparing for Maryland Master Elec
 ## Other Maryland Master packages
 
 [**Study Guide + Flash Cards** 2026 Maryland Master Electrician Exam Prep and Study Guide +… $109.95](https://passyourmasterelectricianexam.com/maryland/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Maryland Master Electrician Study Guide & National Elec… $249.95](https://passyourmasterelectricianexam.com/maryland/master/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Maryland Master Electrician + Electrician Calculations … $279.95](https://passyourmasterelectricianexam.com/maryland/master/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 Maryland Master Electrician Exam Prep Study Guides & Co… $399.95](https://passyourmasterelectricianexam.com/maryland/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/maryland/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Maryland master license requirements](https://passyourmasterelectricianexam.com/maryland/master/) · [Maryland electrician license overview](https://passyourmasterelectricianexam.com/maryland/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Maryland State Board of Electricians](https://www.labor.maryland.gov/license/elec/)
 
 ### Same exam, other options
 [Maryland journeyman Super Combo edition](https://passyourmasterelectricianexam.com/maryland/journeyman/2026/super-combo/) · [Any-state master Super Combo](https://passyourmasterelectricianexam.com/general/master/2026/)

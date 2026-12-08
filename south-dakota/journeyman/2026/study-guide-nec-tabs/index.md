@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 South Dakota Journeyman Electrician Study Guide & National Electrical Code Combo with Tabs is designed for electricians who want a practical.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[South Dakota](https://passyourmasterelectricianexam.com/south-dakota/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/south-dakota/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/south-dakota/journeyman/2026/) /Study Guide + NEC with Tabs
+[All states](https://passyourmasterelectricianexam.com/) /[South Dakota](https://passyourmasterelectricianexam.com/south-dakota/) /[Journeyman](https://passyourmasterelectricianexam.com/south-dakota/journeyman/) /[2026](https://passyourmasterelectricianexam.com/south-dakota/journeyman/2026/) /Study Guide + NEC with Tabs
 
 South Dakota · Journeyman · 2026 NEC
 
 # Study Guide + NEC with Tabs
 
 2026 South Dakota Journeyman Electrician Study Guide & National Electrical Code Combo with Tabs
-
 $249.95 (was $350.00) Save 29% [Buy now — go to checkout](https://1examprep.com/cart/45967728476217:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 South Dakota Journeyman Study Guide + NEC with Tabs prepares you for the South Dakota journeyman electrician licensing exam with the 2026 South Dakota Journeyman Electrician Study Guide, National Electrical Code 2026 paperback and pre-printed NEC tabs. The price is $249.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -48,6 +49,8 @@ The **2026 South Dakota Journeyman Electrician Study Guide** supports exam prepa
 The **National Electrical Code 2026 Paperback with Tabs** gives students the core electrical code reference used for NEC study. The included tabs help organize major NEC sections so students can practice moving through the book more efficiently. For open-book electrical exams, speed and familiarity matter. A student who knows how to use the code book can save valuable time and avoid getting stuck searching through unfamiliar sections.
 
 This package is a strong fit for electrical apprentices approaching the journeyman stage, experienced electricians preparing for licensing, and students who want one combined product that includes both a South Dakota journeyman study guide and the 2026 NEC paperback with tabs. It is also useful for electricians who want to strengthen code-book habits while studying the newer NEC edition.
+
+## About this package: more detail for the South Dakota Journeyman Study Guide + NEC with Tabs
 
 South Dakota currently regulates electrician licensing through the South Dakota Electrical Commission. The Commission’s published exam information states that South Dakota electrical tests moved to the 2023 NEC beginning December 2, 2024. This product is based on the 2026 NEC and is intended for students preparing with the newer code edition, studying updated NEC language, or building code-navigation skills with the 2026 code book. Candidates should use the code edition assigned to their approved examination authorization and study plan.
 
@@ -174,6 +177,9 @@ This combo is designed for apprentices, journeyman candidates, and experienced e
 ## Other South Dakota Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 South Dakota Journeyman Electrician Exam Prep and Study… $109.95](https://passyourmasterelectricianexam.com/south-dakota/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + Calculations + NEC** 2026 South Dakota Journeyman Electrician + Electrician Calcu… $279.95](https://passyourmasterelectricianexam.com/south-dakota/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 South Dakota Journeyman Electrician + Electrician Calcu… $349.95](https://passyourmasterelectricianexam.com/south-dakota/journeyman/2026/super-combo/) · [**Ultimate Combo** 2026 South Dakota Journeyman Electrician Exam Prep Study Gui… $399.95](https://passyourmasterelectricianexam.com/south-dakota/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/south-dakota/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[South Dakota journeyman license requirements](https://passyourmasterelectricianexam.com/south-dakota/journeyman/) · [South Dakota electrician license overview](https://passyourmasterelectricianexam.com/south-dakota/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [South Dakota Electrical Commission](https://dlr.sd.gov/electrical/)
 
 ### Same exam, other options
 [South Dakota master Study Guide + NEC with Tabs edition](https://passyourmasterelectricianexam.com/south-dakota/master/2026/) · [Any-state journeyman Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

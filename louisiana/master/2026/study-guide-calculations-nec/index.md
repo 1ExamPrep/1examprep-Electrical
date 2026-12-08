@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Louisiana Master Electrician + Electrician Calculations Study Guides & National Electrical Code Combo is designed for electricians who want a.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Louisiana](https://passyourmasterelectricianexam.com/louisiana/master/2026/) /[Master](https://passyourmasterelectricianexam.com/louisiana/master/2026/) /[2026](https://passyourmasterelectricianexam.com/louisiana/master/2026/) /Study Guide + Calculations + NEC
+[All states](https://passyourmasterelectricianexam.com/) /[Louisiana](https://passyourmasterelectricianexam.com/louisiana/) /[Master](https://passyourmasterelectricianexam.com/louisiana/master/) /[2026](https://passyourmasterelectricianexam.com/louisiana/master/2026/) /Study Guide + Calculations + NEC
 
 Louisiana · Master · 2026 NEC
 
 # Study Guide + Calculations + NEC
 
 2026 Louisiana Master Electrician + Electrician Calculations Study Guides & National Electrical Code Combo
-
 $279.95 (was $315.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46207317016633:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Louisiana Master Study Guide + Calculations + NEC prepares you for the Louisiana master electrician licensing exam with the 2026 Louisiana Master Electrician Study Guide, 2026 Electrician Calculations Study Guide and National Electrical Code 2026 paperback. The price is $279.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -48,6 +49,8 @@ Louisiana electrical licensing can involve both local and state-level requiremen
 Master electrician exam preparation requires more than field experience. Candidates need to understand how the NEC is organized, how to find code sections quickly, how to apply code language to practical situations, and how to solve electrical calculations accurately. This combo supports that process by combining Louisiana-focused master electrician study, dedicated electrical calculation review, and a current NEC paperback for direct code study.
 
 The Louisiana Master Electrician Study Guide helps organize preparation around master-level electrical concepts and code-based exam review. The Electrician Calculations Study Guide gives candidates extra support with formulas, table use, load calculations, conductor sizing, box fill, conduit fill, service calculations, and other math-based electrical topics. The National Electrical Code 2026 Paperback gives candidates the code reference needed to study article structure, definitions, tables, notes, exceptions, and electrical requirements directly.
+
+## About this package: more detail for the Louisiana Master Study Guide + Calculations + NEC
 
 Electrical exams often test the ability to connect trade knowledge with written code requirements. A question may involve wiring methods, grounding and bonding, overcurrent protection, services, feeders, branch circuits, motors, transformers, special occupancies, safety requirements, diagrams, temporary power, or electrical calculations. A strong study plan should help candidates identify the topic, locate the relevant NEC material, read the question carefully, and apply the correct rule without rushing.
 
@@ -186,6 +189,9 @@ Calculation questions can be challenging and may require formulas, tables, and m
 ## Other Louisiana Master packages
 
 [**Study Guide + Flash Cards** 2026 Louisiana Master Electrician Exam Prep and Study Guide … $109.95](https://passyourmasterelectricianexam.com/louisiana/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Louisiana Master Electrician Study Guide & National Ele… $249.95](https://passyourmasterelectricianexam.com/louisiana/master/2026/study-guide-nec-tabs/) · [**Super Combo** 2026 Louisiana Master Electrician + Electrician Calculations… $349.95](https://passyourmasterelectricianexam.com/louisiana/master/2026/super-combo/) · [**Ultimate Combo** 2026 Louisiana Master Electrician Exam Prep Study Guides & C… $399.95](https://passyourmasterelectricianexam.com/louisiana/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/louisiana/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Louisiana master license requirements](https://passyourmasterelectricianexam.com/louisiana/master/) · [Louisiana electrician license overview](https://passyourmasterelectricianexam.com/louisiana/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Louisiana State Licensing Board for Contractors](https://lslbc.gov/)
 
 ### Same exam, other options
 [Louisiana journeyman Study Guide + Calculations + NEC edition](https://passyourmasterelectricianexam.com/louisiana/journeyman/2026/study-guide-calculations-nec/) · [Any-state master Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/general/master/2026/)

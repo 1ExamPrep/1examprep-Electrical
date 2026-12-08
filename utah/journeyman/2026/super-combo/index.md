@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Utah Journeyman Electrician Super Combo is a complete study bundle for electrical professionals preparing for the Utah Journeyman Electrician.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Utah](https://passyourmasterelectricianexam.com/utah/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/utah/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/utah/journeyman/2026/) /Super Combo
+[All states](https://passyourmasterelectricianexam.com/) /[Utah](https://passyourmasterelectricianexam.com/utah/) /[Journeyman](https://passyourmasterelectricianexam.com/utah/journeyman/) /[2026](https://passyourmasterelectricianexam.com/utah/journeyman/2026/) /Super Combo
 
 Utah · Journeyman · 2026 NEC
 
 # Super Combo
 
 2026 Utah Journeyman Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
-
 $349.95 (was $395.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46213825069113:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Utah Journeyman Super Combo prepares you for the Utah journeyman electrician licensing exam with the 2026 Utah Journeyman Electrician Study Guide, 2026 Electrician Calculations Study Guide, 2026 Journeyman Electrician Exam Flash Cards, National Electrical Code 2026 paperback and pre-printed NEC tabs.
 
 ## Key takeaways
 
@@ -70,7 +71,9 @@ The Utah Electrician Practical Exam includes six modules for journeyman candidat
 
 Utah exam eligibility information identifies two common testing paths for Journeyman Electrician candidates. One path includes completion of a four-year electrical apprenticeship education program with at least 576 classroom hours, or the competency exam equivalence, plus 6,000 hours of electrical experience as a licensed apprentice electrician. Another path allows 16,000 hours of electrical experience as a licensed apprentice electrician. Utah license application requirements also identify 8,000 hours of licensed electrical experience working under the supervision of a licensed journeyman or master electrician as part of the journeyman license path.
 
-This Super Combo is based on the 2026 National Electrical Code for candidates who want current-code study materials, NEC navigation practice, and complete journeyman-level review. Candidates should follow DOPL and the current exam bulletin for the exact code edition used for their scheduled exam.
+## Exam Details: more detail for the Utah Journeyman Super Combo
+
+The Super Combo is based on the 2026 National Electrical Code for candidates who want current-code study materials, NEC navigation practice, and complete journeyman-level review. Candidates should follow DOPL and the current exam bulletin for the exact code edition used for their scheduled exam.
 
 ## Open Book Test
 
@@ -127,6 +130,8 @@ Grounding and bonding are important areas for journeyman exam preparation. Candi
 
 Wiring methods and materials should be studied consistently. Candidates should review conductors, cables, raceways, boxes, fittings, supports, conductor ampacity, insulation types, flexible wiring methods, underground wiring, cabinets, panelboards, switchboards, and installation conditions. These topics appear frequently in electrical work and are central to NEC-based study.
 
+## Test Information and Study Materials: more detail for the Utah Journeyman Super Combo
+
 Motors, transformers, controls, and equipment should also be part of the study routine. Candidates should review motor branch circuits, overload protection, short-circuit and ground-fault protection, disconnecting means, controllers, transformer sizing, transformer protection, luminaires, receptacles, switches, appliances, panelboards, and related installation requirements.
 
 Candidates should also prepare for the practical portion of Utah’s licensing process. Practical preparation should focus on safe work habits, applied electrical knowledge, trade procedures, and the ability to connect code and theory to hands-on tasks. Practical exam readiness comes from both field experience and organized review.
@@ -179,6 +184,8 @@ Utah exam information identifies testing eligibility through completion of a fou
 
 Candidates should study NEC navigation, electrical theory, services, feeders, branch circuits, grounding and bonding, wiring methods, conductors, raceways, boxes, overcurrent protection, motors, transformers, equipment, safety, practical applications, and calculations.
 
+## Frequently asked questions: more detail for the Utah Journeyman Super Combo
+
 ### Why is the Electrician Calculations Study Guide included?
 
 Electrical calculations are important for Utah journeyman-level preparation. The calculations guide helps candidates practice formulas, Ohm’s Law, load-related questions, conductor sizing, motor concepts, transformer concepts, voltage drop, and other math-based topics.
@@ -194,6 +201,9 @@ Yes. This Super Combo is based on the 2026 National Electrical Code and includes
 ## Other Utah Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 Utah Journeyman Electrician Exam Prep and Study Guide +… $109.95](https://passyourmasterelectricianexam.com/utah/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Utah Journeyman Electrician Study Guide & National Elec… $249.95](https://passyourmasterelectricianexam.com/utah/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Utah Journeyman Electrician + Electrician Calculations … $279.95](https://passyourmasterelectricianexam.com/utah/journeyman/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 Utah Journeyman Electrician Exam Prep Study Guides & Co… $399.95](https://passyourmasterelectricianexam.com/utah/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/utah/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Utah journeyman license requirements](https://passyourmasterelectricianexam.com/utah/journeyman/) · [Utah electrician license overview](https://passyourmasterelectricianexam.com/utah/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Utah Division of Professional Licensing](https://commerce.utah.gov/dopl/)
 
 ### Same exam, other options
 [Utah master Super Combo edition](https://passyourmasterelectricianexam.com/utah/master/2026/) · [Any-state journeyman Super Combo](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

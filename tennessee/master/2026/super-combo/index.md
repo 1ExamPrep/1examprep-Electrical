@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Tennessee Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo is designed for.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Tennessee](https://passyourmasterelectricianexam.com/tennessee/master/2026/) /[Master](https://passyourmasterelectricianexam.com/tennessee/master/2026/) /[2026](https://passyourmasterelectricianexam.com/tennessee/master/2026/) /Super Combo
+[All states](https://passyourmasterelectricianexam.com/) /[Tennessee](https://passyourmasterelectricianexam.com/tennessee/) /[Master](https://passyourmasterelectricianexam.com/tennessee/master/) /[2026](https://passyourmasterelectricianexam.com/tennessee/master/2026/) /Super Combo
 
 Tennessee · Master · 2026 NEC
 
 # Super Combo
 
 2026 Tennessee Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
-
 $349.95 (was $395.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46213822251065:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Tennessee Master Super Combo prepares you for the Tennessee master electrician licensing exam with the 2026 Tennessee Master Electrician Study Guide, 2026 Electrician Calculations Study Guide, 2026 Master Electrician Exam Flash Cards, National Electrical Code 2026 paperback and pre-printed NEC tabs.
 
 ## Key takeaways
 
@@ -49,7 +50,9 @@ This Super Combo supports that preparation from several directions. The 2026 Ten
 
 For many electricians, the challenge is not understanding electrical work in the field. The challenge is applying that knowledge in the format of a timed licensing examination. A question may test a code rule, a calculation method, a wiring method, a service requirement, a grounding and bonding topic, a conductor rule, a raceway requirement, a hazardous location rule, a motor concept, a low-voltage system, a safety requirement, or a contractor business responsibility. This Super Combo helps candidates study with a more structured system instead of relying on scattered notes, random practice, or last-minute code reading.
 
-This product is based on the 2026 National Electrical Code and is built for candidates who want updated NEC-based study materials. The tabbed NEC supports active code-book study, the Tennessee Master Electrician Study Guide organizes major exam areas, the Electrician Calculations Study Guide strengthens problem-solving practice, and the flash cards help keep important material fresh through short, repeated study sessions.
+## About this package: more detail for the Tennessee Master Super Combo
+
+The Tennessee Master Super Combo is based on the 2026 National Electrical Code and is built for candidates who want updated NEC-based study materials. The tabbed NEC supports active code-book study, the Tennessee Master Electrician Study Guide organizes major exam areas, the Electrician Calculations Study Guide strengthens problem-solving practice, and the flash cards help keep important material fresh through short, repeated study sessions.
 
 ## What You Get
 
@@ -70,7 +73,9 @@ Tennessee also requires the Business and Law Management examination for contract
 
 The same person is not required to take both the Business and Law exam and the trade exam for a contractor license application. Tennessee allows the qualifying agent process to be used for the entity obtaining the license, and up to two people may take each exam for the company. The qualifying agent may be an owner, full-time employee, or officer, with additional authorization required when the person does not have ownership.
 
-This Super Combo supports master-level Tennessee electrical study by combining broad trade review, dedicated calculation practice, NEC navigation, and flash card repetition. The Tennessee Master Electrician Study Guide helps organize the electrical topics. The Electrician Calculations Study Guide supports math-based preparation. The NEC 2026 paperback with tabs helps build reference familiarity during study, and the Master Electrician Flash Cards reinforce key material through repetition.
+## Exam Details: more detail for the Tennessee Master Super Combo
+
+The Super Combo supports master-level Tennessee electrical study by combining broad trade review, dedicated calculation practice, NEC navigation, and flash card repetition. The Tennessee Master Electrician Study Guide helps organize the electrical topics. The Electrician Calculations Study Guide supports math-based preparation. The NEC 2026 paperback with tabs helps build reference familiarity during study, and the Master Electrician Flash Cards reinforce key material through repetition.
 
 ## Open Book Test
 
@@ -83,6 +88,8 @@ The Tennessee CE – Electrical Contractor reference list includes the National 
 The Tennessee Business and Law Management examination is also identified as open book. The listed reference for that exam is the Contractors’ Guide to Business, Law and Project Management – Tennessee Edition. Business and law candidates must also follow reference rules for highlighting, underlining, indexing, permanent tabs, written notes, and loose or attached papers.
 
 The National Electrical Code 2026 paperback with tabs included in this Super Combo supports open book preparation by helping candidates study the structure of the NEC before exam day. Tabs help organize the code book and make it easier to move between major articles during study. Tabs are most useful when paired with repeated lookup exercises, practice questions, and calculation work. The goal is to build a mental map of the NEC so you can recognize where information is likely to be found and move through the book with more confidence.
+
+## Open Book Test: more detail for the Tennessee Master Super Combo
 
 Open book preparation should also include memory-building. Candidates who recognize formulas, terms, definitions, safety topics, and common electrical concepts quickly have more time for complex code questions. The 2026 Master Electrician Flash Cards help reinforce that recognition through short, repeated review sessions. The study guides and calculations guide add structure so NEC study becomes part of a complete preparation routine rather than the only study tool.
 
@@ -97,6 +104,8 @@ After the required exam path is identified, the qualifying agent registers for t
 After passing the required examinations, the applicant completes the Tennessee contractor license application process through the Board. Tennessee contractor licensing involves the business entity as well as the qualifying agent. The qualifying agent is the person designated to take the examination for the entity obtaining the license and may be an owner, full-time employee, or officer. If the qualifying agent does not have ownership, the Power of Attorney form is used as part of the process.
 
 Applicants should be prepared to complete the Board’s application requirements, provide the required business and financial documentation, select the proper classification, identify the qualifying agent, and follow the Board’s instructions for license issuance. Tennessee also has trade exam waiver agreements with several states for contractor applicants who are actively licensed in participating jurisdictions, but a license from another state does not by itself authorize operation in Tennessee.
+
+## Licensing Steps: more detail for the Tennessee Master Super Combo
 
 The study portion of the licensing path should be treated as a structured project. Candidates should review the content outline, study the 2026 NEC, practice calculations, work through electrical trade topics, review business and law subjects, and use flash cards for repeated reinforcement. Consistent preparation helps candidates approach Tennessee electrical contractor and master-level electrical study with more organization and confidence.
 
@@ -134,6 +143,8 @@ For calculations, write out each step. Electrical calculation mistakes often hap
 For safety preparation, review OSHA construction safety topics and NFPA 70E workplace electrical safety concepts. The Tennessee CE – Electrical Contractor content outline includes OSHA and NFPA 70E safety, so candidates should include safety review in the study schedule instead of focusing only on NEC lookup questions.
 
 For business and law preparation, review licensing requirements, estimating and bidding, business organization, financial management, tax laws, labor laws, project management, lien law, contracts, risk management, environmental topics, and safety. Contractor licensing requires both trade competence and business responsibility, so the Business and Law exam deserves its own study time.
+
+## Test Information and Study Materials: more detail for the Tennessee Master Super Combo
 
 For open book preparation, use the NEC actively during study. Practice locating sections, reading tables, and confirming answers in the code book. Then practice some questions without immediately opening the code book so you can build recognition. The stronger your recall becomes, the more time you can save during questions that require deeper code lookup.
 
@@ -185,6 +196,8 @@ Yes. Tennessee contractor applicants are required to take the Tennessee Business
 
 The content outline includes general knowledge and electrical installation requirements, building code requirements, services, feeders, branch circuits, overcurrent protection, grounding and bonding, conductors and cables, raceways and boxes, hazardous locations, special occupancies, special equipment, low voltage, alarms, signaling systems, communications, lighting, signs, general-use equipment, OSHA and NFPA 70E safety, motors, transformers, and generators.
 
+## Frequently asked questions: more detail for the Tennessee Master Super Combo
+
 ### FAQ: Who should use this Super Combo?
 
 This Super Combo is designed for electricians preparing for Tennessee master electrician or electrical contractor study based on the 2026 NEC, especially candidates who want study guides, calculation practice, a tabbed NEC book, and flash cards in one organized package.
@@ -192,6 +205,9 @@ This Super Combo is designed for electricians preparing for Tennessee master ele
 ## Other Tennessee Master packages
 
 [**Study Guide + Flash Cards** 2026 Tennessee Master Electrician Exam Prep and Study Guide … $109.95](https://passyourmasterelectricianexam.com/tennessee/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Tennessee Master Electrician Study Guide & National Ele… $249.95](https://passyourmasterelectricianexam.com/tennessee/master/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Tennessee Master Electrician + Electrician Calculations… $279.95](https://passyourmasterelectricianexam.com/tennessee/master/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 Tennessee Master Electrician Exam Prep Study Guides & C… $399.95](https://passyourmasterelectricianexam.com/tennessee/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/tennessee/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Tennessee master license requirements](https://passyourmasterelectricianexam.com/tennessee/master/) · [Tennessee electrician license overview](https://passyourmasterelectricianexam.com/tennessee/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Tennessee Board for Licensing Contractors](https://www.tn.gov/commerce/regboards/contractors.html)
 
 ### Same exam, other options
 [Tennessee journeyman Super Combo edition](https://passyourmasterelectricianexam.com/tennessee/journeyman/2026/super-combo/) · [Any-state master Super Combo](https://passyourmasterelectricianexam.com/general/master/2026/)

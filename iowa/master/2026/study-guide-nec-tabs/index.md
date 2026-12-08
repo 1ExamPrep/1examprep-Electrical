@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Iowa Master Electrician Study Guide & National Electrical Code Combo with Tabs is designed for electricians preparing for Iowa Master Electrician.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Iowa](https://passyourmasterelectricianexam.com/iowa/master/2026/) /[Master](https://passyourmasterelectricianexam.com/iowa/master/2026/) /[2026](https://passyourmasterelectricianexam.com/iowa/master/2026/) /Study Guide + NEC with Tabs
+[All states](https://passyourmasterelectricianexam.com/) /[Iowa](https://passyourmasterelectricianexam.com/iowa/) /[Master](https://passyourmasterelectricianexam.com/iowa/master/) /[2026](https://passyourmasterelectricianexam.com/iowa/master/2026/) /Study Guide + NEC with Tabs
 
 Iowa · Master · 2026 NEC
 
 # Study Guide + NEC with Tabs
 
 2026 Iowa Master Electrician Study Guide & National Electrical Code Combo with Tabs
-
 $249.95 (was $350.00) Save 29% [Buy now — go to checkout](https://1examprep.com/cart/45973985427513:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Iowa Master Study Guide + NEC with Tabs prepares you for the Iowa master electrician licensing exam with the 2026 Iowa Master Electrician Study Guide, National Electrical Code 2026 paperback and pre-printed NEC tabs. The price is $249.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -181,6 +182,9 @@ This combo is intended for Iowa master electrician candidates, journeyman electr
 ## Other Iowa Master packages
 
 [**Study Guide + Flash Cards** 2026 Iowa Master Electrician Exam Prep and Study Guide + Fla… $109.95](https://passyourmasterelectricianexam.com/iowa/master/2026/study-guide-flash-cards/) · [**Study Guide + Calculations + NEC** 2026 Iowa Master Electrician + Electrician Calculations Stud… $279.95](https://passyourmasterelectricianexam.com/iowa/master/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Iowa Master Electrician + Electrician Calculations Stud… $349.95](https://passyourmasterelectricianexam.com/iowa/master/2026/super-combo/) · [**Ultimate Combo** 2026 Iowa Master Electrician Exam Prep Study Guides & Code B… $399.95](https://passyourmasterelectricianexam.com/iowa/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/iowa/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Iowa master license requirements](https://passyourmasterelectricianexam.com/iowa/master/) · [Iowa electrician license overview](https://passyourmasterelectricianexam.com/iowa/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Iowa Electrical Examining Board (DIAL)](https://dial.iowa.gov/)
 
 ### Same exam, other options
 [Iowa journeyman Study Guide + NEC with Tabs edition](https://passyourmasterelectricianexam.com/iowa/journeyman/2026/study-guide-nec-tabs/) · [Any-state master Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/general/master/2026/)

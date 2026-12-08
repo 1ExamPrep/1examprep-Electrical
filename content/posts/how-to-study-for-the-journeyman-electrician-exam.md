@@ -1,4 +1,5 @@
 ---
+metatitle: How to Study for the Journeyman Electrician Exam: 6 Weeks
 title: How to Study for the Journeyman Electrician Exam: A 6-Week Plan
 date: 2026-10-16
 author: Pass Your Electrician Exam

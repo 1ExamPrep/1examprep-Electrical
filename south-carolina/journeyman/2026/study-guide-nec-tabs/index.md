@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 South Carolina Journeyman Electrician Study Guide & National Electrical Code Combo with Tabs is built for electricians who want a focused, organized.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[South Carolina](https://passyourmasterelectricianexam.com/south-carolina/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/south-carolina/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/south-carolina/journeyman/2026/) /Study Guide + NEC with Tabs
+[All states](https://passyourmasterelectricianexam.com/) /[South Carolina](https://passyourmasterelectricianexam.com/south-carolina/) /[Journeyman](https://passyourmasterelectricianexam.com/south-carolina/journeyman/) /[2026](https://passyourmasterelectricianexam.com/south-carolina/journeyman/2026/) /Study Guide + NEC with Tabs
 
 South Carolina · Journeyman · 2026 NEC
 
 # Study Guide + NEC with Tabs
 
 2026 South Carolina Journeyman Electrician Study Guide & National Electrical Code Combo with Tabs
-
 $249.95 (was $350.00) Save 29% [Buy now — go to checkout](https://1examprep.com/cart/45967725330489:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 South Carolina Journeyman Study Guide + NEC with Tabs prepares you for the South Carolina journeyman electrician licensing exam with the 2026 South Carolina Journeyman Electrician Study Guide, National Electrical Code 2026 paperback and pre-printed NEC tabs. The price is $249.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -162,6 +163,8 @@ Start by reviewing the study guide topics, then use the NEC to locate the code s
 
 No. This product is a study and preparation resource. Passing depends on the candidate’s experience, study time, understanding of electrical concepts, ability to use the NEC, and performance on exam day.
 
+## Frequently asked questions: more detail for the South Carolina Journeyman Study Guide + NEC with Tabs
+
 ### FAQ: Is this product useful for experienced electricians?
 
 Yes. Experienced electricians often know the work but still need practice with exam-style questions, code lookup, timed testing, and NEC wording. This combo helps turn field knowledge into organized exam preparation.
@@ -169,6 +172,9 @@ Yes. Experienced electricians often know the work but still need practice with e
 ## Other South Carolina Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 South Carolina Journeyman Electrician Exam Prep and Stu… $109.95](https://passyourmasterelectricianexam.com/south-carolina/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + Calculations + NEC** 2026 South Carolina Journeyman Electrician + Electrician Cal… $279.95](https://passyourmasterelectricianexam.com/south-carolina/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 South Carolina Journeyman Electrician + Electrician Cal… $349.95](https://passyourmasterelectricianexam.com/south-carolina/journeyman/2026/super-combo/) · [**Ultimate Combo** 2026 South Carolina Journeyman Electrician Exam Prep Study G… $399.95](https://passyourmasterelectricianexam.com/south-carolina/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/south-carolina/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[South Carolina journeyman license requirements](https://passyourmasterelectricianexam.com/south-carolina/journeyman/) · [South Carolina electrician license overview](https://passyourmasterelectricianexam.com/south-carolina/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [South Carolina Contractor's Licensing Board (LLR)](https://llr.sc.gov/clb/)
 
 ### Same exam, other options
 [South Carolina master Study Guide + NEC with Tabs edition](https://passyourmasterelectricianexam.com/south-carolina/master/2026/) · [Any-state journeyman Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

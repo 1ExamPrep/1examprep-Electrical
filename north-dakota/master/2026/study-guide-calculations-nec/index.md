@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 North Dakota Master Electrician + Electrician Calculations Study Guides & National Electrical Code Combo is designed for electricians who want a.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[North Dakota](https://passyourmasterelectricianexam.com/north-dakota/master/2026/) /[Master](https://passyourmasterelectricianexam.com/north-dakota/master/2026/) /[2026](https://passyourmasterelectricianexam.com/north-dakota/master/2026/) /Study Guide + Calculations + NEC
+[All states](https://passyourmasterelectricianexam.com/) /[North Dakota](https://passyourmasterelectricianexam.com/north-dakota/) /[Master](https://passyourmasterelectricianexam.com/north-dakota/master/) /[2026](https://passyourmasterelectricianexam.com/north-dakota/master/2026/) /Study Guide + Calculations + NEC
 
 North Dakota · Master · 2026 NEC
 
 # Study Guide + Calculations + NEC
 
 2026 North Dakota Master Electrician + Electrician Calculations Study Guides & National Electrical Code Combo
-
 $279.95 (was $315.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46207391629369:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 North Dakota Master Study Guide + Calculations + NEC prepares you for the North Dakota master electrician licensing exam with the 2026 North Dakota Master Electrician Study Guide, 2026 Electrician Calculations Study Guide and National Electrical Code 2026 paperback.
 
 ## Key takeaways
 
@@ -48,6 +49,8 @@ North Dakota electrical licensing is administered through the North Dakota State
 Master electrician exam preparation requires more than jobsite experience. A candidate may have years of electrical work behind them, but the exam still requires careful reading, accurate code interpretation, efficient reference use, time management, and consistent calculation habits. This combo supports that preparation by pairing a North Dakota-focused master electrician study guide with a dedicated electrician calculations guide and the 2026 NEC paperback.
 
 The North Dakota Master Electrician Study Guide helps organize review around master-level electrical concepts, NEC-based exam topics, and trade knowledge commonly tested on electrical exams. The Electrician Calculations Study Guide gives candidates additional support with electrical math, Ohm’s Law, load calculations, conductor sizing, box fill, raceway fill, motor calculations, transformer calculations, service calculations, feeder calculations, demand factors, and NEC table use. The National Electrical Code 2026 Paperback gives candidates the code reference needed to study definitions, article structure, tables, notes, exceptions, and electrical requirements directly from the code book.
+
+## About this package: more detail for the North Dakota Master Study Guide + Calculations + NEC
 
 Electrical exams often test the ability to connect field knowledge with exact code language. A question may involve wiring and protection, wiring methods and materials, grounding and bonding, overcurrent protection, services, feeders, branch circuits, equipment for general use, special occupancies, special equipment, special conditions, communication systems, motors, transformers, safety requirements, or electrical calculations. A strong study plan helps candidates identify the topic, locate the right code material, read the question carefully, and apply the correct rule.
 
@@ -188,6 +191,9 @@ No. No study product can guarantee a passing score or licensing approval. This c
 ## Other North Dakota Master packages
 
 [**Study Guide + Flash Cards** 2026 North Dakota Master Electrician Exam Prep and Study Gui… $109.95](https://passyourmasterelectricianexam.com/north-dakota/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 North Dakota Master Electrician Study Guide & National … $249.95](https://passyourmasterelectricianexam.com/north-dakota/master/2026/study-guide-nec-tabs/) · [**Super Combo** 2026 North Dakota Master Electrician + Electrician Calculati… $349.95](https://passyourmasterelectricianexam.com/north-dakota/master/2026/super-combo/) · [**Ultimate Combo** 2026 North Dakota Master Electrician Exam Prep Study Guides … $399.95](https://passyourmasterelectricianexam.com/north-dakota/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/north-dakota/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[North Dakota master license requirements](https://passyourmasterelectricianexam.com/north-dakota/master/) · [North Dakota electrician license overview](https://passyourmasterelectricianexam.com/north-dakota/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [North Dakota State Electrical Board](https://www.ndseb.com/)
 
 ### Same exam, other options
 [North Dakota journeyman Study Guide + Calculations + NEC edition](https://passyourmasterelectricianexam.com/north-dakota/journeyman/2026/study-guide-calculations-nec/) · [Any-state master Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/general/master/2026/)

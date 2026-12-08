@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Alaska Journeyman Electrician + Electrician Calculations Study Guides & National Electrical Code Combo is designed for electricians preparing for.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Alaska](https://passyourmasterelectricianexam.com/alaska/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/alaska/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/alaska/journeyman/2026/) /Study Guide + Calculations + NEC
+[All states](https://passyourmasterelectricianexam.com/) /[Alaska](https://passyourmasterelectricianexam.com/alaska/) /[Journeyman](https://passyourmasterelectricianexam.com/alaska/journeyman/) /[2026](https://passyourmasterelectricianexam.com/alaska/journeyman/2026/) /Study Guide + Calculations + NEC
 
 Alaska · Journeyman · 2026 NEC
 
 # Study Guide + Calculations + NEC
 
 2026 Alaska Journeyman Electrician + Electrician Calculations Study Guides & National Electrical Code Combo
-
 $279.95 (was $315.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46207217074233:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Alaska Journeyman Study Guide + Calculations + NEC prepares you for the Alaska journeyman electrician licensing exam with the 2026 Alaska Journeyman Electrician Study Guide, 2026 Electrician Calculations Study Guide and National Electrical Code 2026 paperback. The price is $279.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -182,6 +183,9 @@ A strong study plan rotates between trade review, NEC navigation, and calculatio
 ## Other Alaska Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 Alaska Journeyman Electrician Exam Prep and Study Guide… $109.95](https://passyourmasterelectricianexam.com/alaska/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Alaska Journeyman Electrician Study Guide & National El… $249.95](https://passyourmasterelectricianexam.com/alaska/journeyman/2026/study-guide-nec-tabs/) · [**Super Combo** 2026 Alaska Journeyman Electrician + Electrician Calculation… $349.95](https://passyourmasterelectricianexam.com/alaska/journeyman/2026/super-combo/) · [**Ultimate Combo** 2026 Alaska Journeyman Electrician Exam Prep Study Guides & … $399.95](https://passyourmasterelectricianexam.com/alaska/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/alaska/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Alaska journeyman license requirements](https://passyourmasterelectricianexam.com/alaska/journeyman/) · [Alaska electrician license overview](https://passyourmasterelectricianexam.com/alaska/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Alaska Department of Labor and Workforce Development](https://labor.alaska.gov/)
 
 ### Same exam, other options
 [Alaska master Study Guide + Calculations + NEC edition](https://passyourmasterelectricianexam.com/alaska/master/2026/) · [Any-state journeyman Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/general/journeyman/2026/)
