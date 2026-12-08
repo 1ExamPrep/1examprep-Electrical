@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Maine Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo is built for candidates preparing for the Maine Journeyman.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Maine](https://passyourmasterelectricianexam.com/maine/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/maine/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/maine/journeyman/2026/) /Ultimate Combo
+[All states](https://passyourmasterelectricianexam.com/) /[Maine](https://passyourmasterelectricianexam.com/maine/) /[Journeyman](https://passyourmasterelectricianexam.com/maine/journeyman/) /[2026](https://passyourmasterelectricianexam.com/maine/journeyman/2026/) /Ultimate Combo
 
 Maine · Journeyman · 2026 NEC
 
 # Ultimate Combo
 
 2026 Maine Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo
-
 $399.95 (was $495.00) Save 19% [Buy now — go to checkout](https://1examprep.com/cart/46454034137145:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Maine Journeyman Ultimate Combo prepares you for the Maine journeyman electrician licensing exam with the 2026 Maine Journeyman Electrician Study Guide, 2026 Electrician Calculations Study Guide, National Electrical Code 2026 paperback with tabs, 2026 Journeyman Electrician Exam Flash Cards and 2026 Journeyman Electrician Exam Questions and Study Guide.
 
 ## Key takeaways
 
@@ -127,6 +128,8 @@ The 2026 Journeyman Electrician Flash Cards are useful for short study sessions 
 
 The 2026 Journeyman Electrician Exam Questions and Study Guide - Online Test Success Kit provides practice with exam-style questions. Practice questions help candidates identify weak areas, improve timing, and become more comfortable with the way electrical licensing questions are written. Missed questions should be used as study opportunities by reviewing the related topic, studying the reason behind the answer, and practicing similar questions.
 
+## Test Information and Study Materials: more detail for the Maine Journeyman Ultimate Combo
+
 A strong study routine should combine reading, calculation drills, flash-card review, NEC study, and timed online practice. For Maine candidates, closed book readiness should be a major part of preparation. The goal is to understand the material well enough to answer accurately without relying on exam-room reference lookup.
 
 ## How Pass Your Electrician Exam Helps You Reach Your Goal
@@ -178,6 +181,9 @@ Maine has multiple qualifying pathways. One pathway includes at least 8,000 hour
 ## Other Maine Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 Maine Journeyman Electrician Exam Prep and Study Guide … $109.95](https://passyourmasterelectricianexam.com/maine/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Maine Journeyman Electrician Study Guide & National Ele… $249.95](https://passyourmasterelectricianexam.com/maine/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Maine Journeyman Electrician + Electrician Calculations… $279.95](https://passyourmasterelectricianexam.com/maine/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Maine Journeyman Electrician + Electrician Calculations… $349.95](https://passyourmasterelectricianexam.com/maine/journeyman/2026/super-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/maine/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Maine journeyman license requirements](https://passyourmasterelectricianexam.com/maine/journeyman/) · [Maine electrician license overview](https://passyourmasterelectricianexam.com/maine/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Maine Electricians' Examining Board](https://www.maine.gov/pfr/professionallicensing/professions/electricians/licensing)
 
 ### Same exam, other options
 [Maine master Ultimate Combo edition](https://passyourmasterelectricianexam.com/maine/master/2026/) · [Any-state journeyman Ultimate Combo](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

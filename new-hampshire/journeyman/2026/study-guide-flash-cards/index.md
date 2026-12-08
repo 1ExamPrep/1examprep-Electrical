@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: 2026 New Hampshire Journeyman Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams + 2 Full Final Exams: Trusted by 50k Electricians.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[New Hampshire](https://passyourmasterelectricianexam.com/new-hampshire/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/new-hampshire/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/new-hampshire/journeyman/2026/) /Study Guide + Flash Cards
+[All states](https://passyourmasterelectricianexam.com/) /[New Hampshire](https://passyourmasterelectricianexam.com/new-hampshire/) /[Journeyman](https://passyourmasterelectricianexam.com/new-hampshire/journeyman/) /[2026](https://passyourmasterelectricianexam.com/new-hampshire/journeyman/2026/) /Study Guide + Flash Cards
 
 New Hampshire · Journeyman · 2026 NEC
 
 # Study Guide + Flash Cards
 
 2026 New Hampshire Journeyman Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams +2 Full Final Exams
-
 $109.95 (was $125.00) Save 12% [Buy now — go to checkout](https://1examprep.com/cart/45937201086521:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 New Hampshire Journeyman Study Guide + Flash Cards prepares you for the New Hampshire journeyman electrician licensing exam with the 2026 New Hampshire Journeyman Electrician Exam Prep and Study Guide and 2026 Journeyman Electrician Exam Flash Cards. The price is $109.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -130,6 +131,8 @@ The 2026 New Hampshire Journeyman Electrician Exam Prep and Study Guide + Flash 
 
 **Electrical theory and calculations** should receive consistent attention. Students should review voltage, current, resistance, power, Ohm’s Law, Watt’s Law, series circuits, parallel circuits, load calculations, conductor sizing, motor calculations, transformer concepts, voltage drop concepts, and the basic math skills needed for electrical work.
 
+## Test Information and Study Materials: more detail for the New Hampshire Journeyman Study Guide + Flash Cards
+
 **Services, feeders, and branch circuits** are major areas of journeyman exam preparation. Students should understand how each system is defined, how conductors are selected, how overcurrent protection applies, and how grounding and bonding rules affect installation decisions.
 
 **Wiring methods and materials** should receive steady review because these topics are central to journeyman-level electrical work. Students should study conductor types, raceway applications, cable assemblies, box rules, fittings, enclosures, installation conditions, and common NEC rules that affect field installations.
@@ -192,6 +195,8 @@ Students should study the National Electrical Code, electrical theory, calculati
 
 The common New Hampshire journeyman pathway includes approximately 8,000 hours of qualifying supervised electrical experience, along with the required application, examination, and licensing steps established by the Electricians’ Board.
 
+## Frequently asked questions: more detail for the New Hampshire Journeyman Study Guide + Flash Cards
+
 ### Does this combo replace the New Hampshire licensing application?
 
 No. This is an exam-prep product. Candidates must follow the New Hampshire Office of Professional Licensure and Certification application process, qualification requirements, examination instructions, and licensing rules.
@@ -199,6 +204,9 @@ No. This is an exam-prep product. Candidates must follow the New Hampshire Offic
 ## Other New Hampshire Journeyman packages
 
 [**Study Guide + NEC with Tabs** 2026 New Hampshire Journeyman Electrician Study Guide & Nati… $249.95](https://passyourmasterelectricianexam.com/new-hampshire/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 New Hampshire Journeyman Electrician + Electrician Calc… $279.95](https://passyourmasterelectricianexam.com/new-hampshire/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 New Hampshire Journeyman Electrician + Electrician Calc… $349.95](https://passyourmasterelectricianexam.com/new-hampshire/journeyman/2026/super-combo/) · [**Ultimate Combo** 2026 New Hampshire Journeyman Electrician Exam Prep Study Gu… $399.95](https://passyourmasterelectricianexam.com/new-hampshire/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/new-hampshire/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[New Hampshire journeyman license requirements](https://passyourmasterelectricianexam.com/new-hampshire/journeyman/) · [New Hampshire electrician license overview](https://passyourmasterelectricianexam.com/new-hampshire/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [New Hampshire Board of Electricians](https://www.oplc.nh.gov/electricians-board)
 
 ### Same exam, other options
 [New Hampshire master Study Guide + Flash Cards edition](https://passyourmasterelectricianexam.com/new-hampshire/master/2026/) · [Any-state journeyman Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

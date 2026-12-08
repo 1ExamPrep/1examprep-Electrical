@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Minnesota Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo is designed for.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Minnesota](https://passyourmasterelectricianexam.com/minnesota/master/2026/) /[Master](https://passyourmasterelectricianexam.com/minnesota/master/2026/) /[2026](https://passyourmasterelectricianexam.com/minnesota/master/2026/) /Super Combo
+[All states](https://passyourmasterelectricianexam.com/) /[Minnesota](https://passyourmasterelectricianexam.com/minnesota/) /[Master](https://passyourmasterelectricianexam.com/minnesota/master/) /[2026](https://passyourmasterelectricianexam.com/minnesota/master/2026/) /Super Combo
 
 Minnesota · Master · 2026 NEC
 
 # Super Combo
 
 2026 Minnesota Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
-
 $349.95 (was $395.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46213807374393:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Minnesota Master Super Combo prepares you for the Minnesota master electrician licensing exam with the 2026 Minnesota Master Electrician Study Guide, 2026 Electrician Calculations Study Guide, 2026 Master Electrician Exam Flash Cards, National Electrical Code 2026 paperback and pre-printed NEC tabs.
 
 ## Key takeaways
 
@@ -168,6 +169,9 @@ This Super Combo is designed for electricians preparing for Minnesota Master Ele
 ## Other Minnesota Master packages
 
 [**Study Guide + Flash Cards** 2026 Minnesota Master Electrician Exam Prep and Study Guide … $109.95](https://passyourmasterelectricianexam.com/minnesota/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Minnesota Master Electrician Study Guide & National Ele… $249.95](https://passyourmasterelectricianexam.com/minnesota/master/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Minnesota Master Electrician + Electrician Calculations… $279.95](https://passyourmasterelectricianexam.com/minnesota/master/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 Minnesota Master Electrician Exam Prep Study Guides & C… $399.95](https://passyourmasterelectricianexam.com/minnesota/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/minnesota/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Minnesota master license requirements](https://passyourmasterelectricianexam.com/minnesota/master/) · [Minnesota electrician license overview](https://passyourmasterelectricianexam.com/minnesota/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Minnesota Department of Labor and Industry](https://www.dli.mn.gov/)
 
 ### Same exam, other options
 [Minnesota journeyman Super Combo edition](https://passyourmasterelectricianexam.com/minnesota/journeyman/2026/super-combo/) · [Any-state master Super Combo](https://passyourmasterelectricianexam.com/general/master/2026/)

@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 North Dakota Journeyman Electrician Super Combo is a complete study bundle for electrical professionals preparing for the North Dakota Journeyman.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[North Dakota](https://passyourmasterelectricianexam.com/north-dakota/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/north-dakota/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/north-dakota/journeyman/2026/) /Super Combo
+[All states](https://passyourmasterelectricianexam.com/) /[North Dakota](https://passyourmasterelectricianexam.com/north-dakota/) /[Journeyman](https://passyourmasterelectricianexam.com/north-dakota/journeyman/) /[2026](https://passyourmasterelectricianexam.com/north-dakota/journeyman/2026/) /Super Combo
 
 North Dakota · Journeyman · 2026 NEC
 
 # Super Combo
 
 2026 North Dakota Journeyman Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
-
 $349.95 (was $395.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/45302377840697:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 North Dakota Journeyman Super Combo prepares you for the North Dakota journeyman electrician licensing exam with the 2026 North Dakota Journeyman Electrician Study Guide, 2026 Electrician Calculations Study Guide, 2026 Journeyman Electrician Exam Flash Cards, National Electrical Code 2026 paperback and pre-printed NEC tabs.
 
 ## Key takeaways
 
@@ -46,6 +47,8 @@ North Dakota electrician licensing is administered by the North Dakota State Ele
 This Super Combo is built for candidates who want one coordinated preparation package instead of separate resources that do not work together. The North Dakota Journeyman Electrician Study Guide helps organize exam preparation around journeyman-level electrical topics. The Electrician Calculations Study Guide gives focused support for Ohm’s Law, formulas, load-related questions, conductor sizing, motor concepts, transformer concepts, and other math-based subjects. The 2026 NEC paperback with tabs helps candidates build code navigation skill. The 2026 Journeyman Electrician Flash Cards add quick review for formulas, definitions, NEC topics, electrical theory, and exam-style recall.
 
 Many journeyman electrician candidates already have hands-on experience in the trade, but a licensing examination requires a different type of readiness. Field experience helps candidates understand real electrical work, but an exam requires careful reading, topic recognition, reference navigation, calculations, and time management. A candidate must be able to identify what the question is asking, locate or understand the correct rule, interpret the code language, and select the best answer under exam conditions.
+
+## About this package: more detail for the North Dakota Journeyman Super Combo
 
 The included National Electrical Code 2026 Paperback with Tabs supports study by helping candidates practice movement through the NEC. Candidates can use it to review definitions, chapters, articles, tables, notes, exceptions, wiring methods, grounding and bonding rules, service requirements, feeder and branch circuit rules, conductor requirements, equipment rules, motors, special occupancies, and special equipment. Strong code familiarity is one of the most important skills for journeyman electrician exam preparation.
 
@@ -123,6 +126,8 @@ Services, feeders, and branch circuits should receive careful attention. Candida
 
 Grounding and bonding are important areas for journeyman exam preparation. Candidates should review grounding electrode systems, equipment grounding conductors, bonding jumpers, raceway bonding, panel bonding, grounded conductors, separately derived systems, and related safety requirements. Grounding and bonding questions often require careful reading because similar terms can lead to different code requirements.
 
+## Test Information and Study Materials: more detail for the North Dakota Journeyman Super Combo
+
 Wiring methods and materials should be studied consistently. Candidates should review conductors, cables, raceways, boxes, fittings, supports, conductor ampacity, insulation types, flexible wiring methods, underground wiring, and installation conditions. These topics appear frequently in electrical work and are central to NEC-based study.
 
 Motors, transformers, controls, and equipment should also be part of the study routine. Candidates should review motor branch circuits, overload protection, short-circuit and ground-fault protection, disconnecting means, controllers, transformer sizing, transformer protection, luminaires, receptacles, switches, appliances, panelboards, and related installation requirements.
@@ -181,6 +186,8 @@ A Journeyman electrician must complete 8,000 hours of qualifying experience, whi
 
 Yes. The Board may grant 2,000 hours of credit for a graduate of a two-year or longer electrical school accepted by the Board.
 
+## Frequently asked questions: more detail for the North Dakota Journeyman Super Combo
+
 ### Why is the Electrician Calculations Study Guide included?
 
 Electrical calculations are important for journeyman-level preparation. The calculations guide helps candidates practice formulas, Ohm’s Law, load-related questions, conductor sizing, motor concepts, transformer concepts, voltage drop, and other math-based topics.
@@ -192,6 +199,9 @@ Yes. This Super Combo is based on the 2026 National Electrical Code and includes
 ## Other North Dakota Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 North Dakota Journeyman Electrician Exam Prep and Study… $109.95](https://passyourmasterelectricianexam.com/north-dakota/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 North Dakota Journeyman Electrician Study Guide & Natio… $249.95](https://passyourmasterelectricianexam.com/north-dakota/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 North Dakota Journeyman Electrician + Electrician Calcu… $279.95](https://passyourmasterelectricianexam.com/north-dakota/journeyman/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 North Dakota Journeyman Electrician Exam Prep Study Gui… $399.95](https://passyourmasterelectricianexam.com/north-dakota/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/north-dakota/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[North Dakota journeyman license requirements](https://passyourmasterelectricianexam.com/north-dakota/journeyman/) · [North Dakota electrician license overview](https://passyourmasterelectricianexam.com/north-dakota/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [North Dakota State Electrical Board](https://www.ndseb.com/)
 
 ### Same exam, other options
 [North Dakota master Super Combo edition](https://passyourmasterelectricianexam.com/north-dakota/master/2026/) · [Any-state journeyman Super Combo](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

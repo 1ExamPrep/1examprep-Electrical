@@ -189,6 +189,8 @@ updated: 2026-10-18
   </div>
 </div>
 
+<h2>More questions about the master electrician exam</h2>
+
 <div class="bh-faq__item" id="bh-faq-5">
   <button class="bh-faq__q" type="button" aria-expanded="false" aria-controls="bh-faq-5-a">Why is the business and project management section important?</button>
   <div class="bh-faq__a" id="bh-faq-5-a" role="region">

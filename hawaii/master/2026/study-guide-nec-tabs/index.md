@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Hawaii Master Electrician Study Guide & National Electrical Code Combo with Tabs is designed for electrical professionals preparing for Hawaii.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Hawaii](https://passyourmasterelectricianexam.com/hawaii/master/2026/) /[Master](https://passyourmasterelectricianexam.com/hawaii/master/2026/) /[2026](https://passyourmasterelectricianexam.com/hawaii/master/2026/) /Study Guide + NEC with Tabs
+[All states](https://passyourmasterelectricianexam.com/) /[Hawaii](https://passyourmasterelectricianexam.com/hawaii/) /[Master](https://passyourmasterelectricianexam.com/hawaii/master/) /[2026](https://passyourmasterelectricianexam.com/hawaii/master/2026/) /Study Guide + NEC with Tabs
 
 Hawaii · Master · 2026 NEC
 
 # Study Guide + NEC with Tabs
 
 2026 Hawaii Master Electrician Study Guide & National Electrical Code Combo with Tabs
-
 $249.95 (was $350.00) Save 29% [Buy now — go to checkout](https://1examprep.com/cart/45967763537977:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Hawaii Master Study Guide + NEC with Tabs prepares you for the Hawaii master electrician licensing exam with the 2026 Hawaii Master Electrician Study Guide, National Electrical Code 2026 paperback and pre-printed NEC tabs. The price is $249.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -47,7 +48,9 @@ Electrical exam preparation is different from ordinary trade reading. A candidat
 
 The tabbed NEC is a valuable tool for students who want to become more comfortable with code lookup. Tabs can help students move more quickly between major chapters, articles, definitions, tables, and commonly used sections. The goal is not only to own the NEC, but to know how to use it. Timed electrical exams reward students who can identify the subject of a question, find the correct section, understand the language, and apply the rule accurately.
 
-This combo is a strong fit for experienced electricians, journey worker electricians, supervising electrician candidates, electrical supervisors, and trade professionals who want a book-based study package centered on the 2026 NEC. It is also useful for students who want to strengthen their NEC skills for long-term electrical work, code compliance, estimating, project supervision, and field decision-making.
+## About this package: more detail for the Hawaii Master Study Guide + NEC with Tabs
+
+The Hawaii Master Study Guide + NEC with Tabs is a strong fit for experienced electricians, journey worker electricians, supervising electrician candidates, electrical supervisors, and trade professionals who want a book-based study package centered on the 2026 NEC. It is also useful for students who want to strengthen their NEC skills for long-term electrical work, code compliance, estimating, project supervision, and field decision-making.
 
 ## What You Get
 
@@ -154,6 +157,9 @@ This combo is intended for experienced electricians, journey worker electricians
 ## Other Hawaii Master packages
 
 [**Study Guide + Flash Cards** 2026 Hawaii Master Electrician Exam Prep and Study Guide + F… $109.95](https://passyourmasterelectricianexam.com/hawaii/master/2026/study-guide-flash-cards/) · [**Study Guide + Calculations + NEC** 2026 Hawaii Master Electrician + Electrician Calculations St… $279.95](https://passyourmasterelectricianexam.com/hawaii/master/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Hawaii Master Electrician + Electrician Calculations St… $349.95](https://passyourmasterelectricianexam.com/hawaii/master/2026/super-combo/) · [**Ultimate Combo** 2026 Hawaii Master Electrician Exam Prep Study Guides & Code… $399.95](https://passyourmasterelectricianexam.com/hawaii/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/hawaii/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Hawaii master license requirements](https://passyourmasterelectricianexam.com/hawaii/master/) · [Hawaii electrician license overview](https://passyourmasterelectricianexam.com/hawaii/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Hawaii Board of Electricians and Plumbers](https://cca.hawaii.gov/pvl/boards/electrician/)
 
 ### Same exam, other options
 [Hawaii journeyman Study Guide + NEC with Tabs edition](https://passyourmasterelectricianexam.com/hawaii/journeyman/2026/study-guide-nec-tabs/) · [Any-state master Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/general/master/2026/)

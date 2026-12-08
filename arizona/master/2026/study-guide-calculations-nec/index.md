@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Arizona Master Electrician + Electrician Calculations Study Guides & National Electrical Code Combo is built for electricians, qualifying parties.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Arizona](https://passyourmasterelectricianexam.com/arizona/master/2026/) /[Master](https://passyourmasterelectricianexam.com/arizona/master/2026/) /[2026](https://passyourmasterelectricianexam.com/arizona/master/2026/) /Study Guide + Calculations + NEC
+[All states](https://passyourmasterelectricianexam.com/) /[Arizona](https://passyourmasterelectricianexam.com/arizona/) /[Master](https://passyourmasterelectricianexam.com/arizona/master/) /[2026](https://passyourmasterelectricianexam.com/arizona/master/2026/) /Study Guide + Calculations + NEC
 
 Arizona · Master · 2026 NEC
 
 # Study Guide + Calculations + NEC
 
 2026 Arizona Master Electrician + Electrician Calculations Study Guides & National Electrical Code Combo
-
 $279.95 (was $315.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46207223693369:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Arizona Master Study Guide + Calculations + NEC prepares you for the Arizona master electrician licensing exam with the 2026 Arizona Master Electrician Study Guide, 2026 Electrician Calculations Study Guide and National Electrical Code 2026 paperback. The price is $279.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -47,7 +48,9 @@ Electrical exam preparation requires more than reading code sections. Candidates
 
 The National Electrical Code is the core reference for electrical code study. A printed NEC allows candidates to practice article navigation, table use, definitions, branch-circuit rules, conductor applications, grounding rules, and installation requirements. The 2026 Electrician Calculations Study Guide supports the math portion of preparation by helping students work through formulas, table lookups, and calculation-based questions. The 2026 Arizona Master Electrician Study Guide helps organize broader review into study topics that support contractor-level electrical preparation.
 
-This combo is a good fit for students who want a structured study routine instead of scattered notes or random internet searches. It gives electrical professionals a physical code book, an Arizona-focused study guide, and a calculations guide that can be used together during daily study. The goal is to help students build stronger code familiarity, sharper calculation habits, and a more confident approach to electrical exam preparation.
+## About this package: more detail for the Arizona Master Study Guide + Calculations + NEC
+
+The Arizona Master Study Guide + Calculations + NEC is a good fit for students who want a structured study routine instead of scattered notes or random internet searches. It gives electrical professionals a physical code book, an Arizona-focused study guide, and a calculations guide that can be used together during daily study. The goal is to help students build stronger code familiarity, sharper calculation habits, and a more confident approach to electrical exam preparation.
 
 ## What You Get
 
@@ -69,6 +72,8 @@ PSI conducts Arizona trade-specific contractor examinations for AZ ROC. The trad
 For the AZ ROC R-11 Electrical Residential examination, PSI lists 110 questions, a 70 percent minimum passing score, and 240 minutes of allowed testing time. The content outline includes general electrical knowledge, service feeders and branch circuits, grounding and bonding, conductors and cables, raceways and boxes, special occupancies and equipment, electrical devices, motors, low voltage, lighting, fire detection and alarm systems, safety, overcurrent protection, and photovoltaics.
 
 For the AZ ROC C-11 Electrical Commercial examination, PSI also lists 110 questions, a 70 percent minimum passing score, and 240 minutes of allowed testing time. The commercial content outline includes general electrical knowledge, service feeders and branch circuits, grounding and bonding, conductors and cables, raceways and boxes, special occupancies and equipment, devices, motors, low voltage, lighting, illuminated signs, fire detection and alarm systems, safety, overcurrent protection, and photovoltaics.
+
+## Exam Details: more detail for the Arizona Master Study Guide + Calculations + NEC
 
 Arizona applicants pursuing C-11 or CR-11 Electrical Commercial work may have a choice between the NASCLA Accredited Trade Examination for Electrical Contractors and the AZ ROC Electrical Commercial exam. Applicants pursuing R-11 Electrical Residential may have a choice between the NASCLA Accredited Trade Examination for Residential Electrical Contractors and the AZ ROC Electrical Residential exam. The exams are not identical, so candidates should prepare for the exam that matches their licensing path.
 
@@ -123,6 +128,8 @@ The 2026 Electrician Calculations Study Guide helps students focus on the math s
 
 The 2026 Arizona Master Electrician Study Guide supports broader review. Advanced electrical preparation often requires connecting several code sections or trade concepts in one question. A candidate may need to understand grounding, conductor sizing, equipment ratings, and installation conditions together. Organized study materials help students avoid jumping randomly through the code without a clear plan.
 
+## Test Information and Study Materials: more detail for the Arizona Master Study Guide + Calculations + NEC
+
 The National Electrical Code 2026 paperback supports repeated hands-on study. Students can use it to practice locating definitions, reviewing frequently tested articles, studying tables, and building familiarity with NEC organization. A printed NEC is also useful for developing a personal study method, including clean highlighting, careful indexing, and permanent tabs where permitted by the exam rules for the specific reference edition being used.
 
 ## How Pass Your Electrician Exam Helps You Reach Your Goal
@@ -171,6 +178,8 @@ PSI lists 240 minutes for the AZ ROC R-11 Electrical Residential examination and
 
 Yes. The included Electrician Calculations Study Guide is designed to help students practice calculation-based electrical topics, strengthen formula use, and improve accuracy during exam preparation.
 
+## Frequently asked questions: more detail for the Arizona Master Study Guide + Calculations + NEC
+
 ### FAQ: Who administers Arizona electrical contractor trade exams?
 
 PSI administers Arizona trade-specific contractor examinations for the Arizona Registrar of Contractors.
@@ -182,6 +191,9 @@ No. This product is a study-material combo. It is designed to support exam prepa
 ## Other Arizona Master packages
 
 [**Study Guide + Flash Cards** 2026 Arizona Master Electrician Exam Prep and Study Guide + … $109.95](https://passyourmasterelectricianexam.com/arizona/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Arizona Master Electrician Study Guide & National Elect… $249.95](https://passyourmasterelectricianexam.com/arizona/master/2026/study-guide-nec-tabs/) · [**Super Combo** 2026 Arizona Master Electrician + Electrician Calculations S… $349.95](https://passyourmasterelectricianexam.com/arizona/master/2026/super-combo/) · [**Ultimate Combo** 2026 Arizona Master Electrician Exam Prep Study Guides & Cod… $399.95](https://passyourmasterelectricianexam.com/arizona/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/arizona/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Arizona master license requirements](https://passyourmasterelectricianexam.com/arizona/master/) · [Arizona electrician license overview](https://passyourmasterelectricianexam.com/arizona/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Arizona Registrar of Contractors](https://roc.az.gov/)
 
 ### Same exam, other options
 [Arizona journeyman Study Guide + Calculations + NEC edition](https://passyourmasterelectricianexam.com/arizona/journeyman/2026/study-guide-calculations-nec/) · [Any-state master Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/general/master/2026/)

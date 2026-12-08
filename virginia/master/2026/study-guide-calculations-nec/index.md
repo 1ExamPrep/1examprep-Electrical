@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: This 2026 Virginia Master Electrician study combo is built for electrical professionals who want focused exam preparation, code familiarity, and stronger.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Virginia](https://passyourmasterelectricianexam.com/virginia/master/2026/) /[Master](https://passyourmasterelectricianexam.com/virginia/master/2026/) /[2026](https://passyourmasterelectricianexam.com/virginia/master/2026/) /Study Guide + Calculations + NEC
+[All states](https://passyourmasterelectricianexam.com/) /[Virginia](https://passyourmasterelectricianexam.com/virginia/) /[Master](https://passyourmasterelectricianexam.com/virginia/master/) /[2026](https://passyourmasterelectricianexam.com/virginia/master/2026/) /Study Guide + Calculations + NEC
 
 Virginia · Master · 2026 NEC
 
 # Study Guide + Calculations + NEC
 
 2026 Virginia Master Electrician + Electrician Calculations Study Guides & National Electrical Code Combo
-
 $279.95 (was $315.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46207425282105:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Virginia Master Study Guide + Calculations + NEC prepares you for the Virginia master electrician licensing exam with the 2026 Virginia Master Electrician Study Guide, 2026 Electrician Calculations Study Guide and National Electrical Code 2026 paperback. The price is $279.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -163,6 +164,8 @@ The NEC is a key electrical reference for code study and professional electrical
 
 The Virginia tradesman examinations are administered through PSI for the Commonwealth of Virginia Department of Professional and Occupational Regulation.
 
+## Frequently asked questions: more detail for the Virginia Master Study Guide + Calculations + NEC
+
 ### Do I need approval before scheduling the Virginia Master Electrician exam?
 
 Yes. Virginia DPOR states that pre-approval from the Board is required to sit for tradesman examinations. After approval, candidates schedule the exam through PSI.
@@ -178,6 +181,9 @@ Start with the Virginia Master Electrician Study Guide to organize the exam topi
 ## Other Virginia Master packages
 
 [**Study Guide + Flash Cards** 2026 Virginia Master Electrician Exam Prep and Study Guide +… $109.95](https://passyourmasterelectricianexam.com/virginia/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Virginia Master Electrician Study Guide & National Elec… $249.95](https://passyourmasterelectricianexam.com/virginia/master/2026/study-guide-nec-tabs/) · [**Super Combo** 2026 Virginia Master Electrician + Electrician Calculations … $349.95](https://passyourmasterelectricianexam.com/virginia/master/2026/super-combo/) · [**Ultimate Combo** 2026 Virginia Master Electrician Exam Prep Study Guides & Co… $399.95](https://passyourmasterelectricianexam.com/virginia/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/virginia/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Virginia master license requirements](https://passyourmasterelectricianexam.com/virginia/master/) · [Virginia electrician license overview](https://passyourmasterelectricianexam.com/virginia/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Virginia Department of Professional and Occupational Regulation](https://www.dpor.virginia.gov/Boards/Tradesmen)
 
 ### Same exam, other options
 [Virginia journeyman Study Guide + Calculations + NEC edition](https://passyourmasterelectricianexam.com/virginia/journeyman/2026/study-guide-calculations-nec/) · [Any-state master Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/general/master/2026/)

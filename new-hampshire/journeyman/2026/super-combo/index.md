@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 New Hampshire Journeyman Electrician Super Combo is a complete study bundle for electrical professionals preparing for the New Hampshire Journeyman.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[New Hampshire](https://passyourmasterelectricianexam.com/new-hampshire/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/new-hampshire/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/new-hampshire/journeyman/2026/) /Super Combo
+[All states](https://passyourmasterelectricianexam.com/) /[New Hampshire](https://passyourmasterelectricianexam.com/new-hampshire/) /[Journeyman](https://passyourmasterelectricianexam.com/new-hampshire/journeyman/) /[2026](https://passyourmasterelectricianexam.com/new-hampshire/journeyman/2026/) /Super Combo
 
 New Hampshire · Journeyman · 2026 NEC
 
 # Super Combo
 
 2026 New Hampshire Journeyman Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
-
 $349.95 (was $395.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46213812158521:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 New Hampshire Journeyman Super Combo prepares you for the New Hampshire journeyman electrician licensing exam with the 2026 New Hampshire Journeyman Electrician Study Guide, 2026 Electrician Calculations Study Guide, 2026 Journeyman Electrician Exam Flash Cards, National Electrical Code 2026 paperback and pre-printed NEC tabs.
 
 ## Key takeaways
 
@@ -48,6 +49,8 @@ New Hampshire journeyman electrician candidates must be ready for a broad exam t
 This Super Combo is designed for candidates who want one coordinated preparation package instead of separate study materials that do not work together. The New Hampshire Journeyman Electrician Study Guide helps organize exam preparation around journeyman-level electrical topics. The Electrician Calculations Study Guide gives focused support for Ohm’s Law, formulas, load-related questions, conductor sizing, motor concepts, transformer concepts, and electrical math. The 2026 NEC paperback with tabs helps candidates build code navigation skill. The 2026 Journeyman Electrician Flash Cards add quick review for formulas, definitions, NEC topics, electrical theory, and exam-style recall.
 
 Many candidates preparing for the journeyman exam already have hands-on experience in the trade. That experience is valuable, but an electrical licensing exam requires a different type of readiness. Candidates must read carefully, identify the subject being tested, locate the correct rule, apply the code language, solve calculations, and manage time. A strong study plan helps turn field experience into test-ready knowledge.
+
+## About this package: more detail for the New Hampshire Journeyman Super Combo
 
 The included National Electrical Code 2026 Paperback with Tabs supports study by helping candidates practice movement through the NEC. Candidates can use it to review definitions, chapters, articles, tables, notes, exceptions, wiring methods, services, feeders, branch circuits, grounding and bonding, conductor requirements, equipment rules, motors, special occupancies, and special equipment. Strong code familiarity is one of the most important skills for an open-book electrician exam.
 
@@ -123,6 +126,8 @@ Wiring methods and materials are also important. Candidates should review racewa
 
 Electrical calculations should be practiced consistently before the exam. Candidates should review Ohm’s Law, power formulas, amperage, voltage, resistance, watts, conductor sizing, branch circuit calculations, feeder calculations, box fill, conduit fill, motor calculations, transformer concepts, overcurrent protection, and voltage drop. Calculation questions can take more time than direct code lookup questions, so repeated practice helps improve both speed and accuracy.
 
+## Test Information and Study Materials: more detail for the New Hampshire Journeyman Super Combo
+
 Administrative topics are part of the New Hampshire Journeyman Electrician exam. Candidates should review New Hampshire laws and rules applicable to electrician licensing, state amendments, licensing responsibilities, and the administrative content listed for the exam. Administrative questions can affect the final score and should not be left for last-minute review.
 
 Special conditions, special equipment, and special occupancies should also be part of the study plan. Candidates should review hazardous locations, emergency systems, standby systems, pools, signs, special equipment installations, and other NEC areas that may appear in journeyman-level preparation. Even a small number of questions can make a difference in a timed licensing exam.
@@ -179,6 +184,8 @@ No. Handwritten notes are not allowed in any portion of a reference book used fo
 
 Electrical calculations are important for journeyman-level preparation. The calculations guide helps candidates practice formulas, Ohm’s Law, load-related questions, conductor sizing, motor concepts, transformer concepts, and other math-based topics.
 
+## Frequently asked questions: more detail for the New Hampshire Journeyman Super Combo
+
 ### Are the flash cards useful for New Hampshire electrical exam preparation?
 
 Yes. Flash cards are useful for quick review of formulas, definitions, electrical theory, safety concepts, NEC topics, and trade knowledge. They work well alongside longer study sessions and timed practice.
@@ -190,6 +197,9 @@ Yes. This Super Combo is based on the 2026 National Electrical Code and includes
 ## Other New Hampshire Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 New Hampshire Journeyman Electrician Exam Prep and Stud… $109.95](https://passyourmasterelectricianexam.com/new-hampshire/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 New Hampshire Journeyman Electrician Study Guide & Nati… $249.95](https://passyourmasterelectricianexam.com/new-hampshire/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 New Hampshire Journeyman Electrician + Electrician Calc… $279.95](https://passyourmasterelectricianexam.com/new-hampshire/journeyman/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 New Hampshire Journeyman Electrician Exam Prep Study Gu… $399.95](https://passyourmasterelectricianexam.com/new-hampshire/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/new-hampshire/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[New Hampshire journeyman license requirements](https://passyourmasterelectricianexam.com/new-hampshire/journeyman/) · [New Hampshire electrician license overview](https://passyourmasterelectricianexam.com/new-hampshire/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [New Hampshire Board of Electricians](https://www.oplc.nh.gov/electricians-board)
 
 ### Same exam, other options
 [New Hampshire master Super Combo edition](https://passyourmasterelectricianexam.com/new-hampshire/master/2026/) · [Any-state journeyman Super Combo](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

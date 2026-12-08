@@ -8,7 +8,7 @@ description: 2026 journeyman electrician exam prep for Rhode Island: 5 packages 
 
 # Rhode Island. Journeyman. 2026 code.
 
-Journeyman electrician exam prep for Rhode Island, built on the 2026 National Electrical Code. Choose how much help you want, from the study guide alone to the Ultimate Combo.
+Journeyman electrician exam prep for Rhode Island, built on the 2026 National Electrical Code. Choose how much help you want, from the study guide alone to the Ultimate Combo. Every package includes the 2026 study guide with 12 practice exams and 2 full-length final exams, and Buy now goes straight to secure checkout.
 
 ## Quick answers
 
@@ -37,11 +37,11 @@ Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 
 Buy now adds it to your cart and takes you straight to secure checkout, handled by our fulfillment center, 1 Exam Prep. "What's inside" shows the description and add-on options first.
 
-[All states](https://passyourmasterelectricianexam.com/) /[Rhode Island](https://passyourmasterelectricianexam.com/) /[Journeyman](https://passyourmasterelectricianexam.com/) /[2026](https://passyourmasterelectricianexam.com/)
+[All states](https://passyourmasterelectricianexam.com/) /[Rhode Island](https://passyourmasterelectricianexam.com/rhode-island/) /[Journeyman](https://passyourmasterelectricianexam.com/rhode-island/journeyman/) /[2026](https://passyourmasterelectricianexam.com/)
 
 Rhode Island · Journeyman · 2026
 
-### Study Guide + Flash Cards
+### [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/rhode-island/journeyman/2026/study-guide-flash-cards/)
 
 2026 Rhode Island Journeyman Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams +2 Full Final Exams
 
@@ -52,7 +52,7 @@ $109.95 (was $125.00) Save 12%
 
 Rhode Island · Journeyman · 2026
 
-### Study Guide + NEC with Tabs
+### [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/rhode-island/journeyman/2026/study-guide-nec-tabs/)
 
 2026 Rhode Island Journeyman Electrician Study Guide & National Electrical Code Combo with Tabs
 
@@ -63,7 +63,7 @@ $249.95 (was $350.00) Save 29%
 
 Rhode Island · Journeyman · 2026
 
-### Study Guide + Calculations + NEC
+### [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/rhode-island/journeyman/2026/study-guide-calculations-nec/)
 
 2026 Rhode Island Journeyman Electrician + Electrician Calculations Study Guides & National Electrical Code Combo
 
@@ -74,7 +74,7 @@ $279.95 (was $315.00) Save 11%
 
 Rhode Island · Journeyman · 2026
 
-### Super Combo
+### [Super Combo](https://passyourmasterelectricianexam.com/rhode-island/journeyman/2026/super-combo/)
 
 2026 Rhode Island Journeyman Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
 
@@ -85,7 +85,7 @@ $349.95 (was $395.00) Save 11%
 
 Rhode Island · Journeyman · 2026
 
-### Ultimate Combo
+### [Ultimate Combo](https://passyourmasterelectricianexam.com/rhode-island/journeyman/2026/ultimate-combo/)
 
 2026 Rhode Island Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo
 
@@ -121,7 +121,7 @@ Every package starts with the same core: the 2026 state study guide with twelve 
 
 If you already own the current code book with tabs, start with Study Guide + Flash Cards and add the calculations guide if arithmetic under time pressure worries you. If you own nothing yet, the Super Combo is the cheapest way to get the whole paper set, and the Ultimate Combo is the right call if you have more than four weeks before the test and want the online practice. People who fail usually fail on time, not knowledge, so the tabs and the timed practice matter more than the number of books.
 
-### Delivery and what happens after you buy
+## What happens after you buy?
 
 Buy now opens secure checkout at our fulfillment center, 1 Exam Prep. Printed books ship from there; online kits and courses arrive by email after purchase. Prices on this page are pulled from the fulfillment store and the price at checkout is the one that applies. Buying study material does not register you for an exam or make you eligible for one; the state licensing board handles applications, experience hours and scheduling, and the candidate bulletin it publishes tells you which code edition your test is written to.
 
@@ -151,70 +151,70 @@ Not state-specific. Good for topping up a package you already own. For a complet
 
 Master
 
-### 2026 Master Electrician Exam Flash Cards 200+
+###
 
 $49.00  to $109.00
 [Buy now](https://1examprep.com/cart/46290881314873:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 Journeyman
 
-### 2026 Journeyman Electrician Exam Flash Cards 150+
+###
 
 $49.00  to $109.00
 [Buy now](https://1examprep.com/cart/46290879545401:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 Journeyman
 
-### 2026 Journeyman Electrician Exam Prep and Study Guide: 400+ Questions & Study Guide for the 2026 National Electrical Code
+###
 
 $49.95  to $144.45
 [Buy now](https://1examprep.com/cart/45899853037625:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 Master
 
-### 2026 Master Electrician Exam Prep and Study Guide: 12 Practice Exams +2 Full Final Exams to Help You Easily Pass the Exam
+###
 
 $49.95  to $154.95
 [Buy now](https://1examprep.com/cart/45899895603257:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 All levels
 
-### 2026 Practical Calculations for Electricians: Exam Questions & Study Guide for the 2026 National Electrical Code
+###
 
 $49.95
 [Buy now](https://1examprep.com/cart/45253231935545:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 All levels
 
-### 2026 Practical Calculations for Electrician Exam Study Flash Cards + Cram Sheet Combo
+###
 
 $65.00  to $130.00
 [Buy now](https://1examprep.com/cart/51346224087097:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 Journeyman
 
-### 2026 Journeyman Electrician Exam Study Flash Cards + Cram Sheet Combo
+###
 
 $65.00  to $130.00
 [Buy now](https://1examprep.com/cart/51346256724025:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 Master
 
-### 2026 Master Electrician Exam Study Flash Cards + Cram Sheet Combo
+###
 
 $65.00  to $130.00
 [Buy now](https://1examprep.com/cart/51346262949945:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 Master
 
-### 2026 Master Electrician Exam Questions and Study Guide - Online Test Success Kit
+###
 
 $99.45
 [Buy now](https://1examprep.com/cart/45264003694649:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 Journeyman
 
-### 2026 Journeyman Electrician Exam Questions and Study Guide - Online Test Success Kit
+###
 
 $99.45
 [Buy now](https://1examprep.com/cart/45264116875321:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
@@ -298,6 +298,13 @@ Each page below lists the 2026 packages for that state and license level, from t
 - **Any state (general)** [Journeyman](https://passyourmasterelectricianexam.com/general/journeyman/2026/) · [Master](https://passyourmasterelectricianexam.com/general/master/2026/)
 
 ## Related pages
+
+### License guides
+
+- [Rhode Island journeyman license requirements](https://passyourmasterelectricianexam.com/rhode-island/journeyman/)
+- [Rhode Island electrician license overview](https://passyourmasterelectricianexam.com/rhode-island/)
+- [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/)
+- [Rhode Island Department of Labor and Training](https://dlt.ri.gov/)
 
 ### Same exam, other options
 

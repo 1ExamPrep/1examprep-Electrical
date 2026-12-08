@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Idaho Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo is built for candidates preparing for the Idaho Electrical Journeyman.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Idaho](https://passyourmasterelectricianexam.com/idaho/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/idaho/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/idaho/journeyman/2026/) /Ultimate Combo
+[All states](https://passyourmasterelectricianexam.com/) /[Idaho](https://passyourmasterelectricianexam.com/idaho/) /[Journeyman](https://passyourmasterelectricianexam.com/idaho/journeyman/) /[2026](https://passyourmasterelectricianexam.com/idaho/journeyman/2026/) /Ultimate Combo
 
 Idaho · Journeyman · 2026 NEC
 
 # Ultimate Combo
 
 2026 Idaho Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo
-
 $399.95 (was $495.00) Save 19% [Buy now — go to checkout](https://1examprep.com/cart/46454000943161:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Idaho Journeyman Ultimate Combo prepares you for the Idaho journeyman electrician licensing exam with the 2026 Idaho Journeyman Electrician Study Guide, 2026 Electrician Calculations Study Guide, National Electrical Code 2026 paperback with tabs, 2026 Journeyman Electrician Exam Flash Cards and 2026 Journeyman Electrician Exam Questions and Study Guide.
 
 ## Key takeaways
 
@@ -138,6 +139,8 @@ The National Electrical Code 2026 Paperback with Tabs helps candidates practice 
 
 The 2026 Journeyman Electrician Flash Cards are useful for short study sessions and repeated review. Flash cards help reinforce formulas, definitions, code vocabulary, safety concepts, and trade knowledge. They are especially helpful for candidates balancing exam preparation with work, apprenticeship responsibilities, and family schedules.
 
+## Test Information and Study Materials: more detail for the Idaho Journeyman Ultimate Combo
+
 The 2026 Journeyman Electrician Exam Questions and Study Guide - Online Test Success Kit gives candidates practice with exam-style questions. Practice questions help identify weak areas, improve timing, and build familiarity with question format. Missed questions should be reviewed carefully by locating the related code section or study topic and practicing similar questions.
 
 ## How Pass Your Electrician Exam Helps You Reach Your Goal
@@ -195,6 +198,9 @@ Initial Idaho Electrical Journeyman applicants must meet the state’s licensure
 ## Other Idaho Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 Idaho Journeyman Electrician Exam Prep and Study Guide … $109.95](https://passyourmasterelectricianexam.com/idaho/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Idaho Journeyman Electrician Study Guide & National Ele… $249.95](https://passyourmasterelectricianexam.com/idaho/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Idaho Journeyman Electrician + Electrician Calculations… $279.95](https://passyourmasterelectricianexam.com/idaho/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Idaho Journeyman Electrician + Electrician Calculations… $349.95](https://passyourmasterelectricianexam.com/idaho/journeyman/2026/super-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/idaho/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Idaho journeyman license requirements](https://passyourmasterelectricianexam.com/idaho/journeyman/) · [Idaho electrician license overview](https://passyourmasterelectricianexam.com/idaho/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Idaho Division of Occupational and Professional Licenses](https://dopl.idaho.gov/)
 
 ### Same exam, other options
 [Idaho master Ultimate Combo edition](https://passyourmasterelectricianexam.com/idaho/master/2026/) · [Any-state journeyman Ultimate Combo](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

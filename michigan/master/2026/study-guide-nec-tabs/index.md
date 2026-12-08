@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Michigan Master Electrician Study Guide & National Electrical Code Combo with Tabs is designed for electricians preparing for Michigan Master.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Michigan](https://passyourmasterelectricianexam.com/michigan/master/2026/) /[Master](https://passyourmasterelectricianexam.com/michigan/master/2026/) /[2026](https://passyourmasterelectricianexam.com/michigan/master/2026/) /Study Guide + NEC with Tabs
+[All states](https://passyourmasterelectricianexam.com/) /[Michigan](https://passyourmasterelectricianexam.com/michigan/) /[Master](https://passyourmasterelectricianexam.com/michigan/master/) /[2026](https://passyourmasterelectricianexam.com/michigan/master/2026/) /Study Guide + NEC with Tabs
 
 Michigan · Master · 2026 NEC
 
 # Study Guide + NEC with Tabs
 
 2026 Michigan Master Electrician Study Guide & National Electrical Code Combo with Tabs
-
 $249.95 (was $350.00) Save 29% [Buy now — go to checkout](https://1examprep.com/cart/45974040182841:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Michigan Master Study Guide + NEC with Tabs prepares you for the Michigan master electrician licensing exam with the 2026 Michigan Master Electrician Study Guide, National Electrical Code 2026 paperback and pre-printed NEC tabs. The price is $249.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -47,7 +48,9 @@ This combo is built for electricians who want a focused, book-based way to prepa
 
 Master electrician preparation requires more than years of field experience. Experienced electricians often understand how work is performed, but licensing exams require candidates to answer questions under time pressure, apply code language accurately, and understand the rules that govern electrical work in Michigan. Students must be ready for questions involving installations, laws, rules, code adoption, electrical theory, and the additional planning and supervisory knowledge expected at the master level.
 
-This product is a strong fit for Michigan journeyperson electricians preparing for master electrician licensure, electrical supervisors, contractor-minded professionals, and experienced trade workers who want updated code-cycle study based on the 2026 NEC. It is also useful for electricians who want to strengthen long-term NEC knowledge for field work, supervision, compliance, inspection preparation, estimating, and electrical project planning.
+## About this package: more detail for the Michigan Master Study Guide + NEC with Tabs
+
+The Michigan Master Study Guide + NEC with Tabs is a strong fit for Michigan journeyperson electricians preparing for master electrician licensure, electrical supervisors, contractor-minded professionals, and experienced trade workers who want updated code-cycle study based on the 2026 NEC. It is also useful for electricians who want to strengthen long-term NEC knowledge for field work, supervision, compliance, inspection preparation, estimating, and electrical project planning.
 
 ## What You Get
 
@@ -189,6 +192,9 @@ This combo is intended for Michigan journeyperson electricians preparing for mas
 ## Other Michigan Master packages
 
 [**Study Guide + Flash Cards** 2026 Michigan Master Electrician Exam Prep and Study Guide +… $109.95](https://passyourmasterelectricianexam.com/michigan/master/2026/study-guide-flash-cards/) · [**Study Guide + Calculations + NEC** 2026 Michigan Master Electrician + Electrician Calculations … $279.95](https://passyourmasterelectricianexam.com/michigan/master/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Michigan Master Electrician + Electrician Calculations … $349.95](https://passyourmasterelectricianexam.com/michigan/master/2026/super-combo/) · [**Ultimate Combo** 2026 Michigan Master Electrician Exam Prep Study Guides & Co… $399.95](https://passyourmasterelectricianexam.com/michigan/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/michigan/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Michigan master license requirements](https://passyourmasterelectricianexam.com/michigan/master/) · [Michigan electrician license overview](https://passyourmasterelectricianexam.com/michigan/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Michigan Bureau of Construction Codes (LARA)](https://www.michigan.gov/lara/bureau-list/bcc)
 
 ### Same exam, other options
 [Michigan journeyman Study Guide + NEC with Tabs edition](https://passyourmasterelectricianexam.com/michigan/journeyman/2026/study-guide-nec-tabs/) · [Any-state master Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/general/master/2026/)

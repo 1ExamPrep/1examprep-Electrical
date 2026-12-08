@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Wyoming Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo is a complete study package for electrician candidates who want a.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Wyoming](https://passyourmasterelectricianexam.com/wyoming/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/wyoming/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/wyoming/journeyman/2026/) /Ultimate Combo
+[All states](https://passyourmasterelectricianexam.com/) /[Wyoming](https://passyourmasterelectricianexam.com/wyoming/) /[Journeyman](https://passyourmasterelectricianexam.com/wyoming/journeyman/) /[2026](https://passyourmasterelectricianexam.com/wyoming/journeyman/2026/) /Ultimate Combo
 
 Wyoming · Journeyman · 2026 NEC
 
 # Ultimate Combo
 
 2026 Wyoming Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo
-
 $399.95 (was $495.00) Save 19% [Buy now — go to checkout](https://1examprep.com/cart/46454125822009:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Wyoming Journeyman Ultimate Combo prepares you for the Wyoming journeyman electrician licensing exam with the 2026 Wyoming Journeyman Electrician Study Guide, 2026 Electrician Calculations Study Guide, National Electrical Code 2026 paperback with tabs, 2026 Journeyman Electrician Exam Flash Cards and 2026 Journeyman Electrician Exam Questions and Study Guide.
 
 ## Key takeaways
 
@@ -174,6 +175,8 @@ The passing score for the Wyoming Journeyman Electrician exam is 70%.
 
 Major exam topics include general knowledge, services and service equipment, feeders, branch circuits and conductors, wiring methods and materials, equipment and devices, control devices, motors and generators, and special occupancies, equipment, and conditions.
 
+## Frequently asked questions: more detail for the Wyoming Journeyman Ultimate Combo
+
 ### Why is the Electrician Calculations Study Guide important?
 
 Electrical calculations are important because they support questions involving loads, conductors, services, feeders, branch circuits, motors, overcurrent protection, and other trade applications. The calculations guide helps candidates practice step-by-step problem solving.
@@ -185,6 +188,9 @@ No exam prep product can guarantee a passing score, licensing approval, or exam 
 ## Other Wyoming Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 Wyoming Journeyman Electrician Exam Prep and Study Guid… $109.95](https://passyourmasterelectricianexam.com/wyoming/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Wyoming Journeyman Electrician Study Guide & National E… $249.95](https://passyourmasterelectricianexam.com/wyoming/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Wyoming Journeyman Electrician + Electrician Calculatio… $279.95](https://passyourmasterelectricianexam.com/wyoming/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Wyoming Journeyman Electrician + Electrician Calculatio… $349.95](https://passyourmasterelectricianexam.com/wyoming/journeyman/2026/super-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/wyoming/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Wyoming journeyman license requirements](https://passyourmasterelectricianexam.com/wyoming/journeyman/) · [Wyoming electrician license overview](https://passyourmasterelectricianexam.com/wyoming/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Wyoming Department of Fire Prevention and Electrical Safety](https://wsfm.wyo.gov/)
 
 ### Same exam, other options
 [Wyoming master Ultimate Combo edition](https://passyourmasterelectricianexam.com/wyoming/master/2026/) · [Any-state journeyman Ultimate Combo](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

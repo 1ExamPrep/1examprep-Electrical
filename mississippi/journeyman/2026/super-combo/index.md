@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: This 2026 Mississippi Journeyman Electrician Super Combo is designed for apprentices, electrical trainees, helpers, and working electricians who want a.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Mississippi](https://passyourmasterelectricianexam.com/mississippi/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/mississippi/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/mississippi/journeyman/2026/) /Super Combo
+[All states](https://passyourmasterelectricianexam.com/) /[Mississippi](https://passyourmasterelectricianexam.com/mississippi/) /[Journeyman](https://passyourmasterelectricianexam.com/mississippi/journeyman/) /[2026](https://passyourmasterelectricianexam.com/mississippi/journeyman/2026/) /Super Combo
 
 Mississippi · Journeyman · 2026 NEC
 
 # Super Combo
 
 2026 Mississippi Journeyman Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
-
 $349.95 (was $395.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46213807767609:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Mississippi Journeyman Super Combo prepares you for the Mississippi journeyman electrician licensing exam with the 2026 Mississippi Journeyman Electrician Study Guide, 2026 Electrician Calculations Study Guide, 2026 Journeyman Electrician Exam Flash Cards, National Electrical Code 2026 paperback and pre-printed NEC tabs.
 
 ## Key takeaways
 
@@ -74,7 +75,9 @@ The NASCLA Accredited Trade Examination for Electrical Contractors is listed wit
 
 Journeyman-level electrical exam preparation in Mississippi should focus on the trade knowledge expected of a competent electrician. Important study areas include general electrical knowledge, NEC organization, conductors and cables, wiring methods and materials, raceways and boxes, grounding and bonding, service equipment, feeders, branch circuits, overcurrent protection, motors and controls, utilization equipment, special occupancies, special equipment, low voltage circuits, safety practices, and calculation-based problem solving.
 
-This Super Combo supports the technical preparation side of the process. The Mississippi Journeyman Electrician Study Guide helps organize broad electrical topics. The Electrician Calculations Study Guide helps students practice math-based electrical problems. The NEC 2026 paperback with tabs helps students practice article navigation. The Journeyman Electrician Flash Cards help reinforce key information through repeated short study sessions.
+## Exam Details: more detail for the Mississippi Journeyman Super Combo
+
+The Super Combo supports the technical preparation side of the process. The Mississippi Journeyman Electrician Study Guide helps organize broad electrical topics. The Electrician Calculations Study Guide helps students practice math-based electrical problems. The NEC 2026 paperback with tabs helps students practice article navigation. The Journeyman Electrician Flash Cards help reinforce key information through repeated short study sessions.
 
 ## Open Book Test
 
@@ -133,6 +136,8 @@ The National Electrical Code 2026 paperback with tabs helps students practice co
 
 The 2026 Journeyman Electrician Flash Cards support quick review between longer study sessions. Flash cards are useful for short daily study because they help students repeat definitions, formulas, safety concepts, and code-related terms. A few minutes of flash card review each day can help keep important concepts fresh while the student continues deeper study with the guide and NEC.
 
+## Test Information and Study Materials: more detail for the Mississippi Journeyman Super Combo
+
 A strong study routine may include separate blocks for reading, calculations, NEC lookup practice, and flash card review. One session may focus on electrical theory. Another may focus on wiring and protection. Another may focus on wiring methods and materials. Another may focus on services, feeders, and branch circuits. Another may focus on motors, equipment, special occupancies, or communication systems. Calculation sessions should be repeated throughout the study period rather than saved until the end.
 
 Students should also track missed questions and difficult subjects. A missed question is useful when it shows what needs more review. When a student misses a question about conductor ampacity, raceway fill, overcurrent protection, grounding rules, service calculations, branch-circuit requirements, or motor controls, that topic should be reviewed in the study guide and then located in the NEC. This approach helps connect the explanation with the actual reference path.
@@ -185,6 +190,8 @@ Important study areas include electrical theory, NEC navigation, conductors, rac
 
 Electrical contractor applicants may need the Mississippi Law and Business Management exam and an electrical trade examination. Electrical trade options may include the MSBOC Master Electricians state-specific exam or the NASCLA Accredited Trade Examination for Electrical Contractors when accepted.
 
+## Frequently asked questions: more detail for the Mississippi Journeyman Super Combo
+
 ### How many questions are on the NASCLA electrical trade exam accepted by Mississippi?
 
 The NASCLA Accredited Trade Examination for Electrical Contractors is listed with 100 questions and a 270-minute time limit.
@@ -216,6 +223,9 @@ Use the Mississippi Journeyman Electrician Study Guide to organize your review, 
 ## Other Mississippi Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 Mississippi Journeyman Electrician Exam Prep and Study … $109.95](https://passyourmasterelectricianexam.com/mississippi/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Mississippi Journeyman Electrician Study Guide & Nation… $249.95](https://passyourmasterelectricianexam.com/mississippi/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Mississippi Journeyman Electrician + Electrician Calcul… $279.95](https://passyourmasterelectricianexam.com/mississippi/journeyman/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 Mississippi Journeyman Electrician Exam Prep Study Guid… $399.95](https://passyourmasterelectricianexam.com/mississippi/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/mississippi/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Mississippi journeyman license requirements](https://passyourmasterelectricianexam.com/mississippi/journeyman/) · [Mississippi electrician license overview](https://passyourmasterelectricianexam.com/mississippi/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Mississippi State Board of Contractors](https://www.msboc.us/)
 
 ### Same exam, other options
 [Mississippi master Super Combo edition](https://passyourmasterelectricianexam.com/mississippi/master/2026/) · [Any-state journeyman Super Combo](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

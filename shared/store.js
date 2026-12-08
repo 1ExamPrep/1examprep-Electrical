@@ -71,10 +71,10 @@
     var sv=saving(p), feat=p.tier===FEATURED;
     return '<article class="pc'+(feat?" pc--featured":"")+'" data-id="'+esc(p.id)+'">'+
       (feat?'<span class="pc-badge">Most complete</span>':'')+
-      '<div class="pc-img"><img src="'+esc(p.image)+'" alt="'+esc(cleanTitle(p.title))+'" loading="lazy"></div>'+
+      '<a class="pc-img" href="'+esc(pathFor(sel,p.tierSlug))+'" data-details="'+esc(p.id)+'" tabindex="-1" aria-hidden="true"><img src="'+esc(p.image)+'" alt="'+esc(cleanTitle(p.title))+'" loading="lazy"></a>'+
       '<div class="pc-body">'+
         '<span class="pc-tier">'+esc((p.state||"Any state")+" · "+p.level+" · "+p.year)+'</span>'+
-        '<h3 class="pc-name">'+esc(p.tierName)+'</h3>'+
+        '<h3 class="pc-name"><a class="pc-link" href="'+esc(pathFor(sel,p.tierSlug))+'" data-details="'+esc(p.id)+'">'+esc(p.tierName)+'</a></h3>'+
         '<p class="pc-sub">'+esc(cleanTitle(p.title))+'</p>'+
         '<p class="pc-desc">'+esc(p.desc.replace(p.title,"").trim())+'</p>'+
         '<div class="pc-price"><span class="pc-now">'+money(p.price)+'</span>'+(p.compareAt&&parseFloat(p.compareAt)>parseFloat(p.price)?'<s class="pc-was">'+money(p.compareAt)+'</s><span class="pc-save">Save '+sv+'%</span>':'')+'</div>'+
@@ -124,7 +124,7 @@
   var singles=C.filter(function(p){return !p.state&&p.rank===0;}).sort(function(a,b){return parseFloat(a.price)-parseFloat(b.price);});
   document.getElementById("singlesGrid").innerHTML=singles.map(function(p){
     return '<article class="sg" data-id="'+esc(p.id)+'"><div class="pc-img"><img src="'+esc(p.image)+'" alt="'+esc(cleanTitle(p.title))+'" loading="lazy"></div><div class="pc-body">'+
-      '<span class="pc-tier">'+esc(p.level==="General"?"All levels":p.level)+'</span><h3 class="pc-name">'+esc(cleanTitle(p.title))+'</h3>'+
+      '<span class="pc-tier">'+esc(p.level==="General"?"All levels":p.level)+'</span><h3 class="pc-name"><button type="button" class="pc-link" data-details="'+esc(p.id)+'">'+esc(cleanTitle(p.title))+'</button></h3>'+
       '<div class="pc-price"><span class="pc-now">'+money(p.price)+'</span>'+(p.maxPrice!==p.price?'<small style="color:var(--muted)"> to '+money(p.maxPrice)+'</small>':'')+'</div>'+
       '<div class="pc-actions"><a class="btn btn-buy" href="'+esc(cartUrl(p.variants[0].id))+'" rel="noopener">Buy now</a><button class="btn btn-details" type="button" data-details="'+esc(p.id)+'">What’s inside</button></div></div></article>';
   }).join("");

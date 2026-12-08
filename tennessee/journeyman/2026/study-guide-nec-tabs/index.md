@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Tennessee Journeyman Electrician Study Guide & National Electrical Code Combo with Tabs is built for electrical students, apprentices, and working.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Tennessee](https://passyourmasterelectricianexam.com/tennessee/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/tennessee/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/tennessee/journeyman/2026/) /Study Guide + NEC with Tabs
+[All states](https://passyourmasterelectricianexam.com/) /[Tennessee](https://passyourmasterelectricianexam.com/tennessee/) /[Journeyman](https://passyourmasterelectricianexam.com/tennessee/journeyman/) /[2026](https://passyourmasterelectricianexam.com/tennessee/journeyman/2026/) /Study Guide + NEC with Tabs
 
 Tennessee · Journeyman · 2026 NEC
 
 # Study Guide + NEC with Tabs
 
 2026 Tennessee Journeyman Electrician Study Guide & National Electrical Code Combo with Tabs
-
 $249.95 (was $350.00) Save 29% [Buy now — go to checkout](https://1examprep.com/cart/45967733162041:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Tennessee Journeyman Study Guide + NEC with Tabs prepares you for the Tennessee journeyman electrician licensing exam with the 2026 Tennessee Journeyman Electrician Study Guide, National Electrical Code 2026 paperback and pre-printed NEC tabs. The price is $249.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -48,6 +49,8 @@ The **2026 Tennessee Journeyman Electrician Study Guide** supports review of com
 The **National Electrical Code 2026 Paperback with Tabs** gives students the primary code reference for studying electrical rules, definitions, tables, calculations, and installation requirements. The included tabs help organize the NEC so students can practice locating articles, parts, tables, and definitions faster. For electrical exams, especially open book exams, code-book familiarity is a major part of preparation.
 
 This product is a strong choice for students preparing for Tennessee electrical licensing exams, candidates reviewing journeyman-level electrical concepts, and electricians who want to strengthen code navigation using the 2026 NEC. It is also useful for students who need a practical combination of exam-style study material and the code book used for repeated lookup practice.
+
+## About this package: more detail for the Tennessee Journeyman Study Guide + NEC with Tabs
 
 Tennessee’s electrical licensing structure includes the Limited Licensed Electrician, commonly referred to as the LLE, through the Tennessee Board for Licensing Contractors. The LLE license applies to certain electrical work under the project limit established for that license and is not accepted by every local jurisdiction. Electricians should check local requirements for permits and inspections because some cities or counties may have their own licensing rules. This study combo is designed for exam preparation and NEC study, while the licensing application and approval process remain separate from the study materials.
 
@@ -172,6 +175,9 @@ No. This product is a study resource. Passing depends on the candidate’s prepa
 ## Other Tennessee Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 Tennessee Journeyman Electrician Exam Prep and Study Gu… $109.95](https://passyourmasterelectricianexam.com/tennessee/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + Calculations + NEC** 2026 Tennessee Journeyman Electrician + Electrician Calculat… $279.95](https://passyourmasterelectricianexam.com/tennessee/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Tennessee Journeyman Electrician + Electrician Calculat… $349.95](https://passyourmasterelectricianexam.com/tennessee/journeyman/2026/super-combo/) · [**Ultimate Combo** 2026 Tennessee Journeyman Electrician Exam Prep Study Guides… $399.95](https://passyourmasterelectricianexam.com/tennessee/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/tennessee/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Tennessee journeyman license requirements](https://passyourmasterelectricianexam.com/tennessee/journeyman/) · [Tennessee electrician license overview](https://passyourmasterelectricianexam.com/tennessee/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Tennessee Board for Licensing Contractors](https://www.tn.gov/commerce/regboards/contractors.html)
 
 ### Same exam, other options
 [Tennessee master Study Guide + NEC with Tabs edition](https://passyourmasterelectricianexam.com/tennessee/master/2026/) · [Any-state journeyman Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

@@ -12,8 +12,7 @@ October 5, 2026 Pass Your Electrician Exam 3 min read
 
 # Failed the Electrician Exam? What to Change for the Retake
 
-How to read the score report, why most second attempts fail for the same reason as the first, and a four-week plan that changes the thing that actually went wrong.
-[study tips](https://passyourmasterelectricianexam.com/blog/tag/study-tips/) · [journeyman](https://passyourmasterelectricianexam.com/blog/tag/journeyman/) · [master](https://passyourmasterelectricianexam.com/blog/tag/master/)
+How to read the score report, why most second attempts fail for the same reason as the first, and a four-week plan that changes the thing that actually went wrong. [study tips](https://passyourmasterelectricianexam.com/blog/tag/study-tips/) · [journeyman](https://passyourmasterelectricianexam.com/blog/tag/journeyman/) · [master](https://passyourmasterelectricianexam.com/blog/tag/master/)
 
 ## Key takeaways
 
@@ -25,6 +24,8 @@ How to read the score report, why most second attempts fail for the same reason 
 Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 
 A fail is a data point, and a surprisingly precise one. The score report that came with it tells you which areas were weak, and the way the exam went tells you whether the problem was knowledge, the book or the clock. The candidates who pass on the second attempt are the ones who change something specific. Here is how to decide what.
+
+Part of our [how to pass the exam guide](https://passyourmasterelectricianexam.com/how-to-pass-the-electrician-exam/), which links every article on the topic.
 
 ## Read the score report
 

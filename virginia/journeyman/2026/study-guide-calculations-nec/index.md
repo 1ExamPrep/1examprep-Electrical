@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Virginia Journeyman Electrician + Electrician Calculations Study Guides & National Electrical Code Combo is designed for electrical professionals.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Virginia](https://passyourmasterelectricianexam.com/virginia/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/virginia/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/virginia/journeyman/2026/) /Study Guide + Calculations + NEC
+[All states](https://passyourmasterelectricianexam.com/) /[Virginia](https://passyourmasterelectricianexam.com/virginia/) /[Journeyman](https://passyourmasterelectricianexam.com/virginia/journeyman/) /[2026](https://passyourmasterelectricianexam.com/virginia/journeyman/2026/) /Study Guide + Calculations + NEC
 
 Virginia · Journeyman · 2026 NEC
 
 # Study Guide + Calculations + NEC
 
 2026 Virginia Journeyman Electrician + Electrician Calculations Study Guides & National Electrical Code Combo
-
 $279.95 (was $315.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46207424692281:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Virginia Journeyman Study Guide + Calculations + NEC prepares you for the Virginia journeyman electrician licensing exam with the 2026 Virginia Journeyman Electrician Study Guide, 2026 Electrician Calculations Study Guide and National Electrical Code 2026 paperback. The price is $279.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -49,7 +50,9 @@ This study guide combo is a strong choice for apprentices, working electricians,
 
 Electrical licensing exams can feel overwhelming because they combine technical knowledge with real-world application. A candidate may need to understand how to size conductors, apply grounding and bonding rules, identify raceway and box requirements, work through feeder and branch-circuit questions, and answer standards-of-practice or conduct questions. A balanced study package helps candidates review each area with a clear plan instead of jumping from topic to topic without structure.
 
-This Virginia journeyman electrician study guide combo supports that kind of organized preparation. Use the journeyman guide to review the exam outline and trade subject areas, use the calculations guide to strengthen math skills, and use the National Electrical Code 2026 Paperback to practice locating rules, tables, definitions, and article sections. With consistent study, candidates can build familiarity with the material and approach the exam with a more confident plan.
+## About this package: more detail for the Virginia Journeyman Study Guide + Calculations + NEC
+
+The Virginia journeyman electrician study guide combo supports that kind of organized preparation. Use the journeyman guide to review the exam outline and trade subject areas, use the calculations guide to strengthen math skills, and use the National Electrical Code 2026 Paperback to practice locating rules, tables, definitions, and article sections. With consistent study, candidates can build familiarity with the material and approach the exam with a more confident plan.
 
 ## What You Get
 
@@ -122,6 +125,8 @@ The Electrician Calculations Study Guide is especially useful for candidates who
 
 The National Electrical Code 2026 Paperback supports code navigation practice. Candidates should practice using the NEC index, article structure, tables, definitions, and cross-references. For an open book exam, familiarity with the code book can make a major difference in pacing. The goal is not simply to own the NEC, but to know how to use it effectively.
 
+## Test Information and Study Materials: more detail for the Virginia Journeyman Study Guide + Calculations + NEC
+
 A strong study routine may include daily review of one or two outline areas, timed code lookup practice, calculation drills, and review of missed questions. Candidates should also practice using only materials and markings allowed under the testing rules. This helps make exam-day conditions feel more familiar and reduces the chance of relying on materials that are not permitted in the testing room.
 
 ## How Pass Your Electrician Exam Helps You Reach Your Goal
@@ -176,6 +181,8 @@ The exam covers Virginia regulatory topics and electrical trade areas, including
 
 The calculations guide helps candidates practice electrical math, formulas, and step-by-step problem solving. This can support preparation for topics involving voltage, current, resistance, power, voltage drop, conductor sizing, services, feeders, and branch circuits.
 
+## Frequently asked questions: more detail for the Virginia Journeyman Study Guide + Calculations + NEC
+
 ### Does this combo include the NEC?
 
 Yes. This combo includes the National Electrical Code 2026 Paperback for NEC study, code navigation practice, and electrical reference use.
@@ -187,6 +194,9 @@ Use the Virginia Journeyman Electrician Study Guide to review the exam outline a
 ## Other Virginia Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 Virginia Journeyman Electrician Exam Prep and Study Gui… $109.95](https://passyourmasterelectricianexam.com/virginia/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Virginia Journeyman Electrician Study Guide & National … $249.95](https://passyourmasterelectricianexam.com/virginia/journeyman/2026/study-guide-nec-tabs/) · [**Super Combo** 2026 Virginia Journeyman Electrician + Electrician Calculati… $349.95](https://passyourmasterelectricianexam.com/virginia/journeyman/2026/super-combo/) · [**Ultimate Combo** 2026 Virginia Journeyman Electrician Exam Prep Study Guides … $399.95](https://passyourmasterelectricianexam.com/virginia/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/virginia/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Virginia journeyman license requirements](https://passyourmasterelectricianexam.com/virginia/journeyman/) · [Virginia electrician license overview](https://passyourmasterelectricianexam.com/virginia/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Virginia Department of Professional and Occupational Regulation](https://www.dpor.virginia.gov/Boards/Tradesmen)
 
 ### Same exam, other options
 [Virginia master Study Guide + Calculations + NEC edition](https://passyourmasterelectricianexam.com/virginia/master/2026/) · [Any-state journeyman Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

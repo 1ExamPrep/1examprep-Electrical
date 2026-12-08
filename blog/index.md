@@ -10,8 +10,8 @@ description: Study tips, NEC code changes, state licensing updates and exam stra
 
 # The Electrician Exam Prep Blog
 
-Study strategies, code changes, licensing news and the questions we hear every day on the phone. Written by the people who write the exam prep.
-[All](https://passyourmasterelectricianexam.com/blog/) · [calculations](https://passyourmasterelectricianexam.com/blog/tag/calculations/) · [electrician license](https://passyourmasterelectricianexam.com/blog/tag/electrician-license/) · [exam day](https://passyourmasterelectricianexam.com/blog/tag/exam-day/) · [exam format](https://passyourmasterelectricianexam.com/blog/tag/exam-format/) · [journeyman](https://passyourmasterelectricianexam.com/blog/tag/journeyman/) · [licensing](https://passyourmasterelectricianexam.com/blog/tag/licensing/) · [master](https://passyourmasterelectricianexam.com/blog/tag/master/) · [master electrician exam](https://passyourmasterelectricianexam.com/blog/tag/master-electrician-exam/) · [NEC](https://passyourmasterelectricianexam.com/blog/tag/nec/) · [nec](https://passyourmasterelectricianexam.com/blog/tag/nec/) · [study tips](https://passyourmasterelectricianexam.com/blog/tag/study-tips/)
+Study strategies, code changes, licensing news and the questions we hear every day on the phone, written by the people who write the exam prep. Start with a guide: how to get an electrician license, the NEC code book, exam calculations or how to pass, then pick the articles that match your exam.
+[All](https://passyourmasterelectricianexam.com/blog/) · [calculations](https://passyourmasterelectricianexam.com/blog/tag/calculations/) · [electrician license](https://passyourmasterelectricianexam.com/blog/tag/electrician-license/) · [exam day](https://passyourmasterelectricianexam.com/blog/tag/exam-day/) · [exam format](https://passyourmasterelectricianexam.com/blog/tag/exam-format/) · [journeyman](https://passyourmasterelectricianexam.com/blog/tag/journeyman/) · [licensing](https://passyourmasterelectricianexam.com/blog/tag/licensing/) · [master](https://passyourmasterelectricianexam.com/blog/tag/master/) · [master electrician exam](https://passyourmasterelectricianexam.com/blog/tag/master-electrician-exam/) · [nec](https://passyourmasterelectricianexam.com/blog/tag/nec/) · [NEC](https://passyourmasterelectricianexam.com/blog/tag/nec/) · [study tips](https://passyourmasterelectricianexam.com/blog/tag/study-tips/)
 
 ## Key takeaways
 
@@ -116,7 +116,7 @@ The two voltage-drop formulas, where the constants come from, the 3 and 5 percen
 ](https://passyourmasterelectricianexam.com/blog/voltage-drop-on-the-electrician-exam/) · [
 Box Fill and Conduit Fill, Step by Step
 
-October 9, 2026 3 min read
+October 9, 2026 4 min read
 
 ## Box Fill and Conduit Fill, Step by Step
 
@@ -193,7 +193,7 @@ The posts on this blog go deep on each of those, plus the licensing rules for in
 
 **State licensing.** Who issues the license, which testing vendor runs the exam, what counts as qualifying experience, how reciprocity works where it exists, and when a state moves to a new code edition. Boards change these rules without much notice, so each state post carries the date it was last checked and a link to the board's own page. When a rule changes, the post is updated rather than replaced, so the link you saved keeps working.
 
-## Questions we get asked most
+## Which questions do we get asked most?
 
 ### How long should I study for the journeyman or master electrician exam?
 
@@ -206,6 +206,8 @@ Nearly every state exam is open book for the code portion, and the book you brin
 ### What is the difference between the journeyman and master exam?
 
 The journeyman exam concentrates on the code a working electrician uses every day: branch circuits, feeders, grounding and bonding, wiring methods, box and conduit fill, motors and appliances. The master exam covers the same ground and adds services, load calculations, transformers, planning and supervision, and the parts of the code a contractor is responsible for. The study guides, calculations guides and flash cards are written separately for each level.
+
+## What else do candidates ask?
 
 ### Are the practice questions the real exam questions?
 

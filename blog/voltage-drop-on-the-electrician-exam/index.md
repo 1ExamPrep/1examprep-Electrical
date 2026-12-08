@@ -1,5 +1,5 @@
 ---
-title: Voltage Drop on the Electrician Exam: Formula, Traps and a Worked Example
+title: Voltage Drop on the Electrician Exam: Formula and Example
 url: https://passyourmasterelectricianexam.com/blog/voltage-drop-on-the-electrician-exam/
 updated: 2026-12-07
 site: Pass Your Electrician Exam
@@ -12,8 +12,7 @@ October 10, 2026 Pass Your Electrician Exam 3 min read
 
 # Voltage Drop on the Electrician Exam: Formula, Traps and a Worked Example
 
-The two voltage-drop formulas, where the constants come from, the 3 and 5 percent recommendations, and a worked example that shows why the obvious conductor is often one size too small.
-[calculations](https://passyourmasterelectricianexam.com/blog/tag/calculations/) · [NEC](https://passyourmasterelectricianexam.com/blog/tag/nec/)
+The two voltage-drop formulas, where the constants come from, the 3 and 5 percent recommendations, and a worked example that shows why the obvious conductor is often one size too small. [calculations](https://passyourmasterelectricianexam.com/blog/tag/calculations/) · [NEC](https://passyourmasterelectricianexam.com/blog/tag/nec/)
 
 ## Key takeaways
 
@@ -25,6 +24,8 @@ The two voltage-drop formulas, where the constants come from, the 3 and 5 percen
 Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 
 Voltage drop questions look like arithmetic and are really about reading. The formula is short, the constants are given or in a table, and the trap is always in the setup: one-way or round-trip length, single or three phase, copper or aluminium, and which limit the question is holding you to.
+
+Part of our [exam calculations guide](https://passyourmasterelectricianexam.com/electrician-exam-calculations/), which links every article on the topic.
 
 ## The formulas
 

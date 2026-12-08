@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: This 2026 Arizona Master Electrician Super Combo is designed for experienced electricians, electrical contractor qualifying parties, advanced electrical.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Arizona](https://passyourmasterelectricianexam.com/arizona/master/2026/) /[Master](https://passyourmasterelectricianexam.com/arizona/master/2026/) /[2026](https://passyourmasterelectricianexam.com/arizona/master/2026/) /Super Combo
+[All states](https://passyourmasterelectricianexam.com/) /[Arizona](https://passyourmasterelectricianexam.com/arizona/) /[Master](https://passyourmasterelectricianexam.com/arizona/master/) /[2026](https://passyourmasterelectricianexam.com/arizona/master/2026/) /Super Combo
 
 Arizona · Master · 2026 NEC
 
 # Super Combo
 
 2026 Arizona Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
-
 $349.95 (was $395.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46213549916217:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Arizona Master Super Combo prepares you for the Arizona master electrician licensing exam with the 2026 Arizona Master Electrician Study Guide, 2026 Electrician Calculations Study Guide, 2026 Master Electrician Exam Flash Cards, National Electrical Code 2026 paperback and pre-printed NEC tabs.
 
 ## Key takeaways
 
@@ -74,7 +75,9 @@ The AZ ROC Electrical Commercial exam is listed as 110 questions with a 240-minu
 
 The examination may contain questions based on the listed references, trade knowledge, or general industry practices. For code questions, the exam is based only on the code edition listed in the exam bulletin. Some Arizona PSI materials list NFPA 70, National Electrical Code 2017, for the AZ ROC Electrical Commercial exam. This Super Combo is based on the 2026 NEC for students who want current-code study materials, updated reference familiarity, and a newer NEC paperback for ongoing professional code navigation.
 
-This Super Combo supports the technical preparation side of the process. The Arizona Master Electrician Study Guide helps organize advanced electrical topics. The Electrician Calculations Study Guide helps students practice math-based electrical problems. The NEC 2026 paperback with tabs helps students practice article navigation. The Master Electrician Flash Cards help reinforce key information through repeated short study sessions.
+## Exam Details: more detail for the Arizona Master Super Combo
+
+The Super Combo supports the technical preparation side of the process. The Arizona Master Electrician Study Guide helps organize advanced electrical topics. The Electrician Calculations Study Guide helps students practice math-based electrical problems. The NEC 2026 paperback with tabs helps students practice article navigation. The Master Electrician Flash Cards help reinforce key information through repeated short study sessions.
 
 ## Open Book Test
 
@@ -135,6 +138,8 @@ The National Electrical Code 2026 paperback with tabs helps students practice co
 
 The 2026 Master Electrician Flash Cards support quick review between longer study sessions. Flash cards are useful for short daily study because they help students repeat definitions, formulas, safety concepts, code-related terms, Arizona preparation subjects, and exam-relevant knowledge areas. A few minutes of flash card review each day can help keep important concepts fresh while the student continues deeper study with the guide and NEC.
 
+## Test Information and Study Materials: more detail for the Arizona Master Super Combo
+
 A strong study routine may include separate blocks for reading, calculations, NEC lookup practice, contractor classification review, and flash card review. One session may focus on grounding and bonding. Another may focus on services, feeders, and branch circuits. Another may focus on raceways and boxes. Another may focus on conductors and cables. Another may focus on photovoltaics, fire alarm systems, motors, or special occupancies. Calculation sessions should be repeated throughout the study period rather than saved until the end.
 
 Students should also track missed questions and difficult subjects. A missed question is useful when it shows what needs more review. When a student misses a question about conductor ampacity, raceway fill, overcurrent protection, grounding rules, service calculations, branch-circuit requirements, photovoltaic requirements, fire alarm systems, or motor controls, that topic should be reviewed in the study guide and then located in the NEC. This approach helps connect the explanation with the actual reference path.
@@ -191,6 +196,8 @@ Topics include general electrical knowledge, service feeders and branch circuits
 
 Arizona exam information identifies that C-11 and CR-11 Electrical Commercial applicants may choose between the NASCLA Accredited Trade Examination for Electrical Contractors and the AZ ROC Electrical Commercial exam.
 
+## Frequently asked questions: more detail for the Arizona Master Super Combo
+
 ### Can I use temporary tabs during an Arizona PSI exam?
 
 No. Arizona PSI reference rules allow permanent tabs only. Temporary tabs, including Post-it notes or other removable tabs, are not allowed.
@@ -214,6 +221,9 @@ Use the Arizona Master Electrician Study Guide to organize your review, the Elec
 ## Other Arizona Master packages
 
 [**Study Guide + Flash Cards** 2026 Arizona Master Electrician Exam Prep and Study Guide + … $109.95](https://passyourmasterelectricianexam.com/arizona/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Arizona Master Electrician Study Guide & National Elect… $249.95](https://passyourmasterelectricianexam.com/arizona/master/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Arizona Master Electrician + Electrician Calculations S… $279.95](https://passyourmasterelectricianexam.com/arizona/master/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 Arizona Master Electrician Exam Prep Study Guides & Cod… $399.95](https://passyourmasterelectricianexam.com/arizona/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/arizona/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Arizona master license requirements](https://passyourmasterelectricianexam.com/arizona/master/) · [Arizona electrician license overview](https://passyourmasterelectricianexam.com/arizona/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Arizona Registrar of Contractors](https://roc.az.gov/)
 
 ### Same exam, other options
 [Arizona journeyman Super Combo edition](https://passyourmasterelectricianexam.com/arizona/journeyman/2026/super-combo/) · [Any-state master Super Combo](https://passyourmasterelectricianexam.com/general/master/2026/)

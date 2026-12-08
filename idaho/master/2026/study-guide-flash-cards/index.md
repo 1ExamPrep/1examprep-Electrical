@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: Prepare for the Idaho Master Electrician exam with a structured study guide and flash card combo built for electricians who want serious practice, stronger.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Idaho](https://passyourmasterelectricianexam.com/idaho/master/2026/) /[Master](https://passyourmasterelectricianexam.com/idaho/master/2026/) /[2026](https://passyourmasterelectricianexam.com/idaho/master/2026/) /Study Guide + Flash Cards
+[All states](https://passyourmasterelectricianexam.com/) /[Idaho](https://passyourmasterelectricianexam.com/idaho/) /[Master](https://passyourmasterelectricianexam.com/idaho/master/) /[2026](https://passyourmasterelectricianexam.com/idaho/master/2026/) /Study Guide + Flash Cards
 
 Idaho · Master · 2026 NEC
 
 # Study Guide + Flash Cards
 
 2026 Idaho Master Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams +2 Full Final Exams
-
 $99.95 (was $125.00) Save 20% [Buy now — go to checkout](https://1examprep.com/cart/45947397636153:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Idaho Master Study Guide + Flash Cards prepares you for the Idaho master electrician licensing exam with the 2026 Idaho Master Electrician Exam Prep and Study Guide and 2026 Master Electrician Exam Flash Cards. The price is $99.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -45,6 +46,8 @@ Idaho licenses Master Electricians through the Idaho Electrical Board under the 
 This combo is built for candidates who want more than a light review packet. The 12 practice exams give you repeated exposure to exam-style electrical questions across the major code chapters and calculation areas. The 2 full final exams help you measure readiness after completing your main study work. The flash cards provide short, repeated review for formulas, definitions, code terms, electrical vocabulary, grounding concepts, conductor rules, motor topics, and high-value NEC subjects that benefit from repetition.
 
 Idaho electrical license exams are open book, but open book does not mean easy. Candidates still need to know how to read questions carefully, move through the NEC efficiently, manage time, and apply the correct rule under pressure. A reference book helps only when you know where to look and how to interpret what you find. This study guide and flash card combo helps turn preparation into an active process instead of passive reading.
+
+## About this package: more detail for the Idaho Master Study Guide + Flash Cards
 
 Because this product is based on the 2026 National Electrical Code, it gives students a current NEC-based study foundation for modern electrical terminology, wiring methods, grounding and bonding, protection rules, installation requirements, and code organization. Candidates taking the official Idaho examination should use the reference edition and exam-room materials required for the specific exam they are approved to take. This product is designed to help you build stronger understanding, better recall, and more confident test-taking habits before exam day.
 
@@ -131,6 +134,8 @@ Do not ignore Chapters 5, 6, 7, 8, and 9. Special occupancies, special equipment
 
 Use the 12 practice exams as your main repetition tool. After each practice exam, review every missed question. Identify the topic, return to the NEC-based material or approved reference, and understand why the correct answer is best. Do not only memorize the answer. Learn the concept behind it so you can handle similar questions in a different format.
 
+## Test Information and Study Materials: more detail for the Idaho Master Study Guide + Flash Cards
+
 Use the 2 full final exams near the end of your preparation. Treat each final exam like a real testing session. Work without distractions, manage your time, answer every question, and review your results carefully afterward. The final exams help build stamina and reveal remaining weak areas before the actual exam.
 
 Use the flash cards for short, repeated review sessions. Flash cards are useful before work, after a job, during lunch, or during final review. They reinforce formulas, definitions, electrical terms, code organization, grounding concepts, equipment topics, and high-value master electrician subjects that need to stay fresh.
@@ -189,6 +194,8 @@ No. Idaho allows highlighted, tabbed, and noted reference material, but loose pa
 
 The study guide, practice exams, final exams, and flash cards are preparation materials. Candidates should bring only the approved references allowed by the Idaho exam instructions.
 
+## Frequently asked questions: more detail for the Idaho Master Study Guide + Flash Cards
+
 ### FAQ: What experience is required for the Idaho Master Electrician license?
 
 The Idaho Master Electrician application identifies an experience pathway for applicants who have held an active Electrical Journeyman license for at least 4 years.
@@ -212,6 +219,9 @@ No. This is an exam preparation product. Candidates must still complete the Idah
 ## Other Idaho Master packages
 
 [**Study Guide + NEC with Tabs** 2026 Idaho Master Electrician Study Guide & National Electri… $249.95](https://passyourmasterelectricianexam.com/idaho/master/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Idaho Master Electrician + Electrician Calculations Stu… $279.95](https://passyourmasterelectricianexam.com/idaho/master/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Idaho Master Electrician + Electrician Calculations Stu… $349.95](https://passyourmasterelectricianexam.com/idaho/master/2026/super-combo/) · [**Ultimate Combo** 2026 Idaho Master Electrician Exam Prep Study Guides & Code … $399.95](https://passyourmasterelectricianexam.com/idaho/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/idaho/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Idaho master license requirements](https://passyourmasterelectricianexam.com/idaho/master/) · [Idaho electrician license overview](https://passyourmasterelectricianexam.com/idaho/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Idaho Division of Occupational and Professional Licenses](https://dopl.idaho.gov/)
 
 ### Same exam, other options
 [Idaho journeyman Study Guide + Flash Cards edition](https://passyourmasterelectricianexam.com/idaho/journeyman/2026/study-guide-flash-cards/) · [Any-state master Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/general/master/2026/)

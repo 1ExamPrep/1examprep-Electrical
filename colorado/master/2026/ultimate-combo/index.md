@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Colorado Master Electrician Exam Prep Study Guides & Code Book Ultimate Combo is designed for electricians preparing for the Colorado Master.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Colorado](https://passyourmasterelectricianexam.com/colorado/master/2026/) /[Master](https://passyourmasterelectricianexam.com/colorado/master/2026/) /[2026](https://passyourmasterelectricianexam.com/colorado/master/2026/) /Ultimate Combo
+[All states](https://passyourmasterelectricianexam.com/) /[Colorado](https://passyourmasterelectricianexam.com/colorado/) /[Master](https://passyourmasterelectricianexam.com/colorado/master/) /[2026](https://passyourmasterelectricianexam.com/colorado/master/2026/) /Ultimate Combo
 
 Colorado · Master · 2026 NEC
 
 # Ultimate Combo
 
 2026 Colorado Master Electrician Exam Prep Study Guides & Code Book Ultimate Combo
-
 $399.95 (was $495.00) Save 19% [Buy now — go to checkout](https://1examprep.com/cart/46453991571513:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Colorado Master Ultimate Combo prepares you for the Colorado master electrician licensing exam with the 2026 Colorado Master Electrician Study Guide, 2026 Electrician Calculations Study Guide, National Electrical Code 2026 paperback with tabs, 2026 Master Electrician Exam Flash Cards and 2026 Master Electrician Exam Questions and Study Guide.
 
 ## Key takeaways
 
@@ -162,6 +163,9 @@ Yes. Active Colorado Residential Wireman, Journeyman Electrician, and Master Ele
 ## Other Colorado Master packages
 
 [**Study Guide + Flash Cards** 2026 Colorado Master Electrician Exam Prep and Study Guide +… $109.95](https://passyourmasterelectricianexam.com/colorado/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Colorado Master Electrician Study Guide & National Elec… $249.95](https://passyourmasterelectricianexam.com/colorado/master/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Colorado Master Electrician + Electrician Calculations … $279.95](https://passyourmasterelectricianexam.com/colorado/master/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Colorado Master Electrician + Electrician Calculations … $349.95](https://passyourmasterelectricianexam.com/colorado/master/2026/super-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/colorado/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Colorado master license requirements](https://passyourmasterelectricianexam.com/colorado/master/) · [Colorado electrician license overview](https://passyourmasterelectricianexam.com/colorado/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Colorado State Electrical Board](https://dpo.colorado.gov/Electrical)
 
 ### Same exam, other options
 [Colorado journeyman Ultimate Combo edition](https://passyourmasterelectricianexam.com/colorado/journeyman/2026/ultimate-combo/) · [Any-state master Ultimate Combo](https://passyourmasterelectricianexam.com/general/master/2026/)

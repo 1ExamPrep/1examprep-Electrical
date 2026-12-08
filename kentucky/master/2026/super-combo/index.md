@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Kentucky Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo is designed for.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Kentucky](https://passyourmasterelectricianexam.com/kentucky/master/2026/) /[Master](https://passyourmasterelectricianexam.com/kentucky/master/2026/) /[2026](https://passyourmasterelectricianexam.com/kentucky/master/2026/) /Super Combo
+[All states](https://passyourmasterelectricianexam.com/) /[Kentucky](https://passyourmasterelectricianexam.com/kentucky/) /[Master](https://passyourmasterelectricianexam.com/kentucky/master/) /[2026](https://passyourmasterelectricianexam.com/kentucky/master/2026/) /Super Combo
 
 Kentucky · Master · 2026 NEC
 
 # Super Combo
 
 2026 Kentucky Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
-
 $349.95 (was $395.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46213730697273:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Kentucky Master Super Combo prepares you for the Kentucky master electrician licensing exam with the 2026 Kentucky Master Electrician Study Guide, 2026 Electrician Calculations Study Guide, 2026 Master Electrician Exam Flash Cards, National Electrical Code 2026 paperback and pre-printed NEC tabs.
 
 ## Key takeaways
 
@@ -49,7 +50,9 @@ This Super Combo supports that preparation from several angles. The Kentucky Mas
 
 For many electricians, the biggest challenge is not understanding the trade in the field. The challenge is translating that knowledge into the way exam questions are written. Questions may test a definition, a table, an exception, a calculation rule, a wiring method, a service requirement, or a practical installation concept. A strong study routine helps you slow down, identify what the question is asking, locate the correct reference area, and apply the rule carefully.
 
-This combo is especially helpful for candidates who want to study with the 2026 NEC while also building the habits needed for an open book electrical exam. Tabs can make the code book easier to move through, but real improvement comes from repeated practice. Study guides, calculations practice, code lookup, and flash card review work together to create a more complete preparation system.
+## About this package: more detail for the Kentucky Master Super Combo
+
+The Kentucky Master Super Combo is especially helpful for candidates who want to study with the 2026 NEC while also building the habits needed for an open book electrical exam. Tabs can make the code book easier to move through, but real improvement comes from repeated practice. Study guides, calculations practice, code lookup, and flash card review work together to create a more complete preparation system.
 
 ## What You Get
 
@@ -166,6 +169,9 @@ This Super Combo is designed for electricians preparing for Kentucky Master Elec
 ## Other Kentucky Master packages
 
 [**Study Guide + Flash Cards** 2026 Kentucky Master Electrician Exam Prep and Study Guide +… $109.95](https://passyourmasterelectricianexam.com/kentucky/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Kentucky Master Electrician Study Guide & National Elec… $249.95](https://passyourmasterelectricianexam.com/kentucky/master/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Kentucky Master Electrician + Electrician Calculations … $279.95](https://passyourmasterelectricianexam.com/kentucky/master/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 Kentucky Master Electrician Exam Prep Study Guides & Co… $399.95](https://passyourmasterelectricianexam.com/kentucky/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/kentucky/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Kentucky master license requirements](https://passyourmasterelectricianexam.com/kentucky/master/) · [Kentucky electrician license overview](https://passyourmasterelectricianexam.com/kentucky/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Kentucky Department of Housing, Buildings and Construction](https://dhbc.ky.gov/)
 
 ### Same exam, other options
 [Kentucky journeyman Super Combo edition](https://passyourmasterelectricianexam.com/kentucky/journeyman/2026/super-combo/) · [Any-state master Super Combo](https://passyourmasterelectricianexam.com/general/master/2026/)

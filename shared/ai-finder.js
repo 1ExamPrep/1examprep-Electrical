@@ -86,13 +86,33 @@
       var link=esc(S.pathFor(p)), label=esc(p.tierName+" for "+(p.state||"any state")+" "+p.level+": see details");
       /* photo and name both open the product page */
       return '<article class="ai-card'+(i===0?" top":"")+'" data-id="'+esc(p.id)+'"><a class="ai-imglink" href="'+link+'" aria-label="'+label+'" tabindex="-1"><img src="'+esc(p.image)+'" alt="'+esc(p.tierName)+'" loading="lazy" width="88" height="88"></a>'+
-        '<div>'+(i===0?'<span class="ai-badge">⭐ Best for you</span>':'<span class="ai-badge alt">Also good</span>')+'<h3><a class="ai-title" href="'+link+'">'+esc(p.tierName)+'</a></h3><small>'+esc((p.state||"Any state")+" · "+p.level)+'</small>'+
+        '<div>'+(x.badge?'<span class="ai-badge'+(i===0?"":" alt")+'">'+esc(x.badge)+'</span>':(i===0?'<span class="ai-badge">⭐ Best for you</span>':'<span class="ai-badge alt">Also good</span>'))+'<h3><a class="ai-title" href="'+link+'">'+esc(p.tierName)+'</a></h3><small>'+esc((p.state||"Any state")+" · "+p.level)+'</small>'+
         (x.why?'<p class="ai-why">'+esc(x.why)+'</p>':"")+
         '<div class="ai-row"><span class="ai-price">'+money(p.price)+'</span>'+(v?'<a class="btn btn-buy ai-btn" href="'+esc(cartUrl(v.id))+'" rel="noopener">Buy now</a>':"")+'<a class="ai-more" href="'+esc(S.pathFor(p))+'">See what’s inside</a></div></div></article>';
     }).join("");
     if(!html) return;
     var w=document.createElement("div"); w.className="ai-cards"+(reduceMotion?"":" pop"); w.innerHTML=html; log.appendChild(w); scroll();
   }
+  /* "Cheapest" means cheapest. When the customer asks for the lowest price, re-rank against the real catalog prices:
+     the lowest-priced package for their state and level comes first, and it must include the code book if they asked for it.
+     This runs on whatever the advisor service returns, so it holds even when the service suggests a bigger package. */
+  var CHEAP_RX=/\b(cheap|cheapest|cheaper|lowest|least expensive|budget|afford|affordable|inexpensive|low price|lowest price|save money|less money)\b/i;
+  var NEC_RX=/\b(code ?book|nec|nfpa|the code)\b/i, NEC_TIERS=["nec","nec-tabs","calc","super","ultimate"];
+  function budgetPicks(prods){
+    var said=st.messages.filter(function(m){return m.role==="user";}).slice(-4).map(function(m){return m.content;}).join(" ");
+    if(!CHEAP_RX.test(said)) return prods;
+    var M=byIdMap(), first=prods.length?M[String(prods[0].id)]:null;
+    var state=st.slots.state||(first&&first.state), level=st.slots.level||(first&&first.level);
+    if(!state||!level) return prods;
+    var needNec=NEC_RX.test(said);
+    var C=(window.CATALOG||[]).filter(function(p){return p.state===state&&p.level===level&&p.rank>0&&(!needNec||NEC_TIERS.indexOf(p.tier)>-1)&&(p.variants||[]).some(function(v){return v.available!==false;});})
+      .sort(function(a,b){return parseFloat(a.price)-parseFloat(b.price);});
+    var seen={}; C=C.filter(function(p){if(seen[p.tier])return false;seen[p.tier]=1;return true;});
+    if(!C.length) return prods;
+    return C.slice(0,2).map(function(p,i){return {id:p.id,state:p.state,level:p.level,tierName:p.tierName,badge:i===0?"💵 Lowest price":"Also good",
+      why:i===0?("The lowest-priced "+p.level.toLowerCase()+" package for "+p.state+(needNec?" that includes the code book":"")+"."):(WHY[p.tier]||"")};});
+  }
+
   /* best package for the answers given, plus one other good option */
   function localPicks(sl){
     var C=(window.CATALOG||[]).filter(function(p){return p.state===sl.state&&p.level===sl.level&&p.rank>0&&(p.variants||[]).some(function(v){return v.available!==false;});});
@@ -224,6 +244,7 @@
         clearTimeout(slow); if(dots) dots.remove();
         var reply=d.reply||"Sorry, I didn't get that. Can you say it another way?", prods=d.products||[], sugg=d.suggestions||[];
         var ns=d.slots||{}; if(ns.state) st.slots.state=ns.state; if(ns.level) st.slots.level=ns.level; if(ns.want) st.slots.want=ns.want;
+        if(prods.length) prods=budgetPicks(prods);
         /* if something is still missing and no products were shown, offer the big buttons for it */
         var step=prods.length?(st.slots.state&&st.slots.level?"done":null):(st.slots.state&&st.slots.level?null:needStep(st.slots));
         st.messages.push({role:"assistant",content:reply+(prods.length?" [Shown: "+prods.map(function(p){return p.state?p.state+" "+p.level+" "+p.tierName:p.tierName;}).join("; ")+"]":"")});

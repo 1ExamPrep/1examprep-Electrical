@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Washington Master Electrician Exam Prep and Study Guide + Flash Card Combo is designed for electricians preparing for Washington master-level.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Washington](https://passyourmasterelectricianexam.com/washington/master/2026/) /[Master](https://passyourmasterelectricianexam.com/washington/master/2026/) /[2026](https://passyourmasterelectricianexam.com/washington/master/2026/) /Study Guide + Flash Cards
+[All states](https://passyourmasterelectricianexam.com/) /[Washington](https://passyourmasterelectricianexam.com/washington/) /[Master](https://passyourmasterelectricianexam.com/washington/master/) /[2026](https://passyourmasterelectricianexam.com/washington/master/2026/) /Study Guide + Flash Cards
 
 Washington · Master · 2026 NEC
 
 # Study Guide + Flash Cards
 
 2026 Washington Master Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams +2 Full Final Exams
-
 $109.95 (was $125.00) Save 12% [Buy now — go to checkout](https://1examprep.com/cart/45959009402937:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Washington Master Study Guide + Flash Cards prepares you for the Washington master electrician licensing exam with the 2026 Washington Master Electrician Exam Prep and Study Guide and 2026 Master Electrician Exam Flash Cards. The price is $109.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -47,6 +48,8 @@ This package includes **12 practice exams** plus **2 full final exams**, giving 
 The flash card component adds flexible active-recall training. Flash cards are useful for reviewing definitions, formulas, electrical theory, NEC terminology, Washington RCW and WAC topics, wiring methods, grounding rules, conductor concepts, box fill, raceway fill, motor topics, calculation methods, and high-value exam areas. For working electricians, flash cards make it easier to study consistently even when a full practice exam does not fit into the day.
 
 Washington electrical certification is administered by the Washington State Department of Labor and Industries. Washington recognizes master electrician certification in two main levels: **general journey level master electrician** and **specialty master electrician**. Master electricians may work with the tools of the trade as installers and, when assigned, may act as an administrator for an electrical contractor to ensure the contractor’s work complies with Washington electrical laws and rules.
+
+## About this package: more detail for the Washington Master Study Guide + Flash Cards
 
 The Washington Master Electrician exam is administered by PSI after Labor and Industries approves the candidate’s application. This product supports the exam preparation stage with organized NEC-based review, practice exams, flash cards, and final exam-style study. It is built for candidates who want a structured study plan instead of scattered review, last-minute cramming, or relying only on field experience.
 
@@ -90,6 +93,8 @@ The 01-General Master Electrician content outline includes:
 - **General Trade Knowledge and Theory**
 
 The 01-General Master Electrician exam outline identifies approximately **80 questions** for the NEC and Theory section, **20 questions** for the Washington Codes section, and **10 questions** for the Major Load Calculations section. Specialty master electrician examinations have different outlines, time limits, and question counts depending on the certificate type.
+
+## Exam Details: more detail for the Washington Master Study Guide + Flash Cards
 
 The current Washington PSI bulletin identifies exam questions as based on the current version of Washington Revised Code Chapter 19.28, Washington Administrative Code Chapter 296-46B, and the 2020 National Electrical Code. This product title states that the study package is based on the 2026 National Electrical Code. Candidates should use the exact code edition and reference materials required by Labor and Industries and PSI for the scheduled exam while using this combo for structured study, practice exams, final exams, flash card reinforcement, and NEC-focused preparation.
 
@@ -170,6 +175,8 @@ Major load calculations deserve focused preparation. Candidates should practice 
 
 The 12 practice exams in this combo are designed to help you build familiarity with exam-style questions over time. After each practice exam, review missed questions carefully. Missed questions show where your next study session should focus. If you miss a grounding question, return to grounding and bonding review. If you miss a Washington rule question, return to the applicable WAC or RCW topic. If you miss a major load calculation, return to the calculation method and practice it again.
 
+## Test Information and Study Materials: more detail for the Washington Master Study Guide + Flash Cards
+
 The 2 full final exams are best used after completing a broader review of the study guide and flash cards. Treat each final exam as a readiness checkpoint. Work through the questions in a focused setting, monitor your pacing, and review the results afterward. This helps identify whether you are ready for longer testing conditions and where final review time should go.
 
 The flash cards support active recall, which is valuable even for open-book testing. Strong recall helps you save time and avoid unnecessary searching. Flash cards can help reinforce definitions, formulas, Article topics, electrical theory concepts, calculation methods, Washington licensing terms, RCW/WAC topics, and exam-specific language.
@@ -228,6 +235,8 @@ The 01-General Master Electrician outline identifies approximately 80 questions 
 
 To qualify for the journey level master electrician exam, a candidate must be certified as a general journey level electrician by Labor and Industries for at least 4 years.
 
+## Frequently asked questions: more detail for the Washington Master Study Guide + Flash Cards
+
 ### What experience is required for a Washington specialty master electrician certificate?
 
 To qualify for a specialty master electrician exam, a candidate must be certified by Labor and Industries in a specialty for at least 2 years.
@@ -255,6 +264,9 @@ No. This product is designed to support preparation through structured study, pr
 ## Other Washington Master packages
 
 [**Study Guide + NEC with Tabs** 2026 Washington Master Electrician Study Guide & National El… $249.95](https://passyourmasterelectricianexam.com/washington/master/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Washington Master Electrician + Electrician Calculation… $279.95](https://passyourmasterelectricianexam.com/washington/master/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Washington Master Electrician + Electrician Calculation… $349.95](https://passyourmasterelectricianexam.com/washington/master/2026/super-combo/) · [**Ultimate Combo** 2026 Washington Master Electrician Exam Prep Study Guides & … $399.95](https://passyourmasterelectricianexam.com/washington/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/washington/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Washington master license requirements](https://passyourmasterelectricianexam.com/washington/master/) · [Washington electrician license overview](https://passyourmasterelectricianexam.com/washington/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Washington State Department of Labor & Industries](https://lni.wa.gov/licensing-permits/electrical/)
 
 ### Same exam, other options
 [Washington journeyman Study Guide + Flash Cards edition](https://passyourmasterelectricianexam.com/washington/journeyman/2026/study-guide-flash-cards/) · [Any-state master Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/general/master/2026/)

@@ -1,16 +1,16 @@
 ---
-title: Electrician Exam FAQ: 2337 Answers
+title: Electrician Exam FAQ: 64 Answers by Topic
 url: https://passyourmasterelectricianexam.com/faq/
 updated: 2026-12-07
 site: Pass Your Electrician Exam
-description: 2337 answers about journeyman and master electrician exams: getting licensed, the exam itself, studying, the code book, calculations, exam day and what comes.
+description: 64 answers about journeyman and master electrician exams, covering getting licensed, the exam itself, studying, the code book, calculations, exam day and.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /FAQ
 
 # Electrician exam FAQ
 
-2337 answers about journeyman and master electrician exams: getting licensed, the exam itself, studying, the code book, calculations, exam day and what comes after, plus 2273 state-specific answers for all 50 states.
+64 answers about journeyman and master electrician exams, covering getting licensed, the exam itself, studying, the code book, calculations, exam day and what comes after. State-specific answers for all 50 states live in each state's license guide, linked from the State by state section of this page.
 
 ## Key takeaways
 
@@ -20,8 +20,7 @@ description: 2337 answers about journeyman and master electrician exams: getting
 - Six to eight weeks at about 90 minutes a day, split between code navigation, calculations and timed practice, is enough for most candidates.
 
 Updated December 7, 2026 · prices checked against the 1 Exam Prep store
-
-Getting licensed 10The exam itself 10Studying 10The code book 8Calculations 8Exam day 6After the exam 5Packages and ordering 7State by state 2273
+Getting licensed 4Getting licensed: more questions 5Getting licensed: more questions 1The exam itself 5The exam itself: more questions 5Studying 5Studying: more questions 5The code book 5The code book: more questions 3Calculations 4Calculations: more questions 4Exam day 6After the exam 5Packages and ordering 6Packages and ordering: more questions 1State by state 2273
 
 ## Getting licensed
 
@@ -40,6 +39,8 @@ Most states ask for about 8,000 hours (four years) of documented work under a li
 ### Can I take the exam without an apprenticeship?
 
 Usually yes, if you can document the required hours of supervised work by other means, typically with employer letters, pay records or a sworn affidavit. Some states will also accept a degree in electrical engineering or technology for part of the requirement. The board decides, and the application tells you what evidence it accepts.
+
+## Getting licensed: more questions
 
 ### How do I apply to take the exam?
 
@@ -60,6 +61,8 @@ From a complete application to an exam date is often four to eight weeks: the bo
 ### How often can I retake the exam if I fail?
 
 Most states allow a retake after a short waiting period, commonly 30 days, with a new exam fee each time. Some limit the number of attempts in a year or require extra training after repeated failures. Your score report tells you which sections were weak, which is where the next round of study should go.
+
+## Getting licensed: more questions
 
 ### Do I need a license to do electrical work on my own house?
 
@@ -86,6 +89,8 @@ Most states set the pass mark at 70 to 75 percent, and where the exam has separa
 ### Is the exam multiple choice?
 
 Yes. Almost all state electrician exams are four-option multiple choice delivered on a computer. There is no penalty for a wrong answer, so never leave a question blank: flag it, move on, and come back if time allows.
+
+## The exam itself: more questions
 
 ### What topics come up most?
 
@@ -129,6 +134,8 @@ The candidate bulletin for your state has a content outline with the percentage 
 
 Yes, for the parts of the exam that reward recall: definitions, common ampacities, the trade sizes in Chapter 9, motor full-load currents and the thresholds in Article 210 and 250. Ten minutes of cards a day keeps those facts fresh so you do not spend exam time looking up things you should know cold.
 
+## Studying: more questions
+
 ### Is an online practice kit better than a printed guide?
 
 They do different jobs. Printed guides are where you learn the material and mark up your error log. The online kit gives you timed, randomised exams that feel like the real test and tell you instantly where you are weak. The Ultimate Combo includes both for that reason; if you can only have one and your exam is soon, the timed practice matters more.
@@ -171,6 +178,8 @@ Usually yes, highlighting and short margin notes are permitted, but some states 
 
 Not in the exam. If the exam is written to one edition and you bring another, article numbers and table values can differ and you will lose time and points. Study from the edition you will test on, and keep the newer edition for the job once you are licensed.
 
+## The code book: more questions
+
 ### What is the difference between the NEC and the NEC Handbook?
 
 The Handbook contains the full code text plus commentary, diagrams and examples. It is excellent for studying but most states do not allow it in the exam room because of the commentary. Study with the Handbook if you like, but practise with the plain code book you will take to the test.
@@ -200,6 +209,8 @@ For single phase use VD = 2 × K × I × L ÷ CM, and for three phase VD = 1.732
 ### How do I size conductors for a continuous load?
 
 Multiply the continuous load by 125 percent, add any non-continuous load, pick a conductor from Table 310.16 at the correct temperature column with at least that ampacity, then check that ampacity after temperature correction and adjustment still carries the actual load. The overcurrent device is sized from the same 125 percent figure.
+
+## Calculations: more questions
 
 ### What is the difference between the standard and optional dwelling calculation?
 
@@ -291,64 +302,66 @@ No. Applications, approval to test and scheduling are handled by your state lice
 
 Yes. The study guides, flash cards, calculations guide and online kits are sold on their own under Study guides, flash cards and online kits on the home page, for topping up a package you already own.
 
+## Packages and ordering: more questions
+
 ### Is there a guarantee that I will pass?
 
 No honest study material can promise that; passing depends on your preparation and the exam. What the packages do is cover the content outline for your state, give you timed practice that matches the real test, and show you exactly which code sections you still need to work on.
 
 ## State by state
 
-2273 state-specific answers across 100 pages. Each page covers who issues the license, the open-book rules, the NEC edition, experience and the exam format for that state and level.
+State-specific answers live in each state license guide: who issues the license, the open-book rules, the NEC edition, experience and the exam format for that state and level.
 
-- [Alabama](https://passyourmasterelectricianexam.com/faq/alabama/journeyman/) [Journeyman 18](https://passyourmasterelectricianexam.com/faq/alabama/journeyman/) · [Master 28](https://passyourmasterelectricianexam.com/faq/alabama/master/)
-- [Alaska](https://passyourmasterelectricianexam.com/faq/alaska/journeyman/) [Journeyman 20](https://passyourmasterelectricianexam.com/faq/alaska/journeyman/) · [Master 25](https://passyourmasterelectricianexam.com/faq/alaska/master/)
-- [Arizona](https://passyourmasterelectricianexam.com/faq/arizona/journeyman/) [Journeyman 21](https://passyourmasterelectricianexam.com/faq/arizona/journeyman/) · [Master 27](https://passyourmasterelectricianexam.com/faq/arizona/master/)
-- [Arkansas](https://passyourmasterelectricianexam.com/faq/arkansas/journeyman/) [Journeyman 22](https://passyourmasterelectricianexam.com/faq/arkansas/journeyman/) · [Master 21](https://passyourmasterelectricianexam.com/faq/arkansas/master/)
-- [California](https://passyourmasterelectricianexam.com/faq/california/journeyman/) [Journeyman 21](https://passyourmasterelectricianexam.com/faq/california/journeyman/) · [Master 20](https://passyourmasterelectricianexam.com/faq/california/master/)
-- [Colorado](https://passyourmasterelectricianexam.com/faq/colorado/journeyman/) [Journeyman 23](https://passyourmasterelectricianexam.com/faq/colorado/journeyman/) · [Master 19](https://passyourmasterelectricianexam.com/faq/colorado/master/)
-- [Connecticut](https://passyourmasterelectricianexam.com/faq/connecticut/journeyman/) [Journeyman 23](https://passyourmasterelectricianexam.com/faq/connecticut/journeyman/) · [Master 21](https://passyourmasterelectricianexam.com/faq/connecticut/master/)
-- [Delaware](https://passyourmasterelectricianexam.com/faq/delaware/journeyman/) [Journeyman 26](https://passyourmasterelectricianexam.com/faq/delaware/journeyman/) · [Master 22](https://passyourmasterelectricianexam.com/faq/delaware/master/)
-- [Florida](https://passyourmasterelectricianexam.com/faq/florida/journeyman/) [Journeyman 21](https://passyourmasterelectricianexam.com/faq/florida/journeyman/) · [Master 24](https://passyourmasterelectricianexam.com/faq/florida/master/)
-- [Georgia](https://passyourmasterelectricianexam.com/faq/georgia/journeyman/) [Journeyman 23](https://passyourmasterelectricianexam.com/faq/georgia/journeyman/) · [Master 23](https://passyourmasterelectricianexam.com/faq/georgia/master/)
-- [Hawaii](https://passyourmasterelectricianexam.com/faq/hawaii/journeyman/) [Journeyman 23](https://passyourmasterelectricianexam.com/faq/hawaii/journeyman/) · [Master 19](https://passyourmasterelectricianexam.com/faq/hawaii/master/)
-- [Idaho](https://passyourmasterelectricianexam.com/faq/idaho/journeyman/) [Journeyman 29](https://passyourmasterelectricianexam.com/faq/idaho/journeyman/) · [Master 21](https://passyourmasterelectricianexam.com/faq/idaho/master/)
-- [Illinois](https://passyourmasterelectricianexam.com/faq/illinois/journeyman/) [Journeyman 22](https://passyourmasterelectricianexam.com/faq/illinois/journeyman/) · [Master 15](https://passyourmasterelectricianexam.com/faq/illinois/master/)
-- [Indiana](https://passyourmasterelectricianexam.com/faq/indiana/journeyman/) [Journeyman 21](https://passyourmasterelectricianexam.com/faq/indiana/journeyman/) · [Master 19](https://passyourmasterelectricianexam.com/faq/indiana/master/)
-- [Iowa](https://passyourmasterelectricianexam.com/faq/iowa/journeyman/) [Journeyman 24](https://passyourmasterelectricianexam.com/faq/iowa/journeyman/) · [Master 17](https://passyourmasterelectricianexam.com/faq/iowa/master/)
-- [Kansas](https://passyourmasterelectricianexam.com/faq/kansas/journeyman/) [Journeyman 25](https://passyourmasterelectricianexam.com/faq/kansas/journeyman/) · [Master 20](https://passyourmasterelectricianexam.com/faq/kansas/master/)
-- [Kentucky](https://passyourmasterelectricianexam.com/faq/kentucky/journeyman/) [Journeyman 20](https://passyourmasterelectricianexam.com/faq/kentucky/journeyman/) · [Master 19](https://passyourmasterelectricianexam.com/faq/kentucky/master/)
-- [Louisiana](https://passyourmasterelectricianexam.com/faq/louisiana/journeyman/) [Journeyman 28](https://passyourmasterelectricianexam.com/faq/louisiana/journeyman/) · [Master 19](https://passyourmasterelectricianexam.com/faq/louisiana/master/)
-- [Maine](https://passyourmasterelectricianexam.com/faq/maine/journeyman/) [Journeyman 22](https://passyourmasterelectricianexam.com/faq/maine/journeyman/) · [Master 17](https://passyourmasterelectricianexam.com/faq/maine/master/)
-- [Maryland](https://passyourmasterelectricianexam.com/faq/maryland/journeyman/) [Journeyman 23](https://passyourmasterelectricianexam.com/faq/maryland/journeyman/) · [Master 18](https://passyourmasterelectricianexam.com/faq/maryland/master/)
-- [Massachusetts](https://passyourmasterelectricianexam.com/faq/massachusetts/journeyman/) [Journeyman 25](https://passyourmasterelectricianexam.com/faq/massachusetts/journeyman/) · [Master 20](https://passyourmasterelectricianexam.com/faq/massachusetts/master/)
-- [Michigan](https://passyourmasterelectricianexam.com/faq/michigan/journeyman/) [Journeyman 23](https://passyourmasterelectricianexam.com/faq/michigan/journeyman/) · [Master 17](https://passyourmasterelectricianexam.com/faq/michigan/master/)
-- [Minnesota](https://passyourmasterelectricianexam.com/faq/minnesota/journeyman/) [Journeyman 21](https://passyourmasterelectricianexam.com/faq/minnesota/journeyman/) · [Master 20](https://passyourmasterelectricianexam.com/faq/minnesota/master/)
-- [Mississippi](https://passyourmasterelectricianexam.com/faq/mississippi/journeyman/) [Journeyman 22](https://passyourmasterelectricianexam.com/faq/mississippi/journeyman/) · [Master 22](https://passyourmasterelectricianexam.com/faq/mississippi/master/)
-- [Missouri](https://passyourmasterelectricianexam.com/faq/missouri/journeyman/) [Journeyman 21](https://passyourmasterelectricianexam.com/faq/missouri/journeyman/) · [Master 23](https://passyourmasterelectricianexam.com/faq/missouri/master/)
-- [Montana](https://passyourmasterelectricianexam.com/faq/montana/journeyman/) [Journeyman 23](https://passyourmasterelectricianexam.com/faq/montana/journeyman/) · [Master 17](https://passyourmasterelectricianexam.com/faq/montana/master/)
-- [Nebraska](https://passyourmasterelectricianexam.com/faq/nebraska/journeyman/) [Journeyman 22](https://passyourmasterelectricianexam.com/faq/nebraska/journeyman/) · [Master 24](https://passyourmasterelectricianexam.com/faq/nebraska/master/)
-- [Nevada](https://passyourmasterelectricianexam.com/faq/nevada/journeyman/) [Journeyman 22](https://passyourmasterelectricianexam.com/faq/nevada/journeyman/) · [Master 18](https://passyourmasterelectricianexam.com/faq/nevada/master/)
-- [New Hampshire](https://passyourmasterelectricianexam.com/faq/new-hampshire/journeyman/) [Journeyman 21](https://passyourmasterelectricianexam.com/faq/new-hampshire/journeyman/) · [Master 18](https://passyourmasterelectricianexam.com/faq/new-hampshire/master/)
-- [New Jersey](https://passyourmasterelectricianexam.com/faq/new-jersey/journeyman/) [Journeyman 25](https://passyourmasterelectricianexam.com/faq/new-jersey/journeyman/) · [Master 19](https://passyourmasterelectricianexam.com/faq/new-jersey/master/)
-- [New Mexico](https://passyourmasterelectricianexam.com/faq/new-mexico/journeyman/) [Journeyman 23](https://passyourmasterelectricianexam.com/faq/new-mexico/journeyman/) · [Master 21](https://passyourmasterelectricianexam.com/faq/new-mexico/master/)
-- [New York](https://passyourmasterelectricianexam.com/faq/new-york/journeyman/) [Journeyman 24](https://passyourmasterelectricianexam.com/faq/new-york/journeyman/) · [Master 20](https://passyourmasterelectricianexam.com/faq/new-york/master/)
-- [North Carolina](https://passyourmasterelectricianexam.com/faq/north-carolina/journeyman/) [Journeyman 24](https://passyourmasterelectricianexam.com/faq/north-carolina/journeyman/) · [Master 21](https://passyourmasterelectricianexam.com/faq/north-carolina/master/)
-- [North Dakota](https://passyourmasterelectricianexam.com/faq/north-dakota/journeyman/) [Journeyman 26](https://passyourmasterelectricianexam.com/faq/north-dakota/journeyman/) · [Master 21](https://passyourmasterelectricianexam.com/faq/north-dakota/master/)
-- [Ohio](https://passyourmasterelectricianexam.com/faq/ohio/journeyman/) [Journeyman 23](https://passyourmasterelectricianexam.com/faq/ohio/journeyman/) · [Master 22](https://passyourmasterelectricianexam.com/faq/ohio/master/)
-- [Oklahoma](https://passyourmasterelectricianexam.com/faq/oklahoma/journeyman/) [Journeyman 25](https://passyourmasterelectricianexam.com/faq/oklahoma/journeyman/) · [Master 23](https://passyourmasterelectricianexam.com/faq/oklahoma/master/)
-- [Oregon](https://passyourmasterelectricianexam.com/faq/oregon/journeyman/) [Journeyman 30](https://passyourmasterelectricianexam.com/faq/oregon/journeyman/) · [Master 23](https://passyourmasterelectricianexam.com/faq/oregon/master/)
-- [Pennsylvania](https://passyourmasterelectricianexam.com/faq/pennsylvania/journeyman/) [Journeyman 26](https://passyourmasterelectricianexam.com/faq/pennsylvania/journeyman/) · [Master 21](https://passyourmasterelectricianexam.com/faq/pennsylvania/master/)
-- [Rhode Island](https://passyourmasterelectricianexam.com/faq/rhode-island/journeyman/) [Journeyman 27](https://passyourmasterelectricianexam.com/faq/rhode-island/journeyman/) · [Master 24](https://passyourmasterelectricianexam.com/faq/rhode-island/master/)
-- [South Carolina](https://passyourmasterelectricianexam.com/faq/south-carolina/journeyman/) [Journeyman 29](https://passyourmasterelectricianexam.com/faq/south-carolina/journeyman/) · [Master 30](https://passyourmasterelectricianexam.com/faq/south-carolina/master/)
-- [South Dakota](https://passyourmasterelectricianexam.com/faq/south-dakota/journeyman/) [Journeyman 27](https://passyourmasterelectricianexam.com/faq/south-dakota/journeyman/) · [Master 23](https://passyourmasterelectricianexam.com/faq/south-dakota/master/)
-- [Tennessee](https://passyourmasterelectricianexam.com/faq/tennessee/journeyman/) [Journeyman 31](https://passyourmasterelectricianexam.com/faq/tennessee/journeyman/) · [Master 24](https://passyourmasterelectricianexam.com/faq/tennessee/master/)
-- [Texas](https://passyourmasterelectricianexam.com/faq/texas/journeyman/) [Journeyman 27](https://passyourmasterelectricianexam.com/faq/texas/journeyman/) · [Master 24](https://passyourmasterelectricianexam.com/faq/texas/master/)
-- [Utah](https://passyourmasterelectricianexam.com/faq/utah/journeyman/) [Journeyman 27](https://passyourmasterelectricianexam.com/faq/utah/journeyman/) · [Master 24](https://passyourmasterelectricianexam.com/faq/utah/master/)
-- [Vermont](https://passyourmasterelectricianexam.com/faq/vermont/journeyman/) [Journeyman 24](https://passyourmasterelectricianexam.com/faq/vermont/journeyman/) · [Master 22](https://passyourmasterelectricianexam.com/faq/vermont/master/)
-- [Virginia](https://passyourmasterelectricianexam.com/faq/virginia/journeyman/) [Journeyman 22](https://passyourmasterelectricianexam.com/faq/virginia/journeyman/) · [Master 25](https://passyourmasterelectricianexam.com/faq/virginia/master/)
-- [Washington](https://passyourmasterelectricianexam.com/faq/washington/journeyman/) [Journeyman 27](https://passyourmasterelectricianexam.com/faq/washington/journeyman/) · [Master 30](https://passyourmasterelectricianexam.com/faq/washington/master/)
-- [West Virginia](https://passyourmasterelectricianexam.com/faq/west-virginia/journeyman/) [Journeyman 16](https://passyourmasterelectricianexam.com/faq/west-virginia/journeyman/) · [Master 25](https://passyourmasterelectricianexam.com/faq/west-virginia/master/)
-- [Wisconsin](https://passyourmasterelectricianexam.com/faq/wisconsin/journeyman/) [Journeyman 28](https://passyourmasterelectricianexam.com/faq/wisconsin/journeyman/) · [Master 29](https://passyourmasterelectricianexam.com/faq/wisconsin/master/)
-- [Wyoming](https://passyourmasterelectricianexam.com/faq/wyoming/journeyman/) [Journeyman 20](https://passyourmasterelectricianexam.com/faq/wyoming/journeyman/) · [Master 23](https://passyourmasterelectricianexam.com/faq/wyoming/master/)
+- [Alabama](https://passyourmasterelectricianexam.com/alabama/) [Journeyman 18](https://passyourmasterelectricianexam.com/alabama/journeyman/#faq) · [Master 28](https://passyourmasterelectricianexam.com/alabama/master/#faq)
+- [Alaska](https://passyourmasterelectricianexam.com/alaska/) [Journeyman 20](https://passyourmasterelectricianexam.com/alaska/journeyman/#faq) · [Master 25](https://passyourmasterelectricianexam.com/alaska/master/#faq)
+- [Arizona](https://passyourmasterelectricianexam.com/arizona/) [Journeyman 21](https://passyourmasterelectricianexam.com/arizona/journeyman/#faq) · [Master 27](https://passyourmasterelectricianexam.com/arizona/master/#faq)
+- [Arkansas](https://passyourmasterelectricianexam.com/arkansas/) [Journeyman 22](https://passyourmasterelectricianexam.com/arkansas/journeyman/#faq) · [Master 21](https://passyourmasterelectricianexam.com/arkansas/master/#faq)
+- [California](https://passyourmasterelectricianexam.com/california/) [Journeyman 21](https://passyourmasterelectricianexam.com/california/journeyman/#faq) · [Master 20](https://passyourmasterelectricianexam.com/california/master/#faq)
+- [Colorado](https://passyourmasterelectricianexam.com/colorado/) [Journeyman 23](https://passyourmasterelectricianexam.com/colorado/journeyman/#faq) · [Master 19](https://passyourmasterelectricianexam.com/colorado/master/#faq)
+- [Connecticut](https://passyourmasterelectricianexam.com/connecticut/) [Journeyman 23](https://passyourmasterelectricianexam.com/connecticut/journeyman/#faq) · [Master 21](https://passyourmasterelectricianexam.com/connecticut/master/#faq)
+- [Delaware](https://passyourmasterelectricianexam.com/delaware/) [Journeyman 26](https://passyourmasterelectricianexam.com/delaware/journeyman/#faq) · [Master 22](https://passyourmasterelectricianexam.com/delaware/master/#faq)
+- [Florida](https://passyourmasterelectricianexam.com/florida/) [Journeyman 21](https://passyourmasterelectricianexam.com/florida/journeyman/#faq) · [Master 24](https://passyourmasterelectricianexam.com/florida/master/#faq)
+- [Georgia](https://passyourmasterelectricianexam.com/georgia/) [Journeyman 23](https://passyourmasterelectricianexam.com/georgia/journeyman/#faq) · [Master 23](https://passyourmasterelectricianexam.com/georgia/master/#faq)
+- [Hawaii](https://passyourmasterelectricianexam.com/hawaii/) [Journeyman 23](https://passyourmasterelectricianexam.com/hawaii/journeyman/#faq) · [Master 19](https://passyourmasterelectricianexam.com/hawaii/master/#faq)
+- [Idaho](https://passyourmasterelectricianexam.com/idaho/) [Journeyman 29](https://passyourmasterelectricianexam.com/idaho/journeyman/#faq) · [Master 21](https://passyourmasterelectricianexam.com/idaho/master/#faq)
+- [Illinois](https://passyourmasterelectricianexam.com/illinois/) [Journeyman 22](https://passyourmasterelectricianexam.com/illinois/journeyman/#faq) · [Master 15](https://passyourmasterelectricianexam.com/illinois/master/#faq)
+- [Indiana](https://passyourmasterelectricianexam.com/indiana/) [Journeyman 21](https://passyourmasterelectricianexam.com/indiana/journeyman/#faq) · [Master 19](https://passyourmasterelectricianexam.com/indiana/master/#faq)
+- [Iowa](https://passyourmasterelectricianexam.com/iowa/) [Journeyman 24](https://passyourmasterelectricianexam.com/iowa/journeyman/#faq) · [Master 17](https://passyourmasterelectricianexam.com/iowa/master/#faq)
+- [Kansas](https://passyourmasterelectricianexam.com/kansas/) [Journeyman 25](https://passyourmasterelectricianexam.com/kansas/journeyman/#faq) · [Master 20](https://passyourmasterelectricianexam.com/kansas/master/#faq)
+- [Kentucky](https://passyourmasterelectricianexam.com/kentucky/) [Journeyman 20](https://passyourmasterelectricianexam.com/kentucky/journeyman/#faq) · [Master 19](https://passyourmasterelectricianexam.com/kentucky/master/#faq)
+- [Louisiana](https://passyourmasterelectricianexam.com/louisiana/) [Journeyman 28](https://passyourmasterelectricianexam.com/louisiana/journeyman/#faq) · [Master 19](https://passyourmasterelectricianexam.com/louisiana/master/#faq)
+- [Maine](https://passyourmasterelectricianexam.com/maine/) [Journeyman 22](https://passyourmasterelectricianexam.com/maine/journeyman/#faq) · [Master 17](https://passyourmasterelectricianexam.com/maine/master/#faq)
+- [Maryland](https://passyourmasterelectricianexam.com/maryland/) [Journeyman 23](https://passyourmasterelectricianexam.com/maryland/journeyman/#faq) · [Master 18](https://passyourmasterelectricianexam.com/maryland/master/#faq)
+- [Massachusetts](https://passyourmasterelectricianexam.com/massachusetts/) [Journeyman 25](https://passyourmasterelectricianexam.com/massachusetts/journeyman/#faq) · [Master 20](https://passyourmasterelectricianexam.com/massachusetts/master/#faq)
+- [Michigan](https://passyourmasterelectricianexam.com/michigan/) [Journeyman 23](https://passyourmasterelectricianexam.com/michigan/journeyman/#faq) · [Master 17](https://passyourmasterelectricianexam.com/michigan/master/#faq)
+- [Minnesota](https://passyourmasterelectricianexam.com/minnesota/) [Journeyman 21](https://passyourmasterelectricianexam.com/minnesota/journeyman/#faq) · [Master 20](https://passyourmasterelectricianexam.com/minnesota/master/#faq)
+- [Mississippi](https://passyourmasterelectricianexam.com/mississippi/) [Journeyman 22](https://passyourmasterelectricianexam.com/mississippi/journeyman/#faq) · [Master 22](https://passyourmasterelectricianexam.com/mississippi/master/#faq)
+- [Missouri](https://passyourmasterelectricianexam.com/missouri/) [Journeyman 21](https://passyourmasterelectricianexam.com/missouri/journeyman/#faq) · [Master 23](https://passyourmasterelectricianexam.com/missouri/master/#faq)
+- [Montana](https://passyourmasterelectricianexam.com/montana/) [Journeyman 23](https://passyourmasterelectricianexam.com/montana/journeyman/#faq) · [Master 17](https://passyourmasterelectricianexam.com/montana/master/#faq)
+- [Nebraska](https://passyourmasterelectricianexam.com/nebraska/) [Journeyman 22](https://passyourmasterelectricianexam.com/nebraska/journeyman/#faq) · [Master 24](https://passyourmasterelectricianexam.com/nebraska/master/#faq)
+- [Nevada](https://passyourmasterelectricianexam.com/nevada/) [Journeyman 22](https://passyourmasterelectricianexam.com/nevada/journeyman/#faq) · [Master 18](https://passyourmasterelectricianexam.com/nevada/master/#faq)
+- [New Hampshire](https://passyourmasterelectricianexam.com/new-hampshire/) [Journeyman 21](https://passyourmasterelectricianexam.com/new-hampshire/journeyman/#faq) · [Master 18](https://passyourmasterelectricianexam.com/new-hampshire/master/#faq)
+- [New Jersey](https://passyourmasterelectricianexam.com/new-jersey/) [Journeyman 25](https://passyourmasterelectricianexam.com/new-jersey/journeyman/#faq) · [Master 19](https://passyourmasterelectricianexam.com/new-jersey/master/#faq)
+- [New Mexico](https://passyourmasterelectricianexam.com/new-mexico/) [Journeyman 23](https://passyourmasterelectricianexam.com/new-mexico/journeyman/#faq) · [Master 21](https://passyourmasterelectricianexam.com/new-mexico/master/#faq)
+- [New York](https://passyourmasterelectricianexam.com/new-york/) [Journeyman 24](https://passyourmasterelectricianexam.com/new-york/journeyman/#faq) · [Master 20](https://passyourmasterelectricianexam.com/new-york/master/#faq)
+- [North Carolina](https://passyourmasterelectricianexam.com/north-carolina/) [Journeyman 24](https://passyourmasterelectricianexam.com/north-carolina/journeyman/#faq) · [Master 21](https://passyourmasterelectricianexam.com/north-carolina/master/#faq)
+- [North Dakota](https://passyourmasterelectricianexam.com/north-dakota/) [Journeyman 26](https://passyourmasterelectricianexam.com/north-dakota/journeyman/#faq) · [Master 21](https://passyourmasterelectricianexam.com/north-dakota/master/#faq)
+- [Ohio](https://passyourmasterelectricianexam.com/ohio/) [Journeyman 23](https://passyourmasterelectricianexam.com/ohio/journeyman/#faq) · [Master 22](https://passyourmasterelectricianexam.com/ohio/master/#faq)
+- [Oklahoma](https://passyourmasterelectricianexam.com/oklahoma/) [Journeyman 25](https://passyourmasterelectricianexam.com/oklahoma/journeyman/#faq) · [Master 23](https://passyourmasterelectricianexam.com/oklahoma/master/#faq)
+- [Oregon](https://passyourmasterelectricianexam.com/oregon/) [Journeyman 30](https://passyourmasterelectricianexam.com/oregon/journeyman/#faq) · [Master 23](https://passyourmasterelectricianexam.com/oregon/master/#faq)
+- [Pennsylvania](https://passyourmasterelectricianexam.com/pennsylvania/) [Journeyman 26](https://passyourmasterelectricianexam.com/pennsylvania/journeyman/#faq) · [Master 21](https://passyourmasterelectricianexam.com/pennsylvania/master/#faq)
+- [Rhode Island](https://passyourmasterelectricianexam.com/rhode-island/) [Journeyman 27](https://passyourmasterelectricianexam.com/rhode-island/journeyman/#faq) · [Master 24](https://passyourmasterelectricianexam.com/rhode-island/master/#faq)
+- [South Carolina](https://passyourmasterelectricianexam.com/south-carolina/) [Journeyman 29](https://passyourmasterelectricianexam.com/south-carolina/journeyman/#faq) · [Master 30](https://passyourmasterelectricianexam.com/south-carolina/master/#faq)
+- [South Dakota](https://passyourmasterelectricianexam.com/south-dakota/) [Journeyman 27](https://passyourmasterelectricianexam.com/south-dakota/journeyman/#faq) · [Master 23](https://passyourmasterelectricianexam.com/south-dakota/master/#faq)
+- [Tennessee](https://passyourmasterelectricianexam.com/tennessee/) [Journeyman 31](https://passyourmasterelectricianexam.com/tennessee/journeyman/#faq) · [Master 24](https://passyourmasterelectricianexam.com/tennessee/master/#faq)
+- [Texas](https://passyourmasterelectricianexam.com/texas/) [Journeyman 27](https://passyourmasterelectricianexam.com/texas/journeyman/#faq) · [Master 24](https://passyourmasterelectricianexam.com/texas/master/#faq)
+- [Utah](https://passyourmasterelectricianexam.com/utah/) [Journeyman 27](https://passyourmasterelectricianexam.com/utah/journeyman/#faq) · [Master 24](https://passyourmasterelectricianexam.com/utah/master/#faq)
+- [Vermont](https://passyourmasterelectricianexam.com/vermont/) [Journeyman 24](https://passyourmasterelectricianexam.com/vermont/journeyman/#faq) · [Master 22](https://passyourmasterelectricianexam.com/vermont/master/#faq)
+- [Virginia](https://passyourmasterelectricianexam.com/virginia/) [Journeyman 22](https://passyourmasterelectricianexam.com/virginia/journeyman/#faq) · [Master 25](https://passyourmasterelectricianexam.com/virginia/master/#faq)
+- [Washington](https://passyourmasterelectricianexam.com/washington/) [Journeyman 27](https://passyourmasterelectricianexam.com/washington/journeyman/#faq) · [Master 30](https://passyourmasterelectricianexam.com/washington/master/#faq)
+- [West Virginia](https://passyourmasterelectricianexam.com/west-virginia/) [Journeyman 16](https://passyourmasterelectricianexam.com/west-virginia/journeyman/#faq) · [Master 25](https://passyourmasterelectricianexam.com/west-virginia/master/#faq)
+- [Wisconsin](https://passyourmasterelectricianexam.com/wisconsin/) [Journeyman 28](https://passyourmasterelectricianexam.com/wisconsin/journeyman/#faq) · [Master 29](https://passyourmasterelectricianexam.com/wisconsin/master/#faq)
+- [Wyoming](https://passyourmasterelectricianexam.com/wyoming/) [Journeyman 20](https://passyourmasterelectricianexam.com/wyoming/journeyman/#faq) · [Master 23](https://passyourmasterelectricianexam.com/wyoming/master/#faq)
 
 Ready to study?
 Pick your state and level, then choose a package.

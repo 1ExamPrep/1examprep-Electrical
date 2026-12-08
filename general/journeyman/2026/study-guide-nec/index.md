@@ -13,12 +13,13 @@ Any state · Journeyman · 2026 NEC
 # Study Guide + NEC
 
 2026 Journeyman Electrician Study Guide & National Electrical Code Combo
-
 $229.95 (was $275.00) Save 16% [Buy now — go to checkout](https://1examprep.com/cart/45264230973497:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Journeyman Study Guide + NEC prepares you for the journeyman electrician licensing exam with the 2026 Journeyman Electrician Study Guide and National Electrical Code 2026 paperback. The price is $229.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -69,6 +70,9 @@ This set includes the NEC 2026 Code
 
 ### From the blog
 [What to Expect on Electrician Exam Day, From Check-In to Your Score](https://passyourmasterelectricianexam.com/blog/what-to-expect-on-electrician-exam-day/) · [How to Study for the Journeyman Electrician Exam: A 6-Week Plan](https://passyourmasterelectricianexam.com/blog/how-to-study-for-the-journeyman-electrician-exam/) · [How the Journeyman Electrician Exam Is Structured](https://passyourmasterelectricianexam.com/blog/how-the-journeyman-electrician-exam-is-structured/)
+
+### Official source
+[NFPA 70, National Electrical Code](https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70)
 
 ### Also on this site
 [All blog posts](https://passyourmasterelectricianexam.com/blog/) · [Every state and level](https://passyourmasterelectricianexam.com/#states) · [Compare the five packages](https://passyourmasterelectricianexam.com/#compare)

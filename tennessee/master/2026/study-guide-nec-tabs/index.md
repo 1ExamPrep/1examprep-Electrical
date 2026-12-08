@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Tennessee Master Electrician Study Guide & National Electrical Code Combo with Tabs is designed for electricians preparing for Tennessee.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Tennessee](https://passyourmasterelectricianexam.com/tennessee/master/2026/) /[Master](https://passyourmasterelectricianexam.com/tennessee/master/2026/) /[2026](https://passyourmasterelectricianexam.com/tennessee/master/2026/) /Study Guide + NEC with Tabs
+[All states](https://passyourmasterelectricianexam.com/) /[Tennessee](https://passyourmasterelectricianexam.com/tennessee/) /[Master](https://passyourmasterelectricianexam.com/tennessee/master/) /[2026](https://passyourmasterelectricianexam.com/tennessee/master/2026/) /Study Guide + NEC with Tabs
 
 Tennessee · Master · 2026 NEC
 
 # Study Guide + NEC with Tabs
 
 2026 Tennessee Master Electrician Study Guide & National Electrical Code Combo with Tabs
-
 $249.95 (was $350.00) Save 29% [Buy now — go to checkout](https://1examprep.com/cart/46021076549689:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Tennessee Master Study Guide + NEC with Tabs prepares you for the Tennessee master electrician licensing exam with the 2026 Tennessee Master Electrician Study Guide, National Electrical Code 2026 paperback and pre-printed NEC tabs. The price is $249.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -47,7 +48,9 @@ This combo is built for electricians who want a structured, book-based way to pr
 
 Advanced electrical exam preparation requires more than jobsite experience. A candidate may understand electrical installations from years in the trade, but an exam requires careful reading, accurate code interpretation, strong math habits, and steady pacing. Students must know how to identify what a question is asking, locate the correct NEC article or table, apply the code language correctly, and connect electrical rules to safe installation practices. A tabbed NEC helps students build that skill before test day.
 
-This product is a strong fit for Tennessee electricians preparing for the CE Electrical Contractor exam, Limited Licensed Electrician exam, contractor qualification, electrical supervision, business ownership, and updated 2026 NEC review. It is also useful for trade professionals who want stronger long-term code knowledge for field work, inspections, permitting, estimating, project planning, and electrical code compliance.
+## About this package: more detail for the Tennessee Master Study Guide + NEC with Tabs
+
+The Tennessee Master Study Guide + NEC with Tabs is a strong fit for Tennessee electricians preparing for the CE Electrical Contractor exam, Limited Licensed Electrician exam, contractor qualification, electrical supervision, business ownership, and updated 2026 NEC review. It is also useful for trade professionals who want stronger long-term code knowledge for field work, inspections, permitting, estimating, project planning, and electrical code compliance.
 
 ## What You Get
 
@@ -68,7 +71,9 @@ Tennessee also has the Limited Licensed Electrician exam for individuals perform
 
 The LLE exam outline includes general knowledge and electrical installation requirements, services, feeders, branch circuits, overcurrent protection, grounding and bonding, conductors and cables, raceways and boxes, hazardous locations, special occupancies, special equipment, low-voltage systems, alarms, signaling systems, communications, lighting, signs, and general-use equipment. Students preparing for Tennessee electrical work should understand whether the CE Electrical Contractor classification or LLE license fits the work they plan to perform.
 
-This **2026 Tennessee Master Electrician Study Guide & National Electrical Code Combo with Tabs** supports organized preparation for NEC-based Tennessee electrical study. Candidates should study the official references and code edition required for the exam they are scheduled to take.
+## Exam Details: more detail for the Tennessee Master Study Guide + NEC with Tabs
+
+The **2026 Tennessee Master Electrician Study Guide & National Electrical Code Combo with Tabs** supports organized preparation for NEC-based Tennessee electrical study. Candidates should study the official references and code edition required for the exam they are scheduled to take.
 
 ## Open Book Test
 
@@ -197,6 +202,9 @@ This combo is intended for Tennessee CE Electrical Contractor candidates, LLE ca
 ## Other Tennessee Master packages
 
 [**Study Guide + Flash Cards** 2026 Tennessee Master Electrician Exam Prep and Study Guide … $109.95](https://passyourmasterelectricianexam.com/tennessee/master/2026/study-guide-flash-cards/) · [**Study Guide + Calculations + NEC** 2026 Tennessee Master Electrician + Electrician Calculations… $279.95](https://passyourmasterelectricianexam.com/tennessee/master/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Tennessee Master Electrician + Electrician Calculations… $349.95](https://passyourmasterelectricianexam.com/tennessee/master/2026/super-combo/) · [**Ultimate Combo** 2026 Tennessee Master Electrician Exam Prep Study Guides & C… $399.95](https://passyourmasterelectricianexam.com/tennessee/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/tennessee/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Tennessee master license requirements](https://passyourmasterelectricianexam.com/tennessee/master/) · [Tennessee electrician license overview](https://passyourmasterelectricianexam.com/tennessee/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Tennessee Board for Licensing Contractors](https://www.tn.gov/commerce/regboards/contractors.html)
 
 ### Same exam, other options
 [Tennessee journeyman Study Guide + NEC with Tabs edition](https://passyourmasterelectricianexam.com/tennessee/journeyman/2026/study-guide-nec-tabs/) · [Any-state master Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/general/master/2026/)

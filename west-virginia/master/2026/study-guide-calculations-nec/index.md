@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: This 2026 West Virginia Master Electrician study combo is designed for electricians who want organized exam preparation, stronger calculation practice, and a.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[West Virginia](https://passyourmasterelectricianexam.com/west-virginia/master/2026/) /[Master](https://passyourmasterelectricianexam.com/west-virginia/master/2026/) /[2026](https://passyourmasterelectricianexam.com/west-virginia/master/2026/) /Study Guide + Calculations + NEC
+[All states](https://passyourmasterelectricianexam.com/) /[West Virginia](https://passyourmasterelectricianexam.com/west-virginia/) /[Master](https://passyourmasterelectricianexam.com/west-virginia/master/) /[2026](https://passyourmasterelectricianexam.com/west-virginia/master/2026/) /Study Guide + Calculations + NEC
 
 West Virginia · Master · 2026 NEC
 
 # Study Guide + Calculations + NEC
 
 2026 West Virginia Master Electrician + Electrician Calculations Study Guides & National Electrical Code Combo
-
 $279.95 (was $315.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46207428362297:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 West Virginia Master Study Guide + Calculations + NEC prepares you for the West Virginia master electrician licensing exam with the 2026 West Virginia Master Electrician Study Guide, 2026 Electrician Calculations Study Guide and National Electrical Code 2026 paperback.
 
 ## Key takeaways
 
@@ -169,6 +170,8 @@ West Virginia’s electrician licensing rule states that an applicant for a mast
 
 The licensing rule states that a master electrician must have comprehensive knowledge and understanding of the National Electrical Code and the ability to read electrical plans, drawings, and designs to calculate demand loads in compliance with the NEC.
 
+## Frequently asked questions: more detail for the West Virginia Master Study Guide + Calculations + NEC
+
 ### Is the West Virginia Master Electrician exam open book?
 
 West Virginia electrical exam information published by trade training sources has identified the exams as open book. Students should follow the current State Fire Marshal exam instructions for permitted materials, code edition, and examination rules.
@@ -188,6 +191,9 @@ This combo is built around West Virginia Master Electrician preparation, but the
 ## Other West Virginia Master packages
 
 [**Study Guide + Flash Cards** 2026 West Virginia Master Electrician Exam Prep and Study Gu… $109.95](https://passyourmasterelectricianexam.com/west-virginia/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 West Virginia Master Electrician Study Guide & National… $249.95](https://passyourmasterelectricianexam.com/west-virginia/master/2026/study-guide-nec-tabs/) · [**Super Combo** 2026 West Virginia Master Electrician + Electrician Calculat… $349.95](https://passyourmasterelectricianexam.com/west-virginia/master/2026/super-combo/) · [**Ultimate Combo** 2026 West Virginia Master Electrician Exam Prep Study Guides… $399.95](https://passyourmasterelectricianexam.com/west-virginia/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/west-virginia/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[West Virginia master license requirements](https://passyourmasterelectricianexam.com/west-virginia/master/) · [West Virginia electrician license overview](https://passyourmasterelectricianexam.com/west-virginia/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [West Virginia State Fire Marshal's Office](https://firemarshal.wv.gov/)
 
 ### Same exam, other options
 [West Virginia journeyman Study Guide + Calculations + NEC edition](https://passyourmasterelectricianexam.com/west-virginia/journeyman/2026/study-guide-calculations-nec/) · [Any-state master Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/general/master/2026/)

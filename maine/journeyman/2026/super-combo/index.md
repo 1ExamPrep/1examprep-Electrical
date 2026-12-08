@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: This 2026 Maine Journeyman Electrician Super Combo is designed for apprentices, helpers, journeyman-in-training candidates, and working electricians who want.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Maine](https://passyourmasterelectricianexam.com/maine/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/maine/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/maine/journeyman/2026/) /Super Combo
+[All states](https://passyourmasterelectricianexam.com/) /[Maine](https://passyourmasterelectricianexam.com/maine/) /[Journeyman](https://passyourmasterelectricianexam.com/maine/journeyman/) /[2026](https://passyourmasterelectricianexam.com/maine/journeyman/2026/) /Super Combo
 
 Maine · Journeyman · 2026 NEC
 
 # Super Combo
 
 2026 Maine Journeyman Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
-
 $349.95 (was $395.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46213732663353:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Maine Journeyman Super Combo prepares you for the Maine journeyman electrician licensing exam with the 2026 Maine Journeyman Electrician Study Guide, 2026 Electrician Calculations Study Guide, 2026 Journeyman Electrician Exam Flash Cards, National Electrical Code 2026 paperback and pre-printed NEC tabs.
 
 ## Key takeaways
 
@@ -129,6 +130,8 @@ The National Electrical Code 2026 paperback with tabs helps students practice co
 
 The 2026 Journeyman Electrician Flash Cards support quick review between longer study sessions. Flash cards are useful for short daily study because they help students repeat definitions, formulas, safety concepts, and code-related terms. A few minutes of flash card review each day can help keep important concepts fresh while the student continues deeper study with the guide and NEC.
 
+## Test Information and Study Materials: more detail for the Maine Journeyman Super Combo
+
 A strong study routine may include separate blocks for reading, calculations, NEC lookup practice, and flash card review. One session may focus on wiring and protection. Another may focus on service feeders and branch circuits. Another may focus on wiring methods and materials. Another may focus on motors and controls. Calculation sessions should be repeated throughout the study period rather than saved until the end.
 
 ## How Pass Your Electrician Exam Helps You Reach Your Goal
@@ -179,6 +182,8 @@ Subject areas include General Electrical Theory and Principles, Wiring and Prote
 
 A common pathway includes 8,000 hours of service as a licensed apprentice or helper and 576 hours of Board-approved study. Maine also recognizes other education and experience pathways listed by the Board.
 
+## Frequently asked questions: more detail for the Maine Journeyman Super Combo
+
 ### Why does this Super Combo include the 2026 NEC?
 
 This Super Combo is based on the 2026 NEC for students who want current-code study materials, stronger code navigation practice, and a newer NEC reference as part of their preparation routine.
@@ -194,6 +199,9 @@ Use the Maine Journeyman Electrician Study Guide to organize your review, the El
 ## Other Maine Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 Maine Journeyman Electrician Exam Prep and Study Guide … $109.95](https://passyourmasterelectricianexam.com/maine/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Maine Journeyman Electrician Study Guide & National Ele… $249.95](https://passyourmasterelectricianexam.com/maine/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Maine Journeyman Electrician + Electrician Calculations… $279.95](https://passyourmasterelectricianexam.com/maine/journeyman/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 Maine Journeyman Electrician Exam Prep Study Guides & C… $399.95](https://passyourmasterelectricianexam.com/maine/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/maine/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Maine journeyman license requirements](https://passyourmasterelectricianexam.com/maine/journeyman/) · [Maine electrician license overview](https://passyourmasterelectricianexam.com/maine/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Maine Electricians' Examining Board](https://www.maine.gov/pfr/professionallicensing/professions/electricians/licensing)
 
 ### Same exam, other options
 [Maine master Super Combo edition](https://passyourmasterelectricianexam.com/maine/master/2026/) · [Any-state journeyman Super Combo](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

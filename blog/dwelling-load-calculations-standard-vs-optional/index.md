@@ -1,5 +1,5 @@
 ---
-title: Dwelling Load Calculations: Standard Method vs Optional Method
+title: Dwelling Load Calculations: Standard vs Optional Method
 url: https://passyourmasterelectricianexam.com/blog/dwelling-load-calculations-standard-vs-optional/
 updated: 2026-12-07
 site: Pass Your Electrician Exam
@@ -12,8 +12,7 @@ October 7, 2026 Pass Your Electrician Exam 3 min read
 
 # Dwelling Load Calculations: Standard Method vs Optional Method
 
-The two ways to size a dwelling service under Article 220, worked side by side on the same house, with the demand factors each one uses and the places the exam checks whether you mixed them up.
-[calculations](https://passyourmasterelectricianexam.com/blog/tag/calculations/) · [NEC](https://passyourmasterelectricianexam.com/blog/tag/nec/) · [master](https://passyourmasterelectricianexam.com/blog/tag/master/) · [journeyman](https://passyourmasterelectricianexam.com/blog/tag/journeyman/)
+The two ways to size a dwelling service under Article 220, worked side by side on the same house, with the demand factors each one uses and the places the exam checks whether you mixed them up. [calculations](https://passyourmasterelectricianexam.com/blog/tag/calculations/) · [NEC](https://passyourmasterelectricianexam.com/blog/tag/nec/) · [master](https://passyourmasterelectricianexam.com/blog/tag/master/) · [journeyman](https://passyourmasterelectricianexam.com/blog/tag/journeyman/)
 
 ## Key takeaways
 
@@ -25,6 +24,8 @@ The two ways to size a dwelling service under Article 220, worked side by side o
 Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 
 Every journeyman exam has at least one dwelling calculation and master exams have several. There are two methods, they live in different parts of Article 220, and the exam checks whether you can keep them apart. Here they are on the same house.
+
+Part of our [exam calculations guide](https://passyourmasterelectricianexam.com/electrician-exam-calculations/), which links every article on the topic.
 
 ## The house
 

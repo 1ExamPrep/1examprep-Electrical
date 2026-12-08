@@ -12,8 +12,7 @@ October 12, 2026 Pass Your Electrician Exam 4 min read
 
 # The NEC Articles That Carry Most of the Exam Questions
 
-Twelve articles and a handful of tables account for most of the questions on journeyman and master exams. What each one covers, what gets asked, and the sections to know cold.
-[NEC](https://passyourmasterelectricianexam.com/blog/tag/nec/) · [study tips](https://passyourmasterelectricianexam.com/blog/tag/study-tips/) · [journeyman](https://passyourmasterelectricianexam.com/blog/tag/journeyman/) · [master](https://passyourmasterelectricianexam.com/blog/tag/master/)
+Twelve articles and a handful of tables account for most of the questions on journeyman and master exams. What each one covers, what gets asked, and the sections to know cold. [NEC](https://passyourmasterelectricianexam.com/blog/tag/nec/) · [study tips](https://passyourmasterelectricianexam.com/blog/tag/study-tips/) · [journeyman](https://passyourmasterelectricianexam.com/blog/tag/journeyman/) · [master](https://passyourmasterelectricianexam.com/blog/tag/master/)
 
 ## Key takeaways
 
@@ -25,6 +24,8 @@ Twelve articles and a handful of tables account for most of the questions on jou
 Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 
 If you spread your study evenly across the code's 900 pages you will know a little about everything and not enough about the parts that are tested. Exam writers draw from the same articles year after year because those are the ones a working electrician uses. Here they are, with the sections that come up again and again.
+
+Part of our [NEC code book guide](https://passyourmasterelectricianexam.com/nec-code-book/), which links every article on the topic.
 
 ## Article 100, Definitions
 

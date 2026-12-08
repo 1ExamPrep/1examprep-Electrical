@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Illinois Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo is designed for electrical workers preparing for journeyman-level.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Illinois](https://passyourmasterelectricianexam.com/illinois/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/illinois/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/illinois/journeyman/2026/) /Ultimate Combo
+[All states](https://passyourmasterelectricianexam.com/) /[Illinois](https://passyourmasterelectricianexam.com/illinois/) /[Journeyman](https://passyourmasterelectricianexam.com/illinois/journeyman/) /[2026](https://passyourmasterelectricianexam.com/illinois/journeyman/2026/) /Ultimate Combo
 
 Illinois · Journeyman · 2026 NEC
 
 # Ultimate Combo
 
 2026 Illinois Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo
-
 $399.95 (was $495.00) Save 19% [Buy now — go to checkout](https://1examprep.com/cart/46454002614329:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Illinois Journeyman Ultimate Combo prepares you for the Illinois journeyman electrician licensing exam with the 2026 Illinois Journeyman Electrician Study Guide, 2026 Electrician Calculations Study Guide, National Electrical Code 2026 paperback with tabs, 2026 Journeyman Electrician Exam Flash Cards and 2026 Journeyman Electrician Exam Questions and Study Guide.
 
 ## Key takeaways
 
@@ -182,6 +183,9 @@ The included NEC book is for study and code-navigation preparation. Whether it m
 ## Other Illinois Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 Illinois Journeyman Electrician Exam Prep and Study Gui… $109.95](https://passyourmasterelectricianexam.com/illinois/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Illinois Journeyman Electrician Study Guide & National … $249.95](https://passyourmasterelectricianexam.com/illinois/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Illinois Journeyman Electrician + Electrician Calculati… $279.95](https://passyourmasterelectricianexam.com/illinois/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Illinois Journeyman Electrician + Electrician Calculati… $349.95](https://passyourmasterelectricianexam.com/illinois/journeyman/2026/super-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/illinois/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Illinois journeyman license requirements](https://passyourmasterelectricianexam.com/illinois/journeyman/) · [Illinois electrician license overview](https://passyourmasterelectricianexam.com/illinois/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [NFPA 70, National Electrical Code](https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70)
 
 ### Same exam, other options
 [Illinois master Ultimate Combo edition](https://passyourmasterelectricianexam.com/illinois/master/2026/) · [Any-state journeyman Ultimate Combo](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

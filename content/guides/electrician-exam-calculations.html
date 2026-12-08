@@ -1,0 +1,58 @@
+<!-- {"title": "Electrician Exam Calculations: Formulas and Worked Steps", "description": "The calculations on the journeyman and master electrician exam: load, ampacity, voltage drop, box and conduit fill, motors and transformers, with formulas.", "h1": "Electrician exam calculations: what to know and how to work them", "crumb": "Exam calculations", "takeaways": ["Calculations usually make up a fifth to a third of the questions, and they take the most time.", "Seven types cover most of them: load, ampacity, voltage drop, box fill, conduit fill, motors and transformers.", "Every calculation starts from an NEC table, so tab Chapter 9 and Articles 220, 310, 314 and 430.", "Work the same 4 steps every time: find the rule, write the numbers, calculate, check against the table."]} -->
+<p>Electrician exam calculations cover seven repeat types: dwelling and commercial load, conductor ampacity, voltage drop, box fill, conduit fill, motor circuits and transformers. Each starts from an NEC table, so the skill being tested is finding the right table fast and applying it in the right order under a time limit.</p>
+
+<h2 id="which-calculations">Which calculations are on the electrician exam?</h2>
+<p>The calculations portion draws on the same seven question types on almost every state exam:</p>
+<table>
+<caption>Electrician exam calculation types and where they live in the NEC</caption>
+<thead><tr><th scope="col">Calculation</th><th scope="col">NEC location</th><th scope="col">Key number to know</th></tr></thead>
+<tbody>
+<tr><th scope="row">Dwelling load</th><td>Article 220</td><td>1,500 VA per small-appliance circuit, at least 2</td></tr>
+<tr><th scope="row">Conductor ampacity</th><td>Article 310 tables</td><td>Adjust for ambient temperature and more than 3 current-carrying conductors</td></tr>
+<tr><th scope="row">Voltage drop</th><td>Informational notes in 210 and 215</td><td>3% on a branch circuit, 5% total</td></tr>
+<tr><th scope="row">Box fill</th><td>314.16</td><td>2.00 in³ per 14 AWG, 2.25 in³ per 12 AWG</td></tr>
+<tr><th scope="row">Conduit fill</th><td>Chapter 9, Table 1</td><td>40% for 3 or more conductors</td></tr>
+<tr><th scope="row">Motors</th><td>Article 430</td><td>Conductors at 125% of full-load current</td></tr>
+<tr><th scope="row">Transformers</th><td>Article 450</td><td>Three-phase amps = VA ÷ (volts × 1.732)</td></tr>
+</tbody>
+</table>
+<p>Master exams lean harder on service and feeder load calculations and transformers; journeyman exams lean on box fill, conduit fill and branch circuits.</p>
+
+<h2 id="dwelling-load">How do you work a dwelling load calculation?</h2>
+<p>Dwelling load calculations come in two forms, the standard method and the optional method, and the exam tells you which to use. The standard method builds the load from general lighting by square footage, adds small-appliance and laundry circuits at 1,500 VA each, applies the demand factors in Article 220, then adds fixed appliances, the range and the larger of heating or cooling. The optional method takes 100% of the first 10 kVA and 40% of the rest. Our article on <a href="../blog/dwelling-load-calculations-standard-vs-optional/">standard vs optional dwelling load</a> works one of each.</p>
+
+<h2 id="voltage-drop">How do you calculate voltage drop?</h2>
+<p>Voltage drop on a single-phase circuit is VD = 2 × K × I × L ÷ CM, where K is about 12.9 for copper, I is the load in amps, L is the one-way length in feet and CM is the conductor area in circular mils from Chapter 9, Table 8. For three-phase circuits, replace the 2 with 1.732. A 20 A load on 12 AWG copper (6,530 CM) run 100 feet drops about 7.9 volts, or 6.6% on 120 V, so the exam answer is to upsize the conductor. See <a href="../blog/voltage-drop-on-the-electrician-exam/">voltage drop on the exam</a> for the traps.</p>
+
+<h2 id="box-and-conduit-fill">How do you work box fill and conduit fill?</h2>
+<p>Box fill and conduit fill are pure counting problems, which makes them the fastest points on the exam:</p>
+<ol>
+<li>Box fill: count each conductor at its own size, then add 2 for each device yoke (at the largest conductor on that device), 1 for all clamps together and 1 for all grounds together (at the largest conductor in the box).</li>
+<li>Multiply each count by the volume per conductor from 314.16(B), add them up and compare with the box volume.</li>
+<li>Conduit fill: add the area of each conductor from Chapter 9, Table 5, then pick the raceway whose 40% column in Table 4 is large enough.</li>
+<li>For identical conductors, use the Annex C tables and skip the arithmetic.</li>
+</ol>
+<p>Our <a href="../blog/box-fill-and-conduit-fill-step-by-step/">box fill and conduit fill walkthrough</a> has worked examples.</p>
+
+<h2 id="motors-transformers">How do you size motor circuits and transformers?</h2>
+<p>Motor circuit questions always start from the full-load current in Table 430.248 for single-phase or 430.250 for three-phase motors, never the nameplate. Size the conductors at 125% of that current and the short-circuit protection from Table 430.52. Transformer questions use I = VA ÷ V for single-phase and I = VA ÷ (V × 1.732) for three-phase; a 75 kVA transformer at 208 V three-phase carries about 208 A. Read <a href="../blog/motor-circuits-on-the-exam-why-candidates-miss-them/">why candidates miss motor questions</a>.</p>
+
+<h2 id="method">How do you work a calculation under the clock?</h2>
+<p>Working every calculation the same way saves time and catches errors. Use four steps: find the rule and table, write the given numbers, calculate, then check the answer against the table you started from. Budget about 4 to 6 minutes for a calculation, against 2 to 3 for a code lookup, and skip any problem that passes 8 minutes and come back to it.</p>
+
+<h2 id="articles">Articles on exam calculations</h2>
+<p>Each article below works one calculation type in depth:</p>
+{{ARTICLES}}
+
+<h2 id="faq">Exam calculations FAQ</h2>
+<div class="faq">
+<details open><summary>How many calculation questions are on the electrician exam?</summary><p>It varies by state. Texas splits them out: 26 items on the journeyman calculations portion and 33 on the master. Most combined exams have 15 to 30 calculation questions.</p></details>
+<details><summary>Can I bring a calculator to the electrician exam?</summary><p>Usually a silent, non-programmable calculator is allowed. Some testing centers provide one on screen; your candidate bulletin says which.</p></details>
+<details><summary>What is the K value for copper in voltage drop?</summary><p>About 12.9 ohms-circular mil per foot for copper and about 21.2 for aluminum.</p></details>
+<details><summary>What is the conduit fill limit for three or more wires?</summary><p>40% of the raceway's internal area, from Chapter 9, Table 1. One conductor may fill 53% and two conductors 31%.</p></details>
+<details><summary>Do I use the motor nameplate current for conductor sizing?</summary><p>No. Use the full-load current from the NEC tables for conductors and short-circuit protection; the nameplate current is used for overload protection.</p></details>
+<details><summary>Which calculations are only on the master exam?</summary><p>Commercial service sizing, larger feeder calculations and more transformer problems appear mainly on master and contractor exams.</p></details>
+</div>
+
+<h2 id="sources">Sources</h2>
+<p>Table and section references follow the <a href="{{NFPA}}" rel="noopener">NFPA 70 National Electrical Code</a>; check them against the edition your exam uses, because numbering can shift between editions. Question counts come from state candidate information summarized in our product research.</p>

@@ -1,5 +1,5 @@
 ---
-title: From Apprentice to Journeyman: Documenting Your Hours and Applying to Test
+title: Apprentice to Journeyman: Documenting Hours and Applying
 url: https://passyourmasterelectricianexam.com/blog/from-apprentice-to-journeyman-documenting-hours-and-applying/
 updated: 2026-12-07
 site: Pass Your Electrician Exam
@@ -12,8 +12,7 @@ October 4, 2026 Pass Your Electrician Exam 3 min read
 
 # From Apprentice to Journeyman: Documenting Your Hours and Applying to Test
 
-What counts toward the experience requirement, how to prove it, what the application usually asks for, and how long the approval takes so you can study while the paperwork moves.
-[licensing](https://passyourmasterelectricianexam.com/blog/tag/licensing/) · [journeyman](https://passyourmasterelectricianexam.com/blog/tag/journeyman/)
+What counts toward the experience requirement, how to prove it, what the application usually asks for, and how long the approval takes so you can study while the paperwork moves. [licensing](https://passyourmasterelectricianexam.com/blog/tag/licensing/) · [journeyman](https://passyourmasterelectricianexam.com/blog/tag/journeyman/)
 
 ## Key takeaways
 
@@ -25,6 +24,8 @@ What counts toward the experience requirement, how to prove it, what the applica
 Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 
 The exam gets the attention, but plenty of qualified electricians lose months on the step before it: proving they have the hours. Boards do not take your word for it, employers close or forget, and an application missing one signature goes to the back of the queue. Here is how the process usually runs and how to keep it moving.
+
+Part of our [electrician licensing guide](https://passyourmasterelectricianexam.com/electrician-license/), which links every article on the topic.
 
 ## What the requirement looks like
 

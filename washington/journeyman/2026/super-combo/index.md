@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Washington Journeyman Electrician Super Combo is a complete study bundle for electrical professionals preparing for Washington’s General Journey.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Washington](https://passyourmasterelectricianexam.com/washington/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/washington/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/washington/journeyman/2026/) /Super Combo
+[All states](https://passyourmasterelectricianexam.com/) /[Washington](https://passyourmasterelectricianexam.com/washington/) /[Journeyman](https://passyourmasterelectricianexam.com/washington/journeyman/) /[2026](https://passyourmasterelectricianexam.com/washington/journeyman/2026/) /Super Combo
 
 Washington · Journeyman · 2026 NEC
 
 # Super Combo
 
 2026 Washington Journeyman Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
-
 $349.95 (was $395.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46213832048697:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Washington Journeyman Super Combo prepares you for the Washington journeyman electrician licensing exam with the 2026 Washington Journeyman Electrician Study Guide, 2026 Electrician Calculations Study Guide, 2026 Journeyman Electrician Exam Flash Cards, National Electrical Code 2026 paperback and pre-printed NEC tabs.
 
 ## Key takeaways
 
@@ -49,6 +50,8 @@ This Super Combo is designed for candidates who want one coordinated preparation
 
 Many Washington journey level candidates already have years of supervised field experience from electrical trainee work, apprenticeship, commercial installations, industrial work, service work, residential wiring, or maintenance. Field experience is essential, but the Washington exam requires a separate kind of preparation. Candidates must know how to work across multiple exam sections, use code and legal references efficiently, apply electrical theory, solve major load calculations, and answer questions within strict testing time limits.
 
+## About this package: more detail for the Washington Journeyman Super Combo
+
 The included National Electrical Code 2026 Paperback with Tabs supports study by helping candidates practice movement through the NEC. Candidates can use it to review definitions, general requirements, wiring and protection, services, overcurrent protection, grounding and bonding, wiring methods, electrical equipment, motors, transformers, generators, hazardous locations, special occupancies, special equipment, emergency systems, special conditions, communication systems, and calculation-related tables. Strong NEC navigation is one of the most important skills for Washington journeyman electrician exam preparation.
 
 ## What You Get
@@ -70,7 +73,9 @@ The Washington exam requires working knowledge of the National Electrical Code, 
 
 The 01-General content outline includes NEC introduction, general requirements, wiring and protection, services, overcurrent protection, grounding and bonding, wiring methods, electrical equipment, motors, HVAC, generators, transformers, equipment over 600 volts, hazardous locations, special occupancies, special equipment, emergency and standby systems, special conditions, communication systems, Washington laws and rules, major load calculations, and general trade knowledge and theory.
 
-This Super Combo is based on the 2026 National Electrical Code for candidates who want current-code study materials and strong NEC navigation practice. Washington’s exam provider instructions control the code edition used for scheduled testing. Candidates should follow the current PSI and Labor & Industries exam information for the exact code edition, reference rules, testing sections, and exam-day requirements.
+## Exam Details: more detail for the Washington Journeyman Super Combo
+
+The Super Combo is based on the 2026 National Electrical Code for candidates who want current-code study materials and strong NEC navigation practice. Washington’s exam provider instructions control the code edition used for scheduled testing. Candidates should follow the current PSI and Labor & Industries exam information for the exact code edition, reference rules, testing sections, and exam-day requirements.
 
 ## Open Book Test
 
@@ -129,6 +134,8 @@ Services, feeders, and branch circuits should receive careful attention. Candida
 
 Grounding and bonding are important areas for Washington journey level preparation. Candidates should review grounding electrode systems, equipment grounding conductors, bonding jumpers, raceway bonding, panel bonding, grounded conductors, separately derived systems, and related safety requirements. Grounding and bonding questions often require careful reading because similar terms can lead to different code requirements.
 
+## Test Information and Study Materials: more detail for the Washington Journeyman Super Combo
+
 Wiring methods and materials should be studied consistently. Candidates should review conductors, cables, raceways, boxes, fittings, supports, conductor ampacity, insulation types, flexible wiring methods, underground wiring, cabinets, panelboards, switchboards, and installation conditions. Wiring methods are a large and practical part of journey level electrical work.
 
 Motors, HVAC, generators, transformers, controls, and equipment should also be part of the study routine. Candidates should review motor branch circuits, overload protection, short-circuit and ground-fault protection, disconnecting means, controllers, generator requirements, transformer sizing, transformer protection, luminaires, receptacles, switches, appliances, and related equipment requirements.
@@ -185,6 +192,8 @@ Washington’s in-state 01 exam requirements include 8,000 hours of work experie
 
 No. Washington exam rules allow permanent index tabs, but removable tabs, sticky notes, repositionable notes, handwritten notes, and written-in references are not allowed.
 
+## Frequently asked questions: more detail for the Washington Journeyman Super Combo
+
 ### What Washington laws and rules should I study?
 
 Washington electrical law and rule questions are based on Chapter 19.28 RCW and Chapter 296-46B WAC. Candidates should study these materials along with the NEC and electrical theory.
@@ -204,6 +213,9 @@ Yes. This Super Combo is based on the 2026 National Electrical Code and includes
 ## Other Washington Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 Washington Journeyman Electrician Exam Prep and Study G… $109.95](https://passyourmasterelectricianexam.com/washington/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Washington Journeyman Electrician Study Guide & Nationa… $249.95](https://passyourmasterelectricianexam.com/washington/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Washington Journeyman Electrician + Electrician Calcula… $279.95](https://passyourmasterelectricianexam.com/washington/journeyman/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 Washington Journeyman Electrician Exam Prep Study Guide… $399.95](https://passyourmasterelectricianexam.com/washington/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/washington/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Washington journeyman license requirements](https://passyourmasterelectricianexam.com/washington/journeyman/) · [Washington electrician license overview](https://passyourmasterelectricianexam.com/washington/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Washington State Department of Labor & Industries](https://lni.wa.gov/licensing-permits/electrical/)
 
 ### Same exam, other options
 [Washington master Super Combo edition](https://passyourmasterelectricianexam.com/washington/master/2026/) · [Any-state journeyman Super Combo](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

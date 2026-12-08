@@ -12,8 +12,7 @@ October 6, 2026 Pass Your Electrician Exam 4 min read
 
 # How to Use Practice Exams: The Error Log Method
 
-Practice exams are not for finding out whether you would pass. They are for finding the code sections you keep missing. A method for taking them, logging misses by section, and turning the log into the last two weeks of study.
-[study tips](https://passyourmasterelectricianexam.com/blog/tag/study-tips/) · [journeyman](https://passyourmasterelectricianexam.com/blog/tag/journeyman/) · [master](https://passyourmasterelectricianexam.com/blog/tag/master/)
+Practice exams are not for finding out whether you would pass. They are for finding the code sections you keep missing. A method for taking them, logging misses by section, and turning the log into the last two weeks of study. [study tips](https://passyourmasterelectricianexam.com/blog/tag/study-tips/) · [journeyman](https://passyourmasterelectricianexam.com/blog/tag/journeyman/) · [master](https://passyourmasterelectricianexam.com/blog/tag/master/)
 
 ## Key takeaways
 
@@ -25,6 +24,8 @@ Practice exams are not for finding out whether you would pass. They are for find
 Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 
 A practice exam tells you your score, and your score is the least useful thing on the page. What it can tell you, if you make it, is which sections of the code you keep getting wrong and why. That list is the study plan for your final two weeks. Here is how to build it.
+
+Part of our [how to pass the exam guide](https://passyourmasterelectricianexam.com/how-to-pass-the-electrician-exam/), which links every article on the topic.
 
 ## Take the exam properly
 

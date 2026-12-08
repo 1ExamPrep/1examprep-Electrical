@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: This 2026 California Master Electrician Super Combo is designed for experienced electricians, certified electricians, electrical contractor qualifying.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[California](https://passyourmasterelectricianexam.com/california/master/2026/) /[Master](https://passyourmasterelectricianexam.com/california/master/2026/) /[2026](https://passyourmasterelectricianexam.com/california/master/2026/) /Super Combo
+[All states](https://passyourmasterelectricianexam.com/) /[California](https://passyourmasterelectricianexam.com/california/) /[Master](https://passyourmasterelectricianexam.com/california/master/) /[2026](https://passyourmasterelectricianexam.com/california/master/2026/) /Super Combo
 
 California · Master · 2026 NEC
 
 # Super Combo
 
 2026 California Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
-
 $349.95 (was $395.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46213587599417:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 California Master Super Combo prepares you for the California master electrician licensing exam with the 2026 California Master Electrician Study Guide, 2026 Electrician Calculations Study Guide, 2026 Master Electrician Exam Flash Cards, National Electrical Code 2026 paperback and pre-printed NEC tabs.
 
 ## Key takeaways
 
@@ -131,6 +132,8 @@ The National Electrical Code 2026 paperback with tabs helps students practice co
 
 The 2026 Master Electrician Flash Cards support quick review between longer study sessions. Flash cards are useful for short daily study because they help students repeat definitions, formulas, safety concepts, code-related terms, California preparation subjects, and exam-relevant knowledge areas. A few minutes of flash card review each day can help keep important concepts fresh while the student continues deeper study with the guide and NEC.
 
+## Test Information and Study Materials: more detail for the California Master Super Combo
+
 A strong study routine may include separate blocks for reading, calculations, NEC lookup practice, contractor exam topic review, and flash card review. One session may focus on planning and estimating. Another may focus on rough wiring. Another may focus on grounding and bonding. Another may focus on motors, photovoltaic systems, energy storage, troubleshooting, or maintenance. Calculation sessions should be repeated throughout the study period rather than saved until the end.
 
 ## How Pass Your Electrician Exam Helps You Reach Your Goal
@@ -185,6 +188,8 @@ The CSLB C-10 Electrical study guide lists Planning and Estimating, Rough Wiring
 
 Current California electrician certification materials state that references are provided in the testing center and candidates may not bring or use their own reference materials.
 
+## Frequently asked questions: more detail for the California Master Super Combo
+
 ### Why does this Super Combo include the 2026 NEC?
 
 This Super Combo is based on the 2026 NEC for students who want current-code study materials, stronger code navigation practice, and a newer NEC reference as part of their preparation routine.
@@ -200,6 +205,9 @@ Use the California Master Electrician Study Guide to organize your review, the E
 ## Other California Master packages
 
 [**Study Guide + Flash Cards** 2026 California Master Electrician Exam Prep and Study Guide… $109.95](https://passyourmasterelectricianexam.com/california/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 California Master Electrician Study Guide & National El… $249.95](https://passyourmasterelectricianexam.com/california/master/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 California Master Electrician + Electrician Calculation… $279.95](https://passyourmasterelectricianexam.com/california/master/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 California Master Electrician Exam Prep Study Guides & … $399.95](https://passyourmasterelectricianexam.com/california/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/california/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[California master license requirements](https://passyourmasterelectricianexam.com/california/master/) · [California electrician license overview](https://passyourmasterelectricianexam.com/california/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [California Department of Industrial Relations, Electrician Certification Unit](https://www.dir.ca.gov/dlse/ecu/electricaltop.html)
 
 ### Same exam, other options
 [California journeyman Super Combo edition](https://passyourmasterelectricianexam.com/california/journeyman/2026/super-combo/) · [Any-state master Super Combo](https://passyourmasterelectricianexam.com/general/master/2026/)

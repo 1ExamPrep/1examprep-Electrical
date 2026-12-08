@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Montana Journeyman Electrician Super Combo is a complete study bundle for electrical professionals preparing for the Montana Journeyman Electrician.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Montana](https://passyourmasterelectricianexam.com/montana/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/montana/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/montana/journeyman/2026/) /Super Combo
+[All states](https://passyourmasterelectricianexam.com/) /[Montana](https://passyourmasterelectricianexam.com/montana/) /[Journeyman](https://passyourmasterelectricianexam.com/montana/journeyman/) /[2026](https://passyourmasterelectricianexam.com/montana/journeyman/2026/) /Super Combo
 
 Montana · Journeyman · 2026 NEC
 
 # Super Combo
 
 2026 Montana Journeyman Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
-
 $349.95 (was $395.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46213809111097:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Montana Journeyman Super Combo prepares you for the Montana journeyman electrician licensing exam with the 2026 Montana Journeyman Electrician Study Guide, 2026 Electrician Calculations Study Guide, 2026 Journeyman Electrician Exam Flash Cards, National Electrical Code 2026 paperback and pre-printed NEC tabs.
 
 ## Key takeaways
 
@@ -123,6 +124,8 @@ Grounding and bonding are also important areas for journeyman exam preparation. 
 
 Wiring methods and materials should be studied consistently. Candidates should review conductors, cables, raceways, boxes, fittings, supports, conductor ampacity, insulation types, flexible wiring methods, underground wiring, and installation conditions. These topics appear frequently in electrical work and are common areas of exam preparation.
 
+## Test Information and Study Materials: more detail for the Montana Journeyman Super Combo
+
 Equipment for general use should also be part of the study plan. Candidates should review panelboards, switchboards, devices, receptacles, luminaires, appliances, disconnects, motors, transformers, cabinets, and related installation requirements. Many questions in this area combine practical trade knowledge with NEC rules.
 
 Flash cards are useful for shorter study sessions. Candidates can use them to review formulas, definitions, electrical theory, safety concepts, NEC topics, and trade terms before work, after work, during breaks, or between longer study blocks. Flash cards work best when paired with deeper reading, calculation drills, and code lookup practice.
@@ -184,6 +187,9 @@ Yes. This Super Combo is based on the 2026 National Electrical Code and includes
 ## Other Montana Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 Montana Journeyman Electrician Exam Prep and Study Guid… $109.95](https://passyourmasterelectricianexam.com/montana/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Montana Journeyman Electrician Study Guide & National E… $249.95](https://passyourmasterelectricianexam.com/montana/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Montana Journeyman Electrician + Electrician Calculatio… $279.95](https://passyourmasterelectricianexam.com/montana/journeyman/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 Montana Journeyman Electrician Exam Prep Study Guides &… $399.95](https://passyourmasterelectricianexam.com/montana/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/montana/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Montana journeyman license requirements](https://passyourmasterelectricianexam.com/montana/journeyman/) · [Montana electrician license overview](https://passyourmasterelectricianexam.com/montana/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Montana State Electrical Board](https://boards.bsd.dli.mt.gov/electrical)
 
 ### Same exam, other options
 [Montana master Super Combo edition](https://passyourmasterelectricianexam.com/montana/master/2026/) · [Any-state journeyman Super Combo](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

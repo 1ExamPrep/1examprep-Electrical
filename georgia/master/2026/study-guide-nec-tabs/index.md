@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Georgia Master Electrician Study Guide & National Electrical Code Combo with Tabs is built for electrical professionals who want a structured.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Georgia](https://passyourmasterelectricianexam.com/georgia/master/2026/) /[Master](https://passyourmasterelectricianexam.com/georgia/master/2026/) /[2026](https://passyourmasterelectricianexam.com/georgia/master/2026/) /Study Guide + NEC with Tabs
+[All states](https://passyourmasterelectricianexam.com/) /[Georgia](https://passyourmasterelectricianexam.com/georgia/) /[Master](https://passyourmasterelectricianexam.com/georgia/master/) /[2026](https://passyourmasterelectricianexam.com/georgia/master/2026/) /Study Guide + NEC with Tabs
 
 Georgia · Master · 2026 NEC
 
 # Study Guide + NEC with Tabs
 
 2026 Georgia Master Electrician Study Guide & National Electrical Code Combo with Tabs
-
 $249.95 (was $350.00) Save 29% [Buy now — go to checkout](https://1examprep.com/cart/45967759769657:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Georgia Master Study Guide + NEC with Tabs prepares you for the Georgia master electrician licensing exam with the 2026 Georgia Master Electrician Study Guide, National Electrical Code 2026 paperback and pre-printed NEC tabs. The price is $249.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -46,6 +47,8 @@ Master electrician exam preparation requires more than casual reading. Candidate
 The **2026 Georgia Master Electrician Study Guide** provides a focused study resource for candidates reviewing master electrician topics. The guide is intended to help students organize their preparation, identify key trade areas, and work through electrical concepts in a study-friendly format. The included **National Electrical Code 2026 Paperback with Tabs** supports code navigation practice, making it easier to locate articles, chapters, tables, and definitions while studying. The tabs are especially useful for students who want to develop speed and confidence when searching the NEC during timed practice sessions.
 
 This product is a strong fit for electricians, electrical contractors, supervisors, and experienced trade professionals who are preparing for Georgia master-level electrical licensing study and want a physical book combo rather than relying only on scattered online notes. It is also helpful for students who already understand the field but need a more organized way to review NEC structure, calculations, and test-style electrical concepts.
+
+## About this package: more detail for the Georgia Master Study Guide + NEC with Tabs
 
 Because the Georgia electrical licensing process involves state application review, exam approval, and testing through the approved testing process, exam candidates should use this combo as a study and code-navigation tool while following the current instructions issued for their application and examination. The value of this package is its practical study structure: one resource helps guide review, while the tabbed NEC helps students strengthen code lookup habits, terminology recognition, and article-by-article familiarity.
 
@@ -152,6 +155,9 @@ This combo is intended for electricians, electrical contractors, supervisors, an
 ## Other Georgia Master packages
 
 [**Study Guide + Flash Cards** 2026 Georgia Master Electrician Exam Prep and Study Guide + … $109.95](https://passyourmasterelectricianexam.com/georgia/master/2026/study-guide-flash-cards/) · [**Study Guide + Calculations + NEC** 2026 Georgia Master Electrician + Electrician Calculations S… $279.95](https://passyourmasterelectricianexam.com/georgia/master/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Georgia Master Electrician + Electrician Calculations S… $349.95](https://passyourmasterelectricianexam.com/georgia/master/2026/super-combo/) · [**Ultimate Combo** 2026 Georgia Master Electrician Exam Prep Study Guides & Cod… $399.95](https://passyourmasterelectricianexam.com/georgia/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/georgia/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Georgia master license requirements](https://passyourmasterelectricianexam.com/georgia/master/) · [Georgia electrician license overview](https://passyourmasterelectricianexam.com/georgia/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Georgia State Board of Electrical Contractors (Secretary of State)](https://sos.ga.gov/)
 
 ### Same exam, other options
 [Georgia journeyman Study Guide + NEC with Tabs edition](https://passyourmasterelectricianexam.com/georgia/journeyman/2026/study-guide-nec-tabs/) · [Any-state master Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/general/master/2026/)

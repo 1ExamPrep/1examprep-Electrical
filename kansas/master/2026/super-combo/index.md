@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Kansas Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo is built for.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Kansas](https://passyourmasterelectricianexam.com/kansas/master/2026/) /[Master](https://passyourmasterelectricianexam.com/kansas/master/2026/) /[2026](https://passyourmasterelectricianexam.com/kansas/master/2026/) /Super Combo
+[All states](https://passyourmasterelectricianexam.com/) /[Kansas](https://passyourmasterelectricianexam.com/kansas/) /[Master](https://passyourmasterelectricianexam.com/kansas/master/) /[2026](https://passyourmasterelectricianexam.com/kansas/master/2026/) /Super Combo
 
 Kansas · Master · 2026 NEC
 
 # Super Combo
 
 2026 Kansas Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
-
 $349.95 (was $395.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46213729124409:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Kansas Master Super Combo prepares you for the Kansas master electrician licensing exam with the 2026 Kansas Master Electrician Study Guide, 2026 Electrician Calculations Study Guide, 2026 Master Electrician Exam Flash Cards, National Electrical Code 2026 paperback and pre-printed NEC tabs.
 
 ## Key takeaways
 
@@ -48,6 +49,8 @@ Master electrician exam preparation requires more than reading the code book fro
 The 2026 Kansas Master Electrician Study Guide helps organize the trade areas commonly associated with master-level electrical testing, including services, feeders, branch circuits, wiring methods, grounding and bonding, motors, equipment, devices, special occupancies, and general electrical theory. The 2026 Electrician Calculations Study Guide gives extra attention to the calculation side of preparation, which is one of the areas where many electrical candidates need repeated practice. The National Electrical Code 2026 paperback with tabs gives you a physical code reference for studying the structure of the NEC, while the flash cards help reinforce terminology, formulas, common code concepts, and review points in short study sessions.
 
 This combo is especially useful for candidates who want to build a disciplined study plan around the 2026 NEC. The tabs help make the National Electrical Code easier to navigate during study, and the study guides help you work through topics in a more focused way. The flash cards add another layer of review by giving you a quick method for reinforcing important concepts before or after longer study sessions.
+
+## About this package: more detail for the Kansas Master Super Combo
 
 Electrical exam success depends heavily on preparation habits. You need to know where to find information, how to read the question carefully, how to avoid rushing through calculation steps, and how to recognize when the question is testing a definition, a table, an exception, a wiring method, a service rule, or a practical field concept. This Super Combo supports that approach with materials that work together instead of forcing you to rely on one study method.
 
@@ -166,6 +169,9 @@ This Super Combo is designed for electricians preparing for Kansas Master Electr
 ## Other Kansas Master packages
 
 [**Study Guide + Flash Cards** 2026 Kansas Master Electrician Exam Prep and Study Guide + F… $109.95](https://passyourmasterelectricianexam.com/kansas/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Kansas Master Electrician Study Guide & National Electr… $249.95](https://passyourmasterelectricianexam.com/kansas/master/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Kansas Master Electrician + Electrician Calculations St… $279.95](https://passyourmasterelectricianexam.com/kansas/master/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 Kansas Master Electrician Exam Prep Study Guides & Code… $399.95](https://passyourmasterelectricianexam.com/kansas/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/kansas/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Kansas master license requirements](https://passyourmasterelectricianexam.com/kansas/master/) · [Kansas electrician license overview](https://passyourmasterelectricianexam.com/kansas/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [NFPA 70, National Electrical Code](https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70)
 
 ### Same exam, other options
 [Kansas journeyman Super Combo edition](https://passyourmasterelectricianexam.com/kansas/journeyman/2026/super-combo/) · [Any-state master Super Combo](https://passyourmasterelectricianexam.com/general/master/2026/)

@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 New Mexico Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo is designed for.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[New Mexico](https://passyourmasterelectricianexam.com/new-mexico/master/2026/) /[Master](https://passyourmasterelectricianexam.com/new-mexico/master/2026/) /[2026](https://passyourmasterelectricianexam.com/new-mexico/master/2026/) /Super Combo
+[All states](https://passyourmasterelectricianexam.com/) /[New Mexico](https://passyourmasterelectricianexam.com/new-mexico/) /[Master](https://passyourmasterelectricianexam.com/new-mexico/master/) /[2026](https://passyourmasterelectricianexam.com/new-mexico/master/2026/) /Super Combo
 
 New Mexico · Master · 2026 NEC
 
 # Super Combo
 
 2026 New Mexico Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
-
 $349.95 (was $395.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46213813764153:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 New Mexico Master Super Combo prepares you for the New Mexico master electrician licensing exam with the 2026 New Mexico Master Electrician Study Guide, 2026 Electrician Calculations Study Guide, 2026 Master Electrician Exam Flash Cards, National Electrical Code 2026 paperback and pre-printed NEC tabs.
 
 ## Key takeaways
 
@@ -49,7 +50,9 @@ This Super Combo supports that preparation from several directions. The 2026 New
 
 For many electricians, the challenge is not understanding the work in the field. The challenge is applying that knowledge in the format of a timed licensing examination. A question may test a code rule, a calculation method, a wiring method, a service requirement, a grounding and bonding topic, a conductor rule, a raceway requirement, a motor concept, a transformer topic, a low-voltage system, a state code requirement, or a general electrical principle. This Super Combo helps candidates study with a more structured system instead of relying on scattered notes, random practice, or last-minute code reading.
 
-This product is based on the 2026 National Electrical Code and is built for candidates who want updated NEC-based study materials. The tabbed NEC supports active code-book study, the New Mexico Master Electrician Study Guide organizes major exam areas, the Electrician Calculations Study Guide strengthens problem-solving practice, and the flash cards help keep important material fresh through short, repeated study sessions.
+## About this package: more detail for the New Mexico Master Super Combo
+
+The New Mexico Master Super Combo is based on the 2026 National Electrical Code and is built for candidates who want updated NEC-based study materials. The tabbed NEC supports active code-book study, the New Mexico Master Electrician Study Guide organizes major exam areas, the Electrician Calculations Study Guide strengthens problem-solving practice, and the flash cards help keep important material fresh through short, repeated study sessions.
 
 ## What You Get
 
@@ -70,7 +73,9 @@ Part 3 covers Specialties and is listed with 50 questions, a 75 percent passing 
 
 Contractor candidates must also satisfy New Mexico’s business and law requirement. The PSI bulletin lists the Business and Law examination with 50 questions, a 75 percent passing score, and 130 minutes of testing time. Its content outline includes Licensing Requirements, Estimating and Bidding, Business Organization and Financial Management, Tax Laws, Labor Laws, Project Management and Lien Law, Contracts, Risk Management, and Environmental and Safety.
 
-This exam structure shows why a balanced study plan matters. Candidates preparing for New Mexico electrical licensing need to review NEC-based electrical topics, state electrical code content, low-voltage and specialty systems, residential work, commercial and industrial work, and business-related contractor subjects. The New Mexico Master Electrician Study Guide helps organize broad review, the Electrician Calculations Study Guide supports math-based preparation, the NEC 2026 paperback with tabs helps build code familiarity during study, and the Master Electrician Flash Cards reinforce key material through repetition.
+## Exam Details: more detail for the New Mexico Master Super Combo
+
+The exam structure shows why a balanced study plan matters. Candidates preparing for New Mexico electrical licensing need to review NEC-based electrical topics, state electrical code content, low-voltage and specialty systems, residential work, commercial and industrial work, and business-related contractor subjects. The New Mexico Master Electrician Study Guide helps organize broad review, the Electrician Calculations Study Guide supports math-based preparation, the NEC 2026 paperback with tabs helps build code familiarity during study, and the Master Electrician Flash Cards reinforce key material through repetition.
 
 ## Open Book Test
 
@@ -142,6 +147,8 @@ For specialty review, include low-voltage systems, alarms, electrical signs, out
 
 For flash card study, use short sessions throughout the week. Flash cards can help reinforce formulas, definitions, code concepts, and common electrical terms. They are useful before work, during breaks, after a longer study block, or as final review. Flash cards should not replace full study sessions, but they help strengthen recall and recognition.
 
+## Test Information and Study Materials: more detail for the New Mexico Master Super Combo
+
 The 2026 New Mexico Master Electrician Study Guide helps organize broad exam review, the calculations guide supports problem-solving, the NEC 2026 paperback with tabs supports code navigation study, and the flash cards help reinforce key material. Together, these materials create a more complete study system for New Mexico electrical contractor and master-level electrical exam preparation.
 
 ## How Pass Your Electrician Exam Helps You Reach Your Goal
@@ -186,6 +193,8 @@ EE-98 Part 3 Specialties is listed with 50 questions, a 75 percent passing score
 
 The EE-98 outline includes general knowledge, electrical installation requirements, services, feeders, branch circuits, overcurrent protection, grounding and bonding, conductors and cables, raceways and boxes, hazardous locations, special occupancies, special equipment, lighting, signs, motors, transformers, generators, New Mexico State Code, low voltage, alarms, electrical signs, lightning protection, telephone systems, computer systems, sound systems, and communication systems.
 
+## Frequently asked questions: more detail for the New Mexico Master Super Combo
+
 ### FAQ: Why is calculation practice important for this exam?
 
 Calculation practice is important because electrical exams can include load calculations, conductor sizing, service and feeder work, box fill, raceway fill, motor calculations, transformer calculations, electrical theory, and other math-based topics. A dedicated calculations study guide helps candidates practice these skills consistently.
@@ -197,6 +206,9 @@ This Super Combo is designed for electricians preparing for New Mexico electrica
 ## Other New Mexico Master packages
 
 [**Study Guide + Flash Cards** 2026 New Mexico Master Electrician Exam Prep and Study Guide… $109.95](https://passyourmasterelectricianexam.com/new-mexico/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 New Mexico Master Electrician Study Guide & National El… $249.95](https://passyourmasterelectricianexam.com/new-mexico/master/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 New Mexico Master Electrician + Electrician Calculation… $279.95](https://passyourmasterelectricianexam.com/new-mexico/master/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 New Mexico Master Electrician Exam Prep Study Guides & … $399.95](https://passyourmasterelectricianexam.com/new-mexico/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/new-mexico/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[New Mexico master license requirements](https://passyourmasterelectricianexam.com/new-mexico/master/) · [New Mexico electrician license overview](https://passyourmasterelectricianexam.com/new-mexico/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [New Mexico Construction Industries Division](https://www.rld.nm.gov/construction-industries/)
 
 ### Same exam, other options
 [New Mexico journeyman Super Combo edition](https://passyourmasterelectricianexam.com/new-mexico/journeyman/2026/super-combo/) · [Any-state master Super Combo](https://passyourmasterelectricianexam.com/general/master/2026/)

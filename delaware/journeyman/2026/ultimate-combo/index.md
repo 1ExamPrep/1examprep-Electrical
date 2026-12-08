@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Delaware Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo is built for candidates preparing for the Delaware Journeyperson.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Delaware](https://passyourmasterelectricianexam.com/delaware/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/delaware/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/delaware/journeyman/2026/) /Ultimate Combo
+[All states](https://passyourmasterelectricianexam.com/) /[Delaware](https://passyourmasterelectricianexam.com/delaware/) /[Journeyman](https://passyourmasterelectricianexam.com/delaware/journeyman/) /[2026](https://passyourmasterelectricianexam.com/delaware/journeyman/2026/) /Ultimate Combo
 
 Delaware · Journeyman · 2026 NEC
 
 # Ultimate Combo
 
 2026 Delaware Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo
-
 $399.95 (was $495.00) Save 19% [Buy now — go to checkout](https://1examprep.com/cart/46453995175993:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Delaware Journeyman Ultimate Combo prepares you for the Delaware journeyman electrician licensing exam with the 2026 Delaware Journeyman Electrician Study Guide, 2026 Electrician Calculations Study Guide, National Electrical Code 2026 paperback with tabs, 2026 Journeyman Electrician Exam Flash Cards and 2026 Journeyman Electrician Exam Questions and Study Guide.
 
 ## Key takeaways
 
@@ -126,6 +127,8 @@ The National Electrical Code 2026 Paperback with Tabs supports code-navigation p
 
 The 2026 Journeyman Electrician Flash Cards are useful for short study sessions and repeated review. Flash cards can help reinforce definitions, formulas, code terminology, safety concepts, and quick facts. Repetition is helpful for candidates who are balancing exam preparation with work, apprenticeship responsibilities, or family schedules.
 
+## Test Information and Study Materials: more detail for the Delaware Journeyman Ultimate Combo
+
 The 2026 Journeyman Electrician Exam Questions and Study Guide - Online Test Success Kit gives candidates practice with exam-style questions. Online practice can help identify weak areas, improve timing, and build familiarity with question formats. A strong study plan should combine reading, code lookup, calculations, flash card review, and online question practice instead of relying on only one type of study material.
 
 ## How Pass Your Electrician Exam Helps You Reach Your Goal
@@ -181,6 +184,9 @@ Examination applicants must submit Verification of Employment forms showing at l
 ## Other Delaware Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 Delaware Journeyman Electrician Exam Prep and Study Gui… $109.95](https://passyourmasterelectricianexam.com/delaware/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Delaware Journeyman Electrician Study Guide & National … $249.95](https://passyourmasterelectricianexam.com/delaware/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Delaware Journeyman Electrician + Electrician Calculati… $279.95](https://passyourmasterelectricianexam.com/delaware/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Delaware Journeyman Electrician + Electrician Calculati… $349.95](https://passyourmasterelectricianexam.com/delaware/journeyman/2026/super-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/delaware/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Delaware journeyman license requirements](https://passyourmasterelectricianexam.com/delaware/journeyman/) · [Delaware electrician license overview](https://passyourmasterelectricianexam.com/delaware/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Delaware Board of Electrical Examiners](https://dpr.delaware.gov/boards/electrician/)
 
 ### Same exam, other options
 [Delaware master Ultimate Combo edition](https://passyourmasterelectricianexam.com/delaware/master/2026/) · [Any-state journeyman Ultimate Combo](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

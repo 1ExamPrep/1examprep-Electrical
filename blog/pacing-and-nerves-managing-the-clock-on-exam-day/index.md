@@ -12,8 +12,7 @@ October 2, 2026 Pass Your Electrician Exam 3 min read
 
 # Pacing and Nerves: Managing the Clock on Exam Day
 
-A time budget for a 100-question exam, the three-pass method, what to do when a question will not come, and the small physical habits that keep your head clear for four hours.
-[exam day](https://passyourmasterelectricianexam.com/blog/tag/exam-day/) · [study tips](https://passyourmasterelectricianexam.com/blog/tag/study-tips/)
+A time budget for a 100-question exam, the three-pass method, what to do when a question will not come, and the small physical habits that keep your head clear for four hours. [exam day](https://passyourmasterelectricianexam.com/blog/tag/exam-day/) · [study tips](https://passyourmasterelectricianexam.com/blog/tag/study-tips/)
 
 ## Key takeaways
 
@@ -25,6 +24,8 @@ A time budget for a 100-question exam, the three-pass method, what to do when a 
 Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 
 Most candidates who fail know enough to pass. They lose to the clock, and the clock wins because nobody taught them to manage it. This post is the method: a budget, three passes, a rule for the question that will not come, and the habits that keep the budget intact when the nerves arrive.
+
+Part of our [how to pass the exam guide](https://passyourmasterelectricianexam.com/how-to-pass-the-electrician-exam/), which links every article on the topic.
 
 ## The budget
 

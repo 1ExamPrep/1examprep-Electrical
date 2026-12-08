@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Connecticut Master Electrician Exam Prep Study Guides & Code Book Ultimate Combo is designed for electricians preparing for advanced Connecticut.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Connecticut](https://passyourmasterelectricianexam.com/connecticut/master/2026/) /[Master](https://passyourmasterelectricianexam.com/connecticut/master/2026/) /[2026](https://passyourmasterelectricianexam.com/connecticut/master/2026/) /Ultimate Combo
+[All states](https://passyourmasterelectricianexam.com/) /[Connecticut](https://passyourmasterelectricianexam.com/connecticut/) /[Master](https://passyourmasterelectricianexam.com/connecticut/master/) /[2026](https://passyourmasterelectricianexam.com/connecticut/master/2026/) /Ultimate Combo
 
 Connecticut · Master · 2026 NEC
 
 # Ultimate Combo
 
 2026 Connecticut Master Electrician Exam Prep Study Guides & Code Book Ultimate Combo
-
 $399.95 (was $495.00) Save 19% [Buy now — go to checkout](https://1examprep.com/cart/46453993406521:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Connecticut Master Ultimate Combo prepares you for the Connecticut master electrician licensing exam with the 2026 Connecticut Master Electrician Study Guide, 2026 Electrician Calculations Study Guide, National Electrical Code 2026 paperback with tabs, 2026 Master Electrician Exam Flash Cards and 2026 Master Electrician Exam Questions and Study Guide.
 
 ## Key takeaways
 
@@ -170,6 +171,9 @@ The tabbed NEC helps candidates study code structure, practice reference navigat
 ## Other Connecticut Master packages
 
 [**Study Guide + Flash Cards** 2026 Connecticut Master Electrician Exam Prep and Study Guid… $109.95](https://passyourmasterelectricianexam.com/connecticut/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Connecticut Master Electrician Study Guide & National E… $249.95](https://passyourmasterelectricianexam.com/connecticut/master/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Connecticut Master Electrician + Electrician Calculatio… $279.95](https://passyourmasterelectricianexam.com/connecticut/master/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Connecticut Master Electrician + Electrician Calculatio… $349.95](https://passyourmasterelectricianexam.com/connecticut/master/2026/super-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/connecticut/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Connecticut master license requirements](https://passyourmasterelectricianexam.com/connecticut/master/) · [Connecticut electrician license overview](https://passyourmasterelectricianexam.com/connecticut/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Connecticut Department of Consumer Protection](https://portal.ct.gov/DCP/License-Services-Division/All-License-Applications/Electrical-License)
 
 ### Same exam, other options
 [Connecticut journeyman Ultimate Combo edition](https://passyourmasterelectricianexam.com/connecticut/journeyman/2026/ultimate-combo/) · [Any-state master Ultimate Combo](https://passyourmasterelectricianexam.com/general/master/2026/)

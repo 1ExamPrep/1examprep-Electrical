@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: 2026 Michigan Journeyman Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams + 2 Full Final Exams: Trusted by 50k Electricians The.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Michigan](https://passyourmasterelectricianexam.com/michigan/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/michigan/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/michigan/journeyman/2026/) /Study Guide + Flash Cards
+[All states](https://passyourmasterelectricianexam.com/) /[Michigan](https://passyourmasterelectricianexam.com/michigan/) /[Journeyman](https://passyourmasterelectricianexam.com/michigan/journeyman/) /[2026](https://passyourmasterelectricianexam.com/michigan/journeyman/2026/) /Study Guide + Flash Cards
 
 Michigan · Journeyman · 2026 NEC
 
 # Study Guide + Flash Cards
 
 2026 Michigan Journeyman Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams +2 Full Final Exams
-
 $109.95 (was $125.00) Save 12% [Buy now — go to checkout](https://1examprep.com/cart/45937113104441:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Michigan Journeyman Study Guide + Flash Cards prepares you for the Michigan journeyman electrician licensing exam with the 2026 Michigan Journeyman Electrician Exam Prep and Study Guide and 2026 Journeyman Electrician Exam Flash Cards. The price is $109.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -134,6 +135,8 @@ The 2026 Michigan Journeyman Electrician Exam Prep and Study Guide + Flash Card 
 
 **Services, feeders, and branch circuits** are major areas of electrical exam preparation. Students should understand how each system is defined, how conductors are sized, how overcurrent protection applies, and how grounding and bonding requirements affect installation decisions.
 
+## Test Information and Study Materials: more detail for the Michigan Journeyman Study Guide + Flash Cards
+
 **Wiring methods, conductors, raceways, boxes, cabinets, and panelboards** should receive steady attention because these topics are central to journeyperson-level electrical work. Students should review cable assemblies, raceway applications, conductor rules, box fill, raceway fill, enclosures, fittings, installation requirements, and practical field conditions.
 
 **Motors, equipment for general use, lighting, low-voltage circuits, special occupancies, and special equipment** should also be included in the study plan. Smaller categories can still affect exam performance, and repeated review helps students avoid losing points on topics that may seem less familiar.
@@ -197,6 +200,9 @@ No. This is an exam-prep product. Candidates must follow the Michigan Bureau of 
 ## Other Michigan Journeyman packages
 
 [**Study Guide + NEC with Tabs** 2026 Michigan Journeyman Electrician Study Guide & National … $249.95](https://passyourmasterelectricianexam.com/michigan/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Michigan Journeyman Electrician + Electrician Calculati… $279.95](https://passyourmasterelectricianexam.com/michigan/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Michigan Journeyman Electrician + Electrician Calculati… $349.95](https://passyourmasterelectricianexam.com/michigan/journeyman/2026/super-combo/) · [**Ultimate Combo** 2026 Michigan Journeyman Electrician Exam Prep Study Guides … $399.95](https://passyourmasterelectricianexam.com/michigan/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/michigan/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Michigan journeyman license requirements](https://passyourmasterelectricianexam.com/michigan/journeyman/) · [Michigan electrician license overview](https://passyourmasterelectricianexam.com/michigan/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Michigan Bureau of Construction Codes (LARA)](https://www.michigan.gov/lara/bureau-list/bcc)
 
 ### Same exam, other options
 [Michigan master Study Guide + Flash Cards edition](https://passyourmasterelectricianexam.com/michigan/master/2026/) · [Any-state journeyman Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

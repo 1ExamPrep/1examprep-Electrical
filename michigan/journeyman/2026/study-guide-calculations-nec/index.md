@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Michigan Journeyman Electrician + Electrician Calculations Study Guides & National Electrical Code Combo is designed for electricians preparing for.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Michigan](https://passyourmasterelectricianexam.com/michigan/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/michigan/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/michigan/journeyman/2026/) /Study Guide + Calculations + NEC
+[All states](https://passyourmasterelectricianexam.com/) /[Michigan](https://passyourmasterelectricianexam.com/michigan/) /[Journeyman](https://passyourmasterelectricianexam.com/michigan/journeyman/) /[2026](https://passyourmasterelectricianexam.com/michigan/journeyman/2026/) /Study Guide + Calculations + NEC
 
 Michigan · Journeyman · 2026 NEC
 
 # Study Guide + Calculations + NEC
 
 2026 Michigan Journeyman Electrician + Electrician Calculations Study Guides & National Electrical Code Combo
-
 $279.95 (was $315.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46207328813113:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Michigan Journeyman Study Guide + Calculations + NEC prepares you for the Michigan journeyman electrician licensing exam with the 2026 Michigan Journeyman Electrician Study Guide, 2026 Electrician Calculations Study Guide and National Electrical Code 2026 paperback. The price is $279.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -127,6 +128,8 @@ Calculation study should be active. Students should work problems by hand, write
 
 The National Electrical Code 2026 Paperback should be used throughout the study process. Students should practice locating definitions, article sections, tables, notes, and exceptions. They should also learn how related code topics connect. A conductor question may involve ampacity, adjustment factors, terminal temperature limitations, overcurrent protection, and equipment rules. A grounding question may involve grounding electrodes, bonding jumpers, equipment grounding conductors, services, and fault-current paths.
 
+## Test Information and Study Materials: more detail for the Michigan Journeyman Study Guide + Calculations + NEC
+
 A balanced study schedule may rotate between trade review, NEC navigation, Michigan rule review, and calculation practice. One session might focus on grounding and bonding. Another might focus on wiring methods and installations. Another might involve conductor sizing or box fill calculations. Another might involve services, feeders, motors, or power-limited circuits. This rotation helps candidates prepare across the full range of journeyman-level electrical knowledge.
 
 ## How Pass Your Electrician Exam Helps You Reach Your Goal
@@ -184,6 +187,9 @@ A strong study plan rotates between trade review, NEC navigation, Michigan rule 
 ## Other Michigan Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 Michigan Journeyman Electrician Exam Prep and Study Gui… $109.95](https://passyourmasterelectricianexam.com/michigan/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Michigan Journeyman Electrician Study Guide & National … $249.95](https://passyourmasterelectricianexam.com/michigan/journeyman/2026/study-guide-nec-tabs/) · [**Super Combo** 2026 Michigan Journeyman Electrician + Electrician Calculati… $349.95](https://passyourmasterelectricianexam.com/michigan/journeyman/2026/super-combo/) · [**Ultimate Combo** 2026 Michigan Journeyman Electrician Exam Prep Study Guides … $399.95](https://passyourmasterelectricianexam.com/michigan/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/michigan/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Michigan journeyman license requirements](https://passyourmasterelectricianexam.com/michigan/journeyman/) · [Michigan electrician license overview](https://passyourmasterelectricianexam.com/michigan/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Michigan Bureau of Construction Codes (LARA)](https://www.michigan.gov/lara/bureau-list/bcc)
 
 ### Same exam, other options
 [Michigan master Study Guide + Calculations + NEC edition](https://passyourmasterelectricianexam.com/michigan/master/2026/) · [Any-state journeyman Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

@@ -1,4 +1,5 @@
 ---
+metatitle: Voltage Drop on the Electrician Exam: Formula and Example
 title: Voltage Drop on the Electrician Exam: Formula, Traps and a Worked Example
 date: 2026-10-10
 author: Pass Your Electrician Exam

@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: This 2026 Florida Journeyman Electrician Super Combo is designed for apprentices, helpers, trainees, and working electricians who want a complete printed.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Florida](https://passyourmasterelectricianexam.com/florida/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/florida/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/florida/journeyman/2026/) /Super Combo
+[All states](https://passyourmasterelectricianexam.com/) /[Florida](https://passyourmasterelectricianexam.com/florida/) /[Journeyman](https://passyourmasterelectricianexam.com/florida/journeyman/) /[2026](https://passyourmasterelectricianexam.com/florida/journeyman/2026/) /Super Combo
 
 Florida · Journeyman · 2026 NEC
 
 # Super Combo
 
 2026 Florida Journeyman Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
-
 $349.95 (was $395.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46213686919225:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Florida Journeyman Super Combo prepares you for the Florida journeyman electrician licensing exam with the 2026 Florida Journeyman Electrician Study Guide, 2026 Electrician Calculations Study Guide, 2026 Journeyman Electrician Exam Flash Cards, National Electrical Code 2026 paperback and pre-printed NEC tabs.
 
 ## Key takeaways
 
@@ -133,6 +134,8 @@ The 2026 Journeyman Electrician Flash Cards support quick review between longer 
 
 A strong study routine may include separate blocks for reading, calculations, NEC lookup practice, and flash card review. One session may focus on grounding and bonding. Another may focus on conductors and cables. Another may focus on services, feeders, and branch circuits. Another may focus on raceways and boxes. Calculation sessions should be repeated throughout the study period rather than saved until the end.
 
+## Test Information and Study Materials: more detail for the Florida Journeyman Super Combo
+
 Students should also track missed questions and difficult subjects. A missed question is useful when it shows what needs more review. When a student misses a question about conductor ampacity, raceway fill, overcurrent protection, grounding rules, service calculations, branch-circuit requirements, or motor controls, that topic should be reviewed in the study guide and then located in the NEC. This approach helps connect the explanation with the actual reference path.
 
 ## How Pass Your Electrician Exam Helps You Reach Your Goal
@@ -179,6 +182,8 @@ Florida journeyman electrical exams are commonly arranged through local jurisdic
 
 Important study areas include general electrical knowledge, services, feeders, branch circuits, grounding and bonding, conductors, raceways, boxes, wiring methods, overcurrent protection, motors, equipment, safety, special occupancies, and calculations.
 
+## Frequently asked questions: more detail for the Florida Journeyman Super Combo
+
 ### Why does this Super Combo include the 2026 NEC?
 
 This Super Combo is based on the 2026 NEC for students who want current-code study materials, stronger code navigation practice, and a newer NEC reference as part of their preparation routine.
@@ -206,6 +211,9 @@ Use the Florida Journeyman Electrician Study Guide to organize your review, the 
 ## Other Florida Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 Florida Journeyman Electrician Exam Prep and Study Guid… $109.95](https://passyourmasterelectricianexam.com/florida/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Florida Journeyman Electrician Study Guide & National E… $249.95](https://passyourmasterelectricianexam.com/florida/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Florida Journeyman Electrician + Electrician Calculatio… $279.95](https://passyourmasterelectricianexam.com/florida/journeyman/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 Florida Journeyman Electrician Exam Prep Study Guides &… $399.95](https://passyourmasterelectricianexam.com/florida/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/florida/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Florida journeyman license requirements](https://passyourmasterelectricianexam.com/florida/journeyman/) · [Florida electrician license overview](https://passyourmasterelectricianexam.com/florida/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Florida Electrical Contractors' Licensing Board (DBPR)](https://www2.myfloridalicense.com/electrical-contractors/)
 
 ### Same exam, other options
 [Florida master Super Combo edition](https://passyourmasterelectricianexam.com/florida/master/2026/) · [Any-state journeyman Super Combo](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

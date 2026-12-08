@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Oklahoma Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo is designed for.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Oklahoma](https://passyourmasterelectricianexam.com/oklahoma/master/2026/) /[Master](https://passyourmasterelectricianexam.com/oklahoma/master/2026/) /[2026](https://passyourmasterelectricianexam.com/oklahoma/master/2026/) /Super Combo
+[All states](https://passyourmasterelectricianexam.com/) /[Oklahoma](https://passyourmasterelectricianexam.com/oklahoma/) /[Master](https://passyourmasterelectricianexam.com/oklahoma/master/) /[2026](https://passyourmasterelectricianexam.com/oklahoma/master/2026/) /Super Combo
 
 Oklahoma · Master · 2026 NEC
 
 # Super Combo
 
 2026 Oklahoma Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
-
 $349.95 (was $395.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46213817696313:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Oklahoma Master Super Combo prepares you for the Oklahoma master electrician licensing exam with the 2026 Oklahoma Master Electrician Study Guide, 2026 Electrician Calculations Study Guide, 2026 Master Electrician Exam Flash Cards, National Electrical Code 2026 paperback and pre-printed NEC tabs.
 
 ## Key takeaways
 
@@ -49,7 +50,9 @@ This Super Combo supports that preparation from several directions. The 2026 Okl
 
 For many electricians, the challenge is not understanding electrical work in the field. The challenge is applying that knowledge in the format of a timed licensing examination. A question may test a code rule, a calculation method, a wiring method, a service requirement, a grounding and bonding topic, a conductor rule, a raceway requirement, a low-voltage system, a fire alarm concept, a safety rule, or a general electrical principle. This Super Combo helps candidates study with a more structured system instead of relying on scattered notes, random practice, or last-minute code reading.
 
-This product is based on the 2026 National Electrical Code and is built for candidates who want updated NEC-based study materials. The tabbed NEC supports active code-book study, the Oklahoma Master Electrician Study Guide organizes major exam areas, the Electrician Calculations Study Guide strengthens problem-solving practice, and the flash cards help keep important material fresh through short, repeated study sessions.
+## About this package: more detail for the Oklahoma Master Super Combo
+
+The Oklahoma Master Super Combo is based on the 2026 National Electrical Code and is built for candidates who want updated NEC-based study materials. The tabbed NEC supports active code-book study, the Oklahoma Master Electrician Study Guide organizes major exam areas, the Electrician Calculations Study Guide strengthens problem-solving practice, and the flash cards help keep important material fresh through short, repeated study sessions.
 
 ## What You Get
 
@@ -175,6 +178,8 @@ Oklahoma lists 12,000 verifiable hours of on-the-job experience in electrical co
 
 Calculation practice is important because electrical exams can include load calculations, conductor sizing, branch circuit work, service and feeder calculations, box fill, raceway fill, motor calculations, transformer calculations, voltage drop, electrical theory, and other math-based topics. A dedicated calculations study guide helps candidates practice these skills consistently.
 
+## Frequently asked questions: more detail for the Oklahoma Master Super Combo
+
 ### FAQ: Who should use this Super Combo?
 
 This Super Combo is designed for electricians preparing for Oklahoma electrical contractor or master-level electrical study based on the 2026 NEC, especially candidates who want study guides, calculation practice, a tabbed NEC book, and flash cards in one organized package.
@@ -182,6 +187,9 @@ This Super Combo is designed for electricians preparing for Oklahoma electrical 
 ## Other Oklahoma Master packages
 
 [**Study Guide + Flash Cards** 2026 Oklahoma Master Electrician Exam Prep and Study Guide +… $109.95](https://passyourmasterelectricianexam.com/oklahoma/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Oklahoma Master Electrician Study Guide & National Elec… $249.95](https://passyourmasterelectricianexam.com/oklahoma/master/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Oklahoma Master Electrician + Electrician Calculations … $279.95](https://passyourmasterelectricianexam.com/oklahoma/master/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 Oklahoma Master Electrician Exam Prep Study Guides & Co… $399.95](https://passyourmasterelectricianexam.com/oklahoma/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/oklahoma/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Oklahoma master license requirements](https://passyourmasterelectricianexam.com/oklahoma/master/) · [Oklahoma electrician license overview](https://passyourmasterelectricianexam.com/oklahoma/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Oklahoma Construction Industries Board](https://oklahoma.gov/cib.html)
 
 ### Same exam, other options
 [Oklahoma journeyman Super Combo edition](https://passyourmasterelectricianexam.com/oklahoma/journeyman/2026/super-combo/) · [Any-state master Super Combo](https://passyourmasterelectricianexam.com/general/master/2026/)

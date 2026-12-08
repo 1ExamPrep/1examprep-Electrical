@@ -12,8 +12,7 @@ October 13, 2026 Pass Your Electrician Exam 3 min read
 
 # How to Tab Your NEC for the Electrician Exam
 
-Which articles and tables deserve a tab, how to place them so they stay useful, what the testing centres allow, and why doing it yourself is part of the study.
-[NEC](https://passyourmasterelectricianexam.com/blog/tag/nec/) · [study tips](https://passyourmasterelectricianexam.com/blog/tag/study-tips/)
+Which articles and tables deserve a tab, how to place them so they stay useful, what the testing centres allow, and why doing it yourself is part of the study. [NEC](https://passyourmasterelectricianexam.com/blog/tag/nec/) · [study tips](https://passyourmasterelectricianexam.com/blog/tag/study-tips/)
 
 ## Key takeaways
 
@@ -25,6 +24,8 @@ Which articles and tables deserve a tab, how to place them so they stay useful, 
 Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 
 A well-tabbed code book is the difference between a two-minute lookup and a twenty-second one, and over an exam that is the difference between finishing and not. Pre-printed tab sets are the right tool, but where they go and how you use them matters more than whether you own them.
+
+Part of our [NEC code book guide](https://passyourmasterelectricianexam.com/nec-code-book/), which links every article on the topic.
 
 ## What the rules allow
 

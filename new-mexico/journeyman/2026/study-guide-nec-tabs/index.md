@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 New Mexico Journeyman Electrician Study Guide & National Electrical Code Combo with Tabs is designed for electrical candidates who want a.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[New Mexico](https://passyourmasterelectricianexam.com/new-mexico/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/new-mexico/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/new-mexico/journeyman/2026/) /Study Guide + NEC with Tabs
+[All states](https://passyourmasterelectricianexam.com/) /[New Mexico](https://passyourmasterelectricianexam.com/new-mexico/) /[Journeyman](https://passyourmasterelectricianexam.com/new-mexico/journeyman/) /[2026](https://passyourmasterelectricianexam.com/new-mexico/journeyman/2026/) /Study Guide + NEC with Tabs
 
 New Mexico · Journeyman · 2026 NEC
 
 # Study Guide + NEC with Tabs
 
 2026 New Mexico Journeyman Electrician Study Guide & National Electrical Code Combo with Tabs
-
 $249.95 (was $350.00) Save 29% [Buy now — go to checkout](https://1examprep.com/cart/45960257732665:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 New Mexico Journeyman Study Guide + NEC with Tabs prepares you for the New Mexico journeyman electrician licensing exam with the 2026 New Mexico Journeyman Electrician Study Guide, National Electrical Code 2026 paperback and pre-printed NEC tabs. The price is $249.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -48,6 +49,8 @@ The 2026 New Mexico Journeyman Electrician Study Guide helps candidates review t
 The included National Electrical Code 2026 paperback provides the primary code reference for NEC-based study. The NEC is a detailed technical document, and candidates should become comfortable using definitions, article sections, tables, notes, exceptions, and cross-references. The included tabs help make the code book easier to organize, which is especially valuable when practicing code lookup and building faster navigation habits.
 
 This combo is a strong fit for apprentices, electrical workers, and exam candidates preparing for New Mexico journeyman electrician certification through the New Mexico Regulation and Licensing Department, Construction Industries Division process. New Mexico journeyman examinations are administered through PSI after candidates are approved to test. Candidates should follow the current application instructions, eligibility approval, candidate bulletin, reference-material rules, and code-edition requirements that apply to their specific exam.
+
+## About this package: more detail for the New Mexico Journeyman Study Guide + NEC with Tabs
 
 Because this product is based on the 2026 NEC, it is intended for candidates preparing with the 2026 National Electrical Code. Exam references and code editions can change by testing cycle and exam classification. Candidates should study from the NEC edition required for their examination. When preparation calls for the 2026 NEC, this combo gives candidates the study guide, code book, and tabs needed to build a more organized and consistent study routine.
 
@@ -127,6 +130,8 @@ Practice questions should be used throughout the study process. Candidates shoul
 
 Code navigation drills are useful for building exam-day confidence. Candidates can choose a topic, find the related article, read the key sections, and answer related questions. The tabs support these drills by making important areas of the NEC easier to locate. Over time, this kind of repetition helps candidates become more familiar with the code book and more comfortable finding information under testing conditions.
 
+## Test Information and Study Materials: more detail for the New Mexico Journeyman Study Guide + NEC with Tabs
+
 The study guide and NEC should be used together. The study guide provides direction, practice, and structure. The NEC provides the technical code language that candidates need to understand and apply. Combining both materials helps candidates move beyond memorization and develop a more practical approach to electrical exam preparation.
 
 ## How Pass Your Electrician Exam Helps You Reach Your Goal
@@ -171,6 +176,8 @@ This combo is based on the 2026 NEC. Candidates should use the NEC edition requi
 
 Common study topics include general electrical knowledge, installation requirements, feeders, branch circuits, overcurrent protection, grounding and bonding, conductors, cables, raceways, boxes, panelboards, switchboards, motors, pumps, controls, solar PV systems, and New Mexico electrical code content.
 
+## Frequently asked questions: more detail for the New Mexico Journeyman Study Guide + NEC with Tabs
+
 ### How should I study with this combo?
 
 A strong study plan includes reading the study guide, answering practice-style questions, locating answers in the 2026 NEC, reviewing missed questions, practicing calculations, and using the tabs to improve code navigation.
@@ -186,6 +193,9 @@ No study product can guarantee a passing score, licensing approval, or exam outc
 ## Other New Mexico Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 New Mexico Journeyman Electrician Exam Prep and Study G… $109.95](https://passyourmasterelectricianexam.com/new-mexico/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + Calculations + NEC** 2026 New Mexico Journeyman Electrician + Electrician Calcula… $279.95](https://passyourmasterelectricianexam.com/new-mexico/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 New Mexico Journeyman Electrician + Electrician Calcula… $349.95](https://passyourmasterelectricianexam.com/new-mexico/journeyman/2026/super-combo/) · [**Ultimate Combo** 2026 New Mexico Journeyman Electrician Exam Prep Study Guide… $399.95](https://passyourmasterelectricianexam.com/new-mexico/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/new-mexico/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[New Mexico journeyman license requirements](https://passyourmasterelectricianexam.com/new-mexico/journeyman/) · [New Mexico electrician license overview](https://passyourmasterelectricianexam.com/new-mexico/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [New Mexico Construction Industries Division](https://www.rld.nm.gov/construction-industries/)
 
 ### Same exam, other options
 [New Mexico master Study Guide + NEC with Tabs edition](https://passyourmasterelectricianexam.com/new-mexico/master/2026/) · [Any-state journeyman Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

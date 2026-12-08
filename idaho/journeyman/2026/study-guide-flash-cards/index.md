@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: 2026 Idaho Journeyman Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams + 2 Full Final Exams: Trusted by 50k Electricians The 2026.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Idaho](https://passyourmasterelectricianexam.com/idaho/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/idaho/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/idaho/journeyman/2026/) /Study Guide + Flash Cards
+[All states](https://passyourmasterelectricianexam.com/) /[Idaho](https://passyourmasterelectricianexam.com/idaho/) /[Journeyman](https://passyourmasterelectricianexam.com/idaho/journeyman/) /[2026](https://passyourmasterelectricianexam.com/idaho/journeyman/2026/) /Study Guide + Flash Cards
 
 Idaho · Journeyman · 2026 NEC
 
 # Study Guide + Flash Cards
 
 2026 Idaho Journeyman Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams +2 Full Final Exams
-
 $109.95 (was $125.00) Save 12% [Buy now — go to checkout](https://1examprep.com/cart/45937080795193:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Idaho Journeyman Study Guide + Flash Cards prepares you for the Idaho journeyman electrician licensing exam with the 2026 Idaho Journeyman Electrician Exam Prep and Study Guide and 2026 Journeyman Electrician Exam Flash Cards. The price is $109.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -130,6 +131,8 @@ The 2026 Idaho Journeyman Electrician Exam Prep and Study Guide + Flash Card Com
 
 **Services, feeders, and branch circuits** are major journeyman electrician study areas. Students should understand how these systems are organized, how conductors are selected, how overcurrent protection applies, and how load relationships affect code-based decisions.
 
+## Test Information and Study Materials: more detail for the Idaho Journeyman Study Guide + Flash Cards
+
 **Conductors, raceways, boxes, and wiring methods** require both practical trade knowledge and code familiarity. Students should study conductor types, cable uses, raceway applications, box concepts, fill considerations, installation methods, and the way NEC rules apply to different jobsite conditions.
 
 **Motors, equipment, calculations, special occupancies, special equipment, and safety** should also be part of the study plan. Smaller content areas can still affect exam performance, and repeated review helps students avoid losing points on topics they did not study thoroughly.
@@ -188,6 +191,8 @@ Yes. The flash cards included in this combo are based on the 2026 National Elect
 
 Use the 12 practice exams to test your knowledge, improve pacing, and identify weak areas. Review every missed question and return to the related study guide section or NEC topic before moving forward.
 
+## Frequently asked questions: more detail for the Idaho Journeyman Study Guide + Flash Cards
+
 ### How should I use the flash cards?
 
 Use the flash cards for daily active recall. Separate cards into topics you know, topics you partly know, and topics that need more review. Study the weakest group most often.
@@ -199,6 +204,9 @@ No. This is an exam-prep product. Candidates must follow the Idaho Division of O
 ## Other Idaho Journeyman packages
 
 [**Study Guide + NEC with Tabs** 2026 Idaho Journeyman Electrician Study Guide & National Ele… $249.95](https://passyourmasterelectricianexam.com/idaho/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Idaho Journeyman Electrician + Electrician Calculations… $279.95](https://passyourmasterelectricianexam.com/idaho/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Idaho Journeyman Electrician + Electrician Calculations… $349.95](https://passyourmasterelectricianexam.com/idaho/journeyman/2026/super-combo/) · [**Ultimate Combo** 2026 Idaho Journeyman Electrician Exam Prep Study Guides & C… $399.95](https://passyourmasterelectricianexam.com/idaho/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/idaho/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Idaho journeyman license requirements](https://passyourmasterelectricianexam.com/idaho/journeyman/) · [Idaho electrician license overview](https://passyourmasterelectricianexam.com/idaho/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Idaho Division of Occupational and Professional Licenses](https://dopl.idaho.gov/)
 
 ### Same exam, other options
 [Idaho master Study Guide + Flash Cards edition](https://passyourmasterelectricianexam.com/idaho/master/2026/) · [Any-state journeyman Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

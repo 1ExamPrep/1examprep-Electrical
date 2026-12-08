@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Arizona Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo is designed for electricians, apprentices, qualifying parties, and.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Arizona](https://passyourmasterelectricianexam.com/arizona/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/arizona/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/arizona/journeyman/2026/) /Ultimate Combo
+[All states](https://passyourmasterelectricianexam.com/) /[Arizona](https://passyourmasterelectricianexam.com/arizona/) /[Journeyman](https://passyourmasterelectricianexam.com/arizona/journeyman/) /[2026](https://passyourmasterelectricianexam.com/arizona/journeyman/2026/) /Ultimate Combo
 
 Arizona · Journeyman · 2026 NEC
 
 # Ultimate Combo
 
 2026 Arizona Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo
-
 $399.95 (was $495.00) Save 19% [Buy now — go to checkout](https://1examprep.com/cart/46453978988601:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Arizona Journeyman Ultimate Combo prepares you for the Arizona journeyman electrician licensing exam with the 2026 Arizona Journeyman Electrician Study Guide, 2026 Electrician Calculations Study Guide, National Electrical Code 2026 paperback with tabs, 2026 Journeyman Electrician Exam Flash Cards and 2026 Journeyman Electrician Exam Questions and Study Guide.
 
 ## Key takeaways
 
@@ -180,6 +181,9 @@ Use the study guide for topic review, practice calculations regularly, use the N
 ## Other Arizona Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 Arizona Journeyman Electrician Exam Prep and Study Guid… $109.95](https://passyourmasterelectricianexam.com/arizona/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Arizona Journeyman Electrician Study Guide & National E… $249.95](https://passyourmasterelectricianexam.com/arizona/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Arizona Journeyman Electrician + Electrician Calculatio… $279.95](https://passyourmasterelectricianexam.com/arizona/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Arizona Journeyman Electrician + Electrician Calculatio… $349.95](https://passyourmasterelectricianexam.com/arizona/journeyman/2026/super-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/arizona/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Arizona journeyman license requirements](https://passyourmasterelectricianexam.com/arizona/journeyman/) · [Arizona electrician license overview](https://passyourmasterelectricianexam.com/arizona/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Arizona Registrar of Contractors](https://roc.az.gov/)
 
 ### Same exam, other options
 [Arizona master Ultimate Combo edition](https://passyourmasterelectricianexam.com/arizona/master/2026/) · [Any-state journeyman Ultimate Combo](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Georgia Master Electrician Super Combo is a complete study bundle for electrical professionals preparing for Georgia contractor-level electrical.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Georgia](https://passyourmasterelectricianexam.com/georgia/master/2026/) /[Master](https://passyourmasterelectricianexam.com/georgia/master/2026/) /[2026](https://passyourmasterelectricianexam.com/georgia/master/2026/) /Super Combo
+[All states](https://passyourmasterelectricianexam.com/) /[Georgia](https://passyourmasterelectricianexam.com/georgia/) /[Master](https://passyourmasterelectricianexam.com/georgia/master/) /[2026](https://passyourmasterelectricianexam.com/georgia/master/2026/) /Super Combo
 
 Georgia · Master · 2026 NEC
 
 # Super Combo
 
 2026 Georgia Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
-
 $349.95 (was $395.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46213690294329:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Georgia Master Super Combo prepares you for the Georgia master electrician licensing exam with the 2026 Georgia Master Electrician Study Guide, 2026 Electrician Calculations Study Guide, 2026 Master Electrician Exam Flash Cards, National Electrical Code 2026 paperback and pre-printed NEC tabs.
 
 ## Key takeaways
 
@@ -71,6 +72,8 @@ The minimum passing final scaled score for each Georgia electrical contractor ex
 The Georgia electrical contractor exam content includes two major areas: regulations, laws, and administrative functions, and technical functions. The regulations, laws, and administrative portion includes complying with laws, complying with regulations, administrative requirements, and planning and organizing work. The technical portion includes basic electrical circuits, electrical controls and devices, rotating equipment, transformers, interior electrical systems, special equipment, special conditions, and special locations.
 
 Class I and Class II candidates should be prepared for a broad range of trade and business topics. The content outline includes workers’ compensation, unemployment insurance, tax guide information, Georgia Construction Industry Licensing Board requirements, state sales and use tax, OSHA, NEC, NFPA, UL or other National Testing Laboratory certification, electrical permits and inspections, insurance, financing, bookkeeping, job cost estimating, bidding procedures, contracts, project management, and plan interpretation.
+
+## Exam Details: more detail for the Georgia Master Super Combo
 
 The technical content includes grounding systems, overloaded or shorted circuits, batteries, series and parallel circuits, wire terminations, splices, meters, wiring devices, control relays, drum switches, motor controls, overload relays, pressure switches, temperature switches, programmable controllers, panels, circuit breakers, disconnects, motors, motor loads, overload protection, transformers, interior wiring systems, grounding, panelboards, conduit, cables, circuit protection, temporary services, junction boxes, special occupancies, hazardous locations, data processing equipment, standby systems, signs, mobile homes, low-voltage systems, and over-600-volt systems.
 
@@ -125,6 +128,8 @@ Administrative and business topics should not be ignored. The Georgia exam conte
 
 Flash cards are useful for quick review because they help candidates repeat important concepts until they become easier to recall. They can be used between longer study sessions, during breaks, or as part of a daily review routine. Flash cards work best when paired with deeper study, code lookup, and timed practice.
 
+## Test Information and Study Materials: more detail for the Georgia Master Super Combo
+
 A strong preparation plan should include scheduled reading, calculation drills, code navigation practice, timed review, and repeated work on weaker areas. Candidates should also practice pacing. With two 4-hour exam parts, endurance matters. The goal is to stay accurate, manage time, and avoid spending too long on any single question.
 
 ## How Pass Your Electrician Exam Helps You Reach Your Goal
@@ -175,6 +180,8 @@ Yes. References may be tabbed with permanent tabs. Temporary tabs, extra notes, 
 
 Silent, non-programmable calculators without alpha keys or printing capabilities are allowed in the testing room.
 
+## Frequently asked questions: more detail for the Georgia Master Super Combo
+
 ### Why is the Electrician Calculations Study Guide included?
 
 Electrical calculations are important for contractor-level exam preparation. The guide helps candidates practice formulas, load calculations, motor calculations, transformer concepts, conductor sizing, and other math-based topics.
@@ -186,6 +193,9 @@ Yes. This Super Combo is based on the 2026 National Electrical Code and includes
 ## Other Georgia Master packages
 
 [**Study Guide + Flash Cards** 2026 Georgia Master Electrician Exam Prep and Study Guide + … $109.95](https://passyourmasterelectricianexam.com/georgia/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Georgia Master Electrician Study Guide & National Elect… $249.95](https://passyourmasterelectricianexam.com/georgia/master/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Georgia Master Electrician + Electrician Calculations S… $279.95](https://passyourmasterelectricianexam.com/georgia/master/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 Georgia Master Electrician Exam Prep Study Guides & Cod… $399.95](https://passyourmasterelectricianexam.com/georgia/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/georgia/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Georgia master license requirements](https://passyourmasterelectricianexam.com/georgia/master/) · [Georgia electrician license overview](https://passyourmasterelectricianexam.com/georgia/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Georgia State Board of Electrical Contractors (Secretary of State)](https://sos.ga.gov/)
 
 ### Same exam, other options
 [Georgia journeyman Super Combo edition](https://passyourmasterelectricianexam.com/georgia/journeyman/2026/super-combo/) · [Any-state master Super Combo](https://passyourmasterelectricianexam.com/general/master/2026/)

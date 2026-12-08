@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 South Carolina Journeyman Electrician Super Combo is a complete study bundle for electrical professionals preparing for journeyman-level electrical.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[South Carolina](https://passyourmasterelectricianexam.com/south-carolina/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/south-carolina/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/south-carolina/journeyman/2026/) /Super Combo
+[All states](https://passyourmasterelectricianexam.com/) /[South Carolina](https://passyourmasterelectricianexam.com/south-carolina/) /[Journeyman](https://passyourmasterelectricianexam.com/south-carolina/journeyman/) /[2026](https://passyourmasterelectricianexam.com/south-carolina/journeyman/2026/) /Super Combo
 
 South Carolina · Journeyman · 2026 NEC
 
 # Super Combo
 
 2026 South Carolina Journeyman Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
-
 $349.95 (was $395.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46213819564089:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 South Carolina Journeyman Super Combo prepares you for the South Carolina journeyman electrician licensing exam with the 2026 South Carolina Journeyman Electrician Study Guide, 2026 Electrician Calculations Study Guide, 2026 Journeyman Electrician Exam Flash Cards, National Electrical Code 2026 paperback and pre-printed NEC tabs.
 
 ## Key takeaways
 
@@ -70,7 +71,9 @@ South Carolina also has residential electrical licensing through the South Carol
 
 Journeyman-level electrical preparation should include general electrical knowledge, services, service equipment, feeders, branch circuits, conductors, wiring methods and materials, raceways, boxes, grounding and bonding, overcurrent protection, equipment for general use, motors, transformers, control devices, special occupancies, special equipment, special conditions, safety, and electrical calculations.
 
-This Super Combo is based on the 2026 National Electrical Code for candidates who want current-code study materials and strong NEC navigation practice. Candidates should follow the current CAGC, PROV, South Carolina Contractors Licensing Board, or South Carolina Residential Builders Commission instructions for the exact exam they are approved to take, including the adopted code edition, approved materials, scheduling process, and exam rules.
+## Exam Details: more detail for the South Carolina Journeyman Super Combo
+
+The Super Combo is based on the 2026 National Electrical Code for candidates who want current-code study materials and strong NEC navigation practice. Candidates should follow the current CAGC, PROV, South Carolina Contractors Licensing Board, or South Carolina Residential Builders Commission instructions for the exact exam they are approved to take, including the adopted code edition, approved materials, scheduling process, and exam rules.
 
 ## Open Book Test
 
@@ -127,6 +130,8 @@ Grounding and bonding are important areas for journeyman exam preparation. Candi
 
 Wiring methods and materials should be studied consistently. Candidates should review conductors, cables, raceways, boxes, fittings, supports, conductor ampacity, insulation types, flexible wiring methods, underground wiring, and installation conditions. These topics appear frequently in electrical work and are central to NEC-based study.
 
+## Test Information and Study Materials: more detail for the South Carolina Journeyman Super Combo
+
 Motors, transformers, controls, and equipment should also be part of the study routine. Candidates should review motor branch circuits, overload protection, short-circuit and ground-fault protection, disconnecting means, controllers, transformer sizing, transformer protection, luminaires, receptacles, switches, appliances, panelboards, and related installation requirements.
 
 Special occupancies, special equipment, and special conditions should not be ignored. Candidates should review hazardous locations, health care facilities, emergency systems, standby systems, swimming pools, signs, mobile homes, RV parks, data processing equipment, fire alarm systems, and low-voltage systems when these areas appear in the applicable exam outline.
@@ -179,6 +184,8 @@ The South Carolina Residential Builders Commission lists the residential special
 
 Reference rules depend on the exam, credentialing body, and testing provider. Candidates should follow the current PROV, PSI, CAGC, Contractors Licensing Board, or Residential Builders Commission instructions for approved books, tabs, calculators, and allowed materials.
 
+## Frequently asked questions: more detail for the South Carolina Journeyman Super Combo
+
 ### What topics should I study for South Carolina journeyman electrician preparation?
 
 Candidates should study NEC navigation, electrical theory, services, feeders, branch circuits, grounding and bonding, wiring methods, conductors, raceways, boxes, overcurrent protection, motors, transformers, equipment, safety, special occupancies, and calculations.
@@ -198,6 +205,9 @@ Yes. This Super Combo is based on the 2026 National Electrical Code and includes
 ## Other South Carolina Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 South Carolina Journeyman Electrician Exam Prep and Stu… $109.95](https://passyourmasterelectricianexam.com/south-carolina/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 South Carolina Journeyman Electrician Study Guide & Nat… $249.95](https://passyourmasterelectricianexam.com/south-carolina/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 South Carolina Journeyman Electrician + Electrician Cal… $279.95](https://passyourmasterelectricianexam.com/south-carolina/journeyman/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 South Carolina Journeyman Electrician Exam Prep Study G… $399.95](https://passyourmasterelectricianexam.com/south-carolina/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/south-carolina/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[South Carolina journeyman license requirements](https://passyourmasterelectricianexam.com/south-carolina/journeyman/) · [South Carolina electrician license overview](https://passyourmasterelectricianexam.com/south-carolina/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [South Carolina Contractor's Licensing Board (LLR)](https://llr.sc.gov/clb/)
 
 ### Same exam, other options
 [South Carolina master Super Combo edition](https://passyourmasterelectricianexam.com/south-carolina/master/2026/) · [Any-state journeyman Super Combo](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 West Virginia Journeyman Electrician Super Combo is a complete study bundle for electrical professionals preparing for West Virginia journeyman.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[West Virginia](https://passyourmasterelectricianexam.com/west-virginia/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/west-virginia/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/west-virginia/journeyman/2026/) /Super Combo
+[All states](https://passyourmasterelectricianexam.com/) /[West Virginia](https://passyourmasterelectricianexam.com/west-virginia/) /[Journeyman](https://passyourmasterelectricianexam.com/west-virginia/journeyman/) /[2026](https://passyourmasterelectricianexam.com/west-virginia/journeyman/2026/) /Super Combo
 
 West Virginia · Journeyman · 2026 NEC
 
 # Super Combo
 
 2026 West Virginia Journeyman Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
-
 $349.95 (was $395.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46213832507449:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 West Virginia Journeyman Super Combo prepares you for the West Virginia journeyman electrician licensing exam with the 2026 West Virginia Journeyman Electrician Study Guide, 2026 Electrician Calculations Study Guide, 2026 Journeyman Electrician Exam Flash Cards, National Electrical Code 2026 paperback and pre-printed NEC tabs.
 
 ## Key takeaways
 
@@ -127,6 +128,8 @@ Grounding and bonding are important areas for West Virginia journeyman preparati
 
 Wiring methods and materials should be studied consistently. Candidates should review conductors, cables, raceways, boxes, fittings, supports, conductor ampacity, insulation types, flexible wiring methods, underground wiring, cabinets, panelboards, switchboards, and installation conditions. These subjects appear frequently in electrical work and are central to NEC-based study.
 
+## Test Information and Study Materials: more detail for the West Virginia Journeyman Super Combo
+
 Motors, transformers, controls, and equipment should also be part of the study routine. Candidates should review motor branch circuits, overload protection, short-circuit and ground-fault protection, disconnecting means, controllers, transformer sizing, transformer protection, luminaires, receptacles, switches, appliances, panelboards, and related installation requirements.
 
 Special occupancies, special equipment, and special conditions should not be ignored. Candidates should review hazardous locations, health care facilities, emergency systems, standby systems, swimming pools, agricultural buildings, mobile homes, RV parks, data processing equipment, fire alarm systems, low-voltage systems, and similar topics when they appear in the exam outline or study materials.
@@ -183,6 +186,8 @@ West Virginia defines a journeyman electrician as a person qualified by at least
 
 No. West Virginia’s journeyman electrician classification is not authorized to design electrical systems. Design authority is associated with the master electrician classification.
 
+## Frequently asked questions: more detail for the West Virginia Journeyman Super Combo
+
 ### What topics should I study for the West Virginia Journeyman Electrician exam?
 
 Candidates should study NEC navigation, electrical theory, services, feeders, branch circuits, grounding and bonding, wiring methods, conductors, raceways, boxes, overcurrent protection, motors, transformers, equipment, safety, special occupancies, and calculations.
@@ -202,6 +207,9 @@ Yes. This Super Combo is based on the 2026 National Electrical Code and includes
 ## Other West Virginia Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 West Virginia Journeyman Electrician Exam Prep and Stud… $109.95](https://passyourmasterelectricianexam.com/west-virginia/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 West Virginia Journeyman Electrician Study Guide & Nati… $249.95](https://passyourmasterelectricianexam.com/west-virginia/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 West Virginia Journeyman Electrician + Electrician Calc… $279.95](https://passyourmasterelectricianexam.com/west-virginia/journeyman/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 West Virginia Journeyman Electrician Exam Prep Study Gu… $399.95](https://passyourmasterelectricianexam.com/west-virginia/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/west-virginia/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[West Virginia journeyman license requirements](https://passyourmasterelectricianexam.com/west-virginia/journeyman/) · [West Virginia electrician license overview](https://passyourmasterelectricianexam.com/west-virginia/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [West Virginia State Fire Marshal's Office](https://firemarshal.wv.gov/)
 
 ### Same exam, other options
 [West Virginia master Super Combo edition](https://passyourmasterelectricianexam.com/west-virginia/master/2026/) · [Any-state journeyman Super Combo](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

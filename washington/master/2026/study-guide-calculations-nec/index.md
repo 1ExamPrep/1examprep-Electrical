@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: This 2026 Washington Master Electrician study combo gives electrical professionals a focused set of printed study materials for preparing for Washington.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Washington](https://passyourmasterelectricianexam.com/washington/master/2026/) /[Master](https://passyourmasterelectricianexam.com/washington/master/2026/) /[2026](https://passyourmasterelectricianexam.com/washington/master/2026/) /Study Guide + Calculations + NEC
+[All states](https://passyourmasterelectricianexam.com/) /[Washington](https://passyourmasterelectricianexam.com/washington/) /[Master](https://passyourmasterelectricianexam.com/washington/master/) /[2026](https://passyourmasterelectricianexam.com/washington/master/2026/) /Study Guide + Calculations + NEC
 
 Washington · Master · 2026 NEC
 
 # Study Guide + Calculations + NEC
 
 2026 Washington Master Electrician + Electrician Calculations Study Guides & National Electrical Code Combo
-
 $279.95 (was $315.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46207426428985:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Washington Master Study Guide + Calculations + NEC prepares you for the Washington master electrician licensing exam with the 2026 Washington Master Electrician Study Guide, 2026 Electrician Calculations Study Guide and National Electrical Code 2026 paperback. The price is $279.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -175,6 +176,8 @@ The NEC paperback supports code study, article review, table navigation, definit
 
 Washington L&I states that journey level master electrician candidates must be certified as a general journey level electrician by L&I for at least 4 years.
 
+## Frequently asked questions: more detail for the Washington Master Study Guide + Calculations + NEC
+
 ### What are the eligibility requirements for Washington specialty master electrician candidates?
 
 Washington L&I states that specialty master electrician candidates must be certified by L&I in a specialty for at least 2 years.
@@ -190,6 +193,9 @@ Use the Washington Master Electrician Study Guide to organize exam topics, the E
 ## Other Washington Master packages
 
 [**Study Guide + Flash Cards** 2026 Washington Master Electrician Exam Prep and Study Guide… $109.95](https://passyourmasterelectricianexam.com/washington/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Washington Master Electrician Study Guide & National El… $249.95](https://passyourmasterelectricianexam.com/washington/master/2026/study-guide-nec-tabs/) · [**Super Combo** 2026 Washington Master Electrician + Electrician Calculation… $349.95](https://passyourmasterelectricianexam.com/washington/master/2026/super-combo/) · [**Ultimate Combo** 2026 Washington Master Electrician Exam Prep Study Guides & … $399.95](https://passyourmasterelectricianexam.com/washington/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/washington/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Washington master license requirements](https://passyourmasterelectricianexam.com/washington/master/) · [Washington electrician license overview](https://passyourmasterelectricianexam.com/washington/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Washington State Department of Labor & Industries](https://lni.wa.gov/licensing-permits/electrical/)
 
 ### Same exam, other options
 [Washington journeyman Study Guide + Calculations + NEC edition](https://passyourmasterelectricianexam.com/washington/journeyman/2026/study-guide-calculations-nec/) · [Any-state master Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/general/master/2026/)

@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Wyoming Master Electrician Study Guide & National Electrical Code Combo with Tabs is designed for electricians preparing for the Wyoming Master.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Wyoming](https://passyourmasterelectricianexam.com/wyoming/master/2026/) /[Master](https://passyourmasterelectricianexam.com/wyoming/master/2026/) /[2026](https://passyourmasterelectricianexam.com/wyoming/master/2026/) /Study Guide + NEC with Tabs
+[All states](https://passyourmasterelectricianexam.com/) /[Wyoming](https://passyourmasterelectricianexam.com/wyoming/) /[Master](https://passyourmasterelectricianexam.com/wyoming/master/) /[2026](https://passyourmasterelectricianexam.com/wyoming/master/2026/) /Study Guide + NEC with Tabs
 
 Wyoming · Master · 2026 NEC
 
 # Study Guide + NEC with Tabs
 
 2026 Wyoming Master Electrician Study Guide & National Electrical Code Combo with Tabs
-
 $249.95 (was $350.00) Save 29% [Buy now — go to checkout](https://1examprep.com/cart/46021901975609:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Wyoming Master Study Guide + NEC with Tabs prepares you for the Wyoming master electrician licensing exam with the 2026 Wyoming Master Electrician Study Guide, National Electrical Code 2026 paperback and pre-printed NEC tabs. The price is $249.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -124,6 +125,8 @@ Important Wyoming Master Electrician study areas include general electrical know
 
 Calculation practice should be part of every study plan. Master-level exams often require candidates to identify the correct calculation method, choose the correct table, apply the correct conditions, and avoid common mistakes. Students should practice calculations slowly at first, then build speed after accuracy improves.
 
+## Test Information and Study Materials: more detail for the Wyoming Master Study Guide + NEC with Tabs
+
 Time management also matters. The Wyoming Master Electrician exam has a 5-hour time limit. Students should practice answering questions in timed blocks so they can learn when to look up an answer, when to move forward, and when to return to a difficult question later.
 
 ## How Pass Your Electrician Exam Helps You Reach Your Goal
@@ -173,6 +176,9 @@ Yes. This combo is well suited for self-paced study because it includes a struct
 ## Other Wyoming Master packages
 
 [**Study Guide + Flash Cards** 2026 Wyoming Master Electrician Exam Prep and Study Guide + … $109.95](https://passyourmasterelectricianexam.com/wyoming/master/2026/study-guide-flash-cards/) · [**Study Guide + Calculations + NEC** 2026 Wyoming Master Electrician + Electrician Calculations S… $279.95](https://passyourmasterelectricianexam.com/wyoming/master/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Wyoming Master Electrician + Electrician Calculations S… $349.95](https://passyourmasterelectricianexam.com/wyoming/master/2026/super-combo/) · [**Ultimate Combo** 2026 Wyoming Master Electrician Exam Prep Study Guides & Cod… $399.95](https://passyourmasterelectricianexam.com/wyoming/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/wyoming/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Wyoming master license requirements](https://passyourmasterelectricianexam.com/wyoming/master/) · [Wyoming electrician license overview](https://passyourmasterelectricianexam.com/wyoming/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Wyoming Department of Fire Prevention and Electrical Safety](https://wsfm.wyo.gov/)
 
 ### Same exam, other options
 [Wyoming journeyman Study Guide + NEC with Tabs edition](https://passyourmasterelectricianexam.com/wyoming/journeyman/2026/study-guide-nec-tabs/) · [Any-state master Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/general/master/2026/)

@@ -12,8 +12,7 @@ October 11, 2026 Pass Your Electrician Exam 5 min read
 
 # The Calculations You Must Be Able to Do Before Exam Day
 
-A checklist of the eight calculation families on journeyman and master exams, what each one needs from the code book, and the mistake that costs the most points in each.
-[calculations](https://passyourmasterelectricianexam.com/blog/tag/calculations/) · [journeyman](https://passyourmasterelectricianexam.com/blog/tag/journeyman/) · [master](https://passyourmasterelectricianexam.com/blog/tag/master/)
+A checklist of the eight calculation families on journeyman and master exams, what each one needs from the code book, and the mistake that costs the most points in each. [calculations](https://passyourmasterelectricianexam.com/blog/tag/calculations/) · [journeyman](https://passyourmasterelectricianexam.com/blog/tag/journeyman/) · [master](https://passyourmasterelectricianexam.com/blog/tag/master/)
 
 ## Key takeaways
 
@@ -25,6 +24,8 @@ A checklist of the eight calculation families on journeyman and master exams, wh
 Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 
 Calculations are a quarter of a journeyman exam and up to a third of a master exam, and they are where scores separate. Not because the maths is hard, but because each problem needs the right table and the right rule, in the right order, under a clock. Here are the families, what each needs, and where candidates go wrong.
+
+Part of our [exam calculations guide](https://passyourmasterelectricianexam.com/electrician-exam-calculations/), which links every article on the topic.
 
 ## 1. Conductor ampacity with correction and adjustment
 

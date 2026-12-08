@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Tennessee Journeyman Electrician Super Combo is a complete study bundle for electrical professionals preparing for Tennessee journeyman-level.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Tennessee](https://passyourmasterelectricianexam.com/tennessee/journeyman/2026/) /[Journeyman](https://passyourmasterelectricianexam.com/tennessee/journeyman/2026/) /[2026](https://passyourmasterelectricianexam.com/tennessee/journeyman/2026/) /Super Combo
+[All states](https://passyourmasterelectricianexam.com/) /[Tennessee](https://passyourmasterelectricianexam.com/tennessee/) /[Journeyman](https://passyourmasterelectricianexam.com/tennessee/journeyman/) /[2026](https://passyourmasterelectricianexam.com/tennessee/journeyman/2026/) /Super Combo
 
 Tennessee · Journeyman · 2026 NEC
 
 # Super Combo
 
 2026 Tennessee Journeyman Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
-
 $349.95 (was $395.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46213821890617:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Tennessee Journeyman Super Combo prepares you for the Tennessee journeyman electrician licensing exam with the 2026 Tennessee Journeyman Electrician Study Guide, 2026 Electrician Calculations Study Guide, 2026 Journeyman Electrician Exam Flash Cards, National Electrical Code 2026 paperback and pre-printed NEC tabs.
 
 ## Key takeaways
 
@@ -49,6 +50,8 @@ This Super Combo is designed for candidates who want one coordinated preparation
 
 Many Tennessee electrical candidates already have hands-on field experience from apprenticeship, supervised electrical work, residential service work, commercial installations, maintenance, or electrical repair. Field experience matters, but exam preparation requires a different kind of readiness. Candidates must read questions carefully, identify the subject being tested, locate or understand the correct rule, solve calculations, apply electrical theory, and manage time under exam conditions.
 
+## About this package: more detail for the Tennessee Journeyman Super Combo
+
 The included National Electrical Code 2026 Paperback with Tabs supports study by helping candidates practice movement through the NEC. Candidates can use it to review definitions, chapters, articles, tables, notes, exceptions, wiring methods, grounding and bonding rules, service requirements, feeder and branch circuit rules, conductor requirements, equipment rules, motors, special occupancies, and special equipment. Strong code familiarity is one of the most important skills for Tennessee journeyman-level electrical preparation.
 
 ## What You Get
@@ -67,6 +70,8 @@ The Tennessee Limited Licensed Electrician examination is administered by PSI. T
 For larger electrical contracting work, Tennessee has electrical contractor classifications through the Board for Licensing Contractors. The CE Electrical Contractor exam is separate from journeyman-level or LLE preparation. Current PSI contractor exam information lists the CE Electrical Contractor trade examination as 100 questions with 260 minutes allowed and a required passing score of 73%. That contractor-level exam includes general knowledge and electrical installation requirements, building code requirements, services, feeders, branch circuits, overcurrent protection, grounding and bonding, conductors and cables, raceways and boxes, hazardous locations, low voltage, lighting, OSHA and NFPA 70E safety, motors, transformers, and generators.
 
 Local journeyman electrician exams in Tennessee may vary by city or county. Some local jurisdictions use their own requirements for journeyman or master electrician licensing, while others may rely on state credentials, local permits, or local registration rules. Candidates preparing for a Tennessee journeyman electrician credential should confirm the exact exam title, application requirements, reference list, code edition, passing score, question count, time limit, and renewal rules with the local licensing authority.
+
+## Exam Details: more detail for the Tennessee Journeyman Super Combo
 
 Journeyman-level preparation should include general electrical knowledge, services, service equipment, feeders, branch circuits, conductors, wiring methods and materials, raceways, boxes, grounding and bonding, overcurrent protection, equipment for general use, motors, transformers, control devices, special occupancies, special equipment, safety, and electrical calculations.
 
@@ -123,6 +128,8 @@ Grounding and bonding are important areas for journeyman exam preparation. Candi
 
 Wiring methods and materials should be studied consistently. Candidates should review conductors, cables, raceways, boxes, fittings, supports, conductor ampacity, insulation types, flexible wiring methods, underground wiring, cabinets, panelboards, switchboards, and installation conditions. These topics appear frequently in electrical work and are central to NEC-based study.
 
+## Test Information and Study Materials: more detail for the Tennessee Journeyman Super Combo
+
 Motors, transformers, controls, and equipment should also be part of the study routine. Candidates should review motor branch circuits, overload protection, short-circuit and ground-fault protection, disconnecting means, controllers, transformer sizing, transformer protection, luminaires, receptacles, switches, appliances, panelboards, and related installation requirements.
 
 Safety should be reviewed as part of Tennessee electrical preparation. Candidates should understand electrical hazards, safe work practices, grounding and bonding safety, overcurrent protection, working clearances, personal protection concepts, OSHA-related construction safety, and NFPA 70E electrical safety concepts when included in the exam outline.
@@ -175,6 +182,8 @@ No. PSI rules allow permanent tabs only. Temporary tabs, including Post-it style
 
 No. Tennessee state materials state that a person may not act as a contractor with the LLE license. Electrical contractor licensing is a separate path through the Tennessee Board for Licensing Contractors.
 
+## Frequently asked questions: more detail for the Tennessee Journeyman Super Combo
+
 ### What topics should I study for Tennessee journeyman-level electrical preparation?
 
 Candidates should study NEC navigation, electrical theory, services, feeders, branch circuits, grounding and bonding, wiring methods, conductors, raceways, boxes, overcurrent protection, motors, transformers, equipment, safety, and calculations.
@@ -194,6 +203,9 @@ Yes. This Super Combo is based on the 2026 National Electrical Code and includes
 ## Other Tennessee Journeyman packages
 
 [**Study Guide + Flash Cards** 2026 Tennessee Journeyman Electrician Exam Prep and Study Gu… $109.95](https://passyourmasterelectricianexam.com/tennessee/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Tennessee Journeyman Electrician Study Guide & National… $249.95](https://passyourmasterelectricianexam.com/tennessee/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Tennessee Journeyman Electrician + Electrician Calculat… $279.95](https://passyourmasterelectricianexam.com/tennessee/journeyman/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 Tennessee Journeyman Electrician Exam Prep Study Guides… $399.95](https://passyourmasterelectricianexam.com/tennessee/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/tennessee/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Tennessee journeyman license requirements](https://passyourmasterelectricianexam.com/tennessee/journeyman/) · [Tennessee electrician license overview](https://passyourmasterelectricianexam.com/tennessee/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Tennessee Board for Licensing Contractors](https://www.tn.gov/commerce/regboards/contractors.html)
 
 ### Same exam, other options
 [Tennessee master Super Combo edition](https://passyourmasterelectricianexam.com/tennessee/master/2026/) · [Any-state journeyman Super Combo](https://passyourmasterelectricianexam.com/general/journeyman/2026/)

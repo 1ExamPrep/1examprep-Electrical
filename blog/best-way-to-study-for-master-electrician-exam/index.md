@@ -149,6 +149,8 @@ Focus on commercial load calculations, ampacity, conduit fill, and motor data ta
 
 Practice exams mimic real test conditions by enforcing timing and pacing, helping you build stamina and identify weak areas. Reviewing missed questions tied to NEC references strengthens your understanding and prevents repeating mistakes.
 
+## More questions about the master electrician exam
+
 This section covers cost estimating, permits, labor supervision, and safety regulations, which are crucial for real-world electrician jobs and frequently tested on the master exam. Neglecting it can lead to lower scores.
 
 Practice deep breathing, take short mental breaks if needed, and trust your preparation. A calm mind helps you think clearly and find code references faster during the timed exam.

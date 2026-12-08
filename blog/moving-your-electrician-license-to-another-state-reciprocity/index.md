@@ -1,5 +1,5 @@
 ---
-title: Moving Your Electrician License to Another State: How Reciprocity Works
+title: Electrician License Reciprocity: Moving to Another State
 url: https://passyourmasterelectricianexam.com/blog/moving-your-electrician-license-to-another-state-reciprocity/
 updated: 2026-12-07
 site: Pass Your Electrician Exam
@@ -12,8 +12,7 @@ October 3, 2026 Pass Your Electrician Exam 3 min read
 
 # Moving Your Electrician License to Another State: How Reciprocity Works
 
-What reciprocity actually means, the conditions nearly every agreement attaches, what happens when there is no agreement, and how to avoid the mistakes that turn a transfer into a full reapplication.
-[licensing](https://passyourmasterelectricianexam.com/blog/tag/licensing/) · [journeyman](https://passyourmasterelectricianexam.com/blog/tag/journeyman/) · [master](https://passyourmasterelectricianexam.com/blog/tag/master/)
+What reciprocity actually means, the conditions nearly every agreement attaches, what happens when there is no agreement, and how to avoid the mistakes that turn a transfer into a full reapplication. [licensing](https://passyourmasterelectricianexam.com/blog/tag/licensing/) · [journeyman](https://passyourmasterelectricianexam.com/blog/tag/journeyman/) · [master](https://passyourmasterelectricianexam.com/blog/tag/master/)
 
 ## Key takeaways
 
@@ -25,6 +24,8 @@ What reciprocity actually means, the conditions nearly every agreement attaches,
 Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 
 Electricians move for work more than most trades, and the license does not always come along. Reciprocity is the mechanism that lets it, when it exists. Here is what it is, what it is not, and how to handle the states where it does not apply.
+
+Part of our [electrician licensing guide](https://passyourmasterelectricianexam.com/electrician-license/), which links every article on the topic.
 
 ## What reciprocity means
 
@@ -47,7 +48,7 @@ You apply to the new state as a new candidate. That sounds worse than it is: you
 
 ## Master and contractor licenses
 
-These transfer far less often. A master license in many states is tied to the ability to qualify a contracting business, and contractor licensing brings insurance, bonding, business registration and a business and law exam that is specific to the state. Even where a master reciprocity agreement exists, expect to take the business and law portion. If you plan to run a company in the new state, budget for the full contractor application regardless.
+Master and contractor licenses transfer far less often. A master license in many states is tied to the ability to qualify a contracting business, and contractor licensing brings insurance, bonding, business registration and a business and law exam that is specific to the state. Even where a master reciprocity agreement exists, expect to take the business and law portion. If you plan to run a company in the new state, budget for the full contractor application regardless.
 
 ## States without statewide licensing
 

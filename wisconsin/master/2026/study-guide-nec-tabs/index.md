@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Wisconsin Master Electrician Study Guide & National Electrical Code Combo with Tabs is a focused exam-preparation package for electricians studying.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Wisconsin](https://passyourmasterelectricianexam.com/wisconsin/master/2026/) /[Master](https://passyourmasterelectricianexam.com/wisconsin/master/2026/) /[2026](https://passyourmasterelectricianexam.com/wisconsin/master/2026/) /Study Guide + NEC with Tabs
+[All states](https://passyourmasterelectricianexam.com/) /[Wisconsin](https://passyourmasterelectricianexam.com/wisconsin/) /[Master](https://passyourmasterelectricianexam.com/wisconsin/master/) /[2026](https://passyourmasterelectricianexam.com/wisconsin/master/2026/) /Study Guide + NEC with Tabs
 
 Wisconsin · Master · 2026 NEC
 
 # Study Guide + NEC with Tabs
 
 2026 Wisconsin Master Electrician Study Guide & National Electrical Code Combo with Tabs
-
 $249.95 (was $350.00) Save 29% [Buy now — go to checkout](https://1examprep.com/cart/46021871435833:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Wisconsin Master Study Guide + NEC with Tabs prepares you for the Wisconsin master electrician licensing exam with the 2026 Wisconsin Master Electrician Study Guide, National Electrical Code 2026 paperback and pre-printed NEC tabs. The price is $249.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -48,6 +49,8 @@ The Wisconsin Master Electrician Study Guide is designed to help students review
 Wisconsin electrician licensing is administered through the Wisconsin Department of Safety and Professional Services, commonly known as DSPS. The DSPS Master Electrician exam information page states that the Master Electrician exam is open book and that the passing score is 70%. DSPS also provides rules for exam reference materials, including what may and may not be brought into the exam room.
 
 This combo is especially useful for electricians who prefer printed materials and a hands-on study process. The study guide helps structure the review, while the National Electrical Code book provides the primary code reference used for electrical work and exam preparation. The tabs help students move more efficiently between sections while practicing code lookup, article recognition, and table use.
+
+## About this package: more detail for the Wisconsin Master Study Guide + NEC with Tabs
 
 The product is based on the 2026 National Electrical Code. Students preparing for a scheduled Wisconsin exam should always follow the code edition and reference-material rules listed by DSPS for their specific exam. This package is a strong fit for students who want a 2026 NEC study reference and a Wisconsin Master Electrician study guide together in one practical bundle.
 
@@ -179,6 +182,9 @@ Yes. This combo is well suited for self-paced study because it gives students a 
 ## Other Wisconsin Master packages
 
 [**Study Guide + Flash Cards** 2026 Wisconsin Master Electrician Exam Prep and Study Guide … $109.95](https://passyourmasterelectricianexam.com/wisconsin/master/2026/study-guide-flash-cards/) · [**Study Guide + Calculations + NEC** 2026 Wisconsin Master Electrician + Electrician Calculations… $279.95](https://passyourmasterelectricianexam.com/wisconsin/master/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Wisconsin Master Electrician + Electrician Calculations… $349.95](https://passyourmasterelectricianexam.com/wisconsin/master/2026/super-combo/) · [**Ultimate Combo** 2026 Wisconsin Master Electrician Exam Prep Study Guides & C… $399.95](https://passyourmasterelectricianexam.com/wisconsin/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/wisconsin/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Wisconsin master license requirements](https://passyourmasterelectricianexam.com/wisconsin/master/) · [Wisconsin electrician license overview](https://passyourmasterelectricianexam.com/wisconsin/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Wisconsin Department of Safety and Professional Services](https://dsps.wi.gov/)
 
 ### Same exam, other options
 [Wisconsin journeyman Study Guide + NEC with Tabs edition](https://passyourmasterelectricianexam.com/wisconsin/journeyman/2026/study-guide-nec-tabs/) · [Any-state master Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/general/master/2026/)

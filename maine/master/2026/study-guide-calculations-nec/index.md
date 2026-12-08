@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Maine Master Electrician + Electrician Calculations Study Guides & National Electrical Code Combo is designed for electricians who want a focused.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Maine](https://passyourmasterelectricianexam.com/maine/master/2026/) /[Master](https://passyourmasterelectricianexam.com/maine/master/2026/) /[2026](https://passyourmasterelectricianexam.com/maine/master/2026/) /Study Guide + Calculations + NEC
+[All states](https://passyourmasterelectricianexam.com/) /[Maine](https://passyourmasterelectricianexam.com/maine/) /[Master](https://passyourmasterelectricianexam.com/maine/master/) /[2026](https://passyourmasterelectricianexam.com/maine/master/2026/) /Study Guide + Calculations + NEC
 
 Maine · Master · 2026 NEC
 
 # Study Guide + Calculations + NEC
 
 2026 Maine Master Electrician + Electrician Calculations Study Guides & National Electrical Code Combo
-
 $279.95 (was $315.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46207319834681:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Maine Master Study Guide + Calculations + NEC prepares you for the Maine master electrician licensing exam with the 2026 Maine Master Electrician Study Guide, 2026 Electrician Calculations Study Guide and National Electrical Code 2026 paperback. The price is $279.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -133,6 +134,8 @@ Important calculation topics may include branch-circuit calculations, feeder cal
 
 Timed practice is also important. The Maine Master Electrician exam includes 100 questions with 4 hours of testing time. Candidates should practice answering questions at a steady pace, marking difficult questions for review, and avoiding long delays on a single problem. Time management is part of exam readiness, especially on an open-book exam where searching the code can consume more time than expected.
 
+## Test Information and Study Materials: more detail for the Maine Master Study Guide + Calculations + NEC
+
 Using all three included materials together creates a stronger preparation routine. The NEC paperback builds code familiarity. The Maine Master Electrician Study Guide supports exam-focused review. The Electrician Calculations Study Guide strengthens calculation confidence. This combination gives candidates a more organized path than studying from unrelated materials or relying only on jobsite experience.
 
 ## How Pass Your Electrician Exam Helps You Reach Your Goal
@@ -190,6 +193,9 @@ No. No study product can guarantee a passing score or licensing approval. This c
 ## Other Maine Master packages
 
 [**Study Guide + Flash Cards** 2026 Maine Master Electrician Exam Prep and Study Guide + Fl… $109.95](https://passyourmasterelectricianexam.com/maine/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Maine Master Electrician Study Guide & National Electri… $249.95](https://passyourmasterelectricianexam.com/maine/master/2026/study-guide-nec-tabs/) · [**Super Combo** 2026 Maine Master Electrician + Electrician Calculations Stu… $349.95](https://passyourmasterelectricianexam.com/maine/master/2026/super-combo/) · [**Ultimate Combo** 2026 Maine Master Electrician Exam Prep Study Guides & Code … $399.95](https://passyourmasterelectricianexam.com/maine/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/maine/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Maine master license requirements](https://passyourmasterelectricianexam.com/maine/master/) · [Maine electrician license overview](https://passyourmasterelectricianexam.com/maine/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Maine Electricians' Examining Board](https://www.maine.gov/pfr/professionallicensing/professions/electricians/licensing)
 
 ### Same exam, other options
 [Maine journeyman Study Guide + Calculations + NEC edition](https://passyourmasterelectricianexam.com/maine/journeyman/2026/study-guide-calculations-nec/) · [Any-state master Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/general/master/2026/)

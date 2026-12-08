@@ -12,8 +12,7 @@ November 23, 2026 Max Ace 8 min read
 
 # Master Electrician Exam: 15 Questions People Ask, Answered
 
-How hard is the master electrician exam, how many questions are on it, how long it takes and how many hours you need first. Straight answers to the 15 questions electricians search most. Each answer is short, plain and checked against the official board and exam sources.
-[master electrician exam](https://passyourmasterelectricianexam.com/blog/tag/master-electrician-exam/) · [nec](https://passyourmasterelectricianexam.com/blog/tag/nec/) · [electrician license](https://passyourmasterelectricianexam.com/blog/tag/electrician-license/) · [calculations](https://passyourmasterelectricianexam.com/blog/tag/calculations/)
+How hard is the master electrician exam, how many questions are on it, how long it takes and how many hours you need first. Straight answers to the 15 questions electricians search most. Each answer is short, plain and checked against the official board and exam sources. [master electrician exam](https://passyourmasterelectricianexam.com/blog/tag/master-electrician-exam/) · [nec](https://passyourmasterelectricianexam.com/blog/tag/nec/) · [electrician license](https://passyourmasterelectricianexam.com/blog/tag/electrician-license/) · [calculations](https://passyourmasterelectricianexam.com/blog/tag/calculations/)
 
 ## Key takeaways
 
@@ -25,6 +24,8 @@ How hard is the master electrician exam, how many questions are on it, how long 
 Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 
 The master electrician exam is an open-book, multiple-choice test on the National Electrical Code edition your state has adopted. Most states require a journeyman license and one to four more years of experience before you can sit for it. The pass mark is usually 70 to 75 percent. Here are the 15 questions electricians search most.
+
+Part of our [how to pass the exam guide](https://passyourmasterelectricianexam.com/how-to-pass-the-electrician-exam/), which links every article on the topic.
 
 ## What is the master electrician exam?
 
@@ -177,7 +178,7 @@ The two voltage-drop formulas, where the constants come from, the 3 and 5 percen
 ](https://passyourmasterelectricianexam.com/blog/voltage-drop-on-the-electrician-exam/) · [
 Box Fill and Conduit Fill, Step by Step
 
-October 9, 2026 3 min read
+October 9, 2026 4 min read
 
 ## Box Fill and Conduit Fill, Step by Step
 

@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Rhode Island Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo is designed for.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Rhode Island](https://passyourmasterelectricianexam.com/rhode-island/master/2026/) /[Master](https://passyourmasterelectricianexam.com/rhode-island/master/2026/) /[2026](https://passyourmasterelectricianexam.com/rhode-island/master/2026/) /Super Combo
+[All states](https://passyourmasterelectricianexam.com/) /[Rhode Island](https://passyourmasterelectricianexam.com/rhode-island/) /[Master](https://passyourmasterelectricianexam.com/rhode-island/master/) /[2026](https://passyourmasterelectricianexam.com/rhode-island/master/2026/) /Super Combo
 
 Rhode Island · Master · 2026 NEC
 
 # Super Combo
 
 2026 Rhode Island Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
-
 $349.95 (was $395.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46213818941497:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Rhode Island Master Super Combo prepares you for the Rhode Island master electrician licensing exam with the 2026 Rhode Island Master Electrician Study Guide, 2026 Electrician Calculations Study Guide, 2026 Master Electrician Exam Flash Cards, National Electrical Code 2026 paperback and pre-printed NEC tabs.
 
 ## Key takeaways
 
@@ -49,7 +50,9 @@ This Super Combo supports that preparation from several directions. The 2026 Rho
 
 For many electricians, the challenge is not understanding the work in the field. The challenge is applying that knowledge in the format of a licensing examination. A question may test a code rule, a calculation method, a wiring method, a service requirement, a grounding and bonding concept, a conductor rule, a raceway requirement, a motor topic, or a Rhode Island licensing requirement. This Super Combo helps candidates study with a structured system instead of relying on scattered notes, random practice, or last-minute code reading.
 
-This product is based on the 2026 National Electrical Code and is built for candidates who want updated NEC-based study materials. The tabbed NEC supports active code-book study, the Rhode Island Master Electrician Study Guide organizes major exam areas, the Electrician Calculations Study Guide strengthens problem-solving practice, and the flash cards help keep important material fresh through short, repeated study sessions.
+## About this package: more detail for the Rhode Island Master Super Combo
+
+The Rhode Island Master Super Combo is based on the 2026 National Electrical Code and is built for candidates who want updated NEC-based study materials. The tabbed NEC supports active code-book study, the Rhode Island Master Electrician Study Guide organizes major exam areas, the Electrician Calculations Study Guide strengthens problem-solving practice, and the flash cards help keep important material fresh through short, repeated study sessions.
 
 ## What You Get
 
@@ -161,6 +164,8 @@ Rhode Island application instructions state that Electrical Journeyperson tests 
 
 Calculation practice is important because master electrician exams can include load calculations, conductor sizing, branch circuit work, service and feeder calculations, box fill, raceway fill, motor calculations, transformer calculations, voltage drop, electrical theory, and other math-based topics. A dedicated calculations study guide helps candidates practice these skills consistently.
 
+## Frequently asked questions: more detail for the Rhode Island Master Super Combo
+
 ### FAQ: How do NEC tabs help during study?
 
 Tabs help organize the code book and make major NEC sections easier to locate during study. They are most useful when paired with practice questions, repeated code lookup, and careful reading of NEC rules, tables, notes, and exceptions.
@@ -172,6 +177,9 @@ This Super Combo is designed for electricians preparing for Rhode Island master 
 ## Other Rhode Island Master packages
 
 [**Study Guide + Flash Cards** 2026 Rhode Island Master Electrician Exam Prep and Study Gui… $109.95](https://passyourmasterelectricianexam.com/rhode-island/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Rhode Island Master Electrician Study Guide & National … $249.95](https://passyourmasterelectricianexam.com/rhode-island/master/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Rhode Island Master Electrician + Electrician Calculati… $279.95](https://passyourmasterelectricianexam.com/rhode-island/master/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 Rhode Island Master Electrician Exam Prep Study Guides … $399.95](https://passyourmasterelectricianexam.com/rhode-island/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/rhode-island/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Rhode Island master license requirements](https://passyourmasterelectricianexam.com/rhode-island/master/) · [Rhode Island electrician license overview](https://passyourmasterelectricianexam.com/rhode-island/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Rhode Island Department of Labor and Training](https://dlt.ri.gov/)
 
 ### Same exam, other options
 [Rhode Island journeyman Super Combo edition](https://passyourmasterelectricianexam.com/rhode-island/journeyman/2026/super-combo/) · [Any-state master Super Combo](https://passyourmasterelectricianexam.com/general/master/2026/)

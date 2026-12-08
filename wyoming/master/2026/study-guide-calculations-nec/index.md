@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: This 2026 Wyoming Master Electrician study combo is built for electricians who want organized exam preparation, stronger calculation practice, and a physical.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Wyoming](https://passyourmasterelectricianexam.com/wyoming/master/2026/) /[Master](https://passyourmasterelectricianexam.com/wyoming/master/2026/) /[2026](https://passyourmasterelectricianexam.com/wyoming/master/2026/) /Study Guide + Calculations + NEC
+[All states](https://passyourmasterelectricianexam.com/) /[Wyoming](https://passyourmasterelectricianexam.com/wyoming/) /[Master](https://passyourmasterelectricianexam.com/wyoming/master/) /[2026](https://passyourmasterelectricianexam.com/wyoming/master/2026/) /Study Guide + Calculations + NEC
 
 Wyoming · Master · 2026 NEC
 
 # Study Guide + Calculations + NEC
 
 2026 Wyoming Master Electrician + Electrician Calculations Study Guides & National Electrical Code Combo
-
 $279.95 (was $315.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46207431540793:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Wyoming Master Study Guide + Calculations + NEC prepares you for the Wyoming master electrician licensing exam with the 2026 Wyoming Master Electrician Study Guide, 2026 Electrician Calculations Study Guide and National Electrical Code 2026 paperback. The price is $279.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -175,6 +176,8 @@ The NEC 2026 paperback supports current-code study, code navigation practice, ar
 
 Wyoming licensing information states that examinations are based on the current edition of the National Electrical Code, and the current ICC Wyoming electrical bulletin lists the 2023 National Electrical Code as the exam reference.
 
+## Frequently asked questions: more detail for the Wyoming Master Study Guide + Calculations + NEC
+
 ### Can I look up every answer during the open-book exam?
 
 The ICC bulletin explains that time limits make it unrealistic to look up every answer. Candidates should be familiar with their references before exam day.
@@ -186,6 +189,9 @@ Use the Wyoming Master Electrician Study Guide to organize exam topics, the Elec
 ## Other Wyoming Master packages
 
 [**Study Guide + Flash Cards** 2026 Wyoming Master Electrician Exam Prep and Study Guide + … $109.95](https://passyourmasterelectricianexam.com/wyoming/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Wyoming Master Electrician Study Guide & National Elect… $249.95](https://passyourmasterelectricianexam.com/wyoming/master/2026/study-guide-nec-tabs/) · [**Super Combo** 2026 Wyoming Master Electrician + Electrician Calculations S… $349.95](https://passyourmasterelectricianexam.com/wyoming/master/2026/super-combo/) · [**Ultimate Combo** 2026 Wyoming Master Electrician Exam Prep Study Guides & Cod… $399.95](https://passyourmasterelectricianexam.com/wyoming/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/wyoming/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Wyoming master license requirements](https://passyourmasterelectricianexam.com/wyoming/master/) · [Wyoming electrician license overview](https://passyourmasterelectricianexam.com/wyoming/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Wyoming Department of Fire Prevention and Electrical Safety](https://wsfm.wyo.gov/)
 
 ### Same exam, other options
 [Wyoming journeyman Study Guide + Calculations + NEC edition](https://passyourmasterelectricianexam.com/wyoming/journeyman/2026/study-guide-calculations-nec/) · [Any-state master Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/general/master/2026/)

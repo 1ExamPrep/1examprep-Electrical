@@ -6,19 +6,20 @@ site: Pass Your Electrician Exam
 description: The 2026 Georgia Master Electrician + Electrician Calculations Study Guides & National Electrical Code Combo is designed for electricians and electrical.
 ---
 
-[All states](https://passyourmasterelectricianexam.com/) /[Georgia](https://passyourmasterelectricianexam.com/georgia/master/2026/) /[Master](https://passyourmasterelectricianexam.com/georgia/master/2026/) /[2026](https://passyourmasterelectricianexam.com/georgia/master/2026/) /Study Guide + Calculations + NEC
+[All states](https://passyourmasterelectricianexam.com/) /[Georgia](https://passyourmasterelectricianexam.com/georgia/) /[Master](https://passyourmasterelectricianexam.com/georgia/master/) /[2026](https://passyourmasterelectricianexam.com/georgia/master/2026/) /Study Guide + Calculations + NEC
 
 Georgia · Master · 2026 NEC
 
 # Study Guide + Calculations + NEC
 
 2026 Georgia Master Electrician + Electrician Calculations Study Guides & National Electrical Code Combo
-
 $279.95 (was $315.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46207247188025:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
 - Built on the 2026 National Electrical Code
+
+The 2026 Georgia Master Study Guide + Calculations + NEC prepares you for the Georgia master electrician licensing exam with the 2026 Georgia Master Electrician Study Guide, 2026 Electrician Calculations Study Guide and National Electrical Code 2026 paperback. The price is $279.95, books ship free from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
 ## Key takeaways
 
@@ -47,6 +48,8 @@ This product is built for that advanced level of preparation. It supports studen
 
 The National Electrical Code is the foundation of electrical exam preparation. A printed NEC helps students practice article navigation, table use, definitions, wiring methods, conductor requirements, grounding and bonding concepts, overcurrent protection rules, special equipment provisions, and calculation references. The 2026 NEC paperback included in this combo supports hands-on code study, while the Georgia Master Electrician Study Guide helps organize broader trade review and the Electrician Calculations Study Guide strengthens the math side of preparation.
 
+## About this package: more detail for the Georgia Master Study Guide + Calculations + NEC
+
 Electrical calculations are one of the most important study areas for serious candidates. Students may need to work through load calculations, motor loads and overload protection, conductor sizing, voltage drop concepts, box fill, raceway fill, service and feeder sizing, grounding conductor sizing, and overcurrent protection. This combo helps students build a repeatable routine: read the question carefully, identify the topic, locate the correct code rule or table, solve the calculation, and confirm that the answer matches what the question is asking.
 
 ## What You Get
@@ -69,6 +72,8 @@ The Georgia electrical contractor examination is administered in two parts with 
 The minimum passing final scaled score for Georgia electrical contractor examinations is 70. Scores are scaled, meaning the raw number of correct answers is transformed into a scaled score. Score reports are provided after the examination and include the candidate’s result. PSI provides an official score report to the Board after testing.
 
 The exam content includes regulations, laws, administrative functions, and technical functions. Regulatory and administrative areas include compliance with laws, regulations, administrative requirements, planning, organizing work, workers’ compensation, unemployment insurance, business licensing, bonding, insurance, cash flow, bookkeeping, accounting, job cost estimating, bidding, contracts, and project management. Technical functions include maintaining basic electrical circuits, installing and maintaining electrical controls and devices, rotating equipment, transformers, interior electrical systems, and special equipment, conditions, and locations.
+
+## Exam Details: more detail for the Georgia Master Study Guide + Calculations + NEC
 
 Class II candidates should pay special attention to three-phase work, transformers, rotating equipment, and installations beyond the restricted scope. Class I candidates should focus on the restricted license scope while still building strong NEC familiarity and electrical trade knowledge. This combo supports advanced preparation for both broad code study and calculation practice.
 
@@ -205,6 +210,9 @@ No. This product is a study-material combo designed to support Georgia electrica
 ## Other Georgia Master packages
 
 [**Study Guide + Flash Cards** 2026 Georgia Master Electrician Exam Prep and Study Guide + … $109.95](https://passyourmasterelectricianexam.com/georgia/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Georgia Master Electrician Study Guide & National Elect… $249.95](https://passyourmasterelectricianexam.com/georgia/master/2026/study-guide-nec-tabs/) · [**Super Combo** 2026 Georgia Master Electrician + Electrician Calculations S… $349.95](https://passyourmasterelectricianexam.com/georgia/master/2026/super-combo/) · [**Ultimate Combo** 2026 Georgia Master Electrician Exam Prep Study Guides & Cod… $399.95](https://passyourmasterelectricianexam.com/georgia/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/georgia/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+
+### License guides
+[Georgia master license requirements](https://passyourmasterelectricianexam.com/georgia/master/) · [Georgia electrician license overview](https://passyourmasterelectricianexam.com/georgia/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Georgia State Board of Electrical Contractors (Secretary of State)](https://sos.ga.gov/)
 
 ### Same exam, other options
 [Georgia journeyman Study Guide + Calculations + NEC edition](https://passyourmasterelectricianexam.com/georgia/journeyman/2026/study-guide-calculations-nec/) · [Any-state master Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/general/master/2026/)
