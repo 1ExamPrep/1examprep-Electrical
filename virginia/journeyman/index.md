@@ -1,14 +1,14 @@
 ---
 title: Virginia Journeyman Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/virginia/journeyman/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to get a Virginia journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Virginia](https://passyourmasterelectricianexam.com/virginia/) /Journeyman
 
-Last updated December 8, 2026 6 min read
+Last updated December 7, 2026 6 min read
 
 # Virginia journeyman electrician license: requirements and exam
 
@@ -21,7 +21,7 @@ To become a journeyman electrician in Virginia, you apply through the Virginia D
 - The passing score is 70%, which equals 49 correct answers on the 70-question journeyman electrician exam.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Virginia journeyman electrician license at a glance
@@ -32,7 +32,7 @@ On this page
 6. Can you bring the code book into the Virginia exam?
 7. How should you study for the Virginia journeyman exam?
 8. Which Virginia journeyman prep package fits?
-9. Virginia Journeyman electrician FAQ
+9. Virginia journeyman electrician FAQ
 10. Sources for this Virginia guide
 
 ## Virginia journeyman electrician license at a glance
@@ -122,7 +122,7 @@ Every Virginia journeyman package below includes the 2026 study guide with 12 pr
 
 Compare them side by side on the [Virginia journeyman packages page](https://passyourmasterelectricianexam.com/virginia/journeyman/2026/).
 
-## Virginia Journeyman electrician FAQ
+## Virginia journeyman electrician FAQ
 
 Other questions Virginia journeyman candidates ask often, answered briefly from the same sources as the rest of this guide.
 

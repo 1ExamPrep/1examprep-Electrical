@@ -1,14 +1,14 @@
 ---
 title: Florida Journeyman Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/florida/journeyman/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to get a Florida journeyman electrician license: required experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Florida](https://passyourmasterelectricianexam.com/florida/) /Journeyman
 
-Last updated December 8, 2026 6 min read
+Last updated December 7, 2026 6 min read
 
 # Florida journeyman electrician license: requirements and exam
 
@@ -20,7 +20,7 @@ To become a journeyman electrician in Florida, you apply through the Florida Ele
 - A commonly used journeyman electrical exam outline and local application instructions list a 75% passing score. Candidates should follow the passing standard listed by their local licensing jurisdiction.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Florida journeyman electrician license at a glance
@@ -31,7 +31,7 @@ On this page
 6. Can you bring the code book into the Florida exam?
 7. How should you study for the Florida journeyman exam?
 8. Which Florida journeyman prep package fits?
-9. Florida Journeyman electrician FAQ
+9. Florida journeyman electrician FAQ
 10. Sources for this Florida guide
 
 ## Florida journeyman electrician license at a glance
@@ -115,7 +115,7 @@ Every Florida journeyman package below includes the 2026 study guide with 12 pra
 
 Compare them side by side on the [Florida journeyman packages page](https://passyourmasterelectricianexam.com/florida/journeyman/2026/).
 
-## Florida Journeyman electrician FAQ
+## Florida journeyman electrician FAQ
 
 Other questions Florida journeyman candidates ask often, answered briefly from the same sources as the rest of this guide.
 

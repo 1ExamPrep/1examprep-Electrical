@@ -1,14 +1,14 @@
 ---
 title: Alabama Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/alabama/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Alabama: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Alabama
 
-Last updated December 8, 2026 6 min read
+Last updated December 7, 2026 6 min read
 
 # Alabama electrician license: journeyman and master
 
@@ -21,7 +21,7 @@ Electrician licenses in Alabama are issued through the Alabama Electrical Contra
 - Alabama Electrical Contractor applicants must document 8,000 hours of qualifying experience in overall design, planning, layout, and direct supervision of electrical construction activities and the soliciting and installing of electrical power or control systems.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Alabama journeyman vs master electrician license

@@ -1,14 +1,14 @@
 ---
 title: Louisiana Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/louisiana/master/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to get a Louisiana master electrician license: required experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Louisiana](https://passyourmasterelectricianexam.com/louisiana/) /Master
 
-Last updated December 8, 2026 6 min read
+Last updated December 7, 2026 6 min read
 
 # Louisiana master electrician license: requirements and exam
 
@@ -20,7 +20,7 @@ To become a master electrician in Louisiana, you apply through the Louisiana Sta
 - The listed minimum passing score is 70%.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Louisiana master electrician license at a glance
@@ -31,7 +31,7 @@ On this page
 6. Can you bring the code book into the Louisiana exam?
 7. How should you study for the Louisiana master exam?
 8. Which Louisiana master prep package fits?
-9. Louisiana Master electrician FAQ
+9. Louisiana master electrician FAQ
 10. Sources for this Louisiana guide
 
 ## Louisiana master electrician license at a glance
@@ -115,7 +115,7 @@ Every Louisiana master package below includes the 2026 study guide with 12 pract
 
 Compare them side by side on the [Louisiana master packages page](https://passyourmasterelectricianexam.com/louisiana/master/2026/).
 
-## Louisiana Master electrician FAQ
+## Louisiana master electrician FAQ
 
 Other questions Louisiana master candidates ask often, answered briefly from the same sources as the rest of this guide.
 

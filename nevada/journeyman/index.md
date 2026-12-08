@@ -1,14 +1,14 @@
 ---
 title: Nevada Journeyman Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/nevada/journeyman/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to get a Nevada journeyman electrician license: required experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Nevada](https://passyourmasterelectricianexam.com/nevada/) /Journeyman
 
-Last updated December 8, 2026 6 min read
+Last updated December 7, 2026 6 min read
 
 # Nevada journeyman electrician license: requirements and exam
 
@@ -19,7 +19,7 @@ To become a journeyman electrician in Nevada, you apply through the Nevada State
 - The ICC National Standard Journeyman Electrician examination has 80 multiple-choice questions.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Nevada journeyman electrician license at a glance
@@ -30,7 +30,7 @@ On this page
 6. Can you bring the code book into the Nevada exam?
 7. How should you study for the Nevada journeyman exam?
 8. Which Nevada journeyman prep package fits?
-9. Nevada Journeyman electrician FAQ
+9. Nevada journeyman electrician FAQ
 10. Sources for this Nevada guide
 
 ## Nevada journeyman electrician license at a glance
@@ -110,7 +110,7 @@ Every Nevada journeyman package below includes the 2026 study guide with 12 prac
 
 Compare them side by side on the [Nevada journeyman packages page](https://passyourmasterelectricianexam.com/nevada/journeyman/2026/).
 
-## Nevada Journeyman electrician FAQ
+## Nevada journeyman electrician FAQ
 
 Other questions Nevada journeyman candidates ask often, answered briefly from the same sources as the rest of this guide.
 

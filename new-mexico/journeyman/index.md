@@ -1,14 +1,14 @@
 ---
 title: New Mexico Journeyman Electrician License Requirements
 url: https://passyourmasterelectricianexam.com/new-mexico/journeyman/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to get a New Mexico journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[New Mexico](https://passyourmasterelectricianexam.com/new-mexico/) /Journeyman
 
-Last updated December 8, 2026 6 min read
+Last updated December 7, 2026 6 min read
 
 # New Mexico journeyman electrician license: requirements and exam
 
@@ -21,7 +21,7 @@ To become a journeyman electrician in New Mexico, you apply through the New Mexi
 - The New Mexico EE-98J journeyman residential and commercial electrical code examination is commonly listed with a required passing score of 75%.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. New Mexico journeyman electrician license at a glance
@@ -32,7 +32,7 @@ On this page
 6. Can you bring the code book into the New Mexico exam?
 7. How should you study for the New Mexico journeyman exam?
 8. Which New Mexico journeyman prep package fits?
-9. New Mexico Journeyman electrician FAQ
+9. New Mexico journeyman electrician FAQ
 10. Sources for this New Mexico guide
 
 ## New Mexico journeyman electrician license at a glance
@@ -114,7 +114,7 @@ Every New Mexico journeyman package below includes the 2026 study guide with 12 
 
 Compare them side by side on the [New Mexico journeyman packages page](https://passyourmasterelectricianexam.com/new-mexico/journeyman/2026/).
 
-## New Mexico Journeyman electrician FAQ
+## New Mexico journeyman electrician FAQ
 
 Other questions New Mexico journeyman candidates ask often, answered briefly from the same sources as the rest of this guide.
 

@@ -1,14 +1,14 @@
 ---
 title: Oklahoma Journeyman Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/oklahoma/journeyman/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to get a Oklahoma journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Oklahoma](https://passyourmasterelectricianexam.com/oklahoma/) /Journeyman
 
-Last updated December 8, 2026 6 min read
+Last updated December 7, 2026 6 min read
 
 # Oklahoma journeyman electrician license: requirements and exam
 
@@ -21,7 +21,7 @@ To become a journeyman electrician in Oklahoma, you apply through the Oklahoma C
 - Current Oklahoma information states that the passing grade for electrical contractor and electrical journeyman licensing tests is 70% for exams taken on or after November 1, 2024.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Oklahoma journeyman electrician license at a glance
@@ -32,7 +32,7 @@ On this page
 6. Can you bring the code book into the Oklahoma exam?
 7. How should you study for the Oklahoma journeyman exam?
 8. Which Oklahoma journeyman prep package fits?
-9. Oklahoma Journeyman electrician FAQ
+9. Oklahoma journeyman electrician FAQ
 10. Sources for this Oklahoma guide
 
 ## Oklahoma journeyman electrician license at a glance
@@ -120,7 +120,7 @@ Every Oklahoma journeyman package below includes the 2026 study guide with 12 pr
 
 Compare them side by side on the [Oklahoma journeyman packages page](https://passyourmasterelectricianexam.com/oklahoma/journeyman/2026/).
 
-## Oklahoma Journeyman electrician FAQ
+## Oklahoma journeyman electrician FAQ
 
 Other questions Oklahoma journeyman candidates ask often, answered briefly from the same sources as the rest of this guide.
 

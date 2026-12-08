@@ -1,14 +1,14 @@
 ---
 title: Rhode Island Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/rhode-island/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Rhode Island: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Rhode Island
 
-Last updated December 8, 2026 5 min read
+Last updated December 7, 2026 5 min read
 
 # Rhode Island electrician license: journeyman and master
 
@@ -21,7 +21,7 @@ Electrician licenses in Rhode Island are issued through the Rhode Island Departm
 - Rhode Island application instructions state that Electrical Contractor tests require verification of at least six years of experience in the respective trade and possession of a Rhode Island Journeyperson’s license.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Rhode Island journeyman vs master electrician license

@@ -1,14 +1,14 @@
 ---
 title: How to Get an Electrician License: State by State Guide
 url: https://passyourmasterelectricianexam.com/electrician-license/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to become a licensed electrician in the US: experience hours, journeyman vs master, the exam, and the licensing authority in all 50 states.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /Electrician license
 
-Last updated December 8, 2026 8 min read
+Last updated December 7, 2026 8 min read
 
 # How to get an electrician license in the US
 
@@ -21,7 +21,7 @@ To get an electrician license in the US, you work about 8,000 hours under a lice
 - Exams are timed and open book on most programs, with pass marks between 70 and 75 percent.
 - A few states, including New York, Pennsylvania and Illinois, leave electrician licensing to cities and counties.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. How does electrician licensing work in the US?

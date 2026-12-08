@@ -98,9 +98,14 @@
      This runs on whatever the advisor service returns, so it holds even when the service suggests a bigger package. */
   var CHEAP_RX=/\b(cheap|cheapest|cheaper|lowest|least expensive|budget|afford|affordable|inexpensive|low price|lowest price|save money|less money)\b/i;
   var NEC_RX=/\b(code ?book|nec|nfpa|the code)\b/i, NEC_TIERS=["nec","nec-tabs","calc","super","ultimate"];
+  var BIG_RX=/\b(best|everything|most complete|ultimate|super combo|all of it|full kit)\b/i;
+  var ASK_RX=/\?|^\s*(how|what|when|where|why|who|which|is|are|can|could|do|does|did|should|will|would)\b/i;
   function budgetPicks(prods){
-    var said=st.messages.filter(function(m){return m.role==="user";}).slice(-4).map(function(m){return m.content;}).join(" ");
+    var users=st.messages.filter(function(m){return m.role==="user";}).map(function(m){return m.content;});
+    var last=users[users.length-1]||"", said=users.slice(-3).join(" ");
     if(!CHEAP_RX.test(said)) return prods;
+    if(BIG_RX.test(last)&&!CHEAP_RX.test(last)) return prods;                       /* "actually, give me everything": let the advisor's pick stand */
+    if(ASK_RX.test(last)&&!CHEAP_RX.test(last)&&!NEC_RX.test(last)) return prods;    /* a question about the exam, not about price */
     var M=byIdMap(), first=prods.length?M[String(prods[0].id)]:null;
     var state=st.slots.state||(first&&first.state), level=st.slots.level||(first&&first.level);
     if(!state||!level) return prods;

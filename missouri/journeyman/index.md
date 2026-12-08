@@ -1,14 +1,14 @@
 ---
 title: Missouri Journeyman Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/missouri/journeyman/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to get a Missouri journeyman electrician license: required experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Missouri](https://passyourmasterelectricianexam.com/missouri/) /Journeyman
 
-Last updated December 8, 2026 6 min read
+Last updated December 7, 2026 6 min read
 
 # Missouri journeyman electrician license: requirements and exam
 
@@ -19,7 +19,7 @@ To become a journeyman electrician in Missouri, you apply through the Missouri O
 - The ICC National Standard Journeyman Electrician exam includes 80 multiple-choice questions.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Missouri journeyman electrician license at a glance
@@ -30,7 +30,7 @@ On this page
 6. Can you bring the code book into the Missouri exam?
 7. How should you study for the Missouri journeyman exam?
 8. Which Missouri journeyman prep package fits?
-9. Missouri Journeyman electrician FAQ
+9. Missouri journeyman electrician FAQ
 10. Sources for this Missouri guide
 
 ## Missouri journeyman electrician license at a glance
@@ -112,7 +112,7 @@ Every Missouri journeyman package below includes the 2026 study guide with 12 pr
 
 Compare them side by side on the [Missouri journeyman packages page](https://passyourmasterelectricianexam.com/missouri/journeyman/2026/).
 
-## Missouri Journeyman electrician FAQ
+## Missouri journeyman electrician FAQ
 
 Other questions Missouri journeyman candidates ask often, answered briefly from the same sources as the rest of this guide.
 

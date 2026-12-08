@@ -1,14 +1,14 @@
 ---
 title: North Carolina Master Electrician License Requirements
 url: https://passyourmasterelectricianexam.com/north-carolina/master/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to get a North Carolina master electrician license: required experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[North Carolina](https://passyourmasterelectricianexam.com/north-carolina/) /Master
 
-Last updated December 8, 2026 6 min read
+Last updated December 7, 2026 6 min read
 
 # North Carolina master electrician license: requirements and exam
 
@@ -19,7 +19,7 @@ To become a master electrician in North Carolina, you apply through the North Ca
 - The North Carolina Limited, Intermediate, and Unlimited electrical contracting examinations each consist of 100 multiple-choice questions.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. North Carolina master electrician license at a glance
@@ -30,7 +30,7 @@ On this page
 6. Can you bring the code book into the North Carolina exam?
 7. How should you study for the North Carolina master exam?
 8. Which North Carolina master prep package fits?
-9. North Carolina Master electrician FAQ
+9. North Carolina master electrician FAQ
 10. Sources for this North Carolina guide
 
 ## North Carolina master electrician license at a glance
@@ -114,7 +114,7 @@ Every North Carolina master package below includes the 2026 study guide with 12 
 
 Compare them side by side on the [North Carolina master packages page](https://passyourmasterelectricianexam.com/north-carolina/master/2026/).
 
-## North Carolina Master electrician FAQ
+## North Carolina master electrician FAQ
 
 Other questions North Carolina master candidates ask often, answered briefly from the same sources as the rest of this guide.
 

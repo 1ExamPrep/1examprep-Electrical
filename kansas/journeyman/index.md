@@ -1,14 +1,14 @@
 ---
 title: Kansas Journeyman Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/kansas/journeyman/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to get a Kansas journeyman electrician license: required experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Kansas](https://passyourmasterelectricianexam.com/kansas/) /Journeyman
 
-Last updated December 8, 2026 6 min read
+Last updated December 7, 2026 6 min read
 
 # Kansas journeyman electrician license: requirements and exam
 
@@ -20,7 +20,7 @@ To become a journeyman electrician in Kansas, you apply through your city or cou
 - A commonly listed Kansas Standard Journeyman Electrician exam format uses a 75% passing score. Candidates should follow the passing standard listed by the local licensing jurisdiction or testing provider.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Kansas journeyman electrician license at a glance
@@ -31,7 +31,7 @@ On this page
 6. Can you bring the code book into the Kansas exam?
 7. How should you study for the Kansas journeyman exam?
 8. Which Kansas journeyman prep package fits?
-9. Kansas Journeyman electrician FAQ
+9. Kansas journeyman electrician FAQ
 10. Sources for this Kansas guide
 
 ## Kansas journeyman electrician license at a glance
@@ -115,7 +115,7 @@ Every Kansas journeyman package below includes the 2026 study guide with 12 prac
 
 Compare them side by side on the [Kansas journeyman packages page](https://passyourmasterelectricianexam.com/kansas/journeyman/2026/).
 
-## Kansas Journeyman electrician FAQ
+## Kansas journeyman electrician FAQ
 
 Other questions Kansas journeyman candidates ask often, answered briefly from the same sources as the rest of this guide.
 

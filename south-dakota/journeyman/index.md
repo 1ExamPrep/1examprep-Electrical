@@ -1,14 +1,14 @@
 ---
 title: South Dakota Journeyman Electrician License Requirements
 url: https://passyourmasterelectricianexam.com/south-dakota/journeyman/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to get a South Dakota journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[South Dakota](https://passyourmasterelectricianexam.com/south-dakota/) /Journeyman
 
-Last updated December 8, 2026 6 min read
+Last updated December 7, 2026 6 min read
 
 # South Dakota journeyman electrician license: requirements and exam
 
@@ -21,7 +21,7 @@ To become a journeyman electrician in South Dakota, you apply through the South 
 - The South Dakota Journeyman Electrician exam is commonly listed with a required passing score of 70%.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. South Dakota journeyman electrician license at a glance
@@ -32,7 +32,7 @@ On this page
 6. Can you bring the code book into the South Dakota exam?
 7. How should you study for the South Dakota journeyman exam?
 8. Which South Dakota journeyman prep package fits?
-9. South Dakota Journeyman electrician FAQ
+9. South Dakota journeyman electrician FAQ
 10. Sources for this South Dakota guide
 
 ## South Dakota journeyman electrician license at a glance
@@ -116,7 +116,7 @@ Every South Dakota journeyman package below includes the 2026 study guide with 1
 
 Compare them side by side on the [South Dakota journeyman packages page](https://passyourmasterelectricianexam.com/south-dakota/journeyman/2026/).
 
-## South Dakota Journeyman electrician FAQ
+## South Dakota journeyman electrician FAQ
 
 Other questions South Dakota journeyman candidates ask often, answered briefly from the same sources as the rest of this guide.
 

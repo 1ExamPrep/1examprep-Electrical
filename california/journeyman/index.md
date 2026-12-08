@@ -1,14 +1,14 @@
 ---
 title: California Journeyman Electrician License Requirements
 url: https://passyourmasterelectricianexam.com/california/journeyman/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to get a California journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[California](https://passyourmasterelectricianexam.com/california/) /Journeyman
 
-Last updated December 8, 2026 6 min read
+Last updated December 7, 2026 6 min read
 
 # California journeyman electrician license: requirements and exam
 
@@ -21,7 +21,7 @@ To become a journeyman electrician in California, you apply through the Californ
 - A minimum score of 70% is required to pass the California electrician certification examination.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. California journeyman electrician license at a glance
@@ -32,7 +32,7 @@ On this page
 6. Can you bring the code book into the California exam?
 7. How should you study for the California journeyman exam?
 8. Which California journeyman prep package fits?
-9. California Journeyman electrician FAQ
+9. California journeyman electrician FAQ
 10. Sources for this California guide
 
 ## California journeyman electrician license at a glance
@@ -114,7 +114,7 @@ Every California journeyman package below includes the 2026 study guide with 12 
 
 Compare them side by side on the [California journeyman packages page](https://passyourmasterelectricianexam.com/california/journeyman/2026/).
 
-## California Journeyman electrician FAQ
+## California journeyman electrician FAQ
 
 Other questions California journeyman candidates ask often, answered briefly from the same sources as the rest of this guide.
 

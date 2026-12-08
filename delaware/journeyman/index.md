@@ -1,14 +1,14 @@
 ---
 title: Delaware Journeyman Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/delaware/journeyman/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to get a Delaware journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Delaware](https://passyourmasterelectricianexam.com/delaware/) /Journeyman
 
-Last updated December 8, 2026 6 min read
+Last updated December 7, 2026 6 min read
 
 # Delaware journeyman electrician license: requirements and exam
 
@@ -21,7 +21,7 @@ To become a journeyman electrician in Delaware, you apply through the Delaware B
 - The Delaware Division of Professional Regulation examination page lists a minimum passing score of 75%.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Delaware journeyman electrician license at a glance
@@ -32,7 +32,7 @@ On this page
 6. Can you bring the code book into the Delaware exam?
 7. How should you study for the Delaware journeyman exam?
 8. Which Delaware journeyman prep package fits?
-9. Delaware Journeyman electrician FAQ
+9. Delaware journeyman electrician FAQ
 10. Sources for this Delaware guide
 
 ## Delaware journeyman electrician license at a glance
@@ -116,7 +116,7 @@ Every Delaware journeyman package below includes the 2026 study guide with 12 pr
 
 Compare them side by side on the [Delaware journeyman packages page](https://passyourmasterelectricianexam.com/delaware/journeyman/2026/).
 
-## Delaware Journeyman electrician FAQ
+## Delaware journeyman electrician FAQ
 
 Other questions Delaware journeyman candidates ask often, answered briefly from the same sources as the rest of this guide.
 

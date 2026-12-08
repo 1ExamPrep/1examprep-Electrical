@@ -1,14 +1,14 @@
 ---
 title: West Virginia Journeyman Electrician License Requirements
 url: https://passyourmasterelectricianexam.com/west-virginia/journeyman/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to get a West Virginia journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[West Virginia](https://passyourmasterelectricianexam.com/west-virginia/) /Journeyman
 
-Last updated December 8, 2026 6 min read
+Last updated December 7, 2026 6 min read
 
 # West Virginia journeyman electrician license: requirements and exam
 
@@ -21,7 +21,7 @@ To become a journeyman electrician in West Virginia, you apply through the West 
 - A passing grade of at least 70% is required for West Virginia electrician licensing examinations.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. West Virginia journeyman electrician license at a glance
@@ -32,7 +32,7 @@ On this page
 6. Can you bring the code book into the West Virginia exam?
 7. How should you study for the West Virginia journeyman exam?
 8. Which West Virginia journeyman prep package fits?
-9. West Virginia Journeyman electrician FAQ
+9. West Virginia journeyman electrician FAQ
 10. Sources for this West Virginia guide
 
 ## West Virginia journeyman electrician license at a glance
@@ -116,7 +116,7 @@ Every West Virginia journeyman package below includes the 2026 study guide with 
 
 Compare them side by side on the [West Virginia journeyman packages page](https://passyourmasterelectricianexam.com/west-virginia/journeyman/2026/).
 
-## West Virginia Journeyman electrician FAQ
+## West Virginia journeyman electrician FAQ
 
 Other questions West Virginia journeyman candidates ask often, answered briefly from the same sources as the rest of this guide.
 

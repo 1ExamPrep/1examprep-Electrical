@@ -358,7 +358,7 @@ def level_guide(state, level):
     faq_pairs = []
     if len(rest) >= 3:
         faq_pairs, fbody = _faq_block(rest)
-        secs.append(_sec("faq", "%s %s electrician FAQ" % (state, level), _p("Other questions %s %s candidates ask often, answered briefly from the same sources as the rest of this guide." % (html.escape(state), lv)) + fbody))
+        secs.append(_sec("faq", "%s %s electrician FAQ" % (state, lv), _p("Other questions %s %s candidates ask often, answered briefly from the same sources as the rest of this guide." % (html.escape(state), lv)) + fbody))
     secs.append(_sec("sources", "Sources for this %s guide" % state, _sources(state)))
 
     hours_s = _short(_strip_lead_in(c["hours"][0][1]), 30) if c.get("hours") else LEVEL_FALLBACK["hours"][level].split(". ")[0] + "."

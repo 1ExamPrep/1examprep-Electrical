@@ -1,14 +1,14 @@
 ---
 title: Nebraska Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/nebraska/master/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to get a Nebraska master electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Nebraska](https://passyourmasterelectricianexam.com/nebraska/) /Master
 
-Last updated December 8, 2026 6 min read
+Last updated December 7, 2026 6 min read
 
 # Nebraska master electrician license: requirements and exam
 
@@ -21,7 +21,7 @@ To become a master electrician in Nebraska, you apply through the Nebraska State
 - The NASCLA Electrical Contractor/Master Electrician examination is listed with a minimum passing score of 75.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Nebraska master electrician license at a glance
@@ -32,7 +32,7 @@ On this page
 6. Can you bring the code book into the Nebraska exam?
 7. How should you study for the Nebraska master exam?
 8. Which Nebraska master prep package fits?
-9. Nebraska Master electrician FAQ
+9. Nebraska master electrician FAQ
 10. Sources for this Nebraska guide
 
 ## Nebraska master electrician license at a glance
@@ -116,7 +116,7 @@ Every Nebraska master package below includes the 2026 study guide with 12 practi
 
 Compare them side by side on the [Nebraska master packages page](https://passyourmasterelectricianexam.com/nebraska/master/2026/).
 
-## Nebraska Master electrician FAQ
+## Nebraska master electrician FAQ
 
 Other questions Nebraska master candidates ask often, answered briefly from the same sources as the rest of this guide.
 

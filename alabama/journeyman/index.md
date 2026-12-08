@@ -1,14 +1,14 @@
 ---
 title: Alabama Journeyman Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/alabama/journeyman/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to get a Alabama journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Alabama](https://passyourmasterelectricianexam.com/alabama/) /Journeyman
 
-Last updated December 8, 2026 6 min read
+Last updated December 7, 2026 6 min read
 
 # Alabama journeyman electrician license: requirements and exam
 
@@ -21,7 +21,7 @@ To become a journeyman electrician in Alabama, you apply through the Alabama Ele
 - The Alabama electrical examination bulletin states that candidates must achieve a 75% score to pass the exams.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Alabama journeyman electrician license at a glance
@@ -32,7 +32,7 @@ On this page
 6. Can you bring the code book into the Alabama exam?
 7. How should you study for the Alabama journeyman exam?
 8. Which Alabama journeyman prep package fits?
-9. Alabama Journeyman electrician FAQ
+9. Alabama journeyman electrician FAQ
 10. Sources for this Alabama guide
 
 ## Alabama journeyman electrician license at a glance
@@ -114,7 +114,7 @@ Every Alabama journeyman package below includes the 2026 study guide with 12 pra
 
 Compare them side by side on the [Alabama journeyman packages page](https://passyourmasterelectricianexam.com/alabama/journeyman/2026/).
 
-## Alabama Journeyman electrician FAQ
+## Alabama journeyman electrician FAQ
 
 Other questions Alabama journeyman candidates ask often, answered briefly from the same sources as the rest of this guide.
 

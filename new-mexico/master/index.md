@@ -1,14 +1,14 @@
 ---
 title: New Mexico Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/new-mexico/master/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to get a New Mexico master electrician license: required experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[New Mexico](https://passyourmasterelectricianexam.com/new-mexico/) /Master
 
-Last updated December 8, 2026 6 min read
+Last updated December 7, 2026 6 min read
 
 # New Mexico master electrician license: requirements and exam
 
@@ -20,7 +20,7 @@ To become a master electrician in New Mexico, you apply through the New Mexico C
 - Each EE-98 exam part requires a 75% passing score.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. New Mexico master electrician license at a glance
@@ -31,7 +31,7 @@ On this page
 6. Can you bring the code book into the New Mexico exam?
 7. How should you study for the New Mexico master exam?
 8. Which New Mexico master prep package fits?
-9. New Mexico Master electrician FAQ
+9. New Mexico master electrician FAQ
 10. Sources for this New Mexico guide
 
 ## New Mexico master electrician license at a glance
@@ -115,7 +115,7 @@ Every New Mexico master package below includes the 2026 study guide with 12 prac
 
 Compare them side by side on the [New Mexico master packages page](https://passyourmasterelectricianexam.com/new-mexico/master/2026/).
 
-## New Mexico Master electrician FAQ
+## New Mexico master electrician FAQ
 
 Other questions New Mexico master candidates ask often, answered briefly from the same sources as the rest of this guide.
 

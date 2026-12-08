@@ -1,14 +1,14 @@
 ---
 title: Maine Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/maine/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Maine: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Maine
 
-Last updated December 8, 2026 6 min read
+Last updated December 7, 2026 6 min read
 
 # Maine electrician license: journeyman and master
 
@@ -21,7 +21,7 @@ Electrician licenses in Maine are issued through the Maine Electricians' Examini
 - Maine requires at least 4,000 hours of service as a journeyman electrician or at least 12,000 hours of experience in electrical installations, along with completion of the required 576-hour program of study.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Maine journeyman vs master electrician license

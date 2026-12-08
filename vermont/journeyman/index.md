@@ -1,14 +1,14 @@
 ---
 title: Vermont Journeyman Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/vermont/journeyman/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to get a Vermont journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Vermont](https://passyourmasterelectricianexam.com/vermont/) /Journeyman
 
-Last updated December 8, 2026 6 min read
+Last updated December 7, 2026 6 min read
 
 # Vermont journeyman electrician license: requirements and exam
 
@@ -21,7 +21,7 @@ To become a journeyman electrician in Vermont, you apply through the Vermont Div
 - The Vermont journeyman electrician exam is commonly listed with a 70% passing score.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Vermont journeyman electrician license at a glance
@@ -32,7 +32,7 @@ On this page
 6. Can you bring the code book into the Vermont exam?
 7. How should you study for the Vermont journeyman exam?
 8. Which Vermont journeyman prep package fits?
-9. Vermont Journeyman electrician FAQ
+9. Vermont journeyman electrician FAQ
 10. Sources for this Vermont guide
 
 ## Vermont journeyman electrician license at a glance
@@ -118,7 +118,7 @@ Every Vermont journeyman package below includes the 2026 study guide with 12 pra
 
 Compare them side by side on the [Vermont journeyman packages page](https://passyourmasterelectricianexam.com/vermont/journeyman/2026/).
 
-## Vermont Journeyman electrician FAQ
+## Vermont journeyman electrician FAQ
 
 Other questions Vermont journeyman candidates ask often, answered briefly from the same sources as the rest of this guide.
 

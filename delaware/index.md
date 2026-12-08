@@ -1,14 +1,14 @@
 ---
 title: Delaware Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/delaware/
-updated: 2026-12-08
+updated: 2026-12-07
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Delaware: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Delaware
 
-Last updated December 8, 2026 6 min read
+Last updated December 7, 2026 6 min read
 
 # Delaware electrician license: journeyman and master
 
@@ -21,7 +21,7 @@ Electrician licenses in Delaware are issued through the Delaware Board of Electr
 - The Delaware Master Electrician pathway includes six years of full-time experience, or four years of full-time experience under a Master Electrician and an official transcript showing two years of technical training.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Delaware journeyman vs master electrician license
