@@ -1,14 +1,14 @@
 ---
 title: New Jersey Journeyman Electrician License Requirements
 url: https://passyourmasterelectricianexam.com/new-jersey/journeyman/
-updated: 2026-12-07
+updated: 2026-12-08
 site: Pass Your Electrician Exam
 description: How to get a New Jersey journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[New Jersey](https://passyourmasterelectricianexam.com/new-jersey/) /Journeyman
 
-Last updated December 7, 2026 6 min read
+Last updated December 8, 2026 6 min read
 
 # New Jersey journeyman electrician license: requirements and exam
 
@@ -21,7 +21,7 @@ To become a journeyman electrician in New Jersey, you apply through the New Jers
 - The required passing score for the New Jersey Electrical Contractor examination is 70%.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 7, 2026 · prices checked against the 1 Exam Prep store
+Updated December 8, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. New Jersey journeyman electrician license at a glance

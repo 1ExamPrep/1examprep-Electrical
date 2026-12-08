@@ -1,7 +1,7 @@
 ---
 title: Alabama Master Study Guide + Calculations + NEC (2026 NEC)
 url: https://passyourmasterelectricianexam.com/alabama/master/2026/study-guide-calculations-nec/
-updated: 2026-12-07
+updated: 2026-12-08
 site: Pass Your Electrician Exam
 description: The 2026 Alabama Master Electrician + Electrician Calculations Study Guides & National Electrical Code Combo is built for electricians preparing for Alabama.
 ---
@@ -28,7 +28,7 @@ The 2026 Alabama Master Study Guide + Calculations + NEC prepares you for the Al
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 7, 2026 · prices checked against the 1 Exam Prep store
+Updated December 8, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + Calculations + NEC
 

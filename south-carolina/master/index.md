@@ -1,14 +1,14 @@
 ---
 title: South Carolina Master Electrician License Requirements
 url: https://passyourmasterelectricianexam.com/south-carolina/master/
-updated: 2026-12-07
+updated: 2026-12-08
 site: Pass Your Electrician Exam
 description: How to get a South Carolina master electrician license: required experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[South Carolina](https://passyourmasterelectricianexam.com/south-carolina/) /Master
 
-Last updated December 7, 2026 6 min read
+Last updated December 8, 2026 6 min read
 
 # South Carolina master electrician license: requirements and exam
 
@@ -20,7 +20,7 @@ To become a master electrician in South Carolina, you apply through the South Ca
 - Candidates must answer 56 questions correctly out of 80, which equals a 70% passing score.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 7, 2026 · prices checked against the 1 Exam Prep store
+Updated December 8, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. South Carolina master electrician license at a glance

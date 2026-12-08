@@ -1,14 +1,14 @@
 ---
 title: The NEC on the Electrician Exam: Editions, Articles, Tabs
 url: https://passyourmasterelectricianexam.com/nec-code-book/
-updated: 2026-12-07
+updated: 2026-12-08
 site: Pass Your Electrician Exam
 description: How to use the National Electrical Code on the electrician exam: which edition your state tests, how the NEC is organized, the key articles and tabbing.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /NEC code book
 
-Last updated December 7, 2026 4 min read
+Last updated December 8, 2026 4 min read
 
 # The NEC code book on the electrician exam
 
@@ -21,7 +21,7 @@ The National Electrical Code is the book every journeyman and master electrician
 - Chapters 1 to 4 apply everywhere; Chapter 9 holds the tables most calculations need.
 - A tabbed code book and practice finding articles in under 60 seconds are worth more than memorizing.
 
-Updated December 7, 2026 · prices checked against the 1 Exam Prep store
+Updated December 8, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Which NEC edition does your exam use?

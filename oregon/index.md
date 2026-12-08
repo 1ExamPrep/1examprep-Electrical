@@ -1,14 +1,14 @@
 ---
 title: Oregon Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/oregon/
-updated: 2026-12-07
+updated: 2026-12-08
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Oregon: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Oregon
 
-Last updated December 7, 2026 5 min read
+Last updated December 8, 2026 5 min read
 
 # Oregon electrician license: journeyman and master
 
@@ -21,7 +21,7 @@ Electrician licenses in Oregon are issued through the Oregon Building Codes Divi
 - Oregon lists a pathway requiring a current Oregon journeyman electrician license and verification of an additional 8,000 hours of on-the-job journeyman experience.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 7, 2026 · prices checked against the 1 Exam Prep store
+Updated December 8, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Oregon journeyman vs master electrician license

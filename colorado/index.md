@@ -1,14 +1,14 @@
 ---
 title: Colorado Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/colorado/
-updated: 2026-12-07
+updated: 2026-12-08
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Colorado: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Colorado
 
-Last updated December 7, 2026 5 min read
+Last updated December 8, 2026 5 min read
 
 # Colorado electrician license: journeyman and master
 
@@ -20,7 +20,7 @@ Electrician licenses in Colorado are issued through the Colorado State Electrica
 - The Colorado journeyman pathway includes 8,000 hours of experience earned in no less than four years, with 4,000 hours in commercial or industrial work.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 7, 2026 · prices checked against the 1 Exam Prep store
+Updated December 8, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Colorado journeyman vs master electrician license

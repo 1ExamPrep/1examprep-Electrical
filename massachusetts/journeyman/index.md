@@ -1,14 +1,14 @@
 ---
 title: Massachusetts Journeyman Electrician License Requirements
 url: https://passyourmasterelectricianexam.com/massachusetts/journeyman/
-updated: 2026-12-07
+updated: 2026-12-08
 site: Pass Your Electrician Exam
 description: How to get a Massachusetts journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Massachusetts](https://passyourmasterelectricianexam.com/massachusetts/) /Journeyman
 
-Last updated December 7, 2026 6 min read
+Last updated December 8, 2026 6 min read
 
 # Massachusetts journeyman electrician license: requirements and exam
 
@@ -21,7 +21,7 @@ To become a journeyman electrician in Massachusetts, you apply through the Massa
 - A passing score of 70% is required for the Massachusetts Journeyman Electrician examination.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 7, 2026 · prices checked against the 1 Exam Prep store
+Updated December 8, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Massachusetts journeyman electrician license at a glance

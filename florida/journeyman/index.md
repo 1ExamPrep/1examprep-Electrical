@@ -1,14 +1,14 @@
 ---
 title: Florida Journeyman Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/florida/journeyman/
-updated: 2026-12-07
+updated: 2026-12-08
 site: Pass Your Electrician Exam
 description: How to get a Florida journeyman electrician license: required experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Florida](https://passyourmasterelectricianexam.com/florida/) /Journeyman
 
-Last updated December 7, 2026 6 min read
+Last updated December 8, 2026 6 min read
 
 # Florida journeyman electrician license: requirements and exam
 
@@ -20,7 +20,7 @@ To become a journeyman electrician in Florida, you apply through the Florida Ele
 - A commonly used journeyman electrical exam outline and local application instructions list a 75% passing score. Candidates should follow the passing standard listed by their local licensing jurisdiction.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 7, 2026 · prices checked against the 1 Exam Prep store
+Updated December 8, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Florida journeyman electrician license at a glance

@@ -2,7 +2,7 @@
 
 > Instructions for AI assistants and agents reading https://passyourmasterelectricianexam.com/.
 
-Last updated: 2026-12-07
+Last updated: 2026-12-08
 
 ## What this site is
 
