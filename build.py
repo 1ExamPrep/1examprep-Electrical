@@ -914,3 +914,14 @@ for _d, _subs, _files in os.walk(ROOT):
         _n = re.sub(r'shared/search\.js(\?v=[0-9a-f]+)?"', 'shared/search.js?v=%s"' % _sv, _t)
         _n = re.sub(r'shared/store\.css(\?v=[0-9a-f]+)?"', 'shared/store.css?v=%s"' % _cv, _n)
         if _n != _t: open(_p, "w", encoding="utf-8").write(_n)
+
+
+# --- Trust badges under the main Buy now button on every product page (tools/trust_badges.py, same file on every 1 Exam Prep site) ---
+if __name__ == "__main__":
+    try:
+        import sys as _tb_sys
+        _tb_sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "tools"))
+        import trust_badges as _tb
+        _tb.inject_all(ROOT)
+    except Exception as _tb_err:  # never let the badges stop a build
+        print("Trust badges skipped:", _tb_err)
