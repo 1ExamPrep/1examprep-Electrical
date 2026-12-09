@@ -1,7 +1,7 @@
 ---
 title: Utah Master Study Guide + Calculations + NEC (2026 NEC)
 url: https://passyourmasterelectricianexam.com/utah/master/2026/study-guide-calculations-nec/
-updated: 2026-12-08
+updated: 2026-12-09
 site: Pass Your Electrician Exam
 description: The 2026 Utah Master Electrician + Electrician Calculations Study Guides & National Electrical Code Combo is designed for electricians who want a focused.
 ---
@@ -28,7 +28,7 @@ The 2026 Utah Master Study Guide + Calculations + NEC prepares you for the Utah 
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 9, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + Calculations + NEC
 

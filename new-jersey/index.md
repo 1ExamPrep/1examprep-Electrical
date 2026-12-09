@@ -1,14 +1,14 @@
 ---
 title: New Jersey Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/new-jersey/
-updated: 2026-12-08
+updated: 2026-12-09
 site: Pass Your Electrician Exam
 description: How to get an electrician license in New Jersey: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /New Jersey
 
-Last updated December 8, 2026 6 min read
+Last updated December 9, 2026 6 min read
 
 # New Jersey electrician license: journeyman and master
 
@@ -21,7 +21,7 @@ Electrician licenses in New Jersey are issued through the New Jersey Board of Ex
 - New Jersey applicant instructions require work experience certification forms showing five or more years of electrical experience.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 9, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. New Jersey journeyman vs master electrician license

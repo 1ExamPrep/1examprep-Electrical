@@ -1,7 +1,7 @@
 ---
 title: Minnesota Journeyman Ultimate Combo (2026 NEC)
 url: https://passyourmasterelectricianexam.com/minnesota/journeyman/2026/ultimate-combo/
-updated: 2026-12-08
+updated: 2026-12-09
 site: Pass Your Electrician Exam
 description: The 2026 Minnesota Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo is built for candidates preparing for the Minnesota Class A.
 ---
@@ -28,7 +28,7 @@ The 2026 Minnesota Journeyman Ultimate Combo prepares you for the Minnesota jour
 - 1 optional add-on can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 9, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Ultimate Combo
 

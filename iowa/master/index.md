@@ -1,14 +1,14 @@
 ---
 title: Iowa Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/iowa/master/
-updated: 2026-12-08
+updated: 2026-12-09
 site: Pass Your Electrician Exam
 description: How to get a Iowa master electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Iowa](https://passyourmasterelectricianexam.com/iowa/) /Master
 
-Last updated December 8, 2026 6 min read
+Last updated December 9, 2026 6 min read
 
 # Iowa master electrician license: requirements and exam
 
@@ -21,7 +21,7 @@ To become a master electrician in Iowa, you apply through the Iowa Electrical Ex
 - The passing standard for the Iowa Master Electrician examination is 70% correct.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 9, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Iowa master electrician license at a glance

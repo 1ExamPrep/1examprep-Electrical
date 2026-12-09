@@ -1,7 +1,7 @@
 ---
 title: Kentucky Journeyman Super Combo (2026 NEC)
 url: https://passyourmasterelectricianexam.com/kentucky/journeyman/2026/super-combo/
-updated: 2026-12-08
+updated: 2026-12-09
 site: Pass Your Electrician Exam
 description: This 2026 Kentucky Journeyman Electrician Super Combo is designed for apprentices, electrical trainees, helpers, and working electricians who want a complete.
 ---
@@ -28,7 +28,7 @@ The 2026 Kentucky Journeyman Super Combo prepares you for the Kentucky journeyma
 - 1 optional add-on can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 9, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Super Combo
 

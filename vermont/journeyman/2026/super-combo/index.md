@@ -1,7 +1,7 @@
 ---
 title: Vermont Journeyman Super Combo (2026 NEC)
 url: https://passyourmasterelectricianexam.com/vermont/journeyman/2026/super-combo/
-updated: 2026-12-08
+updated: 2026-12-09
 site: Pass Your Electrician Exam
 description: The 2026 Vermont Journeyman Electrician Super Combo is a complete study bundle for electrical professionals preparing for Vermont journeyman electrician.
 ---
@@ -28,7 +28,7 @@ The 2026 Vermont Journeyman Super Combo prepares you for the Vermont journeyman 
 - 1 optional add-on can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 9, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Super Combo
 

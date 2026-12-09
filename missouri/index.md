@@ -1,14 +1,14 @@
 ---
 title: Missouri Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/missouri/
-updated: 2026-12-08
+updated: 2026-12-09
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Missouri: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Missouri
 
-Last updated December 8, 2026 5 min read
+Last updated December 9, 2026 5 min read
 
 # Missouri electrician license: journeyman and master
 
@@ -20,7 +20,7 @@ Electrician licenses in Missouri are issued through the Missouri Office of State
 - Missouri recognizes several qualifying pathways, including 12,000 verifiable practical hours installing equipment and associated wiring, reduced hour pathways with approved apprenticeship or education, a supervising experience pathway with an electrical engineering degree, and a qualifying local license history pathway.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 9, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Missouri journeyman vs master electrician license

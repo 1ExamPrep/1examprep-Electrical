@@ -1,14 +1,14 @@
 ---
 title: Indiana Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/indiana/
-updated: 2026-12-08
+updated: 2026-12-09
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Indiana: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Indiana
 
-Last updated December 8, 2026 5 min read
+Last updated December 9, 2026 5 min read
 
 # Indiana electrician license: journeyman and master
 
@@ -19,7 +19,7 @@ Electrician licenses in Indiana are issued through your city or county licensing
 - Licensing authority: your city or county licensing office.
 - Prep packages from $99.95, built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 9, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Indiana journeyman vs master electrician license

@@ -1,14 +1,14 @@
 ---
 title: South Dakota Journeyman Electrician License Requirements
 url: https://passyourmasterelectricianexam.com/south-dakota/journeyman/
-updated: 2026-12-08
+updated: 2026-12-09
 site: Pass Your Electrician Exam
 description: How to get a South Dakota journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[South Dakota](https://passyourmasterelectricianexam.com/south-dakota/) /Journeyman
 
-Last updated December 8, 2026 6 min read
+Last updated December 9, 2026 6 min read
 
 # South Dakota journeyman electrician license: requirements and exam
 
@@ -21,7 +21,7 @@ To become a journeyman electrician in South Dakota, you apply through the South 
 - The South Dakota Journeyman Electrician exam is commonly listed with a required passing score of 70%.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 9, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. South Dakota journeyman electrician license at a glance

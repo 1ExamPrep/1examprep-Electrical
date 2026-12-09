@@ -1,14 +1,14 @@
 ---
 title: Arizona Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/arizona/master/
-updated: 2026-12-08
+updated: 2026-12-09
 site: Pass Your Electrician Exam
 description: How to get a Arizona master electrician license: required experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Arizona](https://passyourmasterelectricianexam.com/arizona/) /Master
 
-Last updated December 8, 2026 6 min read
+Last updated December 9, 2026 6 min read
 
 # Arizona master electrician license: requirements and exam
 
@@ -20,7 +20,7 @@ To become a master electrician in Arizona, you apply through the Arizona Registr
 - PSI lists a 70 percent minimum passing score for the AZ ROC R-11 Electrical Residential and C-11 Electrical Commercial examinations.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 9, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Arizona master electrician license at a glance

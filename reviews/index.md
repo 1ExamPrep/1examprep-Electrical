@@ -1,7 +1,7 @@
 ---
 title: Customer Reviews | Pass Your Electrician Exam
 url: https://passyourmasterelectricianexam.com/reviews/
-updated: 2026-12-08
+updated: 2026-12-09
 site: Pass Your Electrician Exam
 description: These are real reviews of 1 Exam Prep from Google and Shopper Approved, shown live as customers post them. 1 Exam Prep packs every order on this site, so.
 ---
@@ -19,7 +19,7 @@ These are real reviews of 1 Exam Prep from Google and Shopper Approved, shown li
 - Reviews cover 1 Exam Prep as a whole: books, tabs, online courses and customer service.
 - Questions about a review or an order? Email sales@1examprep.com or call (877) 775-9400.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 9, 2026 · prices checked against the 1 Exam Prep store
 
 ## What do customers say on Google?
 
@@ -100,7 +100,7 @@ Every package starts with the state study guide, 12 practice exams and 2 full-le
 - [Shopper Approved, independent customer ratings](https://www.shopperapproved.com/)
 - [Google Maps user contributed content policy](https://support.google.com/contributionpolicy/answer/7400114)
 
-Reviews load live from Google and Shopper Approved; page updated December 8, 2026.
+Reviews load live from Google and Shopper Approved; page updated December 9, 2026.
 
 ---
 

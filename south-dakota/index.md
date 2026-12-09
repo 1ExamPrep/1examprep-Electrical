@@ -1,14 +1,14 @@
 ---
 title: South Dakota Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/south-dakota/
-updated: 2026-12-08
+updated: 2026-12-09
 site: Pass Your Electrician Exam
 description: How to get an electrician license in South Dakota: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /South Dakota
 
-Last updated December 8, 2026 5 min read
+Last updated December 9, 2026 5 min read
 
 # South Dakota electrician license: journeyman and master
 
@@ -21,7 +21,7 @@ Electrician licenses in South Dakota are issued through the South Dakota Electri
 - South Dakota identifies four years, totaling 8,000 hours, as a licensed apprentice electrician working under the employment and supervision of an electrical contractor before a candidate is ready to write the journeyman’s exam.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 9, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. South Dakota journeyman vs master electrician license

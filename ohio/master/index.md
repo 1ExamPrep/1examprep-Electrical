@@ -1,14 +1,14 @@
 ---
 title: Ohio Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/ohio/master/
-updated: 2026-12-08
+updated: 2026-12-09
 site: Pass Your Electrician Exam
 description: How to get a Ohio master electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Ohio](https://passyourmasterelectricianexam.com/ohio/) /Master
 
-Last updated December 8, 2026 6 min read
+Last updated December 9, 2026 6 min read
 
 # Ohio master electrician license: requirements and exam
 
@@ -21,7 +21,7 @@ To become a master electrician in Ohio, you apply through the Ohio Construction 
 - The Ohio Electrical Contractor examination requires a 70% passing score.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 9, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Ohio master electrician license at a glance

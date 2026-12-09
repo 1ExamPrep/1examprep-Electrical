@@ -1,14 +1,14 @@
 ---
 title: Maryland Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/maryland/
-updated: 2026-12-08
+updated: 2026-12-09
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Maryland: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Maryland
 
-Last updated December 8, 2026 6 min read
+Last updated December 9, 2026 6 min read
 
 # Maryland electrician license: journeyman and master
 
@@ -21,7 +21,7 @@ Electrician licenses in Maryland are issued through the Maryland State Board of 
 - An applicant must have at least seven years of regular and principal experience providing electrical services for all types of electrical equipment and apparatuses under the direction and supervision of a Maryland licensed master electrician or a similarly qualified employee of a governmental unit.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 9, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Maryland journeyman vs master electrician license

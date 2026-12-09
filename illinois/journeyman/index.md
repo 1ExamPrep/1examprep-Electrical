@@ -1,14 +1,14 @@
 ---
 title: Illinois Journeyman Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/illinois/journeyman/
-updated: 2026-12-08
+updated: 2026-12-09
 site: Pass Your Electrician Exam
 description: How to get a Illinois journeyman electrician license: required experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Illinois](https://passyourmasterelectricianexam.com/illinois/) /Journeyman
 
-Last updated December 8, 2026 5 min read
+Last updated December 9, 2026 5 min read
 
 # Illinois journeyman electrician license: requirements and exam
 
@@ -19,7 +19,7 @@ To become a journeyman electrician in Illinois, you apply through your city or c
 - The ICC National Standard Journeyman Electrician exam includes 80 multiple-choice questions.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 9, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Illinois journeyman electrician license at a glance

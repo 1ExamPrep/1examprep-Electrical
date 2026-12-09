@@ -1,7 +1,7 @@
 ---
 title: Wisconsin Master Study Guide + NEC with Tabs (2026 NEC)
 url: https://passyourmasterelectricianexam.com/wisconsin/master/2026/study-guide-nec-tabs/
-updated: 2026-12-08
+updated: 2026-12-09
 site: Pass Your Electrician Exam
 description: The 2026 Wisconsin Master Electrician Study Guide & National Electrical Code Combo with Tabs is a focused exam-preparation package for electricians studying.
 ---
@@ -28,7 +28,7 @@ The 2026 Wisconsin Master Study Guide + NEC with Tabs prepares you for the Wisco
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 8, 2026 · prices checked against the 1 Exam Prep store
+Updated December 9, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + NEC with Tabs
 
