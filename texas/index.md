@@ -1,14 +1,14 @@
 ---
 title: Texas Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/texas/
-updated: 2026-12-10
+updated: 2026-12-11
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Texas: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Texas
 
-Last updated December 10, 2026 6 min read
+Last updated December 11, 2026 6 min read
 
 # Texas electrician license: journeyman and master
 
@@ -21,7 +21,7 @@ Electrician licenses in Texas are issued through the Texas Department of Licensi
 - A Texas Master Electrician applicant must have at least 12,000 hours of on-the-job training under the supervision of a master electrician and must have held a journeyman electrician license for at least two years before taking the master electrician exam.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 10, 2026 · prices checked against the 1 Exam Prep store
+Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Texas journeyman vs master electrician license

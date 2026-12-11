@@ -1,14 +1,14 @@
 ---
 title: How to Pass the Electrician Exam: Study Plan and Exam Day
 url: https://passyourmasterelectricianexam.com/how-to-pass-the-electrician-exam/
-updated: 2026-12-10
+updated: 2026-12-11
 site: Pass Your Electrician Exam
 description: How to pass the journeyman or master electrician exam: a 6-week study plan, practice exam method, exam-day pacing and what to change if you fail.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /How to pass
 
-Last updated December 10, 2026 5 min read
+Last updated December 11, 2026 5 min read
 
 # How to pass the electrician exam
 
@@ -21,7 +21,7 @@ To pass the electrician exam, study for six to eight weeks at about 90 minutes a
 - Sit at least 2 full-length timed practice exams in the last 2 weeks.
 - On exam day, answer what you know first and leave 20 minutes for flagged questions.
 
-Updated December 10, 2026 · prices checked against the 1 Exam Prep store
+Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. How long should you study for the electrician exam?

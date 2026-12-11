@@ -1,14 +1,14 @@
 ---
 title: Montana Journeyman Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/montana/journeyman/
-updated: 2026-12-10
+updated: 2026-12-11
 site: Pass Your Electrician Exam
 description: How to get a Montana journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Montana](https://passyourmasterelectricianexam.com/montana/) /Journeyman
 
-Last updated December 10, 2026 7 min read
+Last updated December 11, 2026 7 min read
 
 # Montana journeyman electrician license: requirements and exam
 
@@ -21,7 +21,7 @@ To become a journeyman electrician in Montana, you apply through the Montana Sta
 - The required passing score for the Montana Journeyman Electrician examination is 75% correct.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 10, 2026 · prices checked against the 1 Exam Prep store
+Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Montana journeyman electrician license at a glance

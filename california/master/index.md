@@ -1,14 +1,14 @@
 ---
 title: California Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/california/master/
-updated: 2026-12-10
+updated: 2026-12-11
 site: Pass Your Electrician Exam
 description: How to get a California master electrician license: required experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[California](https://passyourmasterelectricianexam.com/california/) /Master
 
-Last updated December 10, 2026 6 min read
+Last updated December 11, 2026 6 min read
 
 # California master electrician license: requirements and exam
 
@@ -20,7 +20,7 @@ To become a master electrician in California, you apply through the California D
 - California electrician certification examinations require a minimum score of 70% to pass.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 10, 2026 · prices checked against the 1 Exam Prep store
+Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. California master electrician license at a glance

@@ -1,14 +1,14 @@
 ---
 title: Minnesota Journeyman Electrician License Requirements
 url: https://passyourmasterelectricianexam.com/minnesota/journeyman/
-updated: 2026-12-10
+updated: 2026-12-11
 site: Pass Your Electrician Exam
 description: How to get a Minnesota journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Minnesota](https://passyourmasterelectricianexam.com/minnesota/) /Journeyman
 
-Last updated December 10, 2026 6 min read
+Last updated December 11, 2026 6 min read
 
 # Minnesota journeyman electrician license: requirements and exam
 
@@ -21,7 +21,7 @@ To become a journeyman electrician in Minnesota, you apply through the Minnesota
 - The passing score for Minnesota electrical license examinations is 70%.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 10, 2026 · prices checked against the 1 Exam Prep store
+Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Minnesota journeyman electrician license at a glance

@@ -1,14 +1,14 @@
 ---
 title: North Carolina Master Electrician License Requirements
 url: https://passyourmasterelectricianexam.com/north-carolina/master/
-updated: 2026-12-10
+updated: 2026-12-11
 site: Pass Your Electrician Exam
 description: How to get a North Carolina master electrician license: required experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[North Carolina](https://passyourmasterelectricianexam.com/north-carolina/) /Master
 
-Last updated December 10, 2026 6 min read
+Last updated December 11, 2026 6 min read
 
 # North Carolina master electrician license: requirements and exam
 
@@ -19,7 +19,7 @@ To become a master electrician in North Carolina, you apply through the North Ca
 - The North Carolina Limited, Intermediate, and Unlimited electrical contracting examinations each consist of 100 multiple-choice questions.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 10, 2026 · prices checked against the 1 Exam Prep store
+Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. North Carolina master electrician license at a glance

@@ -1,7 +1,7 @@
 ---
 title: Iowa Master Study Guide + Flash Cards (2026 NEC)
 url: https://passyourmasterelectricianexam.com/iowa/master/2026/study-guide-flash-cards/
-updated: 2026-12-10
+updated: 2026-12-11
 site: Pass Your Electrician Exam
 description: Prepare for the Iowa Master Electrician exam with a structured study guide and flash card combo built for electricians who want serious practice, stronger.
 ---
@@ -28,7 +28,7 @@ The 2026 Iowa Master Study Guide + Flash Cards prepares you for the Iowa master 
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 10, 2026 · prices checked against the 1 Exam Prep store
+Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + Flash Cards
 

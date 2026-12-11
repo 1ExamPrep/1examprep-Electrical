@@ -1,7 +1,7 @@
 ---
 title: Georgia Master Ultimate Combo (2026 NEC)
 url: https://passyourmasterelectricianexam.com/georgia/master/2026/ultimate-combo/
-updated: 2026-12-10
+updated: 2026-12-11
 site: Pass Your Electrician Exam
 description: The 2026 Georgia Master Electrician Exam Prep Study Guides & Code Book Ultimate Combo is designed for electrical professionals preparing for advanced Georgia.
 ---
@@ -28,7 +28,7 @@ The 2026 Georgia Master Ultimate Combo prepares you for the Georgia master elect
 - 1 optional add-on can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 10, 2026 · prices checked against the 1 Exam Prep store
+Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Ultimate Combo
 

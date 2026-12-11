@@ -1,14 +1,14 @@
 ---
 title: New Hampshire Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/new-hampshire/
-updated: 2026-12-10
+updated: 2026-12-11
 site: Pass Your Electrician Exam
 description: How to get an electrician license in New Hampshire: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /New Hampshire
 
-Last updated December 10, 2026 6 min read
+Last updated December 11, 2026 6 min read
 
 # New Hampshire electrician license: journeyman and master
 
@@ -21,7 +21,7 @@ Electrician licenses in New Hampshire are issued through the New Hampshire Board
 - New Hampshire requires master electrician candidates to pass the journeyman examination and obtain 2,000 hours of field experience as a journeyman performing electrical installations before taking the master examination.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 10, 2026 · prices checked against the 1 Exam Prep store
+Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. New Hampshire journeyman vs master electrician license

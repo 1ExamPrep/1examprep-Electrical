@@ -1,7 +1,7 @@
 ---
 title: Georgia Master Study Guide + NEC with Tabs (2026 NEC)
 url: https://passyourmasterelectricianexam.com/georgia/master/2026/study-guide-nec-tabs/
-updated: 2026-12-10
+updated: 2026-12-11
 site: Pass Your Electrician Exam
 description: The 2026 Georgia Master Electrician Study Guide & National Electrical Code Combo with Tabs is built for electrical professionals who want a structured.
 ---
@@ -28,7 +28,7 @@ The 2026 Georgia Master Study Guide + NEC with Tabs prepares you for the Georgia
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 10, 2026 · prices checked against the 1 Exam Prep store
+Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + NEC with Tabs
 

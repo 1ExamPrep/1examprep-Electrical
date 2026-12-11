@@ -1,14 +1,14 @@
 ---
 title: Missouri Journeyman Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/missouri/journeyman/
-updated: 2026-12-10
+updated: 2026-12-11
 site: Pass Your Electrician Exam
 description: How to get a Missouri journeyman electrician license: required experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Missouri](https://passyourmasterelectricianexam.com/missouri/) /Journeyman
 
-Last updated December 10, 2026 6 min read
+Last updated December 11, 2026 6 min read
 
 # Missouri journeyman electrician license: requirements and exam
 
@@ -19,7 +19,7 @@ To become a journeyman electrician in Missouri, you apply through the Missouri O
 - The ICC National Standard Journeyman Electrician exam includes 80 multiple-choice questions.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 10, 2026 · prices checked against the 1 Exam Prep store
+Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Missouri journeyman electrician license at a glance

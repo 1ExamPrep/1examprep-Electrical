@@ -1,14 +1,14 @@
 ---
 title: Alaska Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/alaska/master/
-updated: 2026-12-10
+updated: 2026-12-11
 site: Pass Your Electrician Exam
 description: How to get a Alaska master electrician license: required experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Alaska](https://passyourmasterelectricianexam.com/alaska/) /Master
 
-Last updated December 10, 2026 6 min read
+Last updated December 11, 2026 6 min read
 
 # Alaska master electrician license: requirements and exam
 
@@ -20,7 +20,7 @@ To become a master electrician in Alaska, you apply through the Alaska Departmen
 - The current PSI candidate bulletin lists 70% as the required passing score for the Alaska Unlimited Commercial Wiring Administrator exam.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 10, 2026 · prices checked against the 1 Exam Prep store
+Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Alaska master electrician license at a glance

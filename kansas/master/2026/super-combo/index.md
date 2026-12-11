@@ -1,7 +1,7 @@
 ---
 title: Kansas Master Super Combo (2026 NEC)
 url: https://passyourmasterelectricianexam.com/kansas/master/2026/super-combo/
-updated: 2026-12-10
+updated: 2026-12-11
 site: Pass Your Electrician Exam
 description: The 2026 Kansas Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo is built for.
 ---
@@ -28,7 +28,7 @@ The 2026 Kansas Master Super Combo prepares you for the Kansas master electricia
 - 1 optional add-on can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 10, 2026 · prices checked against the 1 Exam Prep store
+Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Super Combo
 

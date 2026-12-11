@@ -1,7 +1,7 @@
 ---
 title: Journeyman Study Guide + NEC with Tabs (2026 NEC)
 url: https://passyourmasterelectricianexam.com/general/journeyman/2026/study-guide-nec-tabs/
-updated: 2026-12-10
+updated: 2026-12-11
 site: Pass Your Electrician Exam
 description: 2026 JOURNEYMAN ELECTRICIAN STUDY GUIDE & NATIONAL ELECTRICAL CODE COMBO WITH TABS (BASED ON THE 2026 NATIONAL ELECTRICAL CODE) The from 1 Exam Prep provides.
 ---
@@ -28,7 +28,7 @@ The 2026 Journeyman Study Guide + NEC with Tabs prepares you for the journeyman 
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 10, 2026 · prices checked against the 1 Exam Prep store
+Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + NEC with Tabs
 
