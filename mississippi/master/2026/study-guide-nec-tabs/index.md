@@ -1,7 +1,7 @@
 ---
 title: Mississippi Master Study Guide + NEC with Tabs (2026 NEC)
 url: https://passyourmasterelectricianexam.com/mississippi/master/2026/study-guide-nec-tabs/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: The 2026 Mississippi Master Electrician Study Guide & National Electrical Code Combo with Tabs is designed for electricians preparing for Mississippi.
 ---
@@ -28,7 +28,7 @@ The 2026 Mississippi Master Study Guide + NEC with Tabs prepares you for the Mis
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + NEC with Tabs
 
@@ -57,91 +57,12 @@ This product is a strong fit for Mississippi electricians preparing for a local 
 - **Code Navigation Practice:** The tabbed NEC helps students practice locating chapters, articles, definitions, tables, exceptions, and commonly tested electrical requirements.
 - **Master-Level Electrical Review:** The combo supports study in services, feeders, branch circuits, grounding and bonding, wiring methods, conductors, raceways, boxes, motors, transformers, lighting, safety, special occupancies, and calculations.
 
-## Exam Details
-
-Mississippi does not issue one statewide individual master electrician license in the same way some states do. Individual electrician licensing is commonly handled by local municipalities or counties. Local jurisdictions may set their own master electrician application requirements, experience documentation, exam rules, approved references, fees, insurance requirements, and renewal procedures.
-
-Electrical contractor licensing is handled through the Mississippi State Board of Contractors. Contractors performing work that falls within the Board’s licensing thresholds and classifications must follow the MSBOC application and examination process. Electrical contractor applicants may be required to pass the applicable trade examination and the Mississippi Law and Business Management examination unless a waiver or reciprocity pathway applies.
-
-The Mississippi State Board of Contractors uses PSI for contractor examinations. Candidates become eligible by completing the appropriate commercial or residential contractor application and submitting it to the Board. After the Board determines eligibility, PSI sends the candidate a confirmation notice with examination scheduling instructions. Exam eligibility is valid for a limited period, and candidates must schedule and test within the period provided by the Board and PSI.
-
-Electrical trade exam content generally focuses on NEC application, electrical theory, installation requirements, services, feeders, branch circuits, overcurrent protection, grounding and bonding, conductors, raceways, boxes, motors, transformers, lighting, signs, low-voltage systems, alarms, communication systems, safety, and practical electrical trade knowledge. Local master electrician exams may follow similar NEC-based subject areas, but the exact format and reference list depend on the issuing city or county.
-
-Students preparing with this **2026 Mississippi Master Electrician Study Guide & National Electrical Code Combo with Tabs** should study the NEC carefully while also reviewing the licensing instructions issued by the local jurisdiction or the Mississippi State Board of Contractors. The study guide helps organize technical review, while the tabbed NEC helps build the code-navigation skills needed for open book and code-based exams.
-
-## Open Book Test
-
-Mississippi electrical contractor and many local electrician examinations are commonly administered as open book exams using approved references. For contractor testing through PSI, candidates are responsible for following the current candidate bulletin and bringing only the materials allowed for their scheduled examination. Local master electrician exams may have their own reference rules, so candidates should follow the exact instructions issued by the local city, county, or testing provider.
-
-Open book testing does not make an electrical exam easy. The NEC is a large technical document, and candidates who have not practiced with the book may spend too much time searching. A strong candidate knows how to identify the topic, move to the correct article, read the rule carefully, check tables or exceptions, and apply the requirement to the question being asked.
-
-The included **National Electrical Code 2026 Paperback with Tabs** supports that preparation. Tabs can help students move more efficiently to frequently used chapters, articles, and tables during study. Students should use the tabs while practicing questions so they become familiar with the structure of the NEC, including definitions, wiring and protection, wiring methods, equipment, special occupancies, special equipment, special conditions, communication systems, and Chapter 9 tables.
-
-For exam day, candidates should bring the exact NEC edition and references allowed by the applicable Mississippi exam bulletin or local licensing authority. This product is based on the **2026 NEC**, making it useful for updated code-cycle study and long-term code development. Exam-day reference editions may vary depending on the exam and jurisdiction.
-
-## Licensing Steps
-
-The Mississippi licensing path begins with identifying which credential is needed. An individual electrician may need a local journeyman or master electrician license through a city or county. A person or business performing electrical contracting work may also need a contractor license through the Mississippi State Board of Contractors, depending on the type, value, and scope of work.
-
-For local master electrician licensing, the candidate should contact the local building department, permitting office, or electrical board where the work will be performed. Local requirements may include documented experience, prior journeyman licensing, proof of insurance, examination, license fees, renewal requirements, and compliance with local electrical ordinances.
-
-For contractor licensing through the Mississippi State Board of Contractors, the applicant submits the appropriate commercial or residential contractor application. The Board reviews the application and determines which examinations are required. Once the candidate is approved for testing, PSI sends a confirmation notice and the candidate schedules the required exam or exams.
-
-Electrical contractor applicants may be required to pass both a trade examination and the Mississippi Law and Business Management examination. The trade exam measures electrical knowledge and code application, while the business and law exam addresses contractor business practices, legal responsibilities, and project management topics. After passing the required examinations, the applicant completes any remaining licensing steps required by the Board.
-
-Students should begin preparing before the application process is complete. NEC study, calculation practice, and reference navigation take time. The **2026 Mississippi Master Electrician Study Guide** helps direct the technical review, while the tabbed NEC helps students practice locating and applying code rules more efficiently.
-
-## State Requirements
-
-Mississippi uses a combination of local electrician licensing and statewide contractor licensing. Individual journeyman and master electrician licenses are generally issued by local jurisdictions. The Mississippi State Board of Contractors licenses contractors and contractor classifications for work that falls under the Board’s requirements.
-
-Because individual electrician licensing is local, a credential issued by one city or county may not automatically authorize work in another jurisdiction. Electricians should confirm licensing, registration, permit, and inspection requirements for each area where they plan to work. Local jurisdictions may also adopt specific NEC editions or local amendments.
-
-The Mississippi State Board of Contractors regulates contractor licensing for commercial and residential contracting work within its authority. Electrical contractor applicants follow the Board’s application process, classification requirements, testing requirements, and licensing procedures. The Board determines which examinations are required for each applicant and classification.
-
-Business owners and qualifying parties should understand the difference between an individual master electrician credential and a contractor license. A local master electrician license may demonstrate individual trade qualification, while a contractor license may be required for the business to offer or perform regulated electrical contracting work. The exact requirements depend on the work, location, and licensing authority.
-
-This combo supports Mississippi master-level electrical study, NEC review, and electrical contractor exam preparation. Licensing approval, local credentials, contractor classification, renewal, permit authority, and work authorization remain under the control of the applicable Mississippi state or local licensing authority.
-
-## Reference Books
-
-- **2026 Mississippi Master Electrician Study Guide**
-A Mississippi-focused master-level electrical study guide designed to support organized review of NEC-based topics, electrical calculations, trade knowledge, code application, and exam-style preparation.
-- **National Electrical Code 2026 Paperback with Tabs**
-A tabbed paperback edition of the 2026 NEC used for updated code-cycle study, article navigation, table review, definitions, calculations, and practice locating electrical requirements efficiently.
-
 ## Exam Room Approved Books
 
 - **National Electrical Code**
 The NEC is the primary code reference commonly used for Mississippi electrical contractor and local master electrician exams. Candidates should use the NEC edition approved for their scheduled exam.
 - **Mississippi Law and Business Management Reference Materials**
 Business and law reference materials may be required for Mississippi contractor licensing exams when the applicant must pass the Law and Business Management examination.
-
-## Test Information and Study Materials
-
-Mississippi master-level electrical preparation should begin with core NEC knowledge. Students should review Article 90, Article 100 definitions, Article 110 general requirements, wiring and protection, wiring methods and materials, equipment for general use, special occupancies, special equipment, special conditions, communication systems, and Chapter 9 tables.
-
-Services, feeders, and branch circuits should receive focused attention. Students should practice service calculations, feeder sizing, branch-circuit rules, conductor ampacity, overcurrent protection, service disconnecting means, panelboard rules, and load calculation concepts. These subjects often appear in both local master electrician exams and contractor-level electrical exams.
-
-Grounding and bonding should be studied carefully. Important topics include grounding electrode systems, grounding electrode conductor sizing, bonding jumpers, equipment grounding conductors, service bonding, separately derived systems, and special grounding rules. These questions often depend on precise wording and careful code interpretation.
-
-Wiring methods and materials are also important. Students should review raceways, cables, boxes, cabinets, fittings, conduit fill, box fill, conductor protection, support rules, wet-location requirements, underground installations, pull boxes, junction boxes, and Chapter 9 table use. Many electrical exam questions require candidates to combine article requirements with table information.
-
-Motors, transformers, lighting, signs, special occupancies, and low-voltage systems should also be part of the study plan. Students should practice motor branch-circuit conductor sizing, overload protection, short-circuit and ground-fault protection, disconnecting means, transformer conductor rules, lighting outlet requirements, swimming pool rules, fire alarm systems, and communication circuit basics.
-
-Calculation practice is essential for master-level preparation. Students should work through Ohm’s Law, Watt’s Law, service load calculations, feeder calculations, branch-circuit calculations, conductor ampacity, adjustment and correction factors, conduit fill, box fill, voltage drop concepts, motor calculations, transformer calculations, grounding electrode conductor sizing, and overcurrent protection sizing. Each calculation should be practiced step by step so the student understands the process behind the answer.
-
-The **National Electrical Code 2026 Paperback with Tabs** helps students build a practical lookup routine. A strong method is to read the question, identify the subject, use the tabs to reach the likely article, locate the exact section or table, review any exceptions, and then answer. Repeating this process during study helps build familiarity with the code book and improves preparation for open book testing.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electrical students prepare with organized study materials, trade-focused review, practice-oriented preparation, and code-navigation support. The **2026 Mississippi Master Electrician Study Guide & National Electrical Code Combo with Tabs** gives students a clear set of resources for reviewing master-level electrical topics and strengthening familiarity with the NEC.
-
-Mississippi candidates may be preparing for a local master electrician credential, a municipal electrical exam, or a statewide contractor licensing process. Because requirements can depend on the local authority and the type of work being performed, students benefit from materials that strengthen the core skills used across electrical exams: code knowledge, calculation practice, reference navigation, and subject recognition.
-
-Pass Your Electrician Exam encourages students to build confidence through repetition. That means reviewing one topic at a time, answering practice questions, locating the supporting NEC section, checking calculations, and returning to weak areas until the material becomes more familiar. This approach supports a more focused preparation routine without promising a passing score, licensing approval, or any specific exam outcome.
-
-The tabbed NEC included in this combo is especially useful for study. It helps students move through the code book more efficiently, learn where major rules are located, and build the reference habits needed for open book electrical exams. The study guide helps organize the review, while the NEC helps students connect study topics to actual code language.
 
 ## Frequently asked questions
 

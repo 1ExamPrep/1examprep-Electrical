@@ -1,7 +1,7 @@
 ---
 title: Arizona Master Study Guide + Calculations + NEC (2026 NEC)
 url: https://passyourmasterelectricianexam.com/arizona/master/2026/study-guide-calculations-nec/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: The 2026 Arizona Master Electrician + Electrician Calculations Study Guides & National Electrical Code Combo is built for electricians, qualifying parties.
 ---
@@ -28,7 +28,7 @@ The 2026 Arizona Master Study Guide + Calculations + NEC prepares you for the Ar
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + Calculations + NEC
 
@@ -60,87 +60,6 @@ A study guide created for Arizona-focused advanced electrical preparation, contr
 A calculations-focused study guide designed to help students practice electrical math, load calculations, conductor sizing, voltage drop concepts, box fill, conduit fill, overcurrent protection, and other calculation-based topics.
 - **National Electrical Code 2026 Paperback**
 The 2026 NEC paperback for hands-on code study, article navigation, table review, definitions, installation requirements, and electrical code preparation.
-
-## Exam Details
-
-The Arizona Registrar of Contractors licenses and regulates contractors in Arizona. Electrical contractor applicants use AZ ROC license classification requirements to determine which examination or examinations apply to the license classification they are pursuing. The person serving as the qualifying party must complete the required examination requirements for the license application.
-
-Arizona contractor applicants may be required to complete the Arizona Statutes and Rules Exam, also called the SRE. The SRE is a computer-based course and exam provided and maintained by AZ ROC. It teaches applicable Arizona statutes and rules and tests the applicant on that material during the training. In addition to the SRE, electrical contractor applicants may also be required to pass a trade-specific examination through PSI.
-
-PSI conducts Arizona trade-specific contractor examinations for AZ ROC. The trade-specific content outlines identify the examination time limit, subject areas, number of items in each area, and reference materials for the specific exam. Arizona electrical classifications include residential and commercial electrical categories, and applicants should match their study plan to the classification they are pursuing.
-
-For the AZ ROC R-11 Electrical Residential examination, PSI lists 110 questions, a 70 percent minimum passing score, and 240 minutes of allowed testing time. The content outline includes general electrical knowledge, service feeders and branch circuits, grounding and bonding, conductors and cables, raceways and boxes, special occupancies and equipment, electrical devices, motors, low voltage, lighting, fire detection and alarm systems, safety, overcurrent protection, and photovoltaics.
-
-For the AZ ROC C-11 Electrical Commercial examination, PSI also lists 110 questions, a 70 percent minimum passing score, and 240 minutes of allowed testing time. The commercial content outline includes general electrical knowledge, service feeders and branch circuits, grounding and bonding, conductors and cables, raceways and boxes, special occupancies and equipment, devices, motors, low voltage, lighting, illuminated signs, fire detection and alarm systems, safety, overcurrent protection, and photovoltaics.
-
-## Exam Details: more detail for the Arizona Master Study Guide + Calculations + NEC
-
-Arizona applicants pursuing C-11 or CR-11 Electrical Commercial work may have a choice between the NASCLA Accredited Trade Examination for Electrical Contractors and the AZ ROC Electrical Commercial exam. Applicants pursuing R-11 Electrical Residential may have a choice between the NASCLA Accredited Trade Examination for Residential Electrical Contractors and the AZ ROC Electrical Residential exam. The exams are not identical, so candidates should prepare for the exam that matches their licensing path.
-
-## Open Book Test
-
-Arizona electrical trade examinations administered by PSI allow specified reference materials into the examination center. Candidates are responsible for bringing their own approved references. Reference materials may be highlighted, underlined, annotated, and indexed before the exam session. Candidates may not write, highlight, underline, or index references during the examination.
-
-PSI allows permanent tabs in approved references. Temporary tabs, such as removable notes or tabs that can be removed without tearing the page, are not allowed and must be removed before the exam begins. Candidates may use a silent, nonprinting, non-programmable, non-scientific calculator in the examination center.
-
-Because the exam is open book with strict reference rules, students should practice using the code book before test day. Open book does not mean easy. Candidates still need to find answers quickly, understand the question, identify the correct code section, and avoid wasting time searching through unfamiliar material. A strong preparation plan includes repeated practice using the NEC index, table structure, definitions, article layout, and calculation rules.
-
-This combo supports open-book preparation by giving students a printed 2026 NEC for code navigation practice. The included study guides help students review major electrical topics and calculation procedures while building the habit of moving through the code book efficiently. Candidates should use the reference edition listed in the PSI content outline for the specific examination they schedule.
-
-## Licensing Steps
-
-Arizona electrical contractor licensing begins with selecting the correct AZ ROC license classification. Electrical work may fall under residential, commercial, or dual classifications depending on the type of work the business intends to perform. The applicant must identify the proper classification and determine which examination requirements apply.
-
-The qualifying party must complete the examination requirements for the license classification. Depending on the classification and the applicant’s circumstances, this may include the Arizona Statutes and Rules Exam, a trade-specific electrical examination, or an approved examination option such as a NASCLA electrical exam where accepted for that classification.
-
-After the required examinations are completed, the applicant submits a completed license application to AZ ROC with the required documentation and original score report. Licensing applications are processed after examination requirements have been completed. AZ ROC’s candidate information states that the completed license application and original score report must be submitted within two years from the date of passing the examination.
-
-Applicants should organize their records before applying. Contractor licensing may involve business information, qualifying party information, examination records, financial responsibility requirements, and any documents required by AZ ROC for the selected classification. Study materials help with exam preparation, while the applicant remains responsible for completing the state licensing process for the classification being pursued.
-
-## State Requirements
-
-Arizona electrical contracting is regulated by the Arizona Registrar of Contractors. AZ ROC licenses and regulates residential and commercial contractors in the state. Electrical contractor applicants must follow the requirements for the license classification they are seeking, and the qualifying party must satisfy the examination requirements tied to that classification.
-
-Arizona’s electrical contractor classifications include residential electrical work, commercial electrical work, and combined electrical classifications. The R-11 Electrical Residential scope covers installation and repair of electrical systems for residential electrical contracting. The C-11 Electrical Commercial scope covers installation, alteration, and repair of wiring, related electrical material, and equipment used in generating, transmitting, or utilizing electrical energy under 600 volts, including related overhead and underground electrical work described in the classification scope.
-
-Applicants should understand that Arizona’s system is contractor-license focused. Individual electricians working in the field are not issued a separate statewide master electrician credential by AZ ROC. Instead, the contractor license authorizes contracting activity under the selected classification, and the qualifying party demonstrates the required knowledge and experience for the license.
-
-Arizona contractor applicants may be required to pass the SRE and a trade-specific examination. Exam requirements depend on the license classification and the applicant’s history as a qualifying party. Some exam waiver conditions may exist under AZ ROC rules, but applicants should follow the requirements tied to their own classification and application status.
-
-## Reference Books
-
-- **2026 Arizona Master Electrician Study Guide**
-A focused study resource for Arizona advanced electrical preparation, contractor-level review, NEC study, electrical trade concepts, and organized exam preparation.
-- **2026 Electrician Calculations Study Guide**
-A calculation-focused guide for electrical math practice, including common exam-prep calculation areas that help candidates improve speed, accuracy, and formula recognition.
-- **National Electrical Code 2026 Paperback**
-The 2026 edition of the NEC in paperback format for hands-on code study, article navigation, table review, definitions, installation requirements, and electrical code preparation.
-
-## Test Information and Study Materials
-
-Arizona electrical exam preparation should include code study, trade knowledge, calculations, and reference navigation. The NEC is not written like a basic textbook, so candidates need to practice using the index, article structure, tables, definitions, and cross-references. The more familiar a student becomes with the structure of the NEC, the easier it becomes to locate answers under timed conditions.
-
-The residential and commercial electrical exam outlines both place heavy emphasis on services, feeders, branch circuits, grounding and bonding, conductors, cables, raceways, boxes, overcurrent protection, and photovoltaic topics. These are major electrical categories that require both code knowledge and practical understanding. Candidates should study each topic separately, then practice mixed-topic questions to build exam readiness.
-
-Electrical calculations are a key part of serious preparation. Candidates should practice identifying the type of calculation being asked, selecting the correct formula, locating the applicable NEC table, and checking whether the answer must be rounded, adjusted, derated, or compared to a minimum or maximum code requirement. Common calculation practice areas may include branch-circuit loads, service loads, conductor ampacity, voltage drop, box fill, raceway fill, motor calculations, overcurrent protection, and equipment sizing.
-
-The 2026 Electrician Calculations Study Guide helps students focus on the math side of electrical preparation. A good calculation routine is consistent: read the question carefully, identify the topic, locate the controlling rule or table, write the formula, solve the problem, and check the result against the answer choices. Practicing this process helps reduce mistakes caused by rushing or misreading the question.
-
-The 2026 Arizona Master Electrician Study Guide supports broader review. Advanced electrical preparation often requires connecting several code sections or trade concepts in one question. A candidate may need to understand grounding, conductor sizing, equipment ratings, and installation conditions together. Organized study materials help students avoid jumping randomly through the code without a clear plan.
-
-## Test Information and Study Materials: more detail for the Arizona Master Study Guide + Calculations + NEC
-
-The National Electrical Code 2026 paperback supports repeated hands-on study. Students can use it to practice locating definitions, reviewing frequently tested articles, studying tables, and building familiarity with NEC organization. A printed NEC is also useful for developing a personal study method, including clean highlighting, careful indexing, and permanent tabs where permitted by the exam rules for the specific reference edition being used.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electrical candidates prepare with organized study guidance, trade-focused review, calculation practice, and reference navigation support. Electrical contractor exams can feel overwhelming because candidates must manage code language, electrical theory, safety rules, state requirements, and math under time pressure. A structured study routine helps turn that large amount of information into focused, manageable study sessions.
-
-This combo supports that routine by combining three useful study tools. The Arizona Master Electrician Study Guide helps students review advanced electrical topics and contractor-level knowledge. The Electrician Calculations Study Guide helps strengthen math skills and calculation confidence. The National Electrical Code paperback gives students the main code reference needed for serious electrical study and article navigation practice.
-
-Pass Your Electrician Exam’s approach focuses on realistic exam preparation. Students need to know how to read the question, locate the correct code section, understand the rule, and apply the answer within the time allowed. Study guides and code books work best when used together. This bundle helps students build a stronger relationship with the NEC while reviewing the electrical concepts that matter most for exam preparation.
-
-No study material can guarantee a passing score or licensing approval, but the right preparation tools can help candidates study with more purpose. For many electrical professionals, the biggest improvement comes from moving away from scattered studying and into a consistent plan that includes reading, code navigation, calculation practice, and review of major trade topics.
 
 ## Frequently asked questions
 

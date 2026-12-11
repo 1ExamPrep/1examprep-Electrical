@@ -1,7 +1,7 @@
 ---
 title: Massachusetts Master Study Guide + Flash Cards (2026 NEC)
 url: https://passyourmasterelectricianexam.com/massachusetts/master/2026/study-guide-flash-cards/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: The 2026 Massachusetts Master Electrician Exam Prep and Study Guide + Flash Card Combo is designed for electricians preparing for the Massachusetts Master.
 ---
@@ -28,7 +28,7 @@ The 2026 Massachusetts Master Study Guide + Flash Cards prepares you for the Mas
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + Flash Cards
 
@@ -62,92 +62,6 @@ Many experienced electricians already understand the work but still need a focus
 - **Combo Study Format:** Study guide review, practice exams, final exams, and flash cards in one preparation package.
 - **Trusted by 50k Electricians:** A practical exam-prep option for electrical professionals who want organized, trade-focused preparation.
 -
-
-## Exam Details
-
-The Massachusetts Master Electrician examination is administered through PSI for the Massachusetts Board of State Examiners of Electricians. Candidates become eligible for examination after their application and supporting documentation are approved. The master electrician licensing examination is a two-part exam.
-
-**Part 1** of the Massachusetts Master Electrician exam covers technical electrical knowledge. This part includes **80 questions** and allows **240 minutes** for completion. Candidates should expect technical review areas such as Massachusetts electrical requirements, general electrical knowledge, services, grounding and bonding, wiring methods and devices, motors, transformers, low-voltage distribution, special occupancies and equipment, overcurrent protection, lighting, and alarm systems.
-
-**Part 2** of the Massachusetts Master Electrician exam covers business and law topics. This part includes **50 questions** and allows **120 minutes** for completion. Business and law preparation may include licensing requirements, estimating and bidding, lien law, financial management, tax laws, labor laws, project management, contracts, business organization, risk management, and environmental or safety-related business topics.
-
-The passing score for each part is **70%**. Candidates must pass the required examination parts and complete the licensing process before working under the authority of a Massachusetts Master Electrician license.
-
-This outline shows why broad preparation matters. Technical electrical knowledge is essential, but Massachusetts master electrician candidates also need to prepare for the business and law portion of the exam. This combo helps support both long-form review and shorter reinforcement sessions through a study guide, flash cards, practice exams, and final exam-style preparation.
-
-## Open Book Test
-
-The Massachusetts Master Electrician exam is an **open book test** with approved references allowed during the examination. Candidates may use permitted books and legal references that comply with the examination rules. Underlining and highlighting of original text is allowed, but handwritten notes are not permitted.
-
-Open-book testing still requires serious preparation. The exam is not simply about bringing reference books into the testing room. Candidates need to know how the National Electrical Code is organized, how Massachusetts electrical requirements affect exam questions, how to locate information quickly, and how to apply the correct rule within the time allowed.
-
-This combo supports open-book preparation by combining practice exams, full final exams, and flash card review. The practice exams help you recognize what kind of topic is being tested. The final exams help you work through longer exam-style sessions. The flash cards help strengthen recall so you do not have to search for every basic concept during the test.
-
-For open-book exam preparation, candidates should practice locating answers efficiently. When a question involves wiring methods, grounding and bonding, services, feeders, branch circuits, overcurrent protection, motors, special occupancies, alarm systems, lighting, or business rules, you should be able to move toward the correct reference area without wasting time. Repetition helps build that skill.
-
-## Licensing Steps
-
-1. **Hold the required journeyman license.** A Massachusetts Master Electrician applicant must hold a Massachusetts Journeyman Electrician license and meet the required active work experience requirement.
-2. **Complete required master-level education.** Massachusetts requires 150 clock hours of classroom instruction as a prerequisite for the Master Electrician examination.
-3. **Prepare application documentation.** Candidates must provide documentation required by the Board, including experience and education records.
-4. **Apply for examination eligibility.** Candidates submit the required application materials through the licensing and examination process used by Massachusetts and PSI.
-5. **Receive approval to test.** After application approval, candidates follow PSI’s scheduling process for the required examination parts.
-6. **Study for both exam parts.** Use the study guide, flash cards, practice exams, final exams, and NEC-based review to prepare for technical electrical topics and business-law topics.
-7. **Take and pass the examination.** The Massachusetts Master Electrician exam includes a technical Part 1 and a business-law Part 2, and each part requires a passing score.
-8. **Receive the license before performing master-level work.** A candidate is considered licensed when the passing score requirements are met and the candidate has the printed photo license or temporary license issued by the Board.
-
-This product supports the exam preparation stage. It does not replace the state application process, PSI scheduling process, documentation requirements, licensing approval, or Board-issued license.
-
-## State Requirements
-
-The Massachusetts Board of State Examiners of Electricians issues electrician licenses and establishes eligibility requirements for initial licensure. A licensed Journeyman Electrician applying for the Master Electrician license examination must furnish documentary proof satisfactory to the Board showing at least **one year of experience** as the holder of a Massachusetts Journeyman Electrician license while actively engaged in electrical work.
-
-Massachusetts also requires a Master Electrician applicant to furnish documentary proof of successfully completing **150 clock hours of classroom instruction** as the required education prerequisite for the Master Electrician examination. The master-level education requirement includes advanced electrical learning objectives such as plan review and calculations, advanced AC theory, advanced code calculations, branch circuit, feeder and service topics, emergency systems, health-care electrical topics, hazardous locations, and applicable Massachusetts General Laws.
-
-Massachusetts electrical licensing includes several categories, including Master Electrician, Journeyman Electrician, Systems Contractor, and Systems Technician. The Master Electrician credential allows qualified individuals to operate at the master level after meeting state requirements, passing the examination, and receiving the license from the Board.
-
-Massachusetts also provides a licensure without examination pathway for certain applicants licensed in another jurisdiction when the Board determines that the other jurisdiction’s standards are substantially the same and the jurisdiction has a written reciprocity agreement with the Commonwealth. Reciprocity is handled through the Board’s licensing process and is separate from standard examination preparation.
-
-Licensed electricians must follow Massachusetts licensing rules, electrical code requirements, renewal requirements, and continuing education obligations. Master Electricians should also understand business licensing requirements when operating through a company, corporation, partnership, limited liability company, or limited liability partnership.
-
-## Reference Books
-
-- **NFPA 70 - National Electrical Code**
-The National Electrical Code is the primary electrical code reference for wiring and protection, services, feeders, branch circuits, grounding and bonding, wiring methods, equipment, special occupancies, special equipment, motors, transformers, lighting, alarms, and related installation requirements.
-- **Massachusetts Electrical Code, 527 CMR 12.00**
-The Massachusetts Electrical Code contains state electrical requirements and amendments that apply to electrical installations in Massachusetts.
-- **Massachusetts General Laws Applicable to Electrical Examination Questions**
-Massachusetts legal references support the business, licensing, regulatory, and state-law content that may appear on the examination.
-
-## Test Information and Study Materials
-
-The Massachusetts Master Electrician exam requires preparation across technical electrical topics and business-law topics. Candidates should study general electrical knowledge, services, grounding and bonding, wiring methods, motors, transformers, low-voltage distribution, special occupancies and equipment, overcurrent protection, lighting, alarm systems, Massachusetts code requirements, and applicable laws and regulations.
-
-The technical portion requires strong code knowledge and practical electrical understanding. Candidates should be comfortable identifying the topic being tested, locating the correct reference area, applying the rule accurately, and working through calculations with care. Services, feeders, branch circuits, grounding and bonding, overcurrent protection, and wiring methods are especially important because they appear throughout electrical exam preparation.
-
-The business and law portion requires a different study approach. Candidates should review licensing responsibilities, estimating, bidding, lien law, contracts, business organization, financial management, project management, labor law, taxes, safety, and risk management. Master electricians often carry responsibility beyond technical installation work, so business and law preparation is an important part of the Massachusetts exam path.
-
-The 12 practice exams in this combo are designed to help you build familiarity with exam-style questions over time. After each practice exam, review missed questions carefully. Missed questions show where your next study session should focus. If you miss a calculation question, return to the formula or code method behind it. If you miss a wiring methods question, review the related NEC topic. If you miss a business question, return to the licensing, contract, or management concept being tested.
-
-The 2 full final exams are best used after completing a broader review of the guide and flash cards. Treat each final exam as a readiness checkpoint. Work through the questions in a focused setting, monitor your pacing, and review the results afterward. This helps you identify whether you are ready for longer testing conditions and where final review time should go.
-
-## Test Information and Study Materials: more detail for the Massachusetts Master Study Guide + Flash Cards
-
-The flash cards support active recall, which is valuable for an open-book exam. Even when reference books are allowed, stronger recall helps you save time and avoid unnecessary searching. Flash cards can help reinforce definitions, formulas, article topics, electrical symbols, theory concepts, state-specific terms, and business-law vocabulary.
-
-A strong study routine may include reviewing one exam topic, working related flash cards, taking a practice exam, reviewing missed questions, and repeating the cycle. This process helps turn scattered study into organized preparation and makes it easier to track improvement over time.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electricians prepare with organized study guidance, trade-focused review, practice-oriented materials, reference navigation support, and confidence-building structure. This combo is designed to give Massachusetts Master Electrician candidates a clearer path through exam preparation instead of relying on random review or last-minute cramming.
-
-The study guide helps organize your preparation around important electrical exam topics. The practice exams help you test your knowledge repeatedly and identify weak areas. The full final exams give you a larger checkpoint for pacing and readiness. The flash cards support active recall, which helps you review efficiently between longer study sessions.
-
-For open-book exams, Pass Your Electrician Exam’s structured approach helps candidates become more comfortable moving through code-based questions. You can practice identifying the topic, locating the right reference area, applying the rule, and managing time. These are important skills for electricians preparing for an exam that includes both technical electrical content and business-law content.
-
-Many electricians have years of field experience but still need structured exam preparation. The test requires careful reading, accurate interpretation, code familiarity, calculation accuracy, business knowledge, and the ability to recognize how a question is being asked. Pass Your Electrician Exam supports that transition by helping you practice in a format that reflects the demands of exam preparation.
-
-No exam prep product can guarantee a passing score, licensing approval, or state acceptance, but structured preparation can help you use your study time more effectively. With repeated practice, targeted review, flash card reinforcement, and final exam-style preparation, this combo helps you approach the Massachusetts Master Electrician exam with a stronger plan.
 
 ## Frequently asked questions
 

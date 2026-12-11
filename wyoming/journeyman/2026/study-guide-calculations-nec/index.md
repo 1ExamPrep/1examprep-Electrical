@@ -1,7 +1,7 @@
 ---
 title: Wyoming Journeyman Study Guide + Calculations + NEC
 url: https://passyourmasterelectricianexam.com/wyoming/journeyman/2026/study-guide-calculations-nec/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: The 2026 Wyoming Journeyman Electrician + Electrician Calculations Study Guides & National Electrical Code Combo is designed for electrical professionals.
 ---
@@ -28,7 +28,7 @@ The 2026 Wyoming Journeyman Study Guide + Calculations + NEC prepares you for th
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + Calculations + NEC
 
@@ -55,85 +55,6 @@ Open book electrical exams require more than owning a code book. Candidates need
 - **2026 Wyoming Journeyman Electrician Study Guide** for Wyoming journeyman electrician exam preparation, trade-topic review, code concepts, and licensing-focused study organization.
 - **2026 Electrician Calculations Study Guide** for electrical math, formulas, calculation practice, and exam-style problem-solving support.
 - **National Electrical Code 2026 Paperback** for NEC study, code navigation practice, table review, terminology, and professional electrical reference use.
-
-## Exam Details
-
-The Wyoming Journeyman Electrician exam is listed as an 80-question examination with a 4-hour time allowance. A score of 70% is required to pass. The exam is administered through Wyoming’s electrical licensing examination process, and candidates should receive approval or follow the required state application steps before scheduling the examination.
-
-The Wyoming Journeyman Electrician exam covers a broad range of electrical trade knowledge. Common exam areas include general knowledge, services and service equipment, feeders, branch circuits and conductors, wiring methods and materials, equipment and devices, control devices, motors and generators, and special occupancies, equipment, and conditions. These areas reflect the type of knowledge a journeyman electrician uses when planning, installing, troubleshooting, and maintaining electrical systems.
-
-For candidates preparing with this combo, the best approach is to divide study time into three major categories: code knowledge, electrical calculations, and exam pacing. Code knowledge helps candidates locate and apply electrical rules. Calculation practice helps candidates work through formula-based questions without losing time. Exam pacing helps candidates manage the 4-hour testing window and avoid spending too much time on any single question.
-
-The current Wyoming exam information identifies the National Electrical Code edition used for the exam separately from this product’s 2026 NEC-based study package. This combo includes the National Electrical Code 2026 Paperback for 2026 NEC-based study and professional reference. Candidates taking a scheduled Wyoming licensing exam should follow the state’s current exam instructions for the required code edition and approved testing materials for their specific test date.
-
-## Open Book Test
-
-The Wyoming Journeyman Electrician exam is an open book examination. Open book testing means candidates may use approved references during the exam, but it does not remove the need for preparation. Candidates still need to know how to navigate the code book efficiently, locate information quickly, and apply code requirements correctly to exam questions.
-
-Open book preparation should include regular practice with the National Electrical Code. Candidates should become familiar with the index, article layout, definitions, tables, exceptions, and common electrical topics. Important areas to practice include services, feeders, branch circuits, conductor rules, wiring methods, raceways, boxes, grounding, bonding, overcurrent protection, motors, equipment, special occupancies, and special conditions.
-
-Candidates should also practice using references under timed conditions. It is one thing to find a code section during relaxed study. It is different to locate the right information quickly during a timed exam. Regular code lookup practice helps reduce wasted time and improves confidence when working through longer or more detailed questions.
-
-The study guides included in this package are intended for preparation before the exam. The National Electrical Code 2026 Paperback is included for code study, reference navigation, and professional use. Candidates should follow Wyoming’s current exam-room rules for approved references, book condition, markings, tabs, and any additional testing instructions provided for the examination.
-
-## Licensing Steps
-
-Wyoming journeyman electrician licensing is administered through the Wyoming Department of Fire Prevention and Electrical Safety. Candidates pursuing a journeyman electrician license generally need to meet the state’s experience and education requirements, submit the required application materials, receive approval for examination, pass the journeyman electrician exam, and complete any remaining licensing steps required by the state.
-
-Wyoming journeyman electrician applicants commonly qualify through supervised electrical experience and related classroom instruction. The standard journeyman path is associated with 8,000 hours of on-the-job electrical training and 576 hours of related classroom instruction. Candidates should keep careful records of employment, apprenticeship training, classroom education, and any documents required by the licensing authority.
-
-A practical licensing path begins with organizing experience records and confirming that the correct license classification is being pursued. After the required documentation is prepared, candidates can submit the application materials through Wyoming’s licensing process. Once approved for testing, candidates can schedule the examination and begin final exam preparation.
-
-After passing the exam, applicants should complete any remaining license issuance steps required by the Wyoming Department of Fire Prevention and Electrical Safety. Candidates should also keep track of renewal requirements, continuing education rules, and license expiration dates after licensure is issued.
-
-This combo supports the study portion of the licensing process by helping candidates review Wyoming journeyman electrician trade topics, practice electrical calculations, and build familiarity with the National Electrical Code. It does not replace required work experience, state approval, or any licensing documentation required by Wyoming.
-
-## State Requirements
-
-Wyoming requires electrical licensing for individuals performing regulated electrical work. The Wyoming Department of Fire Prevention and Electrical Safety issues and manages electrical licenses, including journeyman electrician licenses, master electrician licenses, apprentice registrations, low voltage and limited technician licenses, and contractor-related electrical licenses.
-
-A Wyoming journeyman electrician candidate should be prepared to show qualifying electrical experience and education before examination approval. The journeyman electrician path is connected to hands-on electrical work experience and related classroom training. This combination of field experience and classroom instruction helps ensure that candidates have both practical installation knowledge and the technical understanding needed for journeyman-level work.
-
-Journeyman-level electrical work requires knowledge of the National Electrical Code, state rules, safe installation practices, trade terminology, electrical theory, wiring methods, conductor selection, overcurrent protection, grounding, bonding, services, feeders, branch circuits, equipment, motors, and special applications. Candidates should study both the “where to find it” side of code navigation and the “how to apply it” side of electrical judgment.
-
-Wyoming also recognizes reciprocal licensing pathways for qualifying journeyman and master electricians. Reciprocity requirements depend on the applicant’s existing license, issuing jurisdiction, and Wyoming’s current rules. Candidates using a reciprocity path should follow the state’s specific reciprocal license instructions rather than preparing under the examination path alone.
-
-Because state licensing rules and adopted code editions can change, candidates should use the official Wyoming licensing process for application submission, examination approval, renewal, and approved reference requirements. The study materials in this combo are designed to support exam preparation and professional code study.
-
-## Reference Books
-
-- **2026 Wyoming Journeyman Electrician Study Guide**
-A Wyoming-focused journeyman electrician study guide created to help candidates review exam topics, electrical trade knowledge, code concepts, licensing-related subject areas, and journeyman-level preparation material.
-- **2026 Electrician Calculations Study Guide**
-A dedicated electrical calculations study guide designed to help candidates practice formulas, electrical math, theory computations, voltage, current, resistance, power, conductor-related calculations, and load-related problem solving.
-- **National Electrical Code 2026 Paperback**
-A paperback edition of the 2026 National Electrical Code for NEC study, code navigation practice, table review, article familiarity, terminology, and professional electrical reference use.
-
-## Test Information and Study Materials
-
-The Wyoming Journeyman Electrician exam is listed as 80 questions with a 4-hour testing window and a required passing score of 70%. Candidates should prepare for an open book exam format by studying both the subject matter and the reference-navigation process. The exam may include questions based on trade knowledge, general industry practices, and National Electrical Code application.
-
-Major study areas include general electrical knowledge, services and service equipment, feeders, branch circuits and conductors, wiring methods and materials, equipment and devices, control devices, motors and generators, and special occupancies, equipment, and conditions. These topics should be reviewed in a balanced way. Wiring methods and materials, branch circuits and conductors, services, equipment, and special conditions can require careful code reading and practical trade understanding.
-
-The 2026 Electrician Calculations Study Guide helps candidates strengthen a key part of exam preparation. Electrical calculations can involve voltage, current, resistance, power, conductor sizing concepts, load calculations, voltage drop, motor-related calculations, and service or feeder problem solving. Good calculation practice includes identifying what the question is asking, writing down known values, selecting the correct formula or method, completing each step carefully, and checking whether the answer makes sense.
-
-The National Electrical Code 2026 Paperback helps candidates practice code navigation and professional reference use. Candidates should spend time learning how the NEC is organized, where common tables are located, how definitions affect code interpretation, and how article sections connect to real installation conditions. Code navigation is a skill that improves with repetition.
-
-The 2026 Wyoming Journeyman Electrician Study Guide gives candidates a focused way to review trade knowledge and exam topics. Candidates can use it to identify weak areas, build a study calendar, and reinforce important concepts. Combining the journeyman guide with the calculations guide and the NEC creates a more complete preparation routine than studying one resource alone.
-
-## Test Information and Study Materials: more detail for the Wyoming Journeyman Study Guide + Calculations + NEC
-
-A strong study routine may include daily code lookup practice, weekly calculation drills, review of missed questions, and timed practice sessions. Candidates should also practice using only the type of reference materials and markings allowed under the current testing rules. This helps make the exam environment feel more familiar and reduces the chance of relying on materials that may not be allowed in the testing room.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electrical candidates prepare with organized, trade-focused study materials designed for licensing exam preparation. This Wyoming journeyman electrician combo gives candidates a clear study foundation by combining a Wyoming-focused study guide, a dedicated electrical calculations guide, and the National Electrical Code 2026 Paperback in one package.
-
-Journeyman electrician exams require knowledge, reference navigation, calculation ability, and careful reading. Pass Your Electrician Exam supports that process by helping students study with structure, review major trade areas, practice calculation methods, and build familiarity with code-book navigation. The goal is to help candidates prepare with purpose rather than guessing which topics deserve attention.
-
-The Wyoming Journeyman Electrician Study Guide helps candidates focus on trade and licensing content. The Electrician Calculations Study Guide adds practice for math-heavy topics that can slow candidates down during testing. The NEC paperback supports regular code navigation and professional code study. Together, these materials help candidates build a steady preparation routine that supports stronger exam readiness.
-
-Pass Your Electrician Exam does not replace required work experience, apprenticeship training, state approval, or Wyoming licensing requirements. It provides practical study support through organized review, trade-focused guidance, reference navigation, calculation practice, and confidence-building study structure for candidates working toward Wyoming journeyman electrician licensure.
 
 ## Frequently asked questions
 

@@ -1,7 +1,7 @@
 ---
 title: New Jersey Master Study Guide + Flash Cards (2026 NEC)
 url: https://passyourmasterelectricianexam.com/new-jersey/master/2026/study-guide-flash-cards/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: The 2026 New Jersey Master Electrician Exam Prep and Study Guide + Flash Card Combo is designed for electricians preparing for New Jersey master-level.
 ---
@@ -28,7 +28,7 @@ The 2026 New Jersey Master Study Guide + Flash Cards prepares you for the New Je
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + Flash Cards
 
@@ -62,92 +62,6 @@ Many experienced electricians already understand the work but still need a focus
 - **Combo Study Format:** Study guide review, practice exams, final exams, and flash cards in one preparation package.
 - **Trusted by 50k Electricians:** A practical exam-prep option for electrical professionals who want organized, trade-focused preparation.
 
-## Exam Details
-
-The New Jersey Electrical Contractor Licensure Examination is administered by PSI for the New Jersey State Board of Examiners of Electrical Contractors. Candidates must receive authorization from the Board before registering for the initial examination. After approval, candidates receive an Examination Eligibility Notice with instructions for paying and scheduling the examination through PSI.
-
-New Jersey candidates must pass the **Electrical Contractor**, **Alarm Systems Electrical Contractor**, and **Business and Law** examinations to qualify for licensure as a New Jersey Electrical Contractor. Candidates taking the exam for the first time are required to take all three examinations on the same day.
-
-The **Electrical Contractor Examination** contains **100 questions**, requires a **70% passing score**, and allows **255 minutes** for completion. The scope includes contracting to install, erect, repair, or alter electrical equipment for the generation, transmission, or utilization of electrical energy.
-
-The official Electrical Contractor content outline includes:
-
-- **General Electrical Knowledge:** 10 questions
-- **Raceways and Enclosures:** 10 questions
-- **Services, Feeders, and Branch Circuits:** 10 questions
-- **Overcurrent Protection:** 5 questions
-- **Conductors and Cables:** 9 questions
-- **Grounding and Bonding:** 16 questions
-- **Equipment for General Use:** 9 questions
-- **Special Occupancies:** 5 questions
-- **Special Equipment and Conditions:** 5 questions
-- **Motors and Controls:** 12 questions
-- **Low Voltage and Communications Circuits:** 6 questions
-- **Safety:** 3 questions
-
-The **Business and Law Examination** contains **50 questions**, requires a **70% passing score**, and allows **130 minutes** for completion. Subject areas include business organization, licensing, estimating and bidding, contract management, project management, risk management, safety, labor law, financial management, tax law, and lien law.
-
-The **Alarm Systems Contractor Examination** contains **50 questions**, requires a **70% passing score**, and allows **165 minutes** for completion. Subject areas include general electrical knowledge, application of fire alarm systems, application of intrusion and security systems, installation requirements, wiring methods and materials, and special occupancies and conditions.
-
-## Exam Details: more detail for the New Jersey Master Study Guide + Flash Cards
-
-The current PSI bulletin identifies the Electrical Contractor examination as based on the 2023 National Electrical Code for code questions. This product title states that the study package is based on the 2026 National Electrical Code. Candidates should use the code edition required by the New Jersey State Board of Examiners of Electrical Contractors and PSI for the scheduled exam while using this combo for structured study, practice exams, final exams, flash card reinforcement, and NEC-focused preparation.
-
-## Open Book Test
-
-The New Jersey Electrical Contractor Examination is an **open book test**. The approved National Electrical Code reference is provided at the test center. Candidates may not use their own copy of the NEC reference book for the Electrical Contractor exam, and they may not write, highlight, underline, or index the NEC reference provided at the test center.
-
-The Business and Law examination is also open book. Candidates are responsible for bringing their own approved Business and Law reference to the examination center. Reference materials for Business and Law may be highlighted, underlined, and indexed before the examination session, but they may not be written in during the examination. Permanent tabs are allowed, while temporary tabs such as Post-it notes are not allowed.
-
-The Alarm Systems Contractor examination is open book. The NEC reference is provided at the test center, while the remaining approved alarm-system references must be brought by the candidate. Candidates must follow PSI’s rules for approved references, binding, highlighting, underlining, indexing, tabs, and prohibited loose or attached papers.
-
-Open-book testing still requires serious preparation. The exam is not simply about having a code book available. Candidates need to know how the NEC is organized, how to identify the subject being tested, how to locate the correct Article or table quickly, and how to apply the rule accurately within the time allowed.
-
-This combo supports open-book preparation by combining practice exams, full final exams, and flash card review. The practice exams help you recognize the topic being tested. The final exams help you work through longer exam-style sessions. The flash cards help strengthen recall so you do not have to search for every basic concept during the test.
-
-## Licensing Steps
-
-1. **Review the New Jersey license path.** Electrical contractor licensing is handled by the New Jersey State Board of Examiners of Electrical Contractors.
-2. **Confirm eligibility.** Applicants should confirm they meet New Jersey’s education and electrical experience requirements before applying.
-3. **Complete the Board application.** Applications must include required information, signature, photograph, supporting documents, and the required application fee.
-4. **Submit work experience certification forms.** New Jersey requires properly executed work experience certification forms from employers to support the required electrical experience.
-5. **Receive authorization to test.** Candidates must receive authorization from the Board before registering for the initial PSI examination.
-6. **Schedule the examination through PSI.** After receiving the Examination Eligibility Notice, candidates contact PSI to pay for and schedule the examination.
-7. **Prepare for all required exam portions.** Use the study guide, flash cards, practice exams, final exams, NEC review, alarm-system review, and business-law review to build readiness.
-8. **Pass the required examinations.** New Jersey requires passing the Electrical Contractor, Alarm Systems Electrical Contractor, and Business and Law examinations for Electrical Contractor licensure.
-9. **Complete final Board licensing requirements.** After passing, follow the Board’s instructions for final license issuance, business permit requirements, renewal, and compliance.
-
-This product supports the exam preparation stage. It does not replace the New Jersey Board application process, PSI scheduling process, documentation requirements, licensing approval, business permit requirements, or state-issued license.
-
-## State Requirements
-
-The New Jersey State Board of Examiners of Electrical Contractors licenses and regulates electrical contractors, registers qualified journeyman electricians, and grants exemptions from licensure to certain persons or businesses engaged in telecommunications wiring. The Board’s purpose includes protecting the health, safety, and welfare of the people of New Jersey, regulating electrical contracting, and ensuring electrical contracting is performed safely.
-
-Applicants for examination must submit a completed application with required documentation. New Jersey applicant instructions require a copy of the applicant’s high school diploma or equivalency certificate. The applicant must also provide a detailed account of experience in electrical construction and installations, including dates, employer information, and duties for a minimum of the past five years.
-
-New Jersey applicant instructions identify several experience and education pathways. An applicant may submit proof of completion of a four-year apprenticeship program approved by both a federal agency and a federally certified state agency recognized by the Board, along with at least one year of hands-on experience acceptable to the Board. An applicant with a bachelor’s degree in electrical engineering must provide proof of the degree and requires two years of practical experience in the electrical construction field.
-
-Work Experience Certification forms must be completed by as many employers as necessary to show five or more years of electrical experience. The application must be signed and notarized, and no application for examination can be reviewed unless the required experience is defined by date, work details, and properly executed work experience certification forms.
-
-New Jersey electrical contractor license holders must also maintain compliance with Board rules, business permit requirements, renewal requirements, continuing education obligations, advertising rules, and applicable electrical laws. The Board requires licensed electrical contractors to hold a valid business permit, which is renewed every three years.
-
-## Reference Books
-
-- **NFPA 70 - National Electrical Code**
-The National Electrical Code is the primary code reference for general electrical knowledge, raceways and enclosures, services, feeders, branch circuits, overcurrent protection, conductors, cables, grounding and bonding, equipment, special occupancies, special equipment, motors, controls, low voltage, communications circuits, and safety.
-- **NASCLA Contractor’s Guide to Business, Law and Project Management - New Jersey, 2nd Edition**
-This reference supports New Jersey Business and Law exam topics, including business organization, licensing, estimating and bidding, contract management, project management, risk management, safety, labor law, financial management, tax law, and lien law.
-- **NFPA 72 - National Fire Alarm and Signaling Code**
-This reference supports fire alarm, signaling, notification, installation, inspection, testing, and system-application topics on alarm-system exam preparation.
-- **NTC Yellow Book: Video Security Systems Handbook**
-This reference supports video security system concepts used for alarm and security system examination content.
-- **NTC Blue Book: Security System Design and Installation**
-This reference supports security system design, installation practices, equipment, wiring, and system application topics.
-- **NTC Blue Book - Low Voltage Systems Handbook**
-This reference supports low-voltage systems, wiring methods, device installation, communications, and alarm-system review.
-- **CCTV from Light to Pixels, 3rd Edition**
-This reference supports closed-circuit television concepts, imaging, system design, and video security topics used in alarm-system preparation.
-
 ## Exam Room Approved Books
 
 - **NFPA 70 - National Electrical Code**
@@ -164,38 +78,6 @@ Allowed for the Alarm Systems Contractor examination as an approved security sys
 Allowed for the Alarm Systems Contractor examination as an approved low-voltage systems reference.
 - **CCTV from Light to Pixels, 3rd Edition**
 Allowed for the Alarm Systems Contractor examination as an approved CCTV and video security reference.
-
-## Test Information and Study Materials
-
-The New Jersey Electrical Contractor examination requires preparation across technical electrical topics, calculation work, NEC reference use, and practical trade knowledge. Candidates should study general electrical knowledge, raceways and enclosures, services, feeders, branch circuits, overcurrent protection, conductors, cables, grounding and bonding, equipment for general use, special occupancies, special equipment and conditions, motors and controls, low voltage, communications circuits, and safety.
-
-The grounding and bonding category is especially important because it accounts for 16 questions on the Electrical Contractor examination. Candidates should spend focused study time on grounding electrode systems, bonding requirements, equipment grounding conductors, grounded conductors, service grounding, separately derived systems, and related NEC rules. Motors and controls, raceways and enclosures, services, feeders, branch circuits, and general electrical knowledge also deserve consistent review.
-
-New Jersey candidates must also prepare for the Business and Law examination. Business-law study should include licensing, estimating and bidding, contract management, project management, business organization, risk management, safety, labor law, financial management, tax law, and lien law. Electrical contractors are responsible not only for technical electrical work but also for business compliance, contracts, project operations, and licensing responsibilities.
-
-The Alarm Systems Contractor examination requires preparation in fire alarm systems, intrusion and security systems, installation requirements, wiring methods and materials, general electrical knowledge, and special occupancies and conditions. Candidates pursuing New Jersey electrical contractor licensure should not overlook the alarm systems portion because all three required examinations must be passed for licensure.
-
-The 12 practice exams in this combo are designed to help you build familiarity with exam-style questions over time. After each practice exam, review missed questions carefully. Missed questions show where your next study session should focus. If you miss a grounding question, return to the related NEC topic. If you miss a business-law question, review the contract, licensing, or management concept behind it. If you miss an alarm-system question, return to the fire alarm, security, or low-voltage reference area being tested.
-
-## Test Information and Study Materials: more detail for the New Jersey Master Study Guide + Flash Cards
-
-The 2 full final exams are best used after completing a broader review of the guide and flash cards. Treat each final exam as a readiness checkpoint. Work through the questions in a focused setting, monitor your pacing, and review the results afterward. This helps you identify whether you are ready for longer testing conditions and where final review time should go.
-
-The flash cards support active recall, which is valuable for open-book preparation. Even when references are allowed or provided, stronger recall helps you save time and avoid unnecessary searching. Flash cards can help reinforce definitions, formulas, Article topics, electrical theory concepts, business-law terms, alarm-system vocabulary, calculation methods, and exam-specific language.
-
-A strong study routine may include reviewing one subject area, working related flash cards, taking a practice exam, reviewing missed questions, and repeating the cycle. This process helps turn scattered study into organized preparation and makes it easier to track improvement over time.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electricians prepare with organized study guidance, trade-focused review, practice-oriented materials, reference navigation support, and confidence-building structure. This combo is designed to give New Jersey electrical contractor candidates a clearer path through exam preparation instead of relying on random review or last-minute cramming.
-
-The study guide helps organize your preparation around important electrical exam topics. The practice exams help you test your knowledge repeatedly and identify weak areas. The full final exams give you a larger checkpoint for pacing and readiness. The flash cards support active recall, which helps you review efficiently between longer study sessions.
-
-For open-book exams, Pass Your Electrician Exam’s structured approach helps candidates become more comfortable moving through code-based questions. You can practice identifying the topic, locating the right reference area, applying the rule, and managing time. These are important skills for electricians preparing for exams that include NEC content, business-law content, alarm-system topics, calculations, and practical trade knowledge.
-
-Many electricians have years of field experience but still need structured exam preparation. The test requires careful reading, accurate interpretation, code familiarity, calculation accuracy, reference navigation, and the ability to recognize how a question is being asked. Pass Your Electrician Exam supports that transition by helping you practice in a format that reflects the demands of electrical contractor exam preparation.
-
-No exam prep product can guarantee a passing score, licensing approval, or state acceptance, but structured preparation can help you use your study time more effectively. With repeated practice, targeted review, flash card reinforcement, and final exam-style preparation, this combo helps you approach New Jersey electrical contractor licensing with a stronger plan.
 
 ## Frequently asked questions
 

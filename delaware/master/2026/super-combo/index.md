@@ -1,7 +1,7 @@
 ---
 title: Delaware Master Super Combo (2026 NEC)
 url: https://passyourmasterelectricianexam.com/delaware/master/2026/super-combo/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: The 2026 Delaware Master Electrician Super Combo is built for electrical professionals preparing for the Delaware Master Electrician licensing examination.
 ---
@@ -28,7 +28,7 @@ The 2026 Delaware Master Super Combo prepares you for the Delaware master electr
 - 1 optional add-on can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Super Combo
 
@@ -58,85 +58,6 @@ The included 2026 NEC paperback with tabs is especially useful for study because
 - **2026 Electrician Calculations Study Guide:** A calculation-focused study resource for reviewing electrical math, formulas, code-based calculations, and problem-solving practice.
 - **National Electrical Code 2026 Paperback with Tabs:** A paperback copy of the 2026 NEC with tabs for study, reference navigation, and code familiarity during preparation.
 - **2026 Master Electrician Flash Cards:** Flash cards for quick review of important master electrician terms, formulas, code concepts, and trade knowledge.
-
-## Exam Details
-
-The Delaware Board of Electrical Examiners must approve candidates to sit for the electrical licensing examination. Delaware uses ProV as the external testing vendor for required electrical licensure examinations. After the Board approves a candidate to sit for the exam, the candidate receives examination registration information from ProV.
-
-The Delaware Master Electrician examination has 80 questions and a 3-hour time limit. A minimum score of 75% is required to pass. The test is computer-based and may be taken by scheduled appointment through available testing options identified by ProV after approval.
-
-The Delaware Master Electrician exam content outline includes general electrical knowledge, plan reading, equipment for general use, wiring and protection, wiring methods and materials, motors and controls, special conditions, special equipment, special occupancies, and communication systems. These areas reflect a broad master-level electrical knowledge base. Candidates should prepare for code lookup, trade application, calculations, plan-related questions, and practical installation concepts.
-
-The official exam breakdown lists 19 questions on general electrical knowledge, 4 questions on plan reading, 5 questions on equipment for general use, 15 questions on wiring and protection, 15 questions on wiring methods and materials, 7 questions on motors and controls, 4 questions on special conditions, 4 questions on special equipment, 4 questions on special occupancies, and 3 questions on communication systems.
-
-Because the exam includes a wide range of subjects, candidates should avoid focusing only on one area of the NEC. Services, branch circuits, raceways, conductors, grounding, bonding, boxes, overcurrent protection, motors, equipment, communication systems, and special installations can all affect exam performance. A strong preparation plan should include both content review and timed practice.
-
-## Open Book Test
-
-The Delaware electrical licensing examinations are open book and timed. Open book does not mean the exam is simple. Candidates still need to understand the question, know which reference applies, locate the correct section, interpret the rule, and answer within the time limit.
-
-ProV’s open-book reference rules allow exact book titles listed for the exam. Older or newer editions are permitted, and substitutes are allowed only when listed in the exam details. Permanent tabs, such as gummed tabs, self-adhesive tabs with printable inserts, or tab dividers for three-ring binders, are permitted. Moveable items such as repositionable tabs or Post-it notes are not permitted in reference books.
-
-Books may have highlighting and underlining in pen, but candidates may not mark in books during the test. Handwritten notes are not allowed in any portion of a reference book unless authorized by the licensing or certifying jurisdiction. Other documents, formula sheets, stickers, or additional materials may not be added, glued, or taped to a reference book unless permitted.
-
-This makes organized study especially important. Candidates should practice using the NEC before test day, learn how to move through articles and tables, and build the habit of reading code language carefully. The National Electrical Code 2026 Paperback with Tabs included in this Super Combo supports that kind of preparation by helping candidates become more comfortable with code structure and navigation.
-
-## Licensing Steps
-
-Delaware Master Electrician applicants begin through the Delaware Professional Regulation Online Services system, known as DELPROS. The Board of Electrical Examiners reviews applications and must approve candidates before they sit for the required exam.
-
-A typical pathway includes creating or logging into a DELPROS account, applying for the proper electrician license classification, submitting required documentation, waiting for Board approval to test, receiving registration information from ProV, scheduling the examination, and completing the exam. After passing, the Board office receives the official score and validates that all licensing requirements have been met before issuing the license.
-
-Master and Limited Electrician applicants must also submit proof of liability insurance of at least $300,000 when required by the state process. Passing the exam is an important step, but the license is issued only after the Board confirms that the applicant has satisfied the applicable requirements.
-
-Candidates applying by examination should follow the Delaware application instructions for the Master Electrician classification. Candidates who hold a current electrical license of the same type from another state, U.S. territory, or the District of Columbia may apply through the reciprocity path when applicable. The application route determines what documentation the applicant must submit.
-
-## State Requirements
-
-Delaware requires a professional license to perform electrical services in the state. Electrical services or electrical work are tied to activities covered by the National Electrical Code as adopted by the Delaware State Fire Commission. The Delaware Board of Electrical Examiners regulates electrician licensure through the Division of Professional Regulation.
-
-Delaware electrician license types include Master, Master Special, Limited, Limited Special, Journeyperson, Residential, and Apprentice classifications. The Master Electrician classification applies to a person licensed by the Board to plan, estimate, lay out, perform, or supervise the installation, erection, or repair of electrical conductors, ducts, raceways, conduits, machinery, apparatus, devices, or fixtures for lighting, heating, or power in any structure.
-
-Applicants may apply by examination or by reciprocity. The examination path is used when the applicant does not hold a current electrical license of the same type from another state, U.S. territory, or the District of Columbia. The reciprocity path is used when the applicant holds a current license of the same type from another qualifying jurisdiction.
-
-For examination applicants, Delaware requires proof of experience. The experience documentation depends on the type of license being requested and whether the applicant has completed a registered or approved apprenticeship program. Applicants who completed a registered or approved apprenticeship program and are applying for Master, Limited, or Special licensure submit a certificate of completion. Applicants who have not completed a registered or approved apprenticeship program submit verification of employment from each employer showing qualifying full-time experience under the supervision of an appropriate licensed electrician.
-
-## Reference Books
-
-- **National Electrical Code 2026 Paperback with Tabs**
-The 2026 NEC is included in this package for code study, article navigation, table review, definitions, installation rules, and preparation for NEC-based electrical exam questions. The tabs support faster movement through the code book during study.
-
-## Test Information and Study Materials
-
-The Delaware Master Electrician exam covers broad electrical knowledge, so a complete study routine should include reading, code lookup, calculations, repetition, and timed practice. This Super Combo gives candidates several tools to support that process. The study guide provides structured review, the calculations guide strengthens electrical math, the NEC with tabs supports code navigation, and the flash cards help reinforce key information.
-
-General electrical knowledge is a major part of the exam. Candidates should be comfortable with electrical theory, practical trade concepts, installation requirements, and safety-related code application. These questions may test direct knowledge or require candidates to connect field experience with code-based reasoning.
-
-Wiring and protection, wiring methods and materials, and equipment for general use are also important exam areas. Candidates should review conductors, cables, raceways, boxes, panels, overcurrent protection, grounding, bonding, devices, and equipment installation rules. Because these subjects appear throughout the NEC, candidates should practice finding information quickly and reading requirements with care.
-
-Motors and controls require focused preparation because motor-related questions often combine code rules, calculations, and installation knowledge. Candidates should review motor circuit conductors, overload protection, short-circuit and ground-fault protection, disconnecting means, controller requirements, and related electrical calculations.
-
-Plan reading is another tested area. Candidates should be prepared to interpret plan information, identify electrical symbols, understand layout details, and connect plan conditions to code requirements. Plan reading questions may require careful attention to details rather than simple memorization.
-
-Special conditions, special equipment, special occupancies, and communication systems can also affect the final score. These topics may not always feel as familiar as everyday wiring work, but they are part of the official exam outline. Candidates should include these areas in their study schedule instead of leaving them for last-minute review.
-
-The Electrician Calculations Study Guide is especially valuable because calculation questions can consume time during an exam. Candidates should practice formulas, load calculations, conductor sizing, voltage drop concepts, motor calculations, transformer calculations, amperage, wattage, resistance, and related math skills. The goal is to recognize the type of problem quickly, set up the calculation correctly, and avoid preventable errors.
-
-## Test Information and Study Materials: more detail for the Delaware Master Super Combo
-
-Flash cards are useful for shorter review sessions. They help candidates review formulas, definitions, code concepts, and trade terms through repetition. This is helpful for working electricians who need flexible study tools before work, after work, or between longer study blocks.
-
-A strong exam preparation plan should include regular study sessions, repeated code navigation, calculation drills, and review of weak areas. Candidates should practice under timed conditions so they become comfortable answering questions efficiently. The open-book format rewards candidates who know their references well and can use them without wasting time.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps candidates prepare for licensing exams through organized study materials, trade-focused review, calculation support, and reference navigation practice. For Delaware Master Electrician candidates, preparation should focus on both knowledge and exam strategy. This Super Combo brings together the tools needed to build a steady and practical study routine.
-
-The Delaware Master Electrician Study Guide helps candidates focus on the major content areas listed for the exam. The Electrician Calculations Study Guide supports math and formula practice. The National Electrical Code 2026 Paperback with Tabs helps candidates become more comfortable using the code book. The Master Electrician Flash Cards add repetition, which helps reinforce important information over time.
-
-Pass Your Electrician Exam’s approach is designed to make preparation more organized. Candidates can review broad electrical concepts, work through calculations, practice code navigation, and reinforce key ideas with flash cards. This type of structure is useful for busy electricians who need a study plan that fits around work and family responsibilities.
-
-No study material can guarantee a passing score or state licensing approval, but consistent preparation can help candidates enter the exam with a stronger command of the material. By studying the exam outline, practicing calculations, using the NEC regularly, and reviewing weaker topics, candidates can build better habits and greater confidence before test day.
 
 ## Frequently asked questions
 

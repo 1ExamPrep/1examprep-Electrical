@@ -1,7 +1,7 @@
 ---
 title: Idaho Journeyman Study Guide + NEC with Tabs (2026 NEC)
 url: https://passyourmasterelectricianexam.com/idaho/journeyman/2026/study-guide-nec-tabs/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: Prepare for the Idaho journeyman electrician exam with a focused printed study combo designed for electrical code review, trade knowledge reinforcement, and.
 ---
@@ -28,7 +28,7 @@ The 2026 Idaho Journeyman Study Guide + NEC with Tabs prepares you for the Idaho
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + NEC with Tabs
 
@@ -56,85 +56,6 @@ The National Electrical Code is one of the most important resources for electric
 - **National Electrical Code 2026 Paperback with Tabs:** A 2026 NEC paperback edition with tabs to support organized study, code navigation practice, and faster access to important sections during review.
 - **Code-Based Study Support:** The tabbed NEC helps candidates practice locating definitions, wiring rules, tables, installation requirements, and electrical code provisions during study sessions.
 - **Trade-Focused Review:** The study guide supports review of journeyman-level electrical knowledge areas commonly used in licensing exam preparation.
-
-## Exam Details
-
-The Idaho Electrical Board is part of the Idaho Division of Occupational and Professional Licenses. Idaho’s Electrical Program exists to protect life, health, and property by helping ensure that electrical installations within the state comply with current safety codes and electrical standards. The licensing unit supports the regulation of electrical contractors and journeyman electricians who perform electrical work in Idaho.
-
-Initial Idaho Electrical Journeyman applicants must meet the requirements for licensure and pass the required NASCLA examination before submitting the licensure application to DOPL. Idaho’s current licensing pathway identifies two main ways to qualify for the journeyman level: completing 8,000 hours of work experience and 4 years of approved schooling, or completing 16,000 hours of work experience. After meeting the applicable pathway, the candidate registers for and passes the NASCLA exam through PSI, then applies for licensure through DOPL.
-
-Idaho electrical exams are open book. The Idaho Electrical Exam Information Bulletin states that approved books are listed in the bulletin and that candidates may highlight their books, tab different sections, and leave notes in their reference material. Loose paper in reference material is not allowed. Candidates should follow the current bulletin for the exact rules that apply to reference books, notes, tabs, identification, calculator use, and examination security.
-
-The Idaho electrical exam process is designed to measure whether a candidate has the knowledge needed to perform electrical work safely and in compliance with applicable standards. Journeyman electrician candidates should prepare for code-based questions and practical trade questions involving services, feeders, branch circuits, grounding and bonding, conductors, cables, raceways, boxes, overcurrent protection, motors, transformers, special occupancies, special equipment, and electrical calculations.
-
-This product is based on the 2026 National Electrical Code. Candidates should match their study materials to the NEC edition required for their actual exam date. Studying with the 2026 NEC helps candidates build familiarity with the code cycle reflected in this package and supports preparation for code-based electrical thinking.
-
-## Open Book Test
-
-The Idaho journeyman electrician examination is an open book test. Idaho’s electrical examination information states that all electrical license exams are open book. Candidates may highlight their book, tab different sections, and leave notes in their reference material, but loose paper in reference material is not permitted.
-
-An open book electrical exam still requires serious preparation. Having access to the NEC during the test does not mean every answer will be easy to find. Candidates must understand the structure of the code book, know the meaning of electrical terms, and recognize which article, table, exception, or requirement applies to the question. Time pressure can make code lookup difficult for candidates who have not practiced before exam day.
-
-The tabbed NEC included in this combo is designed to support code navigation practice before the exam. Tabs can help candidates move through major sections of the code book more efficiently while studying. During preparation, candidates should practice locating Article 100 definitions, wiring and protection rules, wiring methods and materials, grounding and bonding rules, service and feeder requirements, box fill and conduit fill tables, motor provisions, special occupancies, special equipment, and calculation-related tables.
-
-Open book preparation should include repeated lookup drills. Read a question, identify the subject, locate the applicable NEC section, read the code language carefully, and apply it to the facts provided. This process helps build the reference skills needed for a timed examination. It also helps candidates avoid relying only on memorized answers, which may not be enough when the same concept is tested in a different way.
-
-Candidates should also prepare their references according to the current Idaho and PSI examination rules. Permanent tabs, highlighting, and notes may be useful study tools when permitted, but candidates should avoid loose papers or unapproved materials. A properly organized NEC can make study more efficient and help reduce stress during open book preparation.
-
-## Licensing Steps
-
-The Idaho journeyman electrician licensing path begins with maintaining the proper apprentice registration and building qualifying experience. Candidates following the standard apprenticeship pathway should apply for and maintain active apprentice registration while gaining supervised electrical work experience and completing approved schooling.
-
-Idaho’s current journeyman pathway identifies 8,000 hours of work experience and 4 years of approved schooling as one qualification route. Idaho also identifies a work-experience-only pathway requiring 16,000 hours of work experience. Candidates should keep accurate records of employment, supervision, work performed, training, and schooling because documentation is central to the licensing process.
-
-After meeting the applicable experience and education pathway, the candidate registers for and passes the required NASCLA journeyman electrician examination through PSI. Examination approval, scheduling, references, and test-day rules should be handled according to the current Idaho electrical exam bulletin and PSI instructions.
-
-Once the examination is passed, the candidate applies for Electrical Journeyman licensure through the Idaho Division of Occupational and Professional Licenses. The application process requires the candidate to submit the required forms, documentation, and fees through the current DOPL process. Candidates should review the current application instructions carefully before submission because incomplete applications may delay licensure.
-
-After licensure, Idaho journeyman electricians must maintain the license according to state renewal requirements. Idaho rules require continuing education for journeymen and master electricians during the renewal cycle. Candidates should plan for continuing code education after becoming licensed because electrical codes and licensing requirements continue to evolve.
-
-## State Requirements
-
-Idaho regulates electrical licensing through the Idaho Electrical Board and the Division of Occupational and Professional Licenses. The state electrical program is built around public safety, electrical code compliance, and proper licensing for individuals and businesses performing electrical work.
-
-For initial Electrical Journeyman licensure, Idaho identifies a pathway requiring 8,000 hours of work experience and 4 years of approved schooling. Idaho also identifies an alternative pathway requiring 16,000 hours of work experience. Candidates must meet the licensure requirements and pass the required NASCLA examination before submitting the journeyman license application to DOPL.
-
-Apprentice registration is an important part of the Idaho pathway. Candidates gaining electrical work experience should register and maintain active apprentice status when required. Supervised work experience should be documented carefully because qualifying hours and training records help establish eligibility for the journeyman license.
-
-Idaho also licenses master electricians and electrical contractors. A master electrician applicant must have held an active journeyman license for the required period and pass the applicable examination before applying. Electrical contractor licensing is separate from the journeyman credential and relates to the business side of electrical contracting.
-
-Licensed Idaho journeymen and master electricians must meet continuing education requirements for renewal. Idaho rules identify continuing education that includes Idaho Electrical Code training and additional code-update, code-related, industry-related, or approved independent study hours. This helps ensure licensed electricians continue learning as code cycles, safety practices, and electrical standards change.
-
-## Reference Books
-
-- **2026 Idaho Journeyman Electrician Study Guide**
-A state-focused study guide designed to help Idaho journeyman electrician candidates review electrical concepts, code application, calculations, safety, and exam preparation topics using the 2026 NEC cycle reflected in this product.
-- **National Electrical Code 2026 Paperback with Tabs**
-The 2026 edition of NFPA 70, the National Electrical Code, in paperback format with tabs. This reference supports NEC study, code navigation practice, and review of electrical installation requirements.
-
-## Test Information and Study Materials
-
-Idaho journeyman electrician preparation should include a balanced mix of code study, trade review, calculation practice, safety review, and repeated self-testing. Candidates should review general electrical knowledge, services, feeders, branch circuits, grounding and bonding, conductors and cables, raceways and boxes, overcurrent protection, motors, transformers, special occupancies, special equipment, low-voltage concepts, and safety information.
-
-The National Electrical Code is central to electrical exam preparation because it contains the rules and structure used to support safe electrical installations. Candidates should become comfortable using Article 100 definitions, wiring and protection requirements, wiring methods and materials, equipment rules, special occupancies, special equipment, communication system provisions, and tables used for sizing, fill, adjustment, correction, and installation decisions.
-
-When studying with this combo, begin with one topic in the Idaho Journeyman Electrician Study Guide, then locate related NEC sections in the 2026 code book. This approach helps connect study guide review with actual code language. It also helps candidates practice the same thinking process they will need during an open book exam.
-
-For calculation topics, write out each step. Electrical calculations may require identifying what the question gives you, determining what the question asks for, selecting the correct table or rule, applying adjustments or corrections, and checking whether the answer should be a minimum, maximum, ampacity, rating, load, conductor size, or overcurrent device value. A written process helps improve accuracy.
-
-Timed practice is valuable because open book exams still require efficient reference use. Candidates should occasionally answer questions under time limits while using the NEC. The goal is to build a steady rhythm: read the question, identify the topic, locate the rule, verify the language, and answer with confidence.
-
-Review missed questions carefully. When an answer is wrong, return to the study guide and the NEC. Find the rule, read the surrounding language, and understand why the correct answer applies. This helps prepare for questions that test the same concept in a new way.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electrical candidates prepare with organized study guidance, trade-focused review, and practical materials designed around licensing exam preparation. This Idaho journeyman electrician study guide and NEC combo gives candidates a structured way to review electrical knowledge while becoming more comfortable using the National Electrical Code.
-
-Our preparation approach focuses on realistic study habits. Candidates need to understand electrical concepts, recognize how exam questions are written, and know how to use code references effectively. This package supports that process by pairing a focused Idaho study guide with the National Electrical Code 2026 Paperback with Tabs.
-
-The tabbed NEC supports repeated code navigation practice, which is especially useful for open book examination preparation. Candidates can use the tabs to organize review, return to important sections, and build familiarity with how the code book is structured. Over time, this can make study sessions more productive and less overwhelming.
-
-Pass Your Electrician Exam does not guarantee passing scores, licensing approval, employment outcomes, state approval, or Board approval. What this package provides is a practical preparation foundation: organized materials, code-based review support, reference navigation practice, and a study structure that helps candidates make better use of their preparation time.
 
 ## Frequently asked questions
 

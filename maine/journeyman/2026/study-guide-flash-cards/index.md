@@ -1,7 +1,7 @@
 ---
 title: Maine Journeyman Study Guide + Flash Cards (2026 NEC)
 url: https://passyourmasterelectricianexam.com/maine/journeyman/2026/study-guide-flash-cards/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: 2026 Maine Journeyman Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams + 2 Full Final Exams: Trusted by 50k Electricians The 2026.
 ---
@@ -28,7 +28,7 @@ The 2026 Maine Journeyman Study Guide + Flash Cards prepares you for the Maine j
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + Flash Cards
 
@@ -58,18 +58,6 @@ The 2026 Maine Journeyman Electrician Exam Prep and Study Guide + Flash Card Com
 - **Combo Study Format:** Study guide review, practice questions, full final exams, and flash card repetition in one preparation package.
 - **Trusted by 50k Electricians:** A practical study option for electrical professionals who want organized, trade-focused preparation.
 
-## Exam Details
-
-Maine electrician licensing is handled through the State of Maine Office of Professional and Occupational Regulation and the Electricians’ Examining Board. The Board has contracted with Prov to provide examinations for approved candidates. Candidates must submit an examination application to the Electricians’ Examining Board and receive approval before scheduling an exam appointment.
-
-The Maine Journeyman Electrician exam contains 80 questions and allows 3 hours for testing. The passing score is 70%. The exam is designed to test a candidate’s knowledge of planning, installation, repair, alteration, and maintenance of electric conductors, raceways, and equipment for light, heat, and power while employed by a Master Electrician.
-
-The published Maine Journeyman Electrician exam subject areas include General Electrical Theory and Principles, Wiring and Protection, Wiring Methods and Materials, Motors and Controls, Equipment for General Use, Special Occupancies, Special Equipment, Special Conditions, and Communication Systems.
-
-The exam outline assigns 10 questions to General Electrical Theory and Principles, 16 questions to Wiring and Protection, 16 questions to Wiring Methods and Materials, 10 questions to Motors and Controls, 10 questions to Equipment for General Use, 5 questions to Special Occupancies, 5 questions to Special Equipment, 5 questions to Special Conditions, and 3 questions to Communication Systems.
-
-This combo supports preparation for those subject areas by giving students study guide review, repeated practice exams, full final exams, and flash card review. Students can use the practice exams to build exam familiarity, the final exams to simulate longer review sessions, and the flash cards to reinforce definitions, theory, calculations, wiring methods, equipment concepts, and code-related topics between longer study blocks.
-
 ## Closed Book Test
 
 Maine electrician examinations are delivered in closed-book format unless references are specifically marked as permitted for the exam. The Maine Journeyman Electrician exam materials list references for study, but the current candidate bulletin states that electrician examinations are closed book unless the listed references are marked as permitted.
@@ -79,77 +67,6 @@ Closed-book testing requires a different kind of preparation than an open-book e
 This combo is designed to support closed-book readiness. The study guide helps students organize the content, the 12 practice exams help students test understanding, the 2 full final exams help students practice longer review sessions, and the flash cards help students build recall through repetition.
 
 Students should use the reference books, study guide, practice exams, and flash cards before exam day. During the actual exam, candidates should follow the current Prov and Maine Electricians’ Examining Board rules for identification, calculator use, testing procedures, and exam-room materials.
-
-## Licensing Steps
-
-Maine journeyman electrician licensing begins with meeting the education and experience requirements established by the Electricians’ Examining Board. A Journeyman Electrician is a licensed individual making electrical installations in the employment of a Master Electrician, Limited Electrician, or electrical company.
-
-Maine provides multiple pathways for journeyman electrician eligibility. One common pathway requires at least 8,000 hours of service as a licensed apprentice or helper and completion of a 576-hour program of study approved by the Electricians’ Examining Board or completed through an accredited institution. The 576 hours include required course areas such as Electricity I, Electricity II, Math I, Controls I, and a current National Electrical Code course, along with approved elective study.
-
-Another pathway applies to licensed apprentices who have completed an approved apprenticeship program of study and have worked at least 4,000 hours as a licensed apprentice electrician. Those candidates may qualify to sit for the journeyman examination under the Board’s requirements.
-
-Maine also recognizes certain electrical education pathways. Graduates of an accredited applied technology high school two-year electrical program may qualify with 7,000 hours of field experience under appropriate supervision and completion of a current National Electrical Code course. Graduates of a Maine community college electrical program or a vocational-electrical program of the Department of Corrections may qualify with 4,000 hours of field experience under appropriate supervision and completion of a current National Electrical Code course.
-
-After meeting the applicable education and experience requirements, candidates submit an examination application to the Electricians’ Examining Board. Board approval is required before scheduling the exam. Once approved, the candidate receives exam scheduling instructions and completes the examination through Prov.
-
-This study guide and flash card combo supports the preparation stage of the licensing process. Students can use it while completing apprenticeship training, while documenting work hours, before applying for exam approval, after receiving approval, or during final review before the scheduled exam date.
-
-## State Requirements
-
-Maine has statewide electrician licensing through the Electricians’ Examining Board under the Office of Professional and Occupational Regulation. The licensing structure includes classifications such as apprentice or helper, journeyman electrician, senior journeyman electrician, master electrician, and limited electrician classifications.
-
-For journeyman electrician applicants, Maine requirements are tied to documented electrical experience, approved education, and successful completion of the required examination. Candidates should follow the Board’s current instructions for application type, education documentation, work-hour documentation, exam approval, scheduling, licensing, renewal, and license status.
-
-Students should keep accurate records of apprentice or helper registration, qualifying work experience, approved classroom training, National Electrical Code coursework, employer documentation, and exam approval notices. The licensing process is separate from exam preparation, and applicants must complete all state forms, documentation, fees, and Board requirements for the license to be issued.
-
-This combo is an exam-prep product and does not replace the Maine application process, Board qualification review, education documentation, work-hour verification, exam registration, or state licensing requirements. It is designed to help students prepare for the electrical knowledge portion of the journeyman licensing process through organized study, practice exams, final exams, and flash card review.
-
-## Reference Books
-
-- **American Electrician’s Handbook, 17th Edition**
-A comprehensive electrical reference listed for the Maine Journeyman Electrician examination, covering electrical trade knowledge, systems, equipment, installation practices, and applied electrical concepts.
-- **Maine Electrician’s Laws and Rules**
-A Maine-specific licensing and regulatory reference listed for the Maine Journeyman Electrician examination and used to understand state electrical licensing rules and requirements.
-- **Mike Holt’s Understanding Electrical Theory for NEC Applications Textbook, 2022**
-An electrical theory reference listed for the Maine Journeyman Electrician examination, focused on electrical principles and National Electrical Code applications.
-- **NFPA 70 - National Electrical Code, 2023 Edition**
-The National Electrical Code reference listed for the Maine Journeyman Electrician examination. This combo supports NEC-based study and code-related review before exam day.
-
-## Test Information and Study Materials
-
-The 2026 Maine Journeyman Electrician Exam Prep and Study Guide + Flash Card Combo is designed to help students prepare with structure. Instead of relying on one study method, this package combines a study guide, 12 practice exams, 2 full final exams, and flash cards for repeated review.
-
-**Study guide review** helps students organize the exam content into major subject areas. Maine journeyman candidates should prepare for general electrical theory and principles, wiring and protection, wiring methods and materials, motors and controls, equipment for general use, special occupancies, special equipment, special conditions, communication systems, electrical calculations, and code-related terminology.
-
-**Practice exams** help students become more comfortable with exam-style questions. The 12 practice exams in this combo give students repeated exposure to electrical topics and help identify weak areas. Missed questions should be reviewed carefully because each mistake can point to a knowledge gap, a calculation issue, a terminology problem, or a misunderstanding of the question wording.
-
-**Full final exams** help students practice longer review sessions. The 2 full final exams can be used after completing topic review and several practice exams. Students should take these final exams in a focused setting, track time, review missed answers, and return to weaker topics before exam day.
-
-**Flash cards** support active recall. Journeyman electrician flash cards help students review definitions, calculations, electrical theory, wiring methods, conductors, materials, equipment, services, feeders, branch circuits, motors, controls, wiring and protection, special occupancies, special conditions, and communication systems in a faster format.
-
-**General electrical theory and principles** should be studied consistently because theory supports the practical side of the electrical trade. Students should review voltage, current, resistance, power, circuits, formulas, and the basic principles that appear in electrical work and exam questions.
-
-**Wiring and protection** is a major study area on the Maine Journeyman Electrician exam. Students should review overcurrent protection, grounding and bonding, conductor protection, services, feeders, branch circuits, and the relationship between code rules and safe electrical installation.
-
-## Test Information and Study Materials: more detail for the Maine Journeyman Study Guide + Flash Cards
-
-**Wiring methods and materials** also receive significant exam emphasis. Students should study conductor types, cable uses, raceway applications, box concepts, installation methods, fittings, materials, and the way code rules apply to field conditions.
-
-**Motors and controls** should receive steady attention because the Maine journeyman exam outline includes this subject area. Students should review motor circuits, control concepts, conductor sizing, overload protection, disconnecting means, and related electrical requirements.
-
-**Equipment for general use, special occupancies, special equipment, special conditions, and communication systems** can involve detailed rules and specialized knowledge. These areas should not be ignored because smaller content categories can still affect exam performance. Repeated review helps students avoid losing points on topics that may seem less familiar.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electrical students prepare with organized study tools built around practical exam preparation. This Maine Journeyman Electrician combo gives students a study guide, 12 practice exams, 2 full final exams, and flash cards so they can build a more complete and consistent review routine.
-
-Good exam preparation requires repetition and structure. Students need to review the material, practice questions, study missed answers, repeat difficult topics, and become comfortable answering exam-style questions without relying on reference lookup. This combo supports that process by giving students several ways to study. The study guide helps organize the content. The practice exams help test understanding. The final exams help students practice longer review sessions. The flash cards help keep important information fresh through active recall.
-
-Pass Your Electrician Exam’s approach is trade-focused and realistic. The goal is to help students strengthen understanding, improve study organization, and build confidence through preparation. This product does not guarantee a passing score, license approval, or exam outcome. It gives candidates a structured study path to support the work they put into preparing for Maine journeyman electrician licensing.
-
-For working electricians and apprentices, flexible study matters. Flash cards can be reviewed before work, after work, during lunch, or in short evening sessions. Practice exams can be saved for longer study periods. Final exams can be used closer to the exam date to measure progress. This makes it easier to stay consistent without relying on last-minute cramming.
-
-Students who use the combo consistently can build a stronger preparation rhythm. Review the study guide, complete practice exams, mark weak areas, use flash cards daily, and return to difficult topics until they become more familiar. That kind of organized review helps turn exam preparation into a manageable plan.
 
 ## Frequently asked questions
 

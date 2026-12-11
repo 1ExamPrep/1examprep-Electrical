@@ -1,7 +1,7 @@
 ---
 title: Mississippi Journeyman Study Guide + Flash Cards (2026 NEC)
 url: https://passyourmasterelectricianexam.com/mississippi/journeyman/2026/study-guide-flash-cards/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: 2026 Mississippi Journeyman Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams + 2 Full Final Exams: Trusted by 50k Electricians The.
 ---
@@ -28,7 +28,7 @@ The 2026 Mississippi Journeyman Study Guide + Flash Cards prepares you for the M
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + Flash Cards
 
@@ -57,101 +57,6 @@ The 2026 Mississippi Journeyman Electrician Exam Prep and Study Guide + Flash Ca
 - **Journeyman Electrician Flash Cards & Cram Sheet:** Flash cards for active recall, quick review, and daily study of electrical terms, calculations, code concepts, and trade knowledge.
 - **Combo Study Format:** Study guide review, practice questions, full final exams, and flash card repetition in one preparation package.
 - **Trusted by 50k Electricians:** A practical study option for electrical professionals who want organized, trade-focused preparation.
-
-## Exam Details
-
-Mississippi journeyman electrician exam requirements may vary by local jurisdiction because individual journeyman credentials are commonly issued at the city, county, or municipal level. Candidates should follow the instructions from the local licensing authority where they plan to work. That local authority may set the application process, experience requirements, exam approval rules, renewal requirements, accepted examination provider, local code requirements, and approved reference materials.
-
-Mississippi also has statewide contractor licensing through the Mississippi State Board of Contractors. Electrical contractor licensing is separate from many local journeyman credentials and may apply when a contractor performs work that meets state licensing thresholds or falls within a contractor classification. Contractor testing is commonly handled through PSI after eligibility is determined by the Board. Journeyman candidates should understand the difference between an individual local credential and a contractor license classification before choosing a testing path.
-
-For journeyman-level local testing, candidates may see an exam focused on NEC navigation, electrical calculations, installation requirements, grounding and bonding, services, feeders, branch circuits, wiring methods, overcurrent protection, conductors, raceways, boxes, motors, controls, equipment, lighting, safety, and general trade knowledge. The exact number of questions, time limit, passing score, and approved references should come from the local candidate bulletin, testing notice, or licensing office.
-
-Because Mississippi local jurisdictions may use different examination providers or local procedures, students should prepare broadly for journeyman-level trade knowledge instead of studying only one narrow checklist. A strong Mississippi journeyman study plan should include code structure, theory, formulas, field installation concepts, and the ability to answer multiple-choice questions accurately under time pressure.
-
-This combo supports Mississippi journeyman-level preparation by giving students study guide review, repeated practice exams, full final exams, and flash card review. The 12 practice exams help students become more familiar with exam-style questions, while the 2 full final exams provide longer review sessions. The flash cards help students review terms, calculations, code concepts, and electrical theory in shorter study blocks.
-
-## Open Book Test
-
-Mississippi electrical examinations connected to contractor testing are generally administered as open-book examinations with approved reference materials. Many local journeyman-level electrical exams are also prepared for as open-book, NEC-based exams, but candidates must follow the exact rules issued by the local Mississippi jurisdiction or testing provider administering their exam.
-
-Open book does not mean easy. Electrical candidates still need to understand the material, know how questions are written, find code information quickly, apply rules correctly, and manage time during the exam. A student who depends only on searching through the code book for every answer may struggle to complete the test within the time allowed.
-
-Open-book electrical preparation rewards reference familiarity. Students should practice using the table of contents, index, article structure, definitions, tables, exceptions, notes, and common code sections before exam day. Students should also practice calculations repeatedly so formulas, load relationships, conductor sizing concepts, grounding rules, bonding rules, voltage drop concepts, motor requirements, and overcurrent protection requirements become easier to recognize.
-
-Reference rules for Mississippi electrical testing may allow approved books with limited markings or tabs, depending on the testing provider and jurisdiction. Candidates should not bring loose papers, temporary notes, unapproved tabs, practice exams, study guides, or unauthorized materials into the testing room. The study guide, practice exams, final exams, and flash cards in this combo are preparation tools to use before test day.
-
-A strong open-book strategy includes learning where major NEC rules are located, practicing article navigation, studying tables, reviewing definitions, and using practice questions to build familiarity with how code-based questions are written. The goal is not simply to look up answers, but to understand what the question is asking and know where to confirm the answer efficiently.
-
-## Licensing Steps
-
-Mississippi journeyman electrician licensing steps depend on the local jurisdiction. Since Mississippi does not use one uniform statewide individual journeyman electrician license for every local credential, candidates should begin by identifying the city, county, municipality, local building department, or licensing office that regulates electrical work where they plan to work.
-
-A typical Mississippi journeyman-level path may include completing apprenticeship training or supervised electrical work experience, documenting qualifying work hours, submitting an application to the local licensing authority, receiving approval to test, scheduling the required examination, passing the examination, and completing any final licensing, registration, or credential steps required by that jurisdiction.
-
-Some Mississippi jurisdictions may require applicants to provide proof of experience, apprenticeship completion, employer verification, identification, application fees, examination fees, local registration, insurance, or proof of supervision. Other jurisdictions may use different requirements. Candidates should review the application packet for their exact jurisdiction before scheduling an exam.
-
-Mississippi statewide contractor licensing is a separate path. Electrical contractors performing work that falls under state contractor licensing requirements may need to apply through the Mississippi State Board of Contractors, meet Board requirements, and pass required examinations. Local journeyman credentials, local permits, and state contractor licensing can all be part of electrical compliance depending on the type of work, project value, and location.
-
-This study guide and flash card combo supports the preparation stage of the process. Students can use it while completing apprenticeship requirements, while documenting work hours, after submitting a local application, after receiving testing approval, or during final review before the scheduled exam date.
-
-## State Requirements
-
-Mississippi electrical licensing includes statewide contractor licensing and local journeyman-level credentialing. The Mississippi State Board of Contractors regulates contractor licensing for qualifying contractor work. Individual journeyman and master electrician credentials are commonly handled by cities, counties, municipalities, or local authorities.
-
-Because Mississippi journeyman requirements are local, students should confirm the exact requirements for the jurisdiction where they plan to work. Important items include the license or credential name, required work experience, apprenticeship documentation, exam provider, exam code edition, approved references, question count, time limit, passing score, renewal period, insurance requirements, local registration rules, and continuing education rules.
-
-Students should not assume that a journeyman credential from one Mississippi jurisdiction automatically applies everywhere else in the state. Some local authorities may recognize outside credentials, while others may require a separate application, local registration, additional documentation, or a separate examination.
-
-Students planning to become contractors should also understand the statewide contractor licensing path. A contractor license is not the same as a local journeyman card. A journeyman credential is typically connected to individual trade qualification under local rules, while a contractor license may allow a business to contract for certain types or values of work under state law.
-
-This combo is an exam-prep product and does not replace a Mississippi local licensing application, local board review, experience documentation, state contractor licensing requirements, exam registration, permit rules, or jurisdiction-specific requirements. It is designed to help students build journeyman-level electrical knowledge through organized study, practice exams, final exams, and flash card review.
-
-## Reference Books
-
-- **NFPA 70 - National Electrical Code**
-The primary electrical code reference used for NEC-based journeyman electrician exam preparation. Candidates should use the NEC edition adopted by the Mississippi jurisdiction or testing provider for their specific exam.
-- **Ugly’s Electrical References**
-A compact electrical reference commonly used for formulas, tables, conversions, symbols, and quick electrical information in electrical exam preparation. Candidates should follow the current jurisdiction or testing-provider reference list for the edition allowed on exam day.
-- **Local Electrical Code Amendments**
-Some Mississippi cities or counties may use local amendments, administrative rules, permit rules, or jurisdiction-specific electrical requirements. Candidates should study any local rules required by the authority administering their exam.
-- **Mississippi Contractor Licensing Materials**
-Contractor candidates should follow the Mississippi State Board of Contractors and PSI candidate instructions for contractor exam references. These materials are separate from many local journeyman credential requirements.
-
-## Test Information and Study Materials
-
-The 2026 Mississippi Journeyman Electrician Exam Prep and Study Guide + Flash Card Combo is designed to help students prepare with structure. Instead of relying on one study method, this package combines a study guide, 12 practice exams, 2 full final exams, and flash cards for repeated review.
-
-**Study guide review** helps students organize the exam content into major subject areas. Mississippi journeyman-level candidates should prepare for electrical theory, NEC navigation, wiring methods, conductors, raceways, boxes, services, feeders, branch circuits, grounding and bonding, overcurrent protection, motors, transformers, lighting, safety, special occupancies, special equipment, and local amendments when required.
-
-**Practice exams** help students become more comfortable with exam-style questions. The 12 practice exams in this combo give students repeated exposure to electrical topics and help identify weak areas. Missed questions should be reviewed carefully because each mistake can point to a knowledge gap, a calculation issue, a reference-navigation problem, or a misunderstanding of the question wording.
-
-**Full final exams** help students practice longer review sessions. The 2 full final exams can be used after completing topic review and several practice exams. Students should take these final exams in a focused setting, track time, review missed answers, and return to weaker topics before exam day.
-
-**Flash cards** support active recall. Journeyman electrician flash cards help students review definitions, calculations, electrical theory, wiring methods, conductors, materials, equipment, services, feeders, branch circuits, motors, transformers, grounding and bonding, overcurrent protection, lighting, special occupancies, and safety-related concepts in a faster format.
-
-**Electrical theory and calculations** support the practical side of the trade. Students should understand voltage, current, resistance, power, circuits, formulas, load calculations, conductor sizing concepts, motor calculations, transformer concepts, and the basic principles that appear in electrical work and exam questions.
-
-**Wiring methods and materials** should receive steady attention because these topics are central to journeyman-level electrical work. Students should study conductor types, cable uses, raceway applications, box concepts, installation methods, fittings, materials, and the way NEC rules apply to field conditions.
-
-## Test Information and Study Materials: more detail for the Mississippi Journeyman Study Guide + Flash Cards
-
-**Wiring and protection** is another important study area. Students should review overcurrent protection, grounding and bonding, conductor protection, service equipment, feeders, branch circuits, and the relationship between code rules and safe electrical installation.
-
-**Services, feeders, and branch circuits** are major exam-prep categories. Students should understand how each system is defined, how they relate to one another, and how NEC requirements affect conductor sizing, overcurrent protection, grounding, bonding, and installation decisions.
-
-**Motors, transformers, special occupancies, lighting, safety, and special equipment** should also be part of the study plan when they appear in the exam outline. Smaller categories can still affect exam performance, and repeated review helps students avoid losing points on topics they did not study thoroughly.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electrical students prepare with organized study tools built around practical exam preparation. This Mississippi Journeyman Electrician combo gives students a study guide, 12 practice exams, 2 full final exams, and flash cards so they can build a more complete and consistent review routine.
-
-Good exam preparation requires repetition and structure. Students need to review the material, practice questions, study missed answers, repeat difficult topics, and become comfortable with open-book reference use when their exam allows references. This combo supports that process by giving students several ways to study. The study guide helps organize the content. The practice exams help test understanding. The final exams help students practice longer review sessions. The flash cards help keep important information fresh through active recall.
-
-Pass Your Electrician Exam’s approach is trade-focused and realistic. The goal is to help students strengthen understanding, improve study organization, and build confidence through preparation. This product does not guarantee a passing score, license approval, local credential approval, contractor license approval, job placement, or exam outcome. It gives candidates a structured study path to support the work they put into preparing for Mississippi journeyman-level electrical exams and local licensing requirements.
-
-For working electricians and apprentices, flexible study matters. Flash cards can be reviewed before work, after work, during lunch, or in short evening sessions. Practice exams can be saved for longer study periods. Final exams can be used closer to the exam date to measure progress. This makes it easier to stay consistent without relying on last-minute cramming.
-
-Students who use the combo consistently can build a stronger preparation rhythm. Review the study guide, complete practice exams, mark weak areas, use flash cards daily, and return to difficult topics until they become more familiar. That kind of organized review helps turn exam preparation into a manageable plan.
 
 ## Frequently asked questions
 

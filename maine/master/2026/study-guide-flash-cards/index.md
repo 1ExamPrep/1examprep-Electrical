@@ -1,7 +1,7 @@
 ---
 title: Maine Master Study Guide + Flash Cards (2026 NEC)
 url: https://passyourmasterelectricianexam.com/maine/master/2026/study-guide-flash-cards/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: The 2026 Maine Master Electrician Exam Prep and Study Guide + Flash Card Combo is designed for electricians preparing for the Maine Master Electrician exam.
 ---
@@ -28,7 +28,7 @@ The 2026 Maine Master Study Guide + Flash Cards prepares you for the Maine maste
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + Flash Cards
 
@@ -64,29 +64,6 @@ This product is ideal for candidates who want a clear, organized way to prepare 
 - **Combo Study Format:** Study guide review, practice exams, final exams, and flash cards in one preparation package.
 - **Trusted by 50k Electricians:** A practical exam-prep option for electrical professionals who want organized, trade-focused preparation.
 
-## Exam Details
-
-The Maine Master Electrician exam is administered through Prov after a candidate receives approval from the Maine Electricians’ Examining Board. Candidates must submit an examination application to the Board and receive approval before scheduling the exam. Once approved, the candidate receives exam scheduling instructions.
-
-The Maine Master Electrician exam contains **100 questions** and allows **4 hours** for completion. The exam is designed for individuals who have the knowledge and skills to install, repair, alter, add to, or change electrical wires, fixtures, appliances, apparatus, raceways, conduit, and related electrical equipment in compliance with applicable plans, specifications, codes, laws, and regulations.
-
-The official subject-area breakdown for the Maine Master Electrician exam includes:
-
-- **General Electrical Knowledge:** 15 questions
-- **Communication Systems:** 2 questions
-- **Equipment for General Use:** 15 questions
-- **Service Feeders and Branch Circuits:** 4 questions
-- **Motors & Controls:** 4 questions
-- **Special Conditions:** 4 questions
-- **Special Equipment:** 7 questions
-- **Special Occupancies:** 6 questions
-- **Wiring & Protection:** 19 questions
-- **Wiring Methods & Materials:** 24 questions
-
-This outline shows why broad preparation matters. Wiring methods and materials, wiring and protection, general electrical knowledge, and equipment for general use make up a major portion of the exam, but the smaller subject areas still matter. Candidates should review every category rather than focusing only on familiar field topics.
-
-The 12 practice exams in this combo help you work through multiple subject areas repeatedly. The 2 full final exams help you bring the material together in a more complete exam-style format. The flash cards help reinforce recall so that important definitions, concepts, and calculations stay fresh throughout your preparation.
-
 ## Closed Book Test
 
 The Maine Master Electrician exam is delivered in a **closed book format**. Maine’s electrician examinations are closed book unless references are specifically marked as permitted. For the Maine Master Electrician exam, the listed references are study references and are not marked as permitted exam-room books.
@@ -96,68 +73,6 @@ Closed-book preparation requires a different study strategy than open-book code 
 For a closed-book exam, practice should focus on understanding the topic behind each question. When you miss a question, do not only memorize the answer. Identify the subject area, review the related concept, and then test yourself again later. This helps build long-term recall instead of short-term guessing.
 
 The practice exams help you train under exam-style conditions. The full final exams help you check whether you can work through a larger question set with consistent focus. Flash card review helps reinforce important facts, terms, formulas, and trade knowledge between longer study sessions. Together, these tools help you prepare for the demands of a closed-book master electrician exam.
-
-## Licensing Steps
-
-1. **Review Maine’s Master Electrician requirements.** Candidates should confirm that they meet the education and experience requirements for the license before applying for examination approval.
-2. **Submit an examination application to the Maine Electricians’ Examining Board.** Candidates must receive Board approval before scheduling the exam.
-3. **Receive exam approval.** Once approved, the candidate receives an exam approval notice with procedures for scheduling the exam appointment.
-4. **Schedule the exam with Prov.** Maine’s professional licensing exams are administered through Prov, and candidates follow Prov’s scheduling process after Board approval.
-5. **Prepare using structured study materials.** Use the study guide, flash cards, practice exams, and full final exams to review the exam outline and strengthen closed-book recall.
-6. **Take and pass the required exam.** Passing the exam demonstrates competency for the exam portion of the licensing process.
-7. **Complete the license application process.** Licensing is handled through the Maine Electricians’ Examining Board and the Office of Professional and Occupational Regulation.
-8. **Maintain the license after approval.** Maine Master Electrician licenses renew every two years based on the first licensure date, and renewal includes continuing education requirements.
-
-This product supports the exam preparation stage. It is not a license application, approval service, or substitute for the state licensing process. Candidates are responsible for meeting Maine’s requirements and following Board instructions.
-
-## State Requirements
-
-The Maine Electricians’ Examining Board issues licenses to qualified individuals, including Master Electricians, Journeyman Electricians, Limited Electricians, Apprentices, Journeyman-in-Training Electricians, and Helpers. A Master Electrician is a qualified individual engaging in, or about to engage in, the business of installing electrical wires, conduits, apparatus, fixtures, and other electrical equipment.
-
-For the Master Electrician examination pathway, Maine requires at least **4,000 hours of service as a journeyman electrician** or at least **12,000 hours of experience in electrical installations**, along with completion of a program of study comprising **576 hours**. The listed program of study includes 45-hour courses in Electricity I, Electricity II, Electronics I, Math I, Controls I, Controls II, Motors, Blueprint Reading/Drafting, Transformers, a current National Electrical Code course, and 126 hours of degree-related courses approved by the Electricians’ Examining Board or from an accredited institution.
-
-Maine also recognizes reciprocity for certain applicants. The Electricians’ Examining Board may issue a license to a person who files a sworn application, is licensed by another state or territory with a reciprocity agreement with Maine, has passed a written examination from the reciprocating state, and has been actively engaged in work as an electrician for a minimum of six years. Maine currently identifies reciprocity agreements for Master Electricians with New Hampshire and Vermont.
-
-The Master Electrician license fee is **$150.00**, and the SBI Report fee is **$21.00**. The license term is two years from the date of first licensure. Renewal requires a 15-hour current National Electrical Code course as adopted by the Board.
-
-## Reference Books
-
-- **American Electrician's Handbook, 17th Edition**
-A comprehensive electrical reference covering electrical theory, systems, equipment, wiring methods, installation practices, calculations, and practical electrical trade knowledge.
-- **Maine Laws and Rules, 2023**
-Maine-specific laws and rules from the State of Maine Department of Professional and Financial Regulation that support state licensing and regulatory knowledge.
-- **Mike Holt's Illustrated Guide to Basic Electrical Theory, 2007**
-An electrical theory reference covering foundational principles, calculations, and concepts used in electrical training and exam preparation.
-- **NFPA 70 - National Electrical Code 2026**
-The National Electrical Code reference listed for the Maine Master Electrician exam bulletin, covering electrical installation requirements, wiring and protection, equipment rules, special occupancies, services, feeders, branch circuits, and related code topics.
-
-## Test Information and Study Materials
-
-The Maine Master Electrician exam emphasizes both practical electrical knowledge and code-based understanding. Because the test is closed book, candidates should study with a focus on retention, comprehension, and repeated practice. This combo supports that approach by combining a study guide, flash cards, practice exams, and full final exams.
-
-Start by reviewing the major categories listed in the exam outline. Wiring methods and materials, wiring and protection, general electrical knowledge, and equipment for general use are high-value areas because they account for a large number of questions. Candidates should also study communication systems, service feeders and branch circuits, motors and controls, special conditions, special equipment, and special occupancies.
-
-The 12 practice exams help you become familiar with exam-style wording and subject variety. After each practice exam, review your missed questions carefully. A missed question is a useful study signal. It tells you which topic needs more attention and helps guide your next review session.
-
-The 2 full final exams are best used after you have completed a wider review. Treat each final exam as a full readiness checkpoint. Work through the exam in a focused setting, track your pacing, and review the results afterward. This helps you understand whether you are ready for longer testing conditions and where final review time should go.
-
-The flash cards help strengthen closed-book recall. Use them daily in short sessions. Focus first on cards that feel difficult, then rotate them back into your regular review. This keeps weaker topics active and helps prevent knowledge gaps from carrying into the exam.
-
-A strong preparation routine may include studying one subject area, reviewing flash cards, taking a practice exam, reviewing missed questions, and then returning to the study guide for targeted review. Repeating this cycle helps turn scattered study into a more organized exam-preparation plan.
-
-This product title states that the study package is based on the 2026 National Electrical Code. Candidates should use the code basis required by their exam approval and licensing pathway while using this combo for structured review, practice exams, final exams, and flash card reinforcement.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electricians prepare with organized study guidance, trade-focused review, practice-oriented materials, and confidence-building structure. This combo is designed to give Maine Master Electrician candidates a clearer path through exam preparation instead of relying on random review or last-minute cramming.
-
-The study guide helps organize your review around important electrical exam topics. The practice exams help you test your knowledge repeatedly and identify weak areas. The full final exams give you a larger checkpoint for readiness. The flash cards support active recall, which is especially important for a closed-book exam.
-
-Many electricians have years of field experience but still need structured exam preparation. The test requires careful reading, strong memory, accurate application of electrical rules, and the ability to recognize how a question is being asked. Pass Your Electrician Exam supports that transition by helping you study in a way that matches exam demands.
-
-This package is practical for working electricians because it supports both long and short study sessions. You can sit down for a full practice exam when you have time, or use flash cards when you only have a few minutes. That flexibility makes it easier to stay consistent.
-
-No exam prep product can guarantee a passing score, licensing approval, or state acceptance, but structured preparation can help you use your study time more effectively. With repeated practice, targeted review, and active recall, this combo helps you prepare with a stronger plan and a more confident approach.
 
 ## Frequently asked questions
 

@@ -1,14 +1,14 @@
 ---
 title: Nebraska Journeyman Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/nebraska/journeyman/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: How to get a Nebraska journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Nebraska](https://passyourmasterelectricianexam.com/nebraska/) /Journeyman
 
-Last updated December 9, 2026 6 min read
+Last updated December 10, 2026 6 min read
 
 # Nebraska journeyman electrician license: requirements and exam
 
@@ -21,7 +21,7 @@ To become a journeyman electrician in Nebraska, you apply through the Nebraska S
 - The Nebraska Journeyman Electrician exam is commonly listed with a required passing score of 70%.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Nebraska journeyman electrician license at a glance

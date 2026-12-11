@@ -1,7 +1,7 @@
 ---
 title: Journeyman Study Guide + Calculations + NEC (2026 NEC)
 url: https://passyourmasterelectricianexam.com/general/journeyman/2026/study-guide-calculations-nec/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: 2026 JOURNEYMAN ELECTRICIAN & ELECTRICIAN CALCULATIONS STUDY GUIDES & NATIONAL ELECTRICAL CODE COMBO (BASED ON 2026 NATIONAL ELECTRICAL CODE) The 2026.
 ---
@@ -28,7 +28,7 @@ The 2026 Journeyman Study Guide + Calculations + NEC prepares you for the journe
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + Calculations + NEC
 

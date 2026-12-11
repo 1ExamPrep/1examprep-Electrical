@@ -1,14 +1,14 @@
 ---
 title: Arkansas Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/arkansas/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Arkansas: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Arkansas
 
-Last updated December 9, 2026 5 min read
+Last updated December 10, 2026 5 min read
 
 # Arkansas electrician license: journeyman and master
 
@@ -20,7 +20,7 @@ Electrician licenses in Arkansas are issued through the Arkansas Board of Electr
 - Arkansas journeyman electrician applicants generally need four years, or 8,000 hours, of electrical work experience, or a four-year combination of board-approved training and experience.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Arkansas journeyman vs master electrician license

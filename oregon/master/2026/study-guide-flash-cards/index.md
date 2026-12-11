@@ -1,7 +1,7 @@
 ---
 title: Oregon Master Study Guide + Flash Cards (2026 NEC)
 url: https://passyourmasterelectricianexam.com/oregon/master/2026/study-guide-flash-cards/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: The 2026 Oregon Master Electrician Exam Prep and Study Guide + Flash Card Combo is designed for electricians preparing for Oregon master-level electrical.
 ---
@@ -28,7 +28,7 @@ The 2026 Oregon Master Study Guide + Flash Cards prepares you for the Oregon mas
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + Flash Cards
 
@@ -62,75 +62,6 @@ Oregon electrician licensing is administered by the Oregon Building Codes Divisi
 - **Combo Study Format:** Study guide review, practice exams, final exams, and flash cards in one preparation package.
 - **Trusted by 50k Electricians:** A practical exam-prep option for electrical professionals who want organized, trade-focused preparation.
 
-## Exam Details
-
-Oregon electrical licensing examinations are administered through the Oregon Building Codes Division process. Candidates first apply for the license, submit work history and required documentation, and receive a letter of authorization after the application is approved. The authorization letter provides instructions for scheduling the licensing exam.
-
-For Oregon master-level preparation, candidates commonly prepare for the **General Supervising Electrician** examination. Oregon’s supervising electrician exam preparation includes the National Electrical Code, Oregon Electrical Specialty Code amendments, Oregon Revised Statutes Chapter 479, Oregon Administrative Rules Division 918, electrical theory, electrical calculations, and advanced code application.
-
-The General Supervising Electrician examination includes code lookup and calculation-based content. Candidates should prepare for questions that require fast reference navigation, accurate interpretation of Oregon amendments, and the ability to apply NEC requirements to practical electrical scenarios. Preparation should also include state licensing rules, Oregon wiring standards, and the responsibilities of supervising electricians.
-
-Oregon’s currently adopted Oregon Electrical Specialty Code is based on the 2023 National Electrical Code, with Oregon amendments. This product title states that the study package is based on the 2026 National Electrical Code. Candidates should use the code edition required by the Oregon Building Codes Division for the scheduled exam while using this combo for structured review, practice exams, final exams, flash card reinforcement, and NEC-focused preparation.
-
-The 12 practice exams in this combo help you train across multiple subject areas repeatedly. The 2 full final exams help you bring the material together in a longer exam-style format. The flash cards help reinforce definitions, formulas, concepts, and code ideas so you can build stronger recall before test day.
-
-## Open Book Test
-
-The Oregon master-level electrical licensing exam is an **open book test**. Oregon allows candidates sitting for electrical licensing examinations to use approved materials during the exam. Approved materials include the National Electrical Code/NFPA 70 with Oregon amendments, the National Electrical Code Handbook, Oregon Revised Statutes Chapter 479, Oregon Administrative Rules Division 918, American Electrician’s Handbook, Electrical Black Book, Ugly’s Electrical References, Ferm’s Fast Finder Index, Tom Henry’s Key Word Index, and a silent, nonprinting, nonprogrammable calculator.
-
-Oregon allows approved published materials to include tabs and personal handwritten or printed notes within the margins of approved materials. Practice tests and class prep materials are not allowed in the examination room. Materials that are not on the approved list may be removed by the proctor.
-
-Open-book testing still requires serious preparation. The exam is not simply about bringing references into the room. Candidates need to understand how the NEC is organized, how Oregon amendments modify code application, how Oregon statutes and rules apply to licensing and electrical work, and how to locate the correct rule within the time allowed.
-
-This combo supports open-book preparation by combining practice exams, full final exams, and flash card review. The practice exams help you recognize the subject area being tested. The final exams help you work through longer exam-style sessions. The flash cards help strengthen recall so you do not have to search for every basic concept during the test.
-
-## Licensing Steps
-
-1. **Confirm the Oregon license classification.** Candidates preparing for master-level Oregon electrical work commonly review the General Supervising Electrician license path.
-2. **Review Oregon Building Codes Division requirements.** Oregon electrical licensing is administered by the Building Codes Division.
-3. **Document qualifying work history.** Candidates must complete work history and submit experience verification forms for each employer as required by the division.
-4. **Apply for the license.** Submit the required Oregon electrical license application, applicant affidavit, preferred exam location, and supporting documentation.
-5. **Receive authorization to test.** After the application is received and approved, the division mails a letter of authorization with instructions for scheduling the licensing exam.
-6. **Prepare with structured study materials.** Use the study guide, flash cards, 12 practice exams, 2 full final exams, NEC review, Oregon amendments, Oregon Revised Statutes, and Oregon Administrative Rules to build readiness.
-7. **Take the licensing exam.** Follow the testing instructions, approved-material rules, and examination procedures provided through the Oregon Building Codes Division process.
-8. **Receive results and license issuance.** After the exam is completed, results are mailed, and passing candidates receive their license through the Oregon Building Codes Division.
-9. **Maintain the license.** Licensed electricians must follow Oregon renewal, continuing education, code update, supervision, and compliance requirements.
-
-This product supports the exam preparation stage. It does not replace the Oregon Building Codes Division application process, required experience verification, examination authorization, licensing approval, or state-issued license.
-
-## State Requirements
-
-Oregon electrical licensing is regulated by the Oregon Building Codes Division. The division issues individual electrical licenses and provides the application and examination process for electrical license classifications. Candidates must apply, submit required documentation, and receive approval before scheduling an electrical licensing exam.
-
-Oregon’s General Supervising Electrician license is the advanced individual electrical credential commonly compared to a master electrician license. Oregon rules require qualifying experience for the General Supervising Electrician path. A candidate may qualify by being currently licensed as an Oregon journeyman electrician and providing verification of additional on-the-job journeyman experience, or by meeting equivalent requirements under Oregon rules.
-
-Oregon rules identify qualifying journeyman-level experience as at least **8,000 hours** of work experience with sufficient minimum hours in required categories. For non-journeyman applicants relying on equivalent experience, Oregon rules also require additional qualifying experience equivalent to journeyman work. Candidates should document experience carefully and use the categories required by Oregon Administrative Rules Division 282.
-
-The Oregon General Supervising Electrician plays an important role in electrical contracting and supervision. Oregon rules connect supervising electrician responsibilities to the ability to supervise, direct, control, plan, and lay out electrical work. Electrical work that requires a general supervising electrician may not continue without the proper supervising electrician being employed and designated as required by Oregon rules.
-
-Oregon also has reciprocal license agreements for General Supervising Electrician and General Journeyman Electrician classifications. Reciprocity is handled through the Oregon Building Codes Division and is separate from the standard exam-preparation path.
-
-## Reference Books
-
-- **National Electrical Code/NFPA 70 with Oregon Amendments**
-The primary electrical code reference for wiring and protection, services, feeders, branch circuits, grounding and bonding, wiring methods, conductors, raceways, equipment, special occupancies, calculations, and Oregon-amended electrical requirements.
-- **National Electrical Code Handbook**
-A code reference that supports NEC interpretation and explanation when allowed under Oregon examination guidelines.
-- **Oregon Revised Statutes Chapter 479**
-Oregon electrical law reference used for licensing, electrical safety, inspection, enforcement, and state electrical regulatory topics.
-- **Oregon Administrative Rules Division 918**
-Oregon administrative rules used for electrical licensing, supervision, inspection, code compliance, and Building Codes Division requirements.
-- **American Electrician’s Handbook**
-A comprehensive electrical reference covering theory, calculations, equipment, wiring methods, installation practices, and practical electrical trade knowledge.
-- **Electrical Black Book**
-A field reference used for electrical formulas, tables, installation information, and quick trade review.
-- **Ugly’s Electrical References**
-A compact electrical reference used for formulas, tables, conversions, symbols, calculations, and field electrical review.
-- **Ferm’s Fast Finder Index**
-An index tool designed to help candidates locate NEC topics more efficiently during code navigation.
-- **Tom Henry’s Key Word Index**
-A keyword index designed to support faster NEC lookup and topic navigation during open-book study and testing.
-
 ## Exam Room Approved Books
 
 - **National Electrical Code/NFPA 70 with Oregon Amendments**
@@ -151,36 +82,6 @@ Allowed in the examination room for formulas, tables, conversions, symbols, and 
 Allowed in the examination room as an approved NEC index tool.
 - **Tom Henry’s Key Word Index**
 Allowed in the examination room as an approved NEC keyword index.
-
-## Test Information and Study Materials
-
-Oregon master-level electrical exam preparation should include NEC review, Oregon Electrical Specialty Code amendments, Oregon statutes, Oregon administrative rules, electrical theory, and calculations. Candidates should study services, feeders, branch circuits, grounding and bonding, overcurrent protection, wiring methods, conductor sizing, raceways, boxes, equipment, motors, transformers, special occupancies, special equipment, and code definitions.
-
-Because the exam is open book, candidates should practice using references efficiently. The NEC is large, and simply owning the book is not enough. You need to know how Articles are organized, how definitions are used, how tables apply, how Oregon amendments affect the answer, and how to decide which section controls the question. Open-book exams reward candidates who combine reference familiarity with strong electrical understanding.
-
-Oregon-specific material is also important. Candidates should review Oregon Revised Statutes Chapter 479 and Oregon Administrative Rules Division 918, especially as they relate to licensing, supervising electrician responsibilities, inspections, permits, electrical work standards, and Building Codes Division requirements. State-law and rule questions can affect exam performance and should be included in the study plan.
-
-Electrical calculations deserve focused attention. Candidates should practice conductor sizing, box fill, conduit fill, service and feeder calculations, dwelling calculations, demand factors, motor calculations, transformer-related calculations, overcurrent protection relationships, grounding and bonding calculations, and voltage drop concepts. Calculation questions require careful reading, correct formulas, and step-by-step accuracy.
-
-The 12 practice exams in this combo help you build familiarity with exam-style questions over time. After each practice exam, review missed questions carefully. Missed questions show where your next study session should focus. If you miss a service or feeder question, return to the related NEC topic. If you miss an Oregon rule question, review Oregon statutes or administrative rules. If you miss a calculation question, return to the formula or code method behind it.
-
-The 2 full final exams are best used after completing a broader review of the study guide and flash cards. Treat each final exam as a readiness checkpoint. Work through the questions in a focused setting, monitor your pacing, and review the results afterward. This helps identify whether you are ready for longer testing conditions and where final review time should go.
-
-## Test Information and Study Materials: more detail for the Oregon Master Study Guide + Flash Cards
-
-The flash cards support active recall, which is valuable even for open-book testing. Strong recall helps you save time and avoid unnecessary searching. Flash cards can help reinforce definitions, formulas, Article topics, electrical theory concepts, calculation methods, Oregon licensing terms, code terms, and exam-specific language.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electricians prepare with organized study guidance, trade-focused review, practice-oriented materials, reference navigation support, and confidence-building structure. This combo is designed to give Oregon master-level electrical candidates a clearer path through exam preparation instead of relying on random review or last-minute cramming.
-
-The study guide helps organize your preparation around important electrical exam topics. The practice exams help you test your knowledge repeatedly and identify weak areas. The full final exams give you a larger checkpoint for pacing and readiness. The flash cards support active recall, which helps you review efficiently between longer study sessions.
-
-For open-book exams, Pass Your Electrician Exam’s structured approach helps candidates become more comfortable moving through code-based questions. You can practice identifying the topic, locating the right reference area, applying the rule, and managing time. These are important skills for electricians preparing for exams that include NEC content, Oregon amendments, Oregon statutes, Oregon administrative rules, calculations, and practical trade knowledge.
-
-Many electricians have years of field experience but still need structured exam preparation. The test requires careful reading, accurate interpretation, code familiarity, calculation accuracy, Oregon rule awareness, and the ability to recognize how a question is being asked. Pass Your Electrician Exam supports that transition by helping you practice in a format that reflects the demands of electrical exam preparation.
-
-No exam prep product can guarantee a passing score, licensing approval, or state acceptance, but structured preparation can help you use your study time more effectively. With repeated practice, targeted review, flash card reinforcement, and final exam-style preparation, this combo helps you approach Oregon master-level electrical exam preparation with a stronger plan.
 
 ## Frequently asked questions
 

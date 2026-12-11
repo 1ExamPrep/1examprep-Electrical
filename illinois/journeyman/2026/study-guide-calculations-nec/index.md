@@ -1,7 +1,7 @@
 ---
 title: Illinois Journeyman Study Guide + Calculations + NEC
 url: https://passyourmasterelectricianexam.com/illinois/journeyman/2026/study-guide-calculations-nec/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: The 2026 Illinois Journeyman Electrician + Electrician Calculations Study Guides & National Electrical Code Combo is designed for electricians who want a.
 ---
@@ -28,7 +28,7 @@ The 2026 Illinois Journeyman Study Guide + Calculations + NEC prepares you for t
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + Calculations + NEC
 
@@ -58,93 +58,6 @@ A focused study guide designed to support Illinois journeyman-level electrical s
 A dedicated calculations guide created to help students practice electrical math, formulas, code-based calculations, and step-by-step problem solving used in electrician exam preparation and field applications.
 - **National Electrical Code 2026 Paperback**
 The 2026 NEC paperback provides a code reference for studying electrical definitions, wiring methods, installation rules, equipment requirements, tables, and code navigation.
-
-## Exam Details
-
-Illinois does not have one statewide journeyman electrician examination. Instead, electrical licensing and examination requirements for individual electricians are commonly handled by local jurisdictions. A candidate may need to apply through a city, county, municipality, or local licensing board, depending on where the electrician plans to work.
-
-Because Illinois requirements vary by location, exam details such as question count, time limit, passing score, approved references, experience requirements, renewal rules, and application documents may be different from one jurisdiction to another. Candidates should use the instructions from the local licensing authority or testing provider for the exam they are approved to take.
-
-Many local electrical exams are based on the National Electrical Code, local electrical ordinances, and practical trade knowledge. Journeyman-level electrical candidates should be prepared for topics such as electrical theory, wiring methods, services, feeders, branch circuits, grounding and bonding, conductors, cables, raceways, boxes, overcurrent protection, motors, lighting, safety, equipment for general use, low-voltage systems, special occupancies, special equipment, and calculations.
-
-The City of Chicago uses a separate electrical licensing structure through the Department of Buildings. Chicago issues a Supervising Electrician license for individuals who have demonstrated knowledge of installing, altering, repairing, and maintaining electrical equipment and apparatus under the Chicago Electrical Code. A licensed electrical contractor in Chicago must be owned by or employ at least one licensed supervising electrician, and electrical work must be performed by or supervised by the licensed supervising electrician. This is not the same as a single statewide Illinois journeyman license, but it is one of the most recognized local electrical licensing structures in Illinois.
-
-For students using this combo, the goal is to build strong journeyman-level electrical knowledge that supports local exam preparation and practical trade development. A candidate may need to interpret a wiring method requirement, identify a grounding rule, size conductors, calculate a load, apply overcurrent protection requirements, understand service or feeder rules, or locate a requirement in the NEC. The strongest preparation plans combine trade review, NEC navigation, and repeated calculation practice.
-
-## Open Book Test
-
-Illinois does not have one statewide journeyman electrician exam, so open book rules depend on the local jurisdiction or testing provider. Some local Illinois electrical exams are open book and reference-based. For example, the Chicago Supervising Electrician Licensure Examination is listed as an open book examination, with the Chicago Electrical Code identified as the allowed reference under the testing instructions.
-
-Open book testing still requires serious preparation. A code book is only useful when the student knows how to use it. Electrical candidates need to understand the subject being tested, locate the correct article or table, read the rule carefully, and apply the requirement under timed conditions. Slow reference navigation can make even familiar electrical topics difficult during an exam.
-
-The National Electrical Code 2026 Paperback included in this combo gives students a physical code reference for building those skills during study. Students can practice locating common exam-related subjects such as conductor ampacity, wiring methods, services, feeders, branch circuits, grounding electrode systems, equipment grounding conductors, bonding jumpers, raceways, boxes, motors, overcurrent protection, lighting, special occupancies, low-voltage systems, and calculation-related provisions.
-
-Open book study should include active NEC navigation. Students should use the index, article headings, definitions, tables, notes, and exceptions while answering practice-style questions. The goal is to become comfortable using the NEC as a working reference, not simply as a book to read from front to back. A student who regularly practices finding information is better prepared to manage time during a timed reference-based exam.
-
-Exam-day rules may include requirements for book edition, tabs, highlighting, notes, calculators, identification, testing room conduct, and approved references. Illinois candidates should prepare their materials according to the rules for the exact local exam they are taking.
-
-## Licensing Steps
-
-Illinois journeyman-level electrician candidates should begin by identifying the local authority that regulates electrical licensing in the area where they plan to work. This may be a city, county, municipality, local building department, or local licensing board. Because Illinois does not issue one statewide individual journeyman electrician license, the correct starting point depends on the local jurisdiction.
-
-After identifying the local authority, the candidate should review the application requirements for the electrical credential. Local requirements may include documented electrical work experience, apprenticeship completion, classroom training, employment verification, affidavits, application forms, fees, proof of identification, and approval before testing.
-
-Once the application is approved, the candidate schedules the required exam through the local testing process or testing provider. The candidate should review the exam bulletin, approved reference list, testing procedures, calculator rules, identification requirements, score reporting, and retesting rules before exam day.
-
-After passing the exam, the candidate completes the local licensing or registration process. A local journeyman electrician credential may allow the holder to perform electrical work within the issuing jurisdiction under the conditions established by that local authority. A local credential may not automatically transfer to every city or county in Illinois, so electricians should confirm where the credential is accepted.
-
-Students who want to work toward broader electrical career goals should also understand the difference between an individual electrical worker credential and an electrical contractor license or business registration. Independent electrical contracting may require additional licensing, business registration, insurance, bonding, or local approval depending on the location and type of work performed.
-
-## State Requirements
-
-Illinois does not issue a single statewide individual journeyman electrician license through the Illinois Department of Financial and Professional Regulation. Electrical licensing for individual workers is generally handled at the local level. This means local cities, counties, and municipalities may set their own requirements for journeyman-level electrical credentials, exams, renewals, and work authorization.
-
-Because the structure is local, Illinois candidates should not assume that one city’s rules apply everywhere in the state. Some jurisdictions may require a specific number of supervised work hours, completion of an apprenticeship, classroom education, proof of experience, a written exam, or local code knowledge. Other jurisdictions may use different titles or procedures for electrical worker qualification.
-
-Many local journeyman-style paths are built around several years of supervised electrical experience. A common training model in the electrical trade is approximately four years or 8,000 hours of supervised experience, often combined with classroom instruction, but Illinois candidates must follow the exact requirement of the local authority where they apply.
-
-Chicago has its own electrical licensing system through the Department of Buildings. A Supervising Electrician license is issued to individuals who pass the required examination and demonstrate knowledge of the installation, alteration, repair, and maintenance of electrical wires, equipment, and apparatus under the Chicago Electrical Code. Chicago electrical contractor licensing is tied to employing or being owned by a licensed supervising electrician.
-
-For students using this combo, the goal is to build the electrical knowledge expected of a journeyman-level electrician. That includes installation knowledge, practical safety awareness, NEC understanding, calculation ability, and the confidence to apply electrical rules to real-world installation questions.
-
-## Reference Books
-
-- **2026 Illinois Journeyman Electrician Study Guide**
-This study guide supports Illinois journeyman-level electrical preparation by organizing electrical trade review into a practical study format for students building code knowledge and field-based understanding.
-- **2026 Electrician Calculations Study Guide**
-This calculations guide helps students review electrical math concepts, formulas, and problem-solving methods used in electrician exam preparation and real-world electrical work.
-- **National Electrical Code 2026 Paperback**
-The 2026 NEC paperback provides a code foundation for studying electrical installations, definitions, wiring methods, equipment rules, tables, and reference navigation.
-
-## Test Information and Study Materials
-
-Illinois journeyman-level electrical preparation should include a broad review of electrical trade topics and code-based installation requirements. Important study areas include general electrical theory, wiring methods, conductors and cables, raceways and boxes, services, feeders, branch circuits, grounding and bonding, overcurrent protection, motors, controls, lighting, equipment for general use, special occupancies, low-voltage systems, communication systems, safety, and electrical calculations.
-
-The 2026 Illinois Journeyman Electrician Study Guide helps students organize these subjects into a practical study plan. Instead of studying random code sections without direction, students can work through one topic at a time and connect that subject to real electrical work. This approach helps students understand how electrical exam questions may present jobsite conditions, code rules, and practical installation choices.
-
-The 2026 Electrician Calculations Study Guide supports the math side of preparation. Electrical calculations often require several steps, and students should practice them repeatedly. Useful calculation areas include Ohm’s law, power formulas, conductor sizing, voltage drop concepts, box fill, raceway fill, load calculations, service and feeder calculations, branch circuit calculations, motor calculations, transformer calculations, and overcurrent protection applications.
-
-Calculation study should be active. Students should work problems by hand, write formulas clearly, identify known values, convert units where needed, and check whether the answer makes sense. Reading a solved example may introduce a concept, but repeated practice builds speed and confidence. This is especially important for timed electrical exams because calculation questions can take longer than direct code lookup questions.
-
-The National Electrical Code 2026 Paperback should be used throughout the study process. Students should practice locating definitions, article sections, tables, notes, and exceptions. They should also learn how related code topics connect. A conductor question may involve ampacity, adjustment factors, terminal temperature limitations, overcurrent protection, and equipment rules. A grounding question may involve grounding electrodes, bonding jumpers, equipment grounding conductors, services, and fault-current paths.
-
-## Test Information and Study Materials: more detail for the Illinois Journeyman Study Guide + Calculations + NEC
-
-A balanced study schedule may rotate between trade review, NEC navigation, and calculation practice. One session might focus on grounding and bonding. Another might focus on services, feeders, and branch circuits. Another might involve conductor sizing or box fill calculations. Another might involve locating raceway, lighting, or equipment rules in the NEC. This rotation helps candidates prepare across the full range of journeyman-level electrical knowledge.
-
-Students should also include timed practice. Since many local electrical exams are timed and reference-based, pacing matters. Practice sessions should help candidates learn when to look up a rule, when to calculate, when to move forward, and how to manage the exam without spending too long on one question.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electrician candidates prepare with structure, focus, and practical study support. Illinois journeyman-level electrical preparation can feel confusing because licensing is handled locally rather than through one statewide journeyman license. Pass Your Electrician Exam materials help students focus on the electrical knowledge and code skills that support local exam readiness and field advancement.
-
-For Illinois electrical students, Pass Your Electrician Exam supports the core areas needed for stronger preparation: trade-focused review, NEC navigation, calculation practice, and confidence-building study structure. Trade knowledge helps students understand what a question is asking. Code navigation helps students locate and apply rules. Calculation practice helps students solve math-based questions with better accuracy.
-
-The calculation portion of preparation is especially important for many electricians. Field experience is valuable, but exams and advanced trade work often require clear formula use and step-by-step problem solving. Pass Your Electrician Exam supports calculation review by giving students a dedicated way to practice electrical math, review mistakes, and improve accuracy.
-
-Code navigation is another key part of preparation. The NEC is easier to use when students understand how it is organized. Pairing the 2026 NEC paperback with focused study guides helps students connect electrical topics to code sections and build stronger reference habits.
-
-Pass Your Electrician Exam does not guarantee a passing score, license approval, certificate approval, or exam outcome. What it provides is organized study guidance, electrical trade review, calculation-focused preparation, and materials designed to help students move toward their Illinois electrical career goals with greater confidence.
 
 ## Frequently asked questions
 

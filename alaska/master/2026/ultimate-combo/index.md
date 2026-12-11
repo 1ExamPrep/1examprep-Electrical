@@ -1,7 +1,7 @@
 ---
 title: Alaska Master Ultimate Combo (2026 NEC)
 url: https://passyourmasterelectricianexam.com/alaska/master/2026/ultimate-combo/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: The 2026 Alaska Master Electrician Exam Prep Study Guides & Code Book Ultimate Combo is built for serious electrical professionals preparing for Alaska.
 ---
@@ -28,7 +28,7 @@ The 2026 Alaska Master Ultimate Combo prepares you for the Alaska master electri
 - 1 optional add-on can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Ultimate Combo
 
@@ -55,53 +55,6 @@ For electricians moving toward a higher-level license, the biggest challenge is 
 - **Included Book(s):** 2026 Alaska Master Electrician Study Guide; 2026 Electrician Calculations Study Guide; National Electrical Code 2026 Paperback with Tabs; 2026 Master Electrician Flash Cards; 2026 Master Electrician Exam Questions and Study Guide - Online Test Success Kit.
 - **Course Access:** 1 year of course access.
 
-## Exam Details
-
-Alaska electrical administrator exams are scheduled through PSI after a candidate obtains approval from the State of Alaska. The State of Alaska requires applicants to submit a complete application with supporting documentation before registering for the examination. Once approved, candidates may schedule through PSI, with Alaska test locations including Anchorage, Fairbanks, and Juneau.
-
-For the Alaska Unlimited Commercial Wiring Administrator exam, the current PSI candidate bulletin lists **100 questions**, a **70% passing score**, and **240 minutes** of testing time. The content outline includes general electrical knowledge, grounding and bonding, services, feeders and branch circuits, raceways and enclosures, conductors and cables, special occupancies, electrical power, motors, low voltage, lighting, photovoltaics, alarm systems, safety, and Alaska statutes and regulations.
-
-This Ultimate Combo supports those exam knowledge areas by giving you multiple ways to study. The Alaska Master Electrician Study Guide provides structured review. The Electrician Calculations Study Guide helps strengthen math-based problem solving. The 2026 NEC paperback with tabs supports code navigation practice. The Master Electrician Flash Cards help reinforce repeated recall. The Online Test Success Kit gives you exam-style questions and online practice to help sharpen timing, accuracy, and confidence.
-
-Exam candidates should be prepared for both code-based questions and trade knowledge questions. A strong study routine should include reading code sections, practicing with realistic questions, reviewing missed answers, using tabs consistently, and working calculations until formulas and setup methods become familiar. This package is designed to support that complete preparation process.
-
-## Open Book Test
-
-The Alaska electrical administrator examination allows specific reference materials into the examination center. Candidates are responsible for bringing their own allowed references. Reference materials may be highlighted, underlined, annotated, and indexed before the exam session, but candidates may not write, highlight, underline, or index in the references during the examination session.
-
-The PSI bulletin also allows a silent, nonprinting, non-programmable calculator in the examination center. Because open book exams still require speed and accuracy, preparation should include regular practice using the code book and tabs. Knowing where to find answers is just as important as understanding the electrical concepts behind the questions.
-
-The included **National Electrical Code 2026 Paperback with Tabs** is especially useful for building reference navigation skills. During study, candidates can practice locating chapters, articles, tables, definitions, exceptions, and calculation rules. Repetition helps reduce wasted time and improves confidence when answering code questions under timed exam conditions.
-
-## Licensing Steps
-
-Alaska electrical administrator applicants must obtain approval from the State of Alaska before sitting for the examination. The process begins by submitting the appropriate Electrical Administrator application and required supporting documentation to the State of Alaska Division of Corporations, Business and Professional Licensing. Online applications are filed through a MyAlaska account, and paper applications are also available through the state licensing page.
-
-After the State of Alaska reviews and approves the application, the applicant may schedule the examination through PSI. Once the exam is passed, examination results must be submitted to the Division of Corporations, Business and Professional Licensing. Alaska states that examination results are valid for one year.
-
-## State Requirements
-
-Alaska electrical administrators are regulated by the State of Alaska Department of Commerce, Community, and Economic Development, Division of Corporations, Business and Professional Licensing. The division staffs the electrical administrator program, carries out licensing regulation, makes final licensing decisions, and handles disciplinary action for violations of licensing laws.
-
-Electricians in Alaska are separately regulated by the Department of Labor, Labor Standards and Safety, Mechanical Inspection Section. This distinction is important for candidates because Alaska electrical work and contractor supervision may involve different regulatory responsibilities depending on the credential, work category, and business structure.
-
-The Unlimited Commercial Wiring Administrator category covers supervision of inside wiring work under Alaska law. Inside wiring includes electrical work subject to the National Electrical Code within buildings and within property lines, beginning at the secondary side of the transformer or applicable point of attachment for conductors serving buildings or structures within the property lines. The category does not include linework consisting of poles and towers, including wires, cables, and apparatus supported by them, or outdoor substations or work defined under the unlimited linework category.
-
-Candidates preparing for Alaska master electrician or electrical administrator work should study both trade knowledge and Alaska-specific statutes and regulations. The exam content outline includes Alaska statutes and regulations as a tested area, so preparation should not be limited to NEC study alone.
-
-## Reference Books
-
-- **Included Book: 2026 Alaska Master Electrician Study Guide**
-A structured exam preparation guide designed to help candidates review master-level electrical knowledge, code application, and Alaska-focused exam preparation topics.
-- **Included Book: 2026 Electrician Calculations Study Guide**
-A focused calculations review resource for practicing electrical math, formula setup, load calculations, conductor sizing concepts, and problem-solving methods used in electrician exams.
-- **Included Book: National Electrical Code 2026 Paperback with Tabs**
-A tabbed 2026 NEC paperback designed to support code navigation, repeated reference practice, and efficient study sessions based on the 2026 National Electrical Code.
-- **Included Book: 2026 Master Electrician Flash Cards**
-A quick-review study tool for reinforcing important terms, concepts, formulas, code topics, and exam-style recall through repeated practice.
-- **Included Book: 2026 Master Electrician Exam Questions and Study Guide - Online Test Success Kit**
-An online preparation resource with exam-style questions and study support designed to help candidates practice, review weak areas, and build test-taking confidence.
-
 ## Exam Room Approved Books
 
 - **National Electrical Code**
@@ -114,26 +67,6 @@ State statutes listed by PSI as allowed reference material for Alaska electrical
 Alaska contractor statutes and regulations listed by PSI as allowed reference material for electrical administrator examinations.
 - **Alaska Electrical Administrator Statutes and Regulations**
 Alaska electrical administrator laws and regulations listed by PSI as allowed reference material for the examination.
-
-## Test Information and Study Materials
-
-The Alaska Unlimited Commercial Wiring Administrator exam content outline includes a broad mix of NEC topics and Alaska-specific content. General electrical knowledge establishes the foundation. Grounding and bonding, services, feeders, branch circuits, raceways, enclosures, conductors, and cables require careful code navigation and practical understanding. Special occupancies, electrical power, motors, low voltage, lighting, photovoltaics, alarm systems, and safety require focused review because each area may involve definitions, installation rules, equipment requirements, and code exceptions.
-
-The 2026 Electrician Calculations Study Guide helps candidates prepare for math-heavy topics that can slow down exam performance. Calculations should be practiced in a step-by-step way: identify what the question is asking, determine the correct formula or table, write out the known values, solve carefully, and check the answer for reasonableness. Building this habit before exam day helps reduce errors caused by rushing.
-
-The 2026 Alaska Master Electrician Study Guide supports a more complete review of trade knowledge and code application. Candidates can use it to organize study sessions by topic, review core rules, and connect concepts across different NEC chapters. The 2026 Master Electrician Flash Cards are useful for daily repetition, especially for definitions, formulas, important rules, and common exam concepts. The Online Test Success Kit adds practice questions so candidates can apply what they have studied and identify weak areas before test day.
-
-A strong study plan should include scheduled reading, code lookup drills, calculations practice, flash card review, and repeated exam-style question sets. Candidates should also practice using their tabs so they can quickly locate important NEC articles and tables. The goal is not just to memorize answers, but to build the ability to find, understand, and apply electrical code information under timed conditions.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps candidates prepare with organized study guidance, trade-focused review, practice-oriented preparation, and confidence-building structure. Instead of relying on scattered notes or random question banks, this Ultimate Combo gives you a complete set of resources that work together. You can study the concepts, practice the calculations, review with flash cards, navigate the NEC, and test yourself online.
-
-For open book electrical exams, reference navigation is a major part of preparation. Pass Your Electrician Exam supports that process by helping students become more familiar with code layout, topic organization, and practical lookup habits. When you know how to move through the book, use tabs effectively, and connect a question to the right code section, you are better prepared for the pace of the exam.
-
-Preparing for an Alaska master electrician or electrical administrator exam involves both studying and managing licensing steps. This package supports both sides, giving candidates a practical path from preparation to application support.
-
-Pass Your Electrician Exam does not promise a passing score, licensing approval, or a specific exam outcome. What it provides is a structured preparation system designed to help motivated candidates study more effectively, practice more consistently, and approach the exam with a stronger foundation.
 
 ## Frequently asked questions
 

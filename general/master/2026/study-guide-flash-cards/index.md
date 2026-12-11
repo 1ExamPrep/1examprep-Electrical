@@ -1,7 +1,7 @@
 ---
 title: Master Study Guide + Flash Cards (2026 NEC)
 url: https://passyourmasterelectricianexam.com/general/master/2026/study-guide-flash-cards/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: (Based on the 2026 National Electrical Code) Ace Your 2026 Master Electrician Exam with Confidence! The 2026 Master Electrician Exam Prep Study Guide is the.
 ---
@@ -28,7 +28,7 @@ The 2026 Master Study Guide + Flash Cards prepares you for the master electricia
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + Flash Cards
 

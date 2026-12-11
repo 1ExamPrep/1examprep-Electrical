@@ -1,14 +1,14 @@
 ---
 title: Utah Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/utah/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Utah: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Utah
 
-Last updated December 9, 2026 5 min read
+Last updated December 10, 2026 5 min read
 
 # Utah electrician license: journeyman and master
 
@@ -21,7 +21,7 @@ Electrician licenses in Utah are issued through the Utah Division of Professiona
 - A common pathway requires 8,000 hours of experience as a licensed journeyman electrician.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Utah journeyman vs master electrician license

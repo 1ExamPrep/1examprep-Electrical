@@ -1,0 +1,58 @@
+<!--meta
+{"title": "Free Electrical Calculators for the Electrician Exam",
+ "seo_title": "Free Electrical Calculators: Voltage Drop, Box Fill",
+ "description": "Free electrical calculators for exam practice: Ohm's law and power, voltage drop, box fill (Table 314.16(B)) and EMT conduit fill (Chapter 9), with the formulas.",
+ "takeaways": ["Four calculators: Ohm's law and power, voltage drop, box fill and EMT conduit fill.", "Each one shows the NEC formula or table it uses.", "Work the problem by hand first, then check your answer here.", "Free, no account, runs in your browser."],
+ "faq": [["Can I use these calculators during the electrician exam?", "No. Exam rooms allow only the calculator model and references your candidate bulletin names. Use these to check your hand calculations while you study, so the method is automatic on exam day."],
+         ["Which NEC edition do the tables come from?", "The box fill volumes (Table 314.16(B)), conductor areas (Chapter 9, Table 5), EMT areas (Chapter 9, Table 4) and fill limits (Chapter 9, Table 1) read the same in the 2020, 2023 and 2026 NEC."],
+         ["Are the results good enough for a real installation?", "They follow the NEC formulas and tables, but they are study tools. Real installations also depend on derating, temperature limits, equipment listings and the local inspector."],
+         ["How does box fill count the grounding conductors?", "All equipment grounding conductors in the box together count as one conductor, sized by the largest one, under 314.16(B)(5). An isolated ground conductor for an isolated-ground receptacle counts separately."],
+         ["Does conduit fill change for short nipples?", "Yes. A nipple 24 inches or shorter between boxes or enclosures may be filled to 60% under Chapter 9, Note 4, and derating for more than three current-carrying conductors does not apply to it."],
+         ["Why does voltage drop use K = 12.9 for copper?", "K is the resistance of a one-circular-mil, one-foot conductor at about 75°C: 12.9 ohms for copper and 21.2 for aluminum. Most exam questions give K or expect these values."]]}
+-->
+<main id="main" class="ix"><p class="crumbs"><a href="/">Home</a> / Electrical calculators</p>
+<h1 id="h1">Free electrical calculators for exam practice</h1>
+<p class="lead">These free electrical calculators work the four problems electrician exams ask most: Ohm's law and power, voltage drop, box fill under Table 314.16(B), and EMT conduit fill under Chapter 9. Each one shows the formula it uses, so you can work the problem by hand first and check your answer here.</p>
+<!--takeaways-->
+
+<h2 id="ohms-law">How do I use Ohm's law and the power formula?</h2>
+<p>Enter any two of voltage, current and resistance. The calculator finds the third and the power, using E = I x R and P = E x I. Exams often hide one value in a word problem, such as a heater's wattage and voltage, so practice turning those into two known values first.</p>
+<div class="calc" id="c-ohm"><div class="row"><label>Voltage (V)<input type="number" step="any" id="o-v"></label><label>Current (A)<input type="number" step="any" id="o-i"></label><label>Resistance (ohms)<input type="number" step="any" id="o-r"></label></div><button type="button" id="o-go">Calculate</button><output id="o-out" aria-live="polite"></output></div>
+
+<h2 id="voltage-drop">How do I calculate voltage drop?</h2>
+<p>Voltage drop uses VD = 2 x K x I x L / CM for single-phase circuits and VD = 1.732 x K x I x L / CM for three-phase, where L is the one-way length in feet and CM is the conductor's area in circular mils from Chapter 9, Table 8. An informational note in Article 210 recommends no more than 3% on a branch circuit and 5% for feeder and branch circuit together.</p>
+<div class="calc" id="c-vd"><div class="row"><label>System<select id="v-ph"><option value="1">Single-phase</option><option value="3">Three-phase</option></select></label><label>Conductor<select id="v-k"><option value="12.9">Copper (K = 12.9)</option><option value="21.2">Aluminum (K = 21.2)</option></select></label><label>Size<select id="v-cm"></select></label></div><div class="row"><label>Load (A)<input type="number" step="any" id="v-i" value="16"></label><label>One-way length (ft)<input type="number" step="any" id="v-l" value="100"></label><label>Source voltage (V)<input type="number" step="any" id="v-e" value="120"></label></div><button type="button" id="v-go">Calculate</button><output id="v-out" aria-live="polite"></output></div>
+
+<h2 id="box-fill">How do I calculate box fill?</h2>
+<p>Box fill counts every conductor that enters the box, then multiplies by the volume allowance for its size in Table 314.16(B): 2.00 cubic inches for 14 AWG, 2.25 for 12 AWG, 2.50 for 10 AWG. Each device yoke counts as two conductors of the largest size connected to it, all equipment grounding conductors together count as one, and internal cable clamps count as one.</p>
+<div class="calc" id="c-box"><div class="row"><label>14 AWG conductors<input type="number" min="0" id="b-14" value="4"></label><label>12 AWG conductors<input type="number" min="0" id="b-12" value="0"></label><label>10 AWG conductors<input type="number" min="0" id="b-10" value="0"></label></div><div class="row"><label>Devices (yokes)<input type="number" min="0" id="b-dev" value="1"></label><label>Size on largest device<select id="b-devsz"><option value="2.00">14 AWG</option><option value="2.25">12 AWG</option><option value="2.50">10 AWG</option></select></label><label>Fixture studs or hickeys<input type="number" min="0" id="b-stud" value="0"></label></div><div class="row"><label><span>Grounding conductors present</span><select id="b-egc"><option value="1">Yes (counts 1)</option><option value="0">No</option></select></label><label><span>Internal cable clamps</span><select id="b-clamp"><option value="1">Yes (counts 1)</option><option value="0">No</option></select></label></div><button type="button" id="b-go">Calculate</button><output id="b-out" aria-live="polite"></output></div>
+
+<h2 id="conduit-fill">How do I calculate EMT conduit fill?</h2>
+<p>Conduit fill adds the area of every conductor from Chapter 9, Table 5 and compares it with the raceway's allowable area from Table 4. The limit in Chapter 9, Table 1 is 53% for one conductor, 31% for two and 40% for three or more. This calculator covers THHN and THWN-2 conductors in EMT, the combination exams use most.</p>
+<div class="calc" id="c-cf"><div class="row"><label>EMT trade size<select id="f-emt"></select></label><label>Conductor size<select id="f-sz"></select></label><label>Number of conductors<input type="number" min="1" id="f-n" value="9"></label></div><button type="button" id="f-go">Calculate</button><output id="f-out" aria-live="polite"></output></div>
+
+<h2 id="tables">Which table values do the calculators use?</h2>
+<table><thead><tr><th>Size</th><th>Circular mils (Ch. 9, Table 8)</th><th>THHN area, sq in (Ch. 9, Table 5)</th><th>Box fill, cu in (Table 314.16(B))</th></tr></thead><tbody>
+<tr><td>14 AWG</td><td>4,110</td><td>0.0097</td><td>2.00</td></tr><tr><td>12 AWG</td><td>6,530</td><td>0.0133</td><td>2.25</td></tr><tr><td>10 AWG</td><td>10,380</td><td>0.0211</td><td>2.50</td></tr><tr><td>8 AWG</td><td>16,510</td><td>0.0366</td><td>3.00</td></tr><tr><td>6 AWG</td><td>26,240</td><td>0.0507</td><td>5.00</td></tr><tr><td>4 AWG</td><td>41,740</td><td>0.0824</td><td></td></tr><tr><td>2 AWG</td><td>66,360</td><td>0.1158</td><td></td></tr><tr><td>1/0 AWG</td><td>105,600</td><td>0.1855</td><td></td></tr><tr><td>4/0 AWG</td><td>211,600</td><td>0.3237</td><td></td></tr></tbody></table>
+<p>Check every value against the NEC edition your candidate bulletin names before the exam. Want to test the method under exam conditions? Try the <a href="/free-practice-test/">free electrician practice test</a>, or see the <a href="/electrician-exam-calculations/">electrician exam calculations guide</a> for worked examples.</p>
+<!--faq-->
+</main>
+<script>(function(){
+var CM={"14 AWG":4110,"12 AWG":6530,"10 AWG":10380,"8 AWG":16510,"6 AWG":26240,"4 AWG":41740,"3 AWG":52620,"2 AWG":66360,"1 AWG":83690,"1/0 AWG":105600,"2/0 AWG":133100,"3/0 AWG":167800,"4/0 AWG":211600};
+var THHN={"14 AWG":0.0097,"12 AWG":0.0133,"10 AWG":0.0211,"8 AWG":0.0366,"6 AWG":0.0507,"4 AWG":0.0824,"3 AWG":0.0973,"2 AWG":0.1158,"1 AWG":0.1562,"1/0 AWG":0.1855,"2/0 AWG":0.2223,"3/0 AWG":0.2679,"4/0 AWG":0.3237};
+var EMT={"1/2 in":0.304,"3/4 in":0.533,"1 in":0.864,"1-1/4 in":1.496,"1-1/2 in":2.036,"2 in":3.356,"2-1/2 in":5.858,"3 in":8.846,"3-1/2 in":11.545,"4 in":14.753};
+function $(i){return document.getElementById(i);}function num(i){var v=parseFloat($(i).value);return isNaN(v)?null:v;}function r(x,d){return (Math.round(x*Math.pow(10,d))/Math.pow(10,d)).toLocaleString();}
+function fill(sel,obj,def){Object.keys(obj).forEach(function(k){var o=document.createElement('option');o.value=k;o.textContent=k;if(k===def)o.selected=true;sel.appendChild(o);});}
+fill($('v-cm'),CM,'12 AWG');fill($('f-sz'),THHN,'12 AWG');fill($('f-emt'),EMT,'3/4 in');
+$('o-go').onclick=function(){var v=num('o-v'),i=num('o-i'),R=num('o-r'),out=$('o-out');
+ if(v!==null&&i!==null){R=v/i;}else if(v!==null&&R!==null){i=v/R;}else if(i!==null&&R!==null){v=i*R;}else{out.textContent='Enter any two values.';return;}
+ out.textContent='E = '+r(v,2)+' V, I = '+r(i,3)+' A, R = '+r(R,3)+' ohms, P = '+r(v*i,1)+' W';};
+$('v-go').onclick=function(){var ph=$('v-ph').value==='3'?1.732:2,K=parseFloat($('v-k').value),cm=CM[$('v-cm').value],I=num('v-i'),L=num('v-l'),E=num('v-e'),out=$('v-out');
+ if(!I||!L||!E){out.textContent='Enter the load, length and voltage.';return;}var vd=ph*K*I*L/cm,p=vd/E*100;
+ out.textContent='Voltage drop = '+r(vd,2)+' V ('+r(p,2)+'% of '+E+' V). '+(p<=3?'Within the 3% branch-circuit recommendation.':'Over the 3% branch-circuit recommendation; try a larger conductor.');};
+$('b-go').onclick=function(){var n14=num('b-14')||0,n12=num('b-12')||0,n10=num('b-10')||0,dev=num('b-dev')||0,stud=num('b-stud')||0,devv=parseFloat($('b-devsz').value),egc=+$('b-egc').value,cl=+$('b-clamp').value;
+ var big=n10?2.5:n12?2.25:2.0;var vol=n14*2+n12*2.25+n10*2.5+dev*2*devv+(egc+cl+stud)*big;
+ $('b-out').textContent='Minimum box volume = '+r(vol,2)+' cubic inches ('+(n14+n12+n10)+' conductors, '+dev+' device'+(dev==1?'':'s')+' at 2 each, plus '+(egc+cl+stud)+' single allowance'+((egc+cl+stud)==1?'':'s')+' at the largest conductor size).';};
+$('f-go').onclick=function(){var a=EMT[$('f-emt').value],w=THHN[$('f-sz').value],n=num('f-n')||1,lim=n==1?0.53:n==2?0.31:0.40,used=w*n,allow=a*lim,maxn=Math.floor(a*0.40/w);
+ $('f-out').textContent=n+' x '+$('f-sz').value+' THHN = '+r(used,4)+' sq in. Allowed at '+Math.round(lim*100)+'% fill: '+r(allow,3)+' sq in. '+(used<=allow?'Fits.':'Too full; use a larger raceway.')+' Most that fit at 40%: '+maxn+'.';};
+})();</script>

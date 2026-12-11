@@ -1,7 +1,7 @@
 ---
 title: North Dakota Journeyman Study Guide + Flash Cards (2026 NEC)
 url: https://passyourmasterelectricianexam.com/north-dakota/journeyman/2026/study-guide-flash-cards/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: 2026 North Dakota Journeyman Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams + 2 Full Final Exams: Trusted by 50k Electricians.
 ---
@@ -28,7 +28,7 @@ The 2026 North Dakota Journeyman Study Guide + Flash Cards prepares you for the 
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + Flash Cards
 
@@ -57,103 +57,6 @@ The 2026 North Dakota Journeyman Electrician Exam Prep and Study Guide + Flash C
 - **Journeyman Electrician Flash Cards & Cram Sheet:** Flash cards for active recall, quick review, and daily study of electrical terms, calculations, code concepts, North Dakota rules, and trade knowledge.
 - **Combo Study Format:** Study guide review, practice questions, full final exams, and flash card repetition in one preparation package.
 - **Trusted by 50k Electricians:** A practical study option for electrical professionals who want organized, trade-focused preparation.
-
-## Exam Details
-
-North Dakota electrician licensing is handled through the North Dakota State Electrical Board. The Board examines applicants and issues electrical licenses to qualified individuals who demonstrate the required knowledge of electricity, electrical laws, electrical rules, electrical codes, and North Dakota wiring standards.
-
-Candidates must apply and be approved before signing up for an exam date. After approval, the exam invitation provides the available testing dates, and the candidate must test within six months of receiving the invitation. Candidates who do not receive a passing score must submit the required re-exam application and fee after the applicable waiting period before receiving another exam invitation.
-
-The North Dakota journeyman electrician examination is based on fundamental electricity, North Dakota laws, North Dakota rules, North Dakota wiring standards, and the current edition of the National Electrical Code. The passing grade is 70%. The North Dakota State Electrical Board provides code books, calculators, and pencils for the exam.
-
-The North Dakota Journeyman exam includes a closed-book portion and an open-book portion. The journeyman closed-book portion is listed as 1 hour, and the journeyman open-book portion is listed as 3.5 hours. This format requires students to prepare for both memory-based understanding and reference-based code application.
-
-Students preparing for the North Dakota Journeyman Electrician exam should study fundamental electricity, electrical theory, services, feeders, branch circuits, grounding and bonding, wiring methods and materials, conductor sizing, raceway and box rules, overcurrent protection, motors, controls, equipment for general use, special occupancies, special equipment, communication systems, calculations, North Dakota laws, North Dakota rules, and North Dakota wiring standards. This combo supports preparation by providing study guide review, repeated practice exams, full final exams, and flash card review.
-
-## Open Book Test
-
-The North Dakota Journeyman Electrician exam includes an open-book portion. The open-book portion is listed as 3.5 hours, and the North Dakota State Electrical Board provides code books, calculators, and pencils for the exam. The exam also includes a 1-hour closed-book portion, so candidates should not prepare as though every answer can be found during the test.
-
-Open book does not mean easy. Candidates still need to understand electrical concepts, recognize how exam questions are written, move through approved references efficiently, and answer questions within the time allowed. A student who depends only on searching through the code book for every answer can lose valuable time during the exam.
-
-Open-book electrical exams reward preparation and reference familiarity. Students should practice using the NEC table of contents, index, article structure, definitions, tables, exceptions, notes, and common code sections before exam day. Students should also review North Dakota laws, rules, and wiring standards because the examination is not limited to National Electrical Code lookup.
-
-The closed-book portion requires stronger recall of fundamental electricity, theory, formulas, definitions, trade concepts, and North Dakota-specific electrical knowledge. Flash cards are useful for this part of preparation because they help students practice active recall instead of passive reading. The practice exams and final exams help students recognize topic patterns and become more comfortable answering questions without hesitation.
-
-Students should use this study guide, practice exams, full final exams, and flash cards before test day. During the actual exam, candidates should follow the current North Dakota State Electrical Board rules for exam materials, conduct, references, calculators, scheduling, identification, and retesting.
-
-## Licensing Steps
-
-North Dakota journeyman electrician licensing begins with meeting the qualifications established by the North Dakota State Electrical Board. Applicants must complete the required apprentice experience, complete apprentice electrician training, submit the required application materials, receive approval to test, pass the journeyman examination, and complete the remaining licensing steps required by the Board.
-
-A North Dakota journeyman electrician must complete 8,000 hours of experience registered as an apprentice electrician. That experience may not be obtained in less than three years. The experience must be under the supervision of a contracting master or master of record licensed electrician in an area where electrical construction work is performed in a jurisdiction with licensing and inspection rules similar to North Dakota.
-
-North Dakota allows up to 3,000 hours to apply under the qualifications of a Class B electrician. Two thousand hours of credit may be granted for a graduate of a two-year or longer electrical school accepted by the Board. Practical experience consists of a minimum of 4,000 hours, and up to 8,000 hours of credit may be granted for wiring for and installing electrical wiring, apparatus, and equipment.
-
-Additional experience credit may be allowed in limited areas. North Dakota identifies possible credit for repairing electrical wiring, apparatus, and equipment for light, heat, and power; wiring fire alarm technology circuits or systems; wiring process control circuits or power-limited systems; and certain electrical construction experience gained in the armed forces when the Board determines the experience is equivalent to work performed under the supervision of a North Dakota licensed electrical contractor.
-
-After completing the required experience and training, the candidate applies through the North Dakota State Electrical Board. Once the application is reviewed and approved, the candidate receives an exam invitation and signs up for an available exam date. Passing the examination is part of the licensing process, but candidates must complete all Board requirements before the license is issued.
-
-## Licensing Steps: more detail for the North Dakota Journeyman Study Guide + Flash Cards
-
-The North Dakota Journeyman Study Guide + Flash Cards supports the preparation stage of the licensing process. Students can use it while completing apprenticeship work, while documenting experience, before submitting the exam application, after receiving examination approval, or during final review before the scheduled exam date.
-
-## State Requirements
-
-North Dakota has statewide electrician licensing through the North Dakota State Electrical Board. The licensing structure includes apprentice registration, journeyman electrician licensing, master electrician licensing, Class B electrician licensing, and power-limited electrician licensing. This product is focused on North Dakota journeyman electrician exam preparation and journeyman-level electrical study.
-
-For the North Dakota journeyman electrician license, the standard pathway requires 8,000 hours of registered apprentice electrician experience, completed apprentice electrician training, qualifying supervision, Board approval, and a passing score on the journeyman examination. The experience may not be obtained in less than three years, and the Board reviews experience documentation before approving the applicant for examination.
-
-Students should keep accurate records of apprentice registration, supervised electrical work, employer verification, dates of work, hours completed, apprentice training, electrical school credit when applicable, military experience when applicable, and any specialty experience credit that may apply. Good documentation helps support the application when the candidate is ready to seek Board approval.
-
-North Dakota candidates should also pay attention to state-specific material. The examination is based on fundamental electricity, North Dakota laws, North Dakota rules, North Dakota wiring standards, and the current edition of the National Electrical Code. Students should include state laws, Board rules, and wiring standards in their regular study routine instead of focusing only on NEC article lookup.
-
-This combo is an exam-prep product and does not replace the North Dakota application process, Board qualification review, apprentice registration requirements, experience documentation, exam invitation process, retesting rules, or state licensing requirements. It is designed to help students prepare for the electrical knowledge portion of the journeyman licensing process through organized study, practice exams, final exams, and flash card review.
-
-## Reference Books
-
-- **NFPA 70 - National Electrical Code**
-The National Electrical Code is the primary electrical code reference for North Dakota journeyman electrician exam preparation. The North Dakota State Electrical Board states that examinations are based on the current edition of the National Electrical Code.
-- **North Dakota Laws, Rules, and Wiring Standards**
-North Dakota-specific laws, rules, and wiring standards are part of the examination content. Candidates should study current Board materials connected to electrical licensing, installation standards, and state electrical requirements.
-- **Fundamental Electricity Study Materials**
-The exam is based in part on fundamental electricity. Students should review electrical theory, Ohm’s Law, Watt’s Law, circuits, formulas, calculations, and practical trade concepts before test day.
-
-## Test Information and Study Materials
-
-The 2026 North Dakota Journeyman Electrician Exam Prep and Study Guide + Flash Card Combo is designed to help students prepare with structure. Instead of relying on one study method, this package combines a study guide, 12 practice exams, 2 full final exams, and flash cards for repeated review.
-
-**Study guide review** helps students organize the exam content into major subject areas. North Dakota journeyman candidates should prepare for NEC structure, definitions, general requirements, services, feeders, branch circuits, wiring methods, conductors, raceways, boxes, grounding and bonding, overcurrent protection, motors, equipment, special occupancies, special equipment, communications, calculations, fundamental electricity, North Dakota laws, North Dakota rules, and North Dakota wiring standards.
-
-**Practice exams** help students become more comfortable with exam-style questions. The 12 practice exams in this combo give students repeated exposure to electrical topics and help identify weak areas. Missed questions should be reviewed carefully because each mistake can point to a knowledge gap, a calculation issue, a code-navigation problem, or a misunderstanding of the question wording.
-
-**Full final exams** help students practice longer review sessions. The 2 full final exams can be used after completing topic review and several practice exams. Students should take these final exams in a focused setting, track time, review missed answers, and return to weaker topics before exam day.
-
-**Flash cards** support active recall. Journeyman electrician flash cards help students review definitions, calculations, electrical theory, wiring methods, conductors, materials, equipment, services, feeders, branch circuits, grounding and bonding, motors, special occupancies, special equipment, communication systems, North Dakota rule concepts, and fundamental electricity in a faster format.
-
-**Electrical theory and calculations** should receive consistent attention. Students should review voltage, current, resistance, power, Ohm’s Law, Watt’s Law, series circuits, parallel circuits, load calculations, conductor sizing, motor calculations, transformer concepts, voltage drop concepts, and the basic math skills needed for electrical work.
-
-## Test Information and Study Materials: more detail for the North Dakota Journeyman Study Guide + Flash Cards
-
-**Services, feeders, and branch circuits** are major areas of journeyman exam preparation. Students should understand how each system is defined, how conductors are selected, how overcurrent protection applies, and how grounding and bonding rules affect installation decisions.
-
-**Wiring methods and materials** should receive steady review because these topics are central to journeyman-level electrical work. Students should study conductor types, raceway applications, cable assemblies, box rules, fittings, enclosures, installation conditions, and common NEC rules that affect field installations.
-
-**Grounding, bonding, and overcurrent protection** are key topics for both safety and exam performance. Students should review grounding electrode systems, equipment grounding conductors, bonding jumpers, effective ground-fault current paths, conductor protection, breaker and fuse concepts, and the relationship between code rules and safe installations.
-
-**North Dakota laws, rules, and wiring standards** should not be treated as an afterthought. The North Dakota exam includes state-specific content, so candidates should review the Board’s laws, rules, wiring standards, licensing requirements, and professional responsibilities as part of the study plan.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electrical students prepare with organized study tools built around practical exam preparation. This North Dakota Journeyman Electrician combo gives students a study guide, 12 practice exams, 2 full final exams, and flash cards so they can build a more complete and consistent review routine.
-
-Good exam preparation requires repetition and structure. Students need to review the material, practice questions, study missed answers, repeat difficult topics, and become comfortable with both closed-book recall and open-book reference use. This combo supports that process by giving students several ways to study. The study guide helps organize the content. The practice exams help test understanding. The final exams help students practice longer review sessions. The flash cards help keep important information fresh through active recall.
-
-Pass Your Electrician Exam’s approach is trade-focused and realistic. The goal is to help students strengthen understanding, improve study organization, and build confidence through preparation. This product does not guarantee a passing score, license approval, job placement, or exam outcome. It gives candidates a structured study path to support the work they put into preparing for North Dakota journeyman electrician licensing.
-
-For working electricians and apprentices, flexible study matters. Flash cards can be reviewed before work, after work, during lunch, or in short evening sessions. Practice exams can be saved for longer study periods. Final exams can be used closer to the exam date to measure progress. This makes it easier to stay consistent without relying on last-minute cramming.
-
-Students who use the combo consistently can build a stronger preparation rhythm. Review the study guide, complete practice exams, mark weak areas, use flash cards daily, and return to difficult topics until they become more familiar. That kind of organized review helps turn North Dakota journeyman preparation into a manageable plan and supports stronger exam-day confidence.
 
 ## Frequently asked questions
 

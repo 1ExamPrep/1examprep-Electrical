@@ -1,14 +1,14 @@
 ---
 title: Wyoming Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/wyoming/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Wyoming: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Wyoming
 
-Last updated December 9, 2026 6 min read
+Last updated December 10, 2026 6 min read
 
 # Wyoming electrician license: journeyman and master
 
@@ -21,7 +21,7 @@ Electrician licenses in Wyoming are issued through the Wyoming Department of Fir
 - Wyoming requires 8 years, or 16,000 hours, of work experience in the electrical wiring industry, including 4 years, or 8,000 hours, documented as a licensed journeyman.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Wyoming journeyman vs master electrician license

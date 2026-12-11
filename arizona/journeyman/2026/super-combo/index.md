@@ -1,7 +1,7 @@
 ---
 title: Arizona Journeyman Super Combo (2026 NEC)
 url: https://passyourmasterelectricianexam.com/arizona/journeyman/2026/super-combo/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: This 2026 Arizona Journeyman Electrician Super Combo is designed for electrical apprentices, helpers, trainees, and working electricians who want a complete.
 ---
@@ -28,7 +28,7 @@ The 2026 Arizona Journeyman Super Combo prepares you for the Arizona journeyman 
 - 1 optional add-on can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Super Combo
 
@@ -62,97 +62,6 @@ A calculation-focused guide for reviewing electrical formulas, math setup, load 
 The 2026 NEC paperback with tabs for current-code study, faster article navigation, definitions, tables, wiring methods, grounding and bonding, services, feeders, branch circuits, equipment rules, and long-term reference use.
 - **2026 Journeyman Electrician Flash Cards**
 Flash cards designed for quick review of journeyman electrician concepts, electrical terms, formulas, code topics, safety concepts, and exam-style knowledge areas.
-
-## Exam Details
-
-Arizona electrical contractor licensing is handled by the Arizona Registrar of Contractors. The Arizona Registrar of Contractors licenses and regulates residential and commercial contractors throughout the state. Arizona’s electrical contractor classifications include residential, commercial, and dual electrical classifications, and applicants may be required to complete the Arizona Statutes and Rules Exam and the applicable trade-specific examination.
-
-The Arizona Registrar of Contractors has contracted with PSI to conduct its trade examination program. PSI provides trade examinations through computer testing centers and remote proctored testing options. The PSI candidate bulletin explains that trade-specific content outlines identify the examination time limit, subject areas, number of items in each area, and reference list for each examination.
-
-Arizona does not issue one single statewide journeyman electrician license in the same way some other states do. Electrical licensing at the state level is centered on contractor licensing and qualifying party requirements. This makes it important for candidates to confirm the correct Arizona ROC classification and exam requirement before scheduling. Electricians studying at the journeyman level may still benefit from journeyman-focused preparation because the technical knowledge overlaps heavily with electrical trade exam content and daily electrical work.
-
-Arizona electrical trade preparation should include National Electrical Code navigation, electrical theory, conductors, raceways, boxes, wiring methods, grounding and bonding, branch circuits, feeders, services, motors, overcurrent protection, electrical equipment, load calculations, safety practices, and special electrical conditions. Candidates preparing for an Arizona electrical contractor trade examination should also review the PSI content outline for the exact classification they are pursuing.
-
-PSI’s Arizona contractor candidate bulletin states that scores are displayed on screen at the end of the examination and that a score report is emailed to the candidate. If a candidate fails, the emailed score report includes diagnostic information indicating strengths and weaknesses by examination type. Candidates must wait before retaking a failed trade examination, and the bulletin also identifies rules for multiple attempts.
-
-## Exam Details: more detail for the Arizona Journeyman Super Combo
-
-The Super Combo supports the technical preparation side of the process. The Arizona Journeyman Electrician Study Guide helps organize broad trade topics. The Electrician Calculations Study Guide helps students practice math-based problems. The NEC 2026 paperback with tabs supports code navigation and article review. The Journeyman Electrician Flash Cards help reinforce important information through repeated short study sessions.
-
-## Open Book Test
-
-Arizona contractor trade examinations use exam-specific reference lists provided through PSI content outlines. PSI construction testing supports secure open-book testing, and Arizona trade-specific content outlines identify the references connected with each examination. Electrical candidates should study the current content outline for the exact Arizona ROC classification they are pursuing and follow the listed reference rules for that exam.
-
-Open-book electrical testing still requires serious preparation. A candidate who is unfamiliar with the National Electrical Code can lose valuable time searching for basic information. A candidate who has practiced with the code book before exam day can move more efficiently through definitions, article sections, tables, wiring method rules, grounding and bonding provisions, conductor requirements, and service or feeder rules.
-
-The National Electrical Code 2026 paperback with tabs included in this Super Combo helps students build reference navigation habits during study. Tabs can support faster movement between major code areas, including definitions, branch circuits, feeders, services, grounding and bonding, conductors, raceways, boxes, wiring methods, overcurrent protection, motors, equipment, and special occupancies.
-
-The Arizona Journeyman Electrician Study Guide, Electrician Calculations Study Guide, and Journeyman Electrician Flash Cards are intended for preparation before test day. Exam-room acceptance of any specific book, tabbing method, calculator, code edition, note, or reference is controlled by the current Arizona Registrar of Contractors and PSI exam instructions for the scheduled examination.
-
-## Licensing Steps
-
-The Arizona electrical licensing path begins by identifying the correct license classification through the Arizona Registrar of Contractors. Arizona electrical contractor applicants may pursue residential, commercial, or dual electrical classifications depending on the scope of work the business intends to perform. The qualifying party must satisfy the applicable exam requirements unless a waiver applies.
-
-A practical path begins with reviewing the Arizona ROC license classification requirements. The applicant determines which examination or examinations are required for the electrical classification being pursued. New license applicants may be required to complete the Arizona Statutes and Rules Exam, which is provided and maintained by the Arizona Registrar of Contractors. In addition to that requirement, an applicant may need to pass a trade-specific examination administered by PSI.
-
-After the required examination path is identified, the candidate registers for the applicable PSI trade examination. The PSI candidate bulletin explains that candidates receive eligibility information, create a PSI account, select the examination, choose a test center or remote proctored option, pay the required examination fee, and schedule the appointment.
-
-On test day, the candidate must follow PSI identification and security procedures. The bulletin requires valid identification containing the candidate’s photo, signature, and matching name. PSI provides scratch paper and a pencil at the test center, and candidates may use an approved basic calculator according to PSI rules.
-
-After passing the required examination or examinations, the applicant submits the completed license application and original score report to the Arizona Registrar of Contractors within the required timeframe. The license application cannot be accepted until all examination requirements have been completed.
-
-Students preparing at the journeyman level should begin studying before scheduling. Electrical content is broad, and steady preparation helps build retention. This Super Combo supports that process by helping students review electrical knowledge, practice calculations, build NEC navigation skills, and reinforce key concepts with flash cards.
-
-## State Requirements
-
-The Arizona Registrar of Contractors licenses and regulates contractor businesses in Arizona. Unlike states that issue separate statewide journeyman and master electrician cards, Arizona’s state-level electrical licensing system is built around contractor classifications and qualifying party requirements.
-
-Electrical contractor classifications are tied to the type of electrical work a licensed contractor may perform. Residential electrical work, commercial electrical work, and dual electrical contractor work are handled through Arizona ROC classifications. Candidates should use the Arizona ROC license classification requirements to determine the appropriate license classification and examination path.
-
-The Arizona Statutes and Rules Exam is required for certain new license applicants who have not recently served as a qualifying party on another Arizona contractor license. Trade-specific examinations may also be required depending on the classification. PSI administers the trade examination program for Arizona ROC.
-
-For electrical preparation, students should understand that journeyman-level knowledge supports both exam readiness and practical job performance. Core study areas include NEC organization, electrical safety, wiring methods, conductors, raceways, boxes, grounding and bonding, services, feeders, branch circuits, motors, overcurrent protection, electrical equipment, load calculations, and code-based problem solving.
-
-This Super Combo supports the study portion of the process. It does not replace the Arizona ROC application, classification review, qualifying party requirements, or PSI scheduling rules. It is designed to help students strengthen electrical knowledge, calculation ability, code familiarity, and exam-style readiness.
-
-## Reference Books
-
-- **2026 Arizona Journeyman Electrician Study Guide**
-An Arizona-focused journeyman electrician study guide for reviewing exam topics, electrical trade knowledge, code concepts, wiring methods, services, feeders, branch circuits, grounding and bonding, safety, and other exam-relevant areas.
-- **2026 Electrician Calculations Study Guide**
-A focused electrical calculations guide designed to help students practice formulas, math setup, conductor sizing, service and feeder calculations, branch-circuit calculations, motor calculations, overcurrent protection, and load-related problems.
-- **National Electrical Code 2026 Paperback with Tabs**
-The 2026 NEC paperback with tabs for current-code study, article navigation, definitions, tables, wiring methods, grounding and bonding, overcurrent protection, services, feeders, branch circuits, special occupancies, and equipment rules.
-- **2026 Journeyman Electrician Flash Cards**
-Quick-review flash cards designed to reinforce journeyman electrician terminology, electrical concepts, safety topics, calculations, formulas, code navigation points, and exam preparation subjects.
-
-## Test Information and Study Materials
-
-Arizona journeyman electrician preparation should include code study, trade knowledge review, calculation practice, and repeated quick recall. Electrical exams and contractor trade exams cover a wide range of subjects, and students benefit from using more than one study method. Reading builds understanding. Calculations build problem-solving accuracy. NEC lookup practice builds reference navigation speed. Flash cards build recall through repetition.
-
-The 2026 Arizona Journeyman Electrician Study Guide helps organize broad electrical content into a more manageable study path. Students can use it to review general electrical knowledge, wiring and protection, conductors and cables, grounding and bonding, raceways and boxes, services, feeders, branch circuits, motors, lighting, safety, low voltage topics, special occupancies, special equipment, and wiring methods.
-
-The 2026 Electrician Calculations Study Guide is included because electrical math is an important part of journeyman-level preparation. Calculation practice may include conductor sizing, box fill, raceway fill, branch-circuit loads, service and feeder calculations, overcurrent protection, motor calculations, voltage drop concepts, load balancing, and unit conversions. Students should practice writing out each step and checking the question carefully before selecting an answer.
-
-The National Electrical Code 2026 paperback with tabs helps students practice code navigation. Tabs can make it easier to move between major sections during study sessions. Students should become comfortable using Article 100 definitions, conductor tables, grounding and bonding articles, wiring method articles, box and raceway rules, service requirements, feeder requirements, branch-circuit provisions, motor rules, special occupancy rules, and equipment-specific sections.
-
-The 2026 Journeyman Electrician Flash Cards support quick review between longer study sessions. Flash cards are useful for short daily study because they help students repeat definitions, formulas, safety concepts, and code-related terms. A few minutes of flash card review each day can help keep important concepts fresh while the student continues deeper study with the guide and NEC.
-
-A strong study routine may include separate blocks for reading, calculations, NEC lookup practice, and flash card review. One session may focus on grounding and bonding. Another may focus on conductors and cables. Another may focus on services, feeders, and branch circuits. Calculation sessions should be repeated throughout the study period rather than saved until the end.
-
-## Test Information and Study Materials: more detail for the Arizona Journeyman Super Combo
-
-Students should also track missed questions and difficult subjects. A missed question is useful when it shows what needs more review. When a student misses a question about raceway fill, overcurrent protection, conductor ampacity, grounding rules, or service calculations, that topic should be reviewed in the study guide and then located in the NEC. This approach helps connect the explanation with the actual reference path.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps students prepare with organized study guidance, trade-focused review, practice-oriented preparation, reference navigation support, and confidence-building study structure. Journeyman electrician exams and electrical contractor trade exams can feel overwhelming because the topics are broad and the code book is detailed. A complete study package helps students divide the material into smaller, more manageable sections.
-
-This Arizona Journeyman Electrician Super Combo supports students from several angles. The Arizona Journeyman Electrician Study Guide helps organize electrical topics. The Electrician Calculations Study Guide gives dedicated attention to math-based electrical problem solving. The National Electrical Code 2026 paperback with tabs supports code study and faster reference navigation practice. The Journeyman Electrician Flash Cards help reinforce terms, formulas, and key concepts through repetition.
-
-Pass Your Electrician Exam’s approach is practical and realistic. Students are encouraged to study consistently, practice using the NEC, review calculations step by step, strengthen weaker topics, and use flash cards for quick review. The goal is to help students build a stronger preparation routine and approach exam day with better organization and more confidence.
-
-For Arizona electrical students and journeyman-level candidates, progress comes from repeated exposure to the material. Repeated code lookups build speed. Repeated calculation practice builds accuracy. Repeated flash card review builds recall. Repeated review of difficult topics builds confidence. This Super Combo gives students a useful foundation for that kind of steady, focused preparation.
 
 ## Frequently asked questions
 

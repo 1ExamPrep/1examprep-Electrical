@@ -1,7 +1,7 @@
 ---
 title: Massachusetts Master Super Combo (2026 NEC)
 url: https://passyourmasterelectricianexam.com/massachusetts/master/2026/super-combo/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: The 2026 Massachusetts Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo is designed for.
 ---
@@ -28,7 +28,7 @@ The 2026 Massachusetts Master Super Combo prepares you for the Massachusetts mas
 - 1 optional add-on can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Super Combo
 
@@ -60,81 +60,6 @@ The Massachusetts Master Super Combo is based on the 2026 National Electrical Co
 - **2026 Electrician Calculations Study Guide:** A calculation-focused guide created to help strengthen electrical math, load calculations, conductor sizing, service and feeder calculations, and related problem-solving skills.
 - **National Electrical Code 2026 Paperback with Tabs:** A paperback copy of the 2026 NEC paired with tabs to support faster article lookup and more organized code study.
 - **2026 Master Electrician Flash Cards:** A portable review tool for reinforcing formulas, terminology, code concepts, definitions, and master electrician study points through repetition.
-
-## Exam Details
-
-The Massachusetts master electrician examination is administered through PSI for the Massachusetts Board of State Examiners of Electricians. The licensing examination is a two-part examination, and candidates must pass both parts to obtain licensure. Each part is scored independently, and both parts must be completed within the required scoring window.
-
-Massachusetts Master Electrician Part 1 is listed with 90 questions, a 70 percent passing score, and 240 minutes of testing time. The Part 1 content outline includes State Specific Electrical Requirements, Advanced Electrical Knowledge and Electrical Theory, Services, Grounding and Bonding, Wiring Methods and Devices, Motors, Transformers, Low-Voltage Distribution, Special Occupancies and Equipment, Overcurrent Protection, Lighting, Alarm Systems, Photovoltaic, and Energy Storage Systems.
-
-The Business and Law portion for Master Electrician and Systems Contractor licensing is listed with 50 questions, a 70 percent passing score, and 120 minutes of testing time. The Business and Law outline includes Massachusetts Licensing, Estimating and Bidding, Lien Law, Financial Management, Tax Laws, Labor Laws, Project Management, Contracts, Business Organization, Risk Management, and Environmental and Safety.
-
-This exam structure shows why Massachusetts master electrician preparation should not be limited to one subject area. Candidates need technical electrical knowledge, code navigation skill, calculation ability, and familiarity with business and law topics tied to professional licensing. The 2026 Massachusetts Master Electrician Study Guide helps organize the major exam areas, while the 2026 Electrician Calculations Study Guide gives added support to math-based preparation. The NEC 2026 paperback with tabs helps candidates build code navigation speed, and the Master Electrician Flash Cards support repeated review.
-
-Because the Massachusetts exam includes both electrical and business-related material, candidates should plan study time across both parts. A balanced approach helps improve pacing, accuracy, and confidence during the testing process.
-
-## Open Book Test
-
-The Massachusetts master electrician examination is identified as an open book, computer-generated, two-part examination. Open book testing does not mean the exam is easy. It means candidates must know how to use approved references efficiently, understand the structure of the NEC, read code language carefully, and apply rules under a strict time limit.
-
-Massachusetts exam rules allow certain materials in the examination area, including the current adopted edition of the National Electrical Code, Massachusetts State Amendments, applicable Massachusetts General Laws, Board Rules and Regulations, NFPA 72, and listed business and safety-related references for the applicable exam part. The rules allow tabbed or un-tabbed references, highlighted and underlined original text, formulas written before the examination on blank pages of the codebook, and handwritten notes in the margins of permitted reference materials. During the examination, writing is limited to scrap paper provided by PSI.
-
-The National Electrical Code 2026 paperback with tabs included in this Super Combo supports open book preparation by helping candidates practice locating articles, tables, definitions, exceptions, and installation requirements. Tabs are most useful when paired with repeated lookup exercises. The goal is not just to own a tabbed code book. The goal is to know how to use it quickly and accurately.
-
-Open book success depends on knowledge, organization, and pacing. Candidates should be able to recognize the subject being tested, move to the correct reference area, read the rule carefully, and apply it to the question. The flash cards help reinforce terms and formulas so basic recognition becomes faster, leaving more time for complex code questions and calculations.
-
-## Licensing Steps
-
-Massachusetts electrician licensing is handled by the Massachusetts Board of State Examiners of Electricians. The Board licenses electricians, sets standards for electrical work, and oversees the licensing process for electrical professionals in the Commonwealth.
-
-A practical path to the Massachusetts Master Electrician license begins with holding the proper Massachusetts journeyman electrician license. A licensed journeyman electrician applying for the master electrician examination must provide documentation showing at least one year of experience as the holder of a Massachusetts journeyman electrician license while actively engaged in electrical work.
-
-Candidates must also complete the required education and licensing application process. Massachusetts directs candidates to complete the applicable education program, complete code-specific continuing education, gain the required work experience, and submit the online application through PSI before scheduling the examination. After approval, candidates schedule and complete the required examination parts.
-
-Once the examination process is completed successfully, the candidate proceeds through the licensing steps required by the Board. The study portion should be treated as a structured project. Candidates should review the exam content outline, study electrical theory and code topics, practice calculations, work through NEC navigation, and spend time on business and law subjects. Using the study guides, calculations guide, NEC, and flash cards together helps create a more complete preparation routine.
-
-## State Requirements
-
-The Massachusetts Board of State Examiners of Electricians regulates electrician licensing at the state level. The Board provides licensing information for electrician candidates, including application requirements, examination guidance, statutes, regulations, and renewal information.
-
-For the Master Electrician examination, a licensed Massachusetts journeyman electrician must document at least one year of experience as a journeyman electrician while actively engaged in electrical work. The application process also includes education and documentation requirements that must be satisfied before examination approval.
-
-Massachusetts uses a two-part examination process for the master electrician license. Part 1 focuses on electrical code, advanced electrical knowledge, electrical theory, and technical trade areas. The Business and Law portion focuses on licensing, bidding, contracts, business organization, risk management, tax laws, labor laws, project management, lien law, financial management, and environmental and safety topics.
-
-Massachusetts master electrician candidates should prepare for both technical and business responsibilities. The license is not only about performing electrical work. It also reflects a higher level of responsibility for supervision, compliance, business operations, and professional practice. This Super Combo supports the technical study side with NEC-based review, calculation practice, and flash card repetition.
-
-## Reference Books
-
-- **2026 Massachusetts Master Electrician Study Guide**
-A Massachusetts-focused master electrician study guide designed to help organize preparation around state-specific requirements, electrical theory, NEC-based topics, trade knowledge, and master-level exam review.
-- **2026 Electrician Calculations Study Guide**
-A calculation-focused study guide created to help strengthen electrical math practice, including load calculations, conductor sizing, service and feeder work, and related calculation skills.
-- **National Electrical Code 2026 Paperback with Tabs**
-The 2026 NEC paperback paired with tabs to support faster code navigation, article lookup, and more organized reference study.
-- **2026 Master Electrician Flash Cards**
-A quick-review study tool for reinforcing key terms, formulas, definitions, and electrical concepts through repetition.
-
-## Test Information and Study Materials
-
-A strong Massachusetts Master Electrician study plan should include technical review, business and law review, code navigation, calculation practice, and timed question work. The exam covers a wide range of topics, so candidates should avoid spending all study time on only one area. A balanced routine helps build confidence across electrical theory, services, grounding and bonding, wiring methods, overcurrent protection, motors, alarms, photovoltaic systems, energy storage systems, and business responsibilities.
-
-For NEC study, begin by learning how the code book is organized. Review article structure, definitions, tables, notes, exceptions, and cross-references. Practice moving from a question to the correct article instead of relying only on memory. In an open book exam, speed matters, but careful reading matters just as much. Many missed questions come from finding a related section but overlooking a condition, table note, or exception.
-
-For calculations, write out each step. Electrical calculation mistakes often happen when a candidate skips a conversion, applies the wrong value, selects the wrong table, or confuses branch circuit, feeder, and service requirements. The 2026 Electrician Calculations Study Guide gives candidates a dedicated way to practice this skill repeatedly.
-
-For flash card study, use short sessions throughout the week. Flash cards can help reinforce formulas, definitions, code concepts, and common electrical terms. They are useful before work, after a study session, during breaks, or as final review. Flash cards should not replace full study sessions, but they help strengthen recall and recognition.
-
-The 2026 Massachusetts Master Electrician Study Guide helps organize broad exam review, the calculations guide supports problem-solving, the NEC 2026 paperback with tabs supports code navigation, and the flash cards help reinforce key material. Together, these materials help candidates prepare with a more complete study system.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electrician candidates prepare with organized study guidance, trade-focused review, practice-oriented materials, reference navigation support, and confidence-building structure. Massachusetts master electrician preparation can feel overwhelming because the examination includes both electrical and business-related subjects. A structured package helps break the process into manageable sections so candidates can study one topic, one calculation type, and one reference area at a time.
-
-This Super Combo gives students several tools for building a stronger study routine. The 2026 Massachusetts Master Electrician Study Guide supports organized review across Massachusetts master electrician topics. The 2026 Electrician Calculations Study Guide provides focused practice for math and code-application questions. The National Electrical Code 2026 paperback with tabs helps candidates build code-book familiarity and lookup habits. The 2026 Master Electrician Flash Cards support repeated review of key terms, formulas, definitions, and electrical concepts.
-
-Pass Your Electrician Exam’s approach is practical and exam-focused. Students are encouraged to read carefully, identify the subject being tested, use references efficiently, work through calculations step by step, and review missed questions until the reasoning becomes clearer. For open book exams, knowing where to look matters. For calculation questions, accuracy matters. For trade knowledge, repetition matters. This combo supports each part of that preparation process.
-
-The goal is to help candidates feel more prepared, more organized, and more confident as they work toward their Massachusetts Master Electrician licensing goals. The materials support preparation without guaranteeing exam results, licensing approval, or any specific outcome.
 
 ## Frequently asked questions
 

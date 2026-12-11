@@ -1,7 +1,7 @@
 ---
 title: Michigan Master Study Guide + Flash Cards (2026 NEC)
 url: https://passyourmasterelectricianexam.com/michigan/master/2026/study-guide-flash-cards/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: The 2026 Michigan Master Electrician Exam Prep and Study Guide + Flash Card Combo is designed for electricians preparing for the Michigan Master Electrician.
 ---
@@ -28,7 +28,7 @@ The 2026 Michigan Master Study Guide + Flash Cards prepares you for the Michigan
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + Flash Cards
 
@@ -60,66 +60,6 @@ Many experienced electricians already understand the work but still need a focus
 - **Combo Study Format:** Study guide review, practice exams, final exams, and flash cards in one preparation package.
 - **Trusted by 50k Electricians:** A practical exam-prep option for electrical professionals who want organized, trade-focused preparation.
 
-## Exam Details
-
-The Michigan Master Electrician exam is administered through PSI after the Department approves the candidate for examination. Candidates must complete the state application process, submit the required materials and fees, and receive approval before paying for and scheduling the exam with PSI.
-
-The Michigan Master Electrician exam contains **76 questions**, requires a **minimum passing score of 75%**, and allows **180 minutes** for completion. The examination is designed to test knowledge of the Skilled Trades Regulation Act, rules under that act, current electrical code rules, Michigan construction code law, adopted electrical codes, and theory related to those codes.
-
-The exam includes questions on electrical installations, including grounding and bonding, overcurrent protection, wiring methods and installations, boxes and cabinets, services, feeders, motors and motor controls, special occupancies, load calculations, lighting, appliances, box and raceway fill, power-limited circuits, general electrical trade knowledge, and electrical theory. The master-level exam also covers additional knowledge required to plan and supervise electrical installations.
-
-Michigan’s PSI bulletin identifies the exam as based on the 2023 edition of the National Electrical Code. This product title states that the study package is based on the 2026 National Electrical Code. Candidates should use the code basis required for their exam approval and testing date while using this combo for structured review, practice exams, final exams, flash card reinforcement, and NEC-focused preparation.
-
-The exam fee listed by PSI is **$100**. Master Electrician candidates are limited to **2 attempts within 1 year** and must reapply with the state once the attempt or eligibility limit has been exceeded. Michigan also states that electrical master and journeyman candidates who fail two times within a two-year period are ineligible to sit for another examination for at least one year from the date of the second failed examination.
-
-## Open Book Test
-
-The Michigan Master Electrician exam is an **open book test**. Approved references may be brought into the examination room, and candidates are responsible for bringing their own approved materials to the testing center.
-
-The approved exam-room references for the Michigan Master Electrician exam include the National Electrical Code, 2016 PA 407, 1972 PA 230, and Michigan Electrical Code Rules Part 8. The NEC code book may have factory markings or highlights with factory tabs only. The NEC Handbook is not allowed in the examination room.
-
-All reference material must be bound. Materials printed from the Bureau of Construction Codes website must be bound by three staples on the left edge in separate documents. Highlighting, marking, and tabs in printed documents are not permitted. Candidates are not permitted to bring additional papers, whether loose or attached, with approved references.
-
-Open-book testing still requires serious preparation. The exam is not simply about bringing reference books into the testing room. Candidates need to know how the NEC is organized, how Michigan rules and statutes relate to exam questions, how to locate information quickly, and how to apply the correct rule within the time allowed.
-
-This combo supports open-book preparation by combining practice exams, full final exams, and flash card review. The practice exams help you recognize what kind of topic is being tested. The final exams help you work through longer exam-style sessions. The flash cards help strengthen recall so you do not have to search for every basic concept during the test.
-
-## Licensing Steps
-
-1. **Hold and maintain a Michigan electrical journeyperson license.** Master Electrician applicants must maintain electrical journeyperson licensure in order to qualify and apply for master electrician licensure.
-2. **Meet the experience requirement.** Michigan requires 12,000 hours over 6 years under the supervision of a licensed master electrician.
-3. **Hold journeyperson licensure for at least 2 years.** Applicants must be licensed as an electrical journeyperson for at least 2 years before qualifying for the Master Electrician path.
-4. **Apply for examination approval through the state.** Only the State of Michigan may determine eligibility for a license and examination.
-5. **Receive approval to test.** Once approved, the Department provides a notification letter with instructions for paying and scheduling the examination with PSI.
-6. **Prepare for the exam.** Use the study guide, flash cards, practice exams, full final exams, and code-based review to build test readiness.
-7. **Take and pass the Michigan Master Electrician exam.** The exam contains 76 questions, has a 75% passing score, and allows 180 minutes.
-8. **Complete the licensing process.** Follow the Michigan Bureau of Construction Codes instructions for final license issuance and compliance.
-
-This product supports the exam preparation stage. It does not replace the state application process, PSI scheduling process, documentation requirements, licensing approval, or Michigan Bureau of Construction Codes instructions.
-
-## State Requirements
-
-Michigan electrical licensing is administered by the Department of Licensing and Regulatory Affairs through the Bureau of Construction Codes. The state licenses and regulates electrical professionals, including journeyperson electricians, master electricians, electrical contractors, fire alarm specialty technicians, and related electrical classifications.
-
-For the Michigan Master Electrician license path, applicants must work **12,000 hours over 6 years** under the supervision of a licensed master electrician. Applicants must also maintain electrical journeyperson licensure and must be licensed as an electrical journeyperson for at least **2 years**.
-
-The Master Electrician’s role is tied to code compliance and responsibility for electrical wiring and equipment installations. Michigan states that a Master Electrician is in charge of and responsible for Michigan code compliance of all installations of electrical wiring and equipment. A Master Electrician may only associate with one Electrical Contractor at a time.
-
-Electrical Contractor licenses require an associated Master Electrician license. Without a Master Electrician, an Electrical Contractor license is placed on hold. This makes the Master Electrician license especially important for contractors and businesses that need a qualified master associated with the electrical contractor license.
-
-Michigan requires candidates to apply through the state before scheduling the examination. Once the Department approves the candidate, the candidate receives instructions for paying and scheduling the exam through PSI. Candidates who are denied examination approval are notified of the elements they need to complete in order to be approved for licensure.
-
-## Reference Books
-
-- **National Electrical Code**
-The National Electrical Code is the primary electrical code reference for wiring and protection, services, feeders, branch circuits, grounding and bonding, wiring methods, equipment, special occupancies, motors, calculations, lighting, appliances, raceway fill, and related installation requirements.
-- **2016 PA 407**
-The Skilled Trades Regulation Act is an approved Michigan reference used for state licensing, regulation, and trade-law content related to skilled trades.
-- **1972 PA 230**
-The Stille-DeRossett-Hale Single State Construction Code Act is an approved Michigan reference used for construction code and regulatory topics.
-- **Michigan Electrical Code Rules Part 8**
-Michigan Electrical Code Rules Part 8 contains state electrical code rules that apply to electrical work and exam-related Michigan requirements.
-
 ## Exam Room Approved Books
 
 - **National Electrical Code**
@@ -130,36 +70,6 @@ Allowed in the examination room as an approved Michigan statutory reference. Pri
 Allowed in the examination room as an approved Michigan construction code law reference. Printed materials must be properly bound according to exam rules.
 - **Michigan Electrical Code Rules Part 8**
 Allowed in the examination room as an approved Michigan electrical rules reference. Printed materials must be properly bound according to exam rules.
-
-## Test Information and Study Materials
-
-The Michigan Master Electrician exam requires preparation across technical electrical topics and Michigan-specific rules. Candidates should study grounding and bonding, overcurrent protection, wiring methods, boxes and cabinets, services, feeders, motors and motor controls, special occupancies, load calculations, lighting, appliances, box and raceway fill, power-limited circuits, general trade knowledge, electrical theory, and the laws and rules listed for the exam.
-
-The technical portion requires strong code knowledge and practical electrical understanding. Candidates should be comfortable identifying the topic being tested, locating the correct reference area, applying the rule accurately, and working through calculations with care. Services, feeders, branch circuits, grounding and bonding, overcurrent protection, and wiring methods are especially important because they appear throughout electrical exam preparation.
-
-The Michigan-specific material also matters. The exam includes knowledge of the Skilled Trades Regulation Act, rules under that act, Michigan Electrical Code Rules Part 8, the Stille-DeRossett-Hale Single State Construction Code Act, and adopted codes. Candidates should become familiar with how these references are organized and how they relate to licensing and code compliance.
-
-The 12 practice exams in this combo are designed to help you build familiarity with exam-style questions over time. After each practice exam, review missed questions carefully. Missed questions show where your next study session should focus. If you miss a calculation question, return to the formula or code method behind it. If you miss a wiring methods question, review the related NEC topic. If you miss a Michigan rule question, return to the appropriate state reference.
-
-The 2 full final exams are best used after completing a broader review of the guide and flash cards. Treat each final exam as a readiness checkpoint. Work through the questions in a focused setting, monitor your pacing, and review the results afterward. This helps you identify whether you are ready for longer testing conditions and where final review time should go.
-
-## Test Information and Study Materials: more detail for the Michigan Master Study Guide + Flash Cards
-
-The flash cards support active recall, which is valuable for an open-book exam. Even when reference books are allowed, stronger recall helps you save time and avoid unnecessary searching. Flash cards can help reinforce definitions, formulas, article topics, electrical theory concepts, Michigan terms, and exam vocabulary.
-
-A strong study routine may include reviewing one exam topic, working related flash cards, taking a practice exam, reviewing missed questions, and repeating the cycle. This process helps turn scattered study into organized preparation and makes it easier to track improvement over time.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electricians prepare with organized study guidance, trade-focused review, practice-oriented materials, reference navigation support, and confidence-building structure. This combo is designed to give Michigan Master Electrician candidates a clearer path through exam preparation instead of relying on random review or last-minute cramming.
-
-The study guide helps organize your preparation around important electrical exam topics. The practice exams help you test your knowledge repeatedly and identify weak areas. The full final exams give you a larger checkpoint for pacing and readiness. The flash cards support active recall, which helps you review efficiently between longer study sessions.
-
-For open-book exams, Pass Your Electrician Exam’s structured approach helps candidates become more comfortable moving through code-based questions. You can practice identifying the topic, locating the right reference area, applying the rule, and managing time. These are important skills for electricians preparing for an exam that includes both technical electrical content and Michigan laws and rules.
-
-Many electricians have years of field experience but still need structured exam preparation. The test requires careful reading, accurate interpretation, code familiarity, calculation accuracy, rule awareness, and the ability to recognize how a question is being asked. Pass Your Electrician Exam supports that transition by helping you practice in a format that reflects the demands of exam preparation.
-
-No exam prep product can guarantee a passing score, licensing approval, or state acceptance, but structured preparation can help you use your study time more effectively. With repeated practice, targeted review, flash card reinforcement, and final exam-style preparation, this combo helps you approach the Michigan Master Electrician exam with a stronger plan.
 
 ## Frequently asked questions
 

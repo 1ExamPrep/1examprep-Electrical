@@ -1,7 +1,7 @@
 ---
 title: Alaska Master Study Guide + Flash Cards (2026 NEC)
 url: https://passyourmasterelectricianexam.com/alaska/master/2026/study-guide-flash-cards/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: Prepare for Alaska master-level electrical administrator exam content with a structured study guide and flash card combo built for electricians who want.
 ---
@@ -28,7 +28,7 @@ The 2026 Alaska Master Study Guide + Flash Cards prepares you for the Alaska mas
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + Flash Cards
 
@@ -59,99 +59,6 @@ The Alaska Master Study Guide + Flash Cards gives you a practical way to organiz
 - **2026 Master Electrician Exam Flash Cards & Cram Sheet:** Flash cards based on the 2026 National Electrical Code for active recall and quick review.
 - **Combo Study Format:** Study guide review, practice exams, final exams, and flash cards in one preparation package.
 - **Trusted by 50k Electricians:** A practical exam-prep option for electrical professionals who want organized, trade-focused preparation.
-
-## Exam Details
-
-The Alaska Electrical Administrator examination program is administered for the Alaska Department of Commerce, Community, and Economic Development, Division of Corporations, Business and Professional Licensing. PSI Services conducts the examination program. Candidates must receive approval from the State of Alaska before scheduling an electrical administrator examination.
-
-For broad master-level electrical preparation, the Unlimited Commercial Wiring Administrator examination is the category most closely associated with full inside wiring supervision. The holder of an Unlimited Commercial Wiring Administrator license may supervise inside wiring work, including work under the inside communications category, residential wiring category, and controls and control wiring category, within the scope established by Alaska law and regulation.
-
-The Unlimited Commercial Wiring Administrator exam has 100 questions, a required passing score of 70%, and 240 minutes of testing time. The exam content outline includes General Electrical Knowledge, Grounding and Bonding, Services, Feeders, and Branch Circuits, Raceways and Enclosures, Conductors and Cables, Special Occupancies, Electrical Power, Motors, Low Voltage, Lighting, Photovoltaics, Alarm Systems, Safety, and Alaska Statutes and Regulations.
-
-The number of topics on the exam makes structured preparation important. Grounding and bonding, services, feeders, branch circuits, raceways, enclosures, conductors, and cables all require close study because these areas often involve code application, calculations, and careful question reading. Safety and Alaska statutes and regulations also matter because the license is a supervisory license tied to state electrical administration responsibilities.
-
-This product is based on the 2026 National Electrical Code, helping students study modern NEC organization, terms, and code-based concepts. Candidates taking an official Alaska exam should use the exam-room code edition and references required for the examination they are approved to take. For code questions, Alaska’s PSI bulletin states that the examination is based on the edition of the code book listed for that exam.
-
-## Open Book Test
-
-The Alaska electrical administrator examination is an open-book test. Approved reference materials are allowed in the examination center, and candidates may use a silent, nonprinting, non-programmable calculator. Open book does not mean the exam is easy. It means candidates must know how to use approved references efficiently while answering accurately within the time allowed.
-
-Reference rules are an important part of Alaska exam preparation. Approved references may be highlighted, underlined, and indexed before the examination, but references may not be written in during the examination session. Candidates may not bring additional papers, loose sheets, or attached notes with their approved references. References may be tabbed or indexed with permanent tabs only. Temporary removable tabs are not allowed. Downloaded internet references must be bound before they are brought into the testing center.
-
-Because the exam is open book, reference navigation should be part of your study plan from the beginning. Learn how the NEC is organized. Practice using the table of contents, index, article structure, definitions, tables, exceptions, and cross-references. When you answer practice questions, identify the topic first, then locate the supporting rule or concept. This builds speed and reduces wasted time during the exam.
-
-The 12 practice exams in this combo help you build that rhythm. Read the question carefully, identify the electrical subject, decide whether the answer can be recalled or should be looked up, and then answer with confidence. The 2 full final exams help you practice working through a longer exam-style session. The flash cards help reinforce information that should be recalled quickly without slowing down to search for every answer.
-
-## Licensing Steps
-
-Alaska electrical administrator applicants begin by selecting the correct license category. For candidates pursuing broad inside wiring supervision, the Unlimited Commercial Wiring Administrator category is the primary master-level category. Alaska also has other electrical administrator categories, including Unlimited Linework Outside, Inside Communications, Controls and Control Wiring, Outside Communications, and Residential Wiring.
-
-Before scheduling the examination, applicants must submit a complete application and supporting documentation to the State of Alaska. The state reviews the application to determine examination eligibility. After approval, the candidate may schedule the exam through PSI. PSI handles the testing process, while the Division of Corporations, Business and Professional Licensing handles licensing questions, application review, and final licensing decisions.
-
-After testing, the exam score is part of the licensing process. Alaska application materials identify a required score of at least 70% on the electrical administrator examination administered by PSI. Examination results are valid for one year. Applicants using education to qualify must have official transcripts sent directly from the school to the Division.
-
-An Alaska electrical administrator must be assigned to a licensed or registered contractor when practicing as an administrator. Alaska identifies the electrical administrator license as a supervisory license. It is required for at least one employee of a valid Alaska contractor that performs work covered by the National Electrical Code or National Electrical Safety Code. The license does not, by itself, allow the license holder to perform electrical work covered by the NEC or NESC.
-
-This product supports the exam preparation portion of the process. Candidates must still complete the Alaska application, receive state approval, schedule through PSI, follow exam-room rules, submit required documentation, and meet all licensing requirements set by the Division of Corporations, Business and Professional Licensing.
-
-## State Requirements
-
-The Alaska Electrical Administrator license is regulated through the Department of Commerce, Community, and Economic Development, Division of Corporations, Business and Professional Licensing. The program exists to protect people and property from improperly installed electrical wiring and equipment by ensuring that qualified individuals supervise electrical installations.
-
-The Electrical Administrator license is required for at least one employee of a valid Alaska contractor that performs work covered by the NEC or NESC. The license is supervisory in nature. A person licensed as an electrical administrator may perform work only in the category for which that person is licensed, and an administrator may be assigned to only one licensed or registered contractor.
-
-For the Unlimited Commercial Wiring category, Alaska regulations identify several qualifying pathways. Applicants may qualify through practical experience as a journeyman electrician in inside commercial wiring, a combination of practical inside wiring experience and construction management experience, an electrical engineering degree with qualifying experience, state electrical engineer registration with qualifying management experience, or other qualifying experience described in Alaska’s application materials. The state reviews the submitted documentation as part of the licensing process.
-
-The Unlimited Commercial Wiring category covers supervision of inside wiring work within the scope defined by Alaska regulation. Inside wiring includes installation, construction, operation, maintenance, and repair of electrical work subject to the NEC within buildings and within property lines, beginning at the secondary side of the transformer or at the first point of attachment for aerial or underground conductors serving buildings or structures. The category does not include linework consisting of poles, towers, wires, cables, and related apparatus supported by them, or outdoor substations and work assigned to the Unlimited Linework category.
-
-Preparation for the Alaska master electrician exam should reflect the supervisory nature of the license. Candidates should review not only code topics, but also Alaska statutes and regulations, safety, trade judgment, and the responsibilities connected to electrical administration.
-
-## Reference Books
-
-The Alaska Master Study Guide + Flash Cards is based on the 2026 National Electrical Code. Alaska’s official examination bulletin identifies the approved exam-room references for each electrical administrator category. For code questions, the official Alaska exam is based on the code edition listed for that exam category.
-
-- **NFPA 70, National Electrical Code, 2026 Edition**
-The code foundation for this study guide and flash card combo, supporting review of wiring methods, services, feeders, branch circuits, grounding and bonding, overcurrent protection, special occupancies, motors, equipment, photovoltaics, low-voltage systems, and electrical safety concepts.
-- **Alaska Centralized Regulations**
-State licensing regulations used for Alaska professional licensing and regulatory review.
-- **Alaska Centralized Statutes**
-State statutes used for Alaska centralized licensing requirements and legal framework.
-- **Alaska Construction Contractor Statutes and Regulations**
-Alaska contractor laws and regulations relevant to construction contracting, contractor responsibilities, and licensing compliance.
-- **Alaska Electrical Administrator Statutes and Regulations**
-Alaska laws and regulations governing electrical administrator licensing, categories, scope, examination, supervision, and state requirements.
-- **Code of Federal Regulations, 29 CFR Part 1926, OSHA**
-Federal construction safety regulations used for safety-related electrical and construction exam topics.
-- **NFPA 72, National Fire Alarm Code**
-Fire alarm code reference listed for applicable Alaska electrical administrator exam categories and alarm-system study topics.
-
-## Test Information and Study Materials
-
-Strong Alaska master electrician exam preparation should combine NEC study, Alaska regulation review, practice questions, timed final exams, and flash card repetition. The Unlimited Commercial Wiring Administrator exam includes 100 questions and allows 240 minutes, which gives candidates time to use references but still requires steady pacing. Some questions may be answered from trade knowledge, while others require a quick code lookup or careful application of a rule.
-
-Start with the largest code-heavy areas. Grounding and bonding, services, feeders, branch circuits, raceways, enclosures, conductors, and cables are major subject areas on the Unlimited Commercial Wiring Administrator exam. These topics often require candidates to apply definitions, tables, installation rules, overcurrent protection requirements, grounding rules, and calculation methods together.
-
-Then review the specialized areas. Special occupancies, electrical power, motors, low voltage, lighting, photovoltaics, and alarm systems can appear in focused questions that test whether you understand the correct rule for the specific installation. These areas are easy to overlook, but they can make a meaningful difference in your overall performance.
-
-Safety and Alaska statutes and regulations should be part of every study plan. Electrical administrator licensing is not only about knowing the NEC. It also involves understanding the state’s supervisory structure, license categories, scope limitations, contractor assignment rules, and safety responsibilities. Candidates should be prepared for questions that connect technical electrical work with Alaska-specific requirements.
-
-Use the 12 practice exams as your primary repetition tool. After each practice exam, review every missed question. Identify the topic, locate the supporting code or concept, and understand why the correct answer is best. Do not move too quickly past missed questions. They show where your next study session should focus.
-
-Use the 2 full final exams near the end of your preparation. Treat each final exam like a real testing session. Work in a quiet space, manage your time, answer every question, and review the results carefully. The final exams help you build stamina and reveal remaining weak areas before test day.
-
-## Test Information and Study Materials: more detail for the Alaska Master Study Guide + Flash Cards
-
-Use the flash cards for short, repeated review sessions. Flash cards are especially helpful before work, after a job, during lunch, or in the final days before testing. They help reinforce formulas, vocabulary, definitions, safety terms, code organization, and key electrical ideas. Combined with practice exams, flash cards support both recall and application.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electrical professionals prepare with organized study guidance, trade-focused review, practice-oriented preparation, reference navigation support, and confidence-building structure. The Alaska master-level electrical administrator path requires more than general field experience. Candidates need to understand exam topics, use references efficiently, apply electrical rules, manage time, and review Alaska-specific licensing responsibilities.
-
-This combo gives you a practical preparation system. The study guide helps organize the content. The 12 practice exams help you build repetition and recognize question patterns. The 2 full final exams help you evaluate readiness after your main review. The flash cards help keep important formulas, terms, and concepts fresh through repeated review.
-
-Because Alaska electrical administrator exams are open book, Pass Your Electrician Exam emphasizes both knowledge and reference navigation. You need to understand the code, but you also need to know how to find information quickly. Organized practice helps you become more comfortable with exam-style questions, code structure, and the decision-making process required during testing.
-
-Pass Your Electrician Exam does not guarantee a passing score, licensing approval, or any state outcome. Instead, this product gives you a disciplined way to prepare, practice, review, and approach the Alaska master electrician exam with a stronger study plan.
 
 ## Frequently asked questions
 

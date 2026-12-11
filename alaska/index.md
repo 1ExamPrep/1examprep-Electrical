@@ -1,14 +1,14 @@
 ---
 title: Alaska Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/alaska/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Alaska: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Alaska
 
-Last updated December 9, 2026 5 min read
+Last updated December 10, 2026 5 min read
 
 # Alaska electrician license: journeyman and master
 
@@ -20,7 +20,7 @@ Electrician licenses in Alaska are issued through the Alaska Department of Labor
 - Alaska requires 8,000 hours of qualifying experience for the electrician journeyman certificate of fitness.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Alaska journeyman vs master electrician license

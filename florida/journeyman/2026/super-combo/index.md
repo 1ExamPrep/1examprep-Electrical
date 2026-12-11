@@ -1,7 +1,7 @@
 ---
 title: Florida Journeyman Super Combo (2026 NEC)
 url: https://passyourmasterelectricianexam.com/florida/journeyman/2026/super-combo/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: This 2026 Florida Journeyman Electrician Super Combo is designed for apprentices, helpers, trainees, and working electricians who want a complete printed.
 ---
@@ -28,7 +28,7 @@ The 2026 Florida Journeyman Super Combo prepares you for the Florida journeyman 
 - 1 optional add-on can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Super Combo
 
@@ -62,91 +62,6 @@ A calculation-focused guide for reviewing electrical formulas, math setup, load 
 The 2026 NEC paperback with tabs for current-code study, faster article navigation, definitions, tables, wiring methods, grounding and bonding, services, feeders, branch circuits, equipment rules, and long-term reference use.
 - **2026 Journeyman Electrician Flash Cards**
 Flash cards designed for quick review of journeyman electrician concepts, electrical terms, formulas, code topics, safety concepts, and exam-style knowledge areas.
-
-## Exam Details
-
-Florida journeyman electrician exam details vary by local jurisdiction. Many Florida counties and local licensing boards require journeyman candidates to apply locally, document qualifying experience or apprenticeship completion, receive approval, and then take an approved journeyman electrical examination through the testing provider used by that jurisdiction.
-
-A commonly used Florida journeyman electrical exam format is an open-book examination covering the planning, installation, repair, alteration, and maintenance of electric conductors, raceways, and equipment for light, heat, and power. One listed journeyman electrical examination outline contains 80 questions, a 3-hour time limit, and a 75% passing score. Local jurisdictions may use different exam providers, forms, passing standards, eligibility rules, or reference lists, so candidates should follow the exact bulletin provided by their local board or testing agency.
-
-Common journeyman electrical subject areas include general electrical knowledge, services, feeders, branch circuits, grounding and bonding, conductors and cables, raceways and boxes, wiring methods, wiring protection, overcurrent protection, motors, electrical equipment, special occupancies, special equipment, safety, and electrical calculations. These subjects reflect the core trade knowledge expected of a journeyman-level electrician and form the foundation of strong electrical exam preparation.
-
-Florida candidates should also understand the difference between local journeyman certification and state electrical contractor licensing. State certified electrical contractor examinations are administered under Florida DBPR and the Electrical Contractors’ Licensing Board. Journeyman electrician licensing or certificates of competency are typically local and may be handled by county or municipal construction licensing offices. The correct path depends on the credential being pursued.
-
-This Super Combo supports journeyman-level technical preparation. The Florida Journeyman Electrician Study Guide helps organize broad electrical topics. The Electrician Calculations Study Guide helps students practice math-based electrical problems. The NEC 2026 paperback with tabs helps students practice article navigation. The Journeyman Electrician Flash Cards help reinforce key information through repeated short study sessions.
-
-## Open Book Test
-
-Florida journeyman electrical examinations used by local jurisdictions are commonly open book when listed by the applicable testing provider or local licensing office. For example, local Florida journeyman application instructions and journeyman electrical exam outlines identify open-book testing and require candidates to follow the testing agency’s reference-material rules. Candidates should always follow the current instructions issued by the local jurisdiction and exam provider for the specific exam being scheduled.
-
-Open book testing still requires serious preparation. A candidate who is unfamiliar with the National Electrical Code can lose valuable time searching through definitions, article sections, tables, exceptions, and related rules. A prepared candidate can move more efficiently through wiring methods, raceway requirements, box rules, grounding and bonding provisions, conductor requirements, service rules, feeder rules, branch-circuit requirements, motor provisions, special occupancy provisions, and equipment-specific requirements.
-
-The National Electrical Code 2026 paperback with tabs included in this Super Combo is intended for study and code navigation practice before the exam. Tabs can make study sessions more efficient by helping students move quickly between major articles and frequently reviewed sections. Students should practice using the table of contents, index, article numbering system, definitions, conductor tables, grounding and bonding articles, wiring method articles, service articles, feeder articles, branch-circuit provisions, and motor sections.
-
-The Florida Journeyman Electrician Study Guide, Electrician Calculations Study Guide, and Journeyman Electrician Flash Cards are also intended for preparation before test day. Exam-room reference use, code edition, calculator rules, approved books, tabbing rules, and test-day procedures are controlled by the local Florida licensing jurisdiction and the exam provider for the scheduled examination.
-
-## Licensing Steps
-
-The Florida journeyman electrician path usually begins at the local level. A candidate should first identify the county, city, or local licensing board that controls journeyman electrician credentials in the area where the candidate plans to work. Local offices may use terms such as journeyman electrician, journeyman electrical certificate of competency, or local journeyman registration.
-
-A practical path begins with reviewing the local application instructions. Many local jurisdictions require proof of electrical experience, apprenticeship completion, or verification of construction experience before approving a candidate for examination. Some jurisdictions accept a completed apprenticeship certificate, while others require documented work history from employers or a combination of training and experience.
-
-After the candidate submits the local application, the licensing office or board reviews the file. If the candidate has not already taken an approved exam, the local office may refer the candidate to a third-party testing agency. The testing agency provides scheduling instructions, payment instructions, testing location information, and the reference list for the exam.
-
-Once approved and scheduled, the candidate takes the journeyman electrical examination under the testing provider’s rules. After passing, the candidate submits required score reports or completion documentation to the local jurisdiction, pays any required local registration or certificate fees, and completes the remaining licensing or certificate process.
-
-A strong study path should begin before the exam is scheduled. Journeyman electrical content is broad, and consistent review is more effective than last-minute studying. This Super Combo helps students build a study routine that includes guide reading, calculation practice, NEC lookup practice, and flash card review.
-
-## State Requirements
-
-Florida’s electrical licensing structure includes state-level contractor licensing and local journeyman-level credentials. State certified and registered electrical contractor licensing is handled through the Department of Business and Professional Regulation and the Electrical Contractors’ Licensing Board. Journeyman electrician credentials are commonly handled locally by counties, municipalities, or local construction licensing boards.
-
-Because journeyman requirements are local, the exact application steps, eligibility standards, experience documentation, exam provider, exam fee, code edition, and renewal requirements may vary by jurisdiction. Candidates should use the local licensing office or county board instructions for the credential they are pursuing.
-
-Local journeyman electrician requirements often focus on verified electrical experience, apprenticeship completion, or proof of competency through an approved exam. Some jurisdictions require applicants to submit an application before testing. Others may accept a passing score from an approved testing agency as part of the application package.
-
-For preparation purposes, the core electrical knowledge areas remain consistent across many journeyman-level exams. Students should study NEC organization, electrical theory, conductors, raceways, boxes, wiring methods, services, feeders, branch circuits, grounding and bonding, overcurrent protection, motors, equipment, safety, special occupancies, and calculations.
-
-This Super Combo supports the study portion of the Florida journeyman electrician path. It does not replace local application approval, experience verification, testing authorization, certificate issuance, registration, renewal, or any jurisdiction-specific requirement. It is designed to help students strengthen electrical knowledge, calculation ability, code familiarity, and exam-style readiness.
-
-## Reference Books
-
-- **2026 Florida Journeyman Electrician Study Guide**
-A Florida-focused journeyman electrician study guide for reviewing local exam topics, electrical trade knowledge, code concepts, wiring methods, services, feeders, branch circuits, grounding and bonding, safety, calculations, and other exam-relevant areas.
-- **2026 Electrician Calculations Study Guide**
-A focused electrical calculations guide designed to help students practice formulas, math setup, conductor sizing, service and feeder calculations, branch-circuit calculations, motor calculations, overcurrent protection, voltage drop concepts, and load-related problems.
-- **National Electrical Code 2026 Paperback with Tabs**
-The 2026 NEC paperback with tabs for current-code study, article navigation, definitions, tables, wiring methods, grounding and bonding, overcurrent protection, services, feeders, branch circuits, special occupancies, special equipment, and equipment rules.
-- **2026 Journeyman Electrician Flash Cards**
-Quick-review flash cards designed to reinforce journeyman electrician terminology, electrical concepts, safety topics, calculations, formulas, code navigation points, and exam preparation subjects.
-
-## Test Information and Study Materials
-
-Florida Journeyman Electrician exam preparation should include code study, trade knowledge review, electrical theory, calculation practice, and repeated quick recall. Journeyman-level electrical exams cover a wide range of subjects, and students often benefit from using several study methods together. Reading builds understanding. Calculations build problem-solving accuracy. NEC lookup practice builds reference navigation speed. Flash cards build recall through repetition.
-
-The 2026 Florida Journeyman Electrician Study Guide helps organize broad electrical exam content into a more manageable study path. Students can use it to review general electrical knowledge, services, feeders, branch circuits, grounding and bonding, conductors and cables, raceways and boxes, wiring methods, wiring protection, overcurrent protection, motors, equipment, safety, special occupancies, and calculations.
-
-The 2026 Electrician Calculations Study Guide is included because electrical math is an important part of journeyman preparation. Calculation practice may include conductor sizing, box fill, raceway fill, branch-circuit loads, service and feeder calculations, overcurrent protection, motor calculations, voltage drop concepts, load balancing, and unit conversions. Students should practice writing out each step, checking units, and reading each question carefully before selecting an answer.
-
-The National Electrical Code 2026 paperback with tabs helps students practice code navigation. Tabs can make it easier to move between major sections during study sessions. Students should become comfortable using Article 100 definitions, conductor tables, grounding and bonding articles, wiring method articles, box and raceway rules, service requirements, feeder requirements, branch-circuit provisions, motor rules, special occupancy rules, and equipment-specific sections.
-
-The 2026 Journeyman Electrician Flash Cards support quick review between longer study sessions. Flash cards are useful for short daily study because they help students repeat definitions, formulas, safety concepts, and code-related terms. A few minutes of flash card review each day can help keep important concepts fresh while the student continues deeper study with the guide and NEC.
-
-A strong study routine may include separate blocks for reading, calculations, NEC lookup practice, and flash card review. One session may focus on grounding and bonding. Another may focus on conductors and cables. Another may focus on services, feeders, and branch circuits. Another may focus on raceways and boxes. Calculation sessions should be repeated throughout the study period rather than saved until the end.
-
-## Test Information and Study Materials: more detail for the Florida Journeyman Super Combo
-
-Students should also track missed questions and difficult subjects. A missed question is useful when it shows what needs more review. When a student misses a question about conductor ampacity, raceway fill, overcurrent protection, grounding rules, service calculations, branch-circuit requirements, or motor controls, that topic should be reviewed in the study guide and then located in the NEC. This approach helps connect the explanation with the actual reference path.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps students prepare with organized study guidance, trade-focused review, practice-oriented preparation, reference navigation support, and confidence-building study structure. Journeyman electrician exams can feel overwhelming because the topics are broad, the code book is detailed, and calculation work requires accuracy. A complete study package helps students divide the material into smaller, more manageable sections.
-
-This Florida Journeyman Electrician Super Combo supports students from several angles. The Florida Journeyman Electrician Study Guide helps organize exam topics. The Electrician Calculations Study Guide gives dedicated attention to math-based electrical problem solving. The National Electrical Code 2026 paperback with tabs supports code study and faster reference navigation practice. The Journeyman Electrician Flash Cards help reinforce terms, formulas, and key concepts through repetition.
-
-Pass Your Electrician Exam’s approach is practical and realistic. Students are encouraged to study consistently, practice using the NEC, review calculations step by step, strengthen weaker topics, and use flash cards for quick review. The goal is to help students build a stronger preparation routine and approach the exam with better organization and more confidence.
-
-For Florida journeyman-level candidates, progress comes from repeated exposure to the material. Repeated code lookups build speed. Repeated calculation practice builds accuracy. Repeated flash card review builds recall. Repeated review of difficult topics builds confidence. This Super Combo gives students a useful foundation for steady, focused preparation.
 
 ## Frequently asked questions
 

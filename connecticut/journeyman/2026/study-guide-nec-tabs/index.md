@@ -1,7 +1,7 @@
 ---
 title: Connecticut Journeyman Study Guide + NEC with Tabs
 url: https://passyourmasterelectricianexam.com/connecticut/journeyman/2026/study-guide-nec-tabs/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: Prepare for the Connecticut journeyperson electrician exam with a focused printed study combo designed for electrical code review, trade knowledge.
 ---
@@ -28,7 +28,7 @@ The 2026 Connecticut Journeyman Study Guide + NEC with Tabs prepares you for the
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + NEC with Tabs
 
@@ -56,85 +56,6 @@ The National Electrical Code is one of the most important resources for electric
 - **National Electrical Code 2026 Paperback with Tabs:** A 2026 NEC paperback edition with tabs to support organized study, code navigation practice, and faster access to important sections during review.
 - **Code-Based Study Support:** The tabbed NEC helps candidates practice locating definitions, tables, installation rules, and electrical code requirements during study sessions.
 - **Trade-Focused Review:** The study guide supports review of journeyperson-level electrical knowledge areas commonly used in licensing exam preparation.
-
-## Exam Details
-
-The State of Connecticut has contracted with PSI Services LLC to conduct its examination program. PSI provides examinations through a network of computer examination centers in Connecticut, and eligibility for examination is determined by the state. Candidates should receive approval before scheduling and should follow the current PSI and Connecticut Department of Consumer Protection instructions for examination registration.
-
-Connecticut electrical licensing examinations are designed to measure the knowledge needed to work safely and in compliance with applicable electrical standards. The E-2 Unlimited Electrical Journeyperson exam is connected to the journeyperson-level electrical license and focuses on the trade knowledge and code application needed for electrical work performed under a properly licensed contractor.
-
-The current Connecticut electrical examination bulletin identifies the E-2 Unlimited Electrical Journeyperson exam as an open book examination. The bulletin lists 80 questions, a 70% required passing score, and 3.5 hours allowed for the E-2 examination. Candidates may use a silent, nonprinting, non-programmable calculator in the examination center.
-
-The Connecticut E-2 exam content outline includes general electrical knowledge, services, feeders and branch circuits, grounding and bonding, conductors and cables, raceways and boxes, special occupancies and equipment, electrical power, motors, low voltage, lighting, illuminated signs, fire detection and alarm systems, safety information, overcurrent protection, high voltage, and photovoltaics. These subject areas show why candidates should prepare broadly and practice both electrical concepts and NEC navigation.
-
-The current Connecticut bulletin states that code questions are based only on the edition of the code book listed in the bulletin. This product is based on the 2026 National Electrical Code, and candidates should match their study materials to the NEC edition required for their actual exam date. Studying with the 2026 NEC helps candidates build familiarity with the code cycle reflected in this package.
-
-## Open Book Test
-
-The Connecticut E-2 Unlimited Electrical Journeyperson examination is an open book test. The current examination bulletin states that candidates are responsible for bringing their own references to the examination center. Reference materials may be highlighted, underlined, annotated, or indexed before the exam session, but references may not be written in during the examination session.
-
-An open book electrical exam still requires serious preparation. Having the NEC available does not mean the answer will be easy to find. Candidates must know how the code book is organized, understand electrical terminology, and recognize which article, table, or rule applies to the question. Time management is also important because the exam is timed.
-
-The tabbed NEC included in this combo is designed to support code navigation practice. Tabs can help candidates move through major sections of the NEC more efficiently while studying. During preparation, candidates should practice locating Article 100 definitions, wiring and protection requirements, wiring methods, grounding and bonding rules, service and feeder requirements, box fill and conduit fill tables, motor provisions, special occupancies, special equipment, and calculation-related tables.
-
-Open book study should include repeated lookup drills. Read a question, identify the subject, find the applicable NEC section, read the rule carefully, and apply it to the facts given. This process builds the practical reference skills needed for a timed examination. It also helps candidates avoid relying only on memorized answers, which may not be enough when a question is worded differently.
-
-Candidates should also make sure their reference materials comply with current examination rules. The Connecticut bulletin contains specific instructions about references, writing in reference materials, and materials allowed in the examination center. Study with your tabbed NEC early so that the code book becomes familiar before exam day.
-
-## Licensing Steps
-
-The Connecticut journeyperson electrician licensing path begins with meeting the experience and classroom training requirements for the license type being pursued. For the E-2 license, the Connecticut Department of Consumer Protection states that proof of 720 classroom hours and 8,000 hours of on-the-job training is required. Candidates may also apply through an equivalent experience and training path if they can prove that their classroom hours, curriculum, and job training meet the state’s requirements.
-
-Many candidates begin by registering as electrical apprentices and completing supervised on-the-job training along with classroom instruction. Apprenticeship provides a structured path for learning electrical installation practices, jobsite safety, code compliance, tools, materials, and trade procedures while gaining the hours needed for journeyperson eligibility.
-
-Once the candidate has completed the required training or equivalent experience, the next step is to submit the Connecticut Department of Consumer Protection application materials for the applicable electrical journeyperson license. Candidates using equivalent experience and training should be prepared to submit documentation such as transcripts, degrees, diplomas, and notarized employer letters that describe employment dates and detailed work experience.
-
-After the state determines that the candidate is eligible, the candidate schedules the examination through PSI according to the current examination bulletin. PSI’s procedure checklist directs candidates to use the examination content outlines as the basis for study, schedule after eligibility is received, bring required identification, and arrive before the appointment time.
-
-After the examination, candidates follow the instructions on their passing score report and submit the licensing fee and required materials to the Connecticut Department of Consumer Protection. Passing the exam is an important step, but license issuance still depends on meeting the state’s application, documentation, and licensing requirements.
-
-## State Requirements
-
-Connecticut regulates electrical licensing through the Department of Consumer Protection. The E-2 Unlimited Electrical Journeyperson license permits the holder to do electrical work as defined by Connecticut law, but only while employed by a properly licensed contractor. This distinction is important because the E-2 license is a journeyperson credential, not an independent electrical contractor license.
-
-For the E-2 license, Connecticut identifies 8,000 hours of apprentice on-the-job training and 720 classroom hours. The state also allows an equivalent experience and training application path when the applicant can prove that the required classroom hours, curriculum, and on-the-job training requirements have been met. Documentation must be complete and detailed because the state uses it to determine whether the applicant qualifies for examination.
-
-The Connecticut Department of Consumer Protection lists several electrical license types, and each license type has its own scope and training-hour requirements. Candidates should confirm that they are applying for the correct license classification before submitting materials. The E-2 classification is the unlimited electrical journeyperson license, while other Connecticut electrical licenses cover limited scopes such as low voltage, telecommunications, sign work, photovoltaic work, or other specialty areas.
-
-Because the E-2 license is tied to employment under a properly licensed contractor, candidates should also understand the difference between journeyperson and contractor credentials. A journeyperson license supports electrical work within the licensed employment structure. A contractor license is a separate credential with different requirements and responsibilities.
-
-Connecticut electrical candidates should keep organized records throughout training. Useful records include apprenticeship registration, classroom transcripts, employer letters, employment dates, detailed work descriptions, and proof of completed training. Maintaining these records as you go can make the application process smoother when you are ready to apply.
-
-## Reference Books
-
-- **2026 Connecticut Journeyman Electrician Study Guide**
-A state-focused study guide designed to help Connecticut journeyperson electrician candidates review electrical concepts, code application, calculations, safety, and exam preparation topics using the 2026 NEC cycle reflected in this product.
-- **National Electrical Code 2026 Paperback with Tabs**
-The 2026 edition of NFPA 70, the National Electrical Code, in paperback format with tabs. This reference supports NEC study, code navigation practice, and review of electrical installation requirements.
-
-## Test Information and Study Materials
-
-Connecticut journeyperson electrician preparation should include a balanced mix of code study, trade review, calculation practice, and repeated self-testing. Candidates should review general electrical knowledge, services, feeders, branch circuits, grounding and bonding, conductors and cables, raceways and boxes, special occupancies, special equipment, electrical power, motors, lighting, fire detection, overcurrent protection, high voltage, photovoltaics, and safety.
-
-The National Electrical Code is central to electrical exam preparation because it contains the rules and structure used to support safe electrical installations. Candidates should become comfortable using Article 100 definitions, wiring and protection requirements, wiring methods and materials, equipment rules, special occupancies, special equipment, and tables used for sizing, fill, adjustment, correction, and installation decisions.
-
-When studying with this combo, begin with one topic in the Connecticut Journeyman Electrician Study Guide, then locate related NEC sections in the 2026 code book. This approach helps connect study guide review with actual code language. It also helps candidates practice the same thinking process they will need during an open book exam.
-
-For calculation topics, write out each step. Electrical calculations may require identifying what the question gives you, determining what the question asks for, selecting the correct table or rule, applying adjustments or corrections, and checking whether the answer should be a minimum, maximum, ampacity, rating, load, conductor size, or overcurrent device value. A written process helps improve accuracy.
-
-Timed practice is also valuable. The E-2 exam is timed, so candidates should occasionally study under time limits. Practice using the NEC without rushing the reading. Speed matters, but accurate code application matters more. The goal is to build a steady rhythm: read, identify, locate, verify, and answer.
-
-Review missed questions carefully. When an answer is wrong, return to the study guide and the NEC. Find the rule, read the surrounding language, and understand why the correct answer applies. This helps prepare you for questions that test the same concept in a new way.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electrical candidates prepare with organized study guidance, trade-focused review, and practical materials designed around licensing exam preparation. This Connecticut journeyman electrician study guide and NEC combo gives candidates a structured way to review electrical knowledge while becoming more comfortable using the National Electrical Code.
-
-Our preparation approach focuses on realistic study habits. Candidates need to understand electrical concepts, recognize how exam questions are written, and know how to use code references effectively. This package supports that process by pairing a focused Connecticut study guide with the National Electrical Code 2026 Paperback with Tabs.
-
-The tabbed NEC supports repeated code navigation practice, which is especially useful for open book examination preparation. Candidates can use the tabs to organize review, return to important sections, and build familiarity with how the code book is structured. Over time, this can make study sessions more productive and less overwhelming.
-
-Pass Your Electrician Exam does not guarantee passing scores, licensing approval, employment outcomes, or state approval. What this package provides is a practical preparation foundation: organized materials, code-based review support, reference navigation practice, and a study structure that helps candidates make better use of their preparation time.
 
 ## Frequently asked questions
 

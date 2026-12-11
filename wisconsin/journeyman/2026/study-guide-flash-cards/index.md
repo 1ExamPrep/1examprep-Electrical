@@ -1,7 +1,7 @@
 ---
 title: Wisconsin Journeyman Study Guide + Flash Cards (2026 NEC)
 url: https://passyourmasterelectricianexam.com/wisconsin/journeyman/2026/study-guide-flash-cards/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: 2026 Wisconsin Journeyman Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams + 2 Full Final Exams: Trusted by 50k Electricians The.
 ---
@@ -28,7 +28,7 @@ The 2026 Wisconsin Journeyman Study Guide + Flash Cards prepares you for the Wis
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + Flash Cards
 
@@ -59,107 +59,6 @@ The 2026 Wisconsin Journeyman Electrician Exam Prep and Study Guide + Flash Card
 - **Journeyman Electrician Flash Cards & Cram Sheet:** Flash cards for active recall, quick review, and daily study of electrical terms, calculations, NEC concepts, Wisconsin rules, safety topics, and trade knowledge.
 - **Combo Study Format:** Study guide review, practice questions, full final exams, and flash card repetition in one preparation package.
 - **Trusted by 50k Electricians:** A practical study option for electrical professionals who want organized, trade-focused preparation.
-
-## Exam Details
-
-Wisconsin electrician licensing is handled through the Wisconsin Department of Safety and Professional Services. Wisconsin has statewide electrical licensing and registration requirements. A person may not install, repair, or maintain electrical wiring unless licensed as an electrician by the Department or enrolled as a registered electrician by the Department. This product is focused on the Wisconsin Journeyman Electrician license and journeyman-level exam preparation.
-
-The Wisconsin Journeyman Electrician exam is open book, and the passing score is 70%. Wisconsin trade exams may be taken at DSPS exam locations or at Pearson exam centers when the candidate is eligible and selects a Pearson location through the LicensE application process. Candidates must have an open application in LicensE and receive exam eligibility before scheduling.
-
-The Wisconsin Journeyman Electrician exam reference list includes Wisconsin Administrative Code SPS 305, Wisconsin Administrative Code SPS 316, printed notes in one binder, the 2017 National Electrical Codebook or Handbook, and up to two printed, bound reference books such as Ugly’s Electrical References, Ferm’s Fast Finder Index to the National Electrical Code, Tom Henry series books, or Mike Holt series books. Candidates should follow the current DSPS exam information page for the exact reference rules in effect when they test.
-
-Students preparing for the Wisconsin Journeyman Electrician exam should study electrical theory, services, feeders, branch circuits, grounding and bonding, wiring methods, conductors, raceways, boxes, overcurrent protection, motors, controls, equipment for general use, special occupancies, special equipment, calculations, and Wisconsin electrical code requirements. Wisconsin-specific rules matter because the approved reference list includes SPS 305 and SPS 316.
-
-This combo supports Wisconsin journeyman electrician preparation by giving students study guide review, repeated practice exams, full final exams, and flash card review. Students can use the practice exams to build exam familiarity, the final exams to complete longer timed study sessions, and the flash cards to reinforce theory, calculations, code concepts, Wisconsin rule topics, and trade terminology between longer study blocks.
-
-## Open Book Test
-
-The Wisconsin Journeyman Electrician exam is an open-book examination. Open book does not mean easy. Candidates still need to understand electrical concepts, recognize how questions are written, locate information quickly, apply code rules correctly, and manage time during the exam.
-
-Wisconsin has specific open-book reference rules. Printed notes are allowed as long as they are three-hole punched and placed in a binder. Printed code may be brought into the exam only when bound together in a three-ring binder. Practice exams and previous exams do not qualify as notes and are not allowed. Tabs are acceptable if they come with a bound code book, and three-ring paper dividers with tabs are permitted. Loose papers, removable tabs, sticky notes, and paperclips are not allowed.
-
-Open-book electrical exams reward reference familiarity. Students should practice using the National Electrical Code table of contents, index, article structure, definitions, tables, exceptions, notes, and common code sections before exam day. Students should also practice using Wisconsin Administrative Code SPS 305 and SPS 316 because those state rules are part of the approved exam reference materials.
-
-A strong open-book strategy includes learning where major NEC topics are located before the exam. Students should practice identifying the correct article, checking definitions first, reading table notes carefully, reviewing exceptions, and confirming whether the question asks for a minimum, maximum, permitted condition, prohibited condition, calculation result, or Wisconsin-specific rule. Flash cards help students recall key concepts faster, while practice exams help build the habit of reading questions carefully and choosing the correct reference path.
-
-Students should use this study guide, the 12 practice exams, the 2 full final exams, and the flash cards before test day. During the official exam, candidates should bring only the materials allowed by the current DSPS and Pearson testing instructions. Practice exams, prior exams, removable notes, and unauthorized loose materials should not be treated as exam-room references.
-
-## Licensing Steps
-
-Wisconsin journeyman electrician licensing begins with meeting the credential requirements established by the Department of Safety and Professional Services. A person may obtain the Wisconsin Journeyman Electrician credential through apprenticeship or qualifying experience and examination. Wisconsin also identifies reciprocity pathways for applicants holding a current qualifying journeyman electrician license from Iowa or New Hampshire.
-
-The apprenticeship pathway requires completion of an electrical construction apprenticeship program recognized under Wisconsin law or the Federal Department of Labor. Applicants using this pathway submit the required application through LicensE, pay the calculated fees, and provide documentation showing completion of the recognized apprenticeship program.
-
-The experience pathway requires experience in installing, repairing, and maintaining electrical wiring during a period of at least 48 months, with at least 8,000 hours of experience over that period, or at least 1,000 hours per year for at least five years. Education credit may apply for full-time semesters in a school of electrical engineering or other accredited electrical-related college, university, technical, or vocational school program. Each qualifying semester may be considered equivalent to 500 hours of experience, with no more than 2,000 hours and two years of experience credited through education.
-
-A typical Wisconsin journeyman path includes completing an electrical construction apprenticeship or gaining qualifying experience, documenting work and education, submitting the Journeyman Electrician application through LicensE, uploading required documentation, receiving examination eligibility, scheduling the exam through DSPS or Pearson as available, passing the exam, and completing the remaining credential issuance steps.
-
-Reciprocity applicants holding a valid, unexpired Journeyman Electrician license acquired through a state examination in Iowa or New Hampshire may apply for a Wisconsin Journeyman Electrician license without taking the Wisconsin exam when the current Wisconsin requirements are met. Iowa and New Hampshire applicants must follow the DSPS reciprocity instructions and provide required verification and experience documentation.
-
-This study guide and flash card combo supports the exam-preparation stage of the licensing process. Students can use it while completing apprenticeship training, while documenting work experience, before submitting the license application, after receiving exam eligibility, or during final review before the scheduled exam date.
-
-## State Requirements
-
-Wisconsin has statewide electrician licensing through the Department of Safety and Professional Services. The state regulates electrician credentials, apprentice registration, master electrician credentials, residential classifications, industrial classifications, and related electrical licensing categories. This product is focused on the Wisconsin Journeyman Electrician license.
-
-A licensed Wisconsin Journeyman Electrician or registered Electrical Apprentice performs electrical wiring activities under the general supervision of a licensed Master Electrician or registered Master Electrician. For wiring associated with dwellings, dwelling units, and detached accessory buildings and structures serving those dwellings or dwelling units, supervision may be provided by a licensed Residential Master Electrician.
-
-Students preparing for Wisconsin journeyman licensing should keep accurate records of apprenticeship completion, supervised electrical work, employers, dates of work, hours completed, electrical-related education, transcripts, certificates, application documents, exam eligibility notices, and licensing records. Documentation matters because DSPS reviews the submitted application and supporting documents before making a candidate eligible to test.
-
-Wisconsin candidates should also include Wisconsin Administrative Code review in their study plan. SPS 305 and SPS 316 are listed in the approved reference materials for the journeyman exam. Students who study only the NEC may miss important state-specific requirements and licensing-related rules.
-
-This combo is an exam-prep product and does not replace the Wisconsin application process, DSPS qualification review, apprenticeship documentation, experience verification, education documentation, LicensE account requirements, Pearson scheduling, exam-room rules, license issuance, renewal requirements, reciprocity review, master electrician licensing, or contractor-related requirements. It is designed to help students prepare for the electrical knowledge portion of the journeyman licensing process through organized study, practice exams, final exams, and flash card review.
-
-## Reference Books
-
-- **Wisconsin Administrative Code SPS 305**
-A Wisconsin-specific reference listed for the Journeyman Electrician exam. It covers credentialing requirements and licensing-related administrative rules for trades credentials.
-- **Wisconsin Administrative Code SPS 316**
-A Wisconsin electrical code reference listed for the exam. Students should use it to study Wisconsin electrical requirements and state-specific electrical rule language.
-- **NFPA 70 - National Electrical Code, 2017 Edition**
-The National Electrical Codebook or Handbook edition listed on the Wisconsin DSPS Journeyman Electrician exam information page. Students should use it to study definitions, wiring rules, services, feeders, branch circuits, grounding and bonding, equipment, special occupancies, and calculations.
-- **Ugly’s Electrical References**
-A compact electrical reference commonly used for formulas, tables, conversions, symbols, definitions, and quick electrical review during electrician exam preparation.
-- **Ferm’s Fast Finder Index to the National Electrical Code**
-A code-navigation reference that can help students locate NEC topics more efficiently during open-book preparation when permitted by current exam rules.
-- **Tom Henry Series Books or Mike Holt Series Books**
-Printed, bound electrical reference books named by Wisconsin DSPS as examples of allowed bound references, subject to the current limit and exam-room rules.
-
-## Test Information and Study Materials
-
-The 2026 Wisconsin Journeyman Electrician Exam Prep and Study Guide + Flash Card Combo is designed to help students prepare with structure. Instead of relying on one study method, this package combines a study guide, 12 practice exams, 2 full final exams, and flash cards for repeated review.
-
-**Study guide review** helps students organize the exam content into major subject areas. Wisconsin journeyman candidates should prepare for NEC structure, Wisconsin SPS rules, definitions, electrical theory, services, feeders, branch circuits, wiring methods, conductors, raceways, boxes, grounding and bonding, overcurrent protection, motors, controls, equipment for general use, special occupancies, special equipment, safety, and calculations.
-
-**Practice exams** help students become more comfortable with exam-style questions. The 12 practice exams in this combo give students repeated exposure to electrical topics and help identify weak areas. Missed questions should be reviewed carefully because each mistake can point to a knowledge gap, a calculation issue, a code-navigation problem, a Wisconsin rule topic that needs review, or a misunderstanding of the question wording.
-
-**Full final exams** help students practice longer review sessions. The 2 full final exams can be used after completing topic review and several practice exams. Students should take these final exams in a focused setting, track time, review missed answers, and return to weaker topics before test day.
-
-**Flash cards** support active recall. Journeyman electrician flash cards help students review definitions, formulas, calculations, electrical theory, wiring methods, conductor rules, raceway concepts, box rules, equipment, services, feeders, branch circuits, grounding and bonding, motors, controls, special occupancies, safety concepts, Wisconsin rule terms, and NEC terminology in a faster format.
-
-**Electrical theory and calculations** should receive steady attention. Students should review voltage, current, resistance, power, Ohm’s Law, Watt’s Law, series circuits, parallel circuits, load calculations, conductor sizing, box fill, raceway fill, motor calculations, transformer concepts, service calculations, feeder calculations, and voltage drop concepts.
-
-## Test Information and Study Materials: more detail for the Wisconsin Journeyman Study Guide + Flash Cards
-
-**Services, feeders, and branch circuits** are major journeyman-level study areas. Students should understand definitions, load relationships, conductor sizing, overcurrent protection, grounding, bonding, required outlets, service equipment, feeder rules, branch-circuit requirements, and code-based installation decisions.
-
-**Wiring methods and materials** should be reviewed consistently. Students should study raceways, cable assemblies, conductors, boxes, fittings, enclosures, supports, installation conditions, protection from physical damage, and NEC rules that affect field installation.
-
-**Grounding, bonding, and overcurrent protection** are key topics for both safety and exam performance. Students should review grounding electrode systems, equipment grounding conductors, bonding jumpers, effective ground-fault current paths, service grounding, feeder grounding, breakers, fuses, conductor protection, and fault-current concepts.
-
-**Wisconsin SPS 305 and SPS 316** should also be part of the study routine. The Wisconsin Journeyman Electrician exam is not just a general NEC review. Candidates should understand the Wisconsin-specific references allowed for the exam and study the state rule language before test day.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electrical students prepare with organized study tools built around practical exam preparation. This Wisconsin Journeyman Electrician combo gives students a study guide, 12 practice exams, 2 full final exams, and flash cards so they can build a more complete and consistent review routine.
-
-Good exam preparation requires repetition and structure. Students need to review the material, practice questions, study missed answers, repeat difficult topics, strengthen calculation skills, and become comfortable using approved references under timed conditions. This combo supports that process by giving students several ways to study. The study guide helps organize the content. The practice exams help test understanding. The final exams help students practice longer review sessions. The flash cards help keep important information fresh through active recall.
-
-Pass Your Electrician Exam’s approach is trade-focused and realistic. The goal is to help students strengthen understanding, improve study organization, and build confidence through preparation. This product does not guarantee a passing score, license approval, reciprocity approval, job placement, renewal approval, master license approval, or exam outcome. It gives candidates a structured study path to support the work they put into preparing for Wisconsin journeyman electrician licensing.
-
-For working electricians and apprentices, flexible study matters. Flash cards can be reviewed before work, after work, during lunch, or in short evening sessions. Practice exams can be saved for longer study periods. Final exams can be used closer to the exam date to measure progress. This makes it easier to stay consistent without relying on last-minute cramming.
-
-Students who use the combo consistently can build a stronger preparation rhythm. Review the study guide, complete practice exams, mark weak areas, use flash cards daily, and return to difficult topics until they become more familiar. That kind of organized review helps turn Wisconsin journeyman preparation into a manageable plan and supports stronger exam-day confidence.
 
 ## Frequently asked questions
 

@@ -1,7 +1,7 @@
 ---
 title: Arizona Master Ultimate Combo (2026 NEC)
 url: https://passyourmasterelectricianexam.com/arizona/master/2026/ultimate-combo/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: The 2026 Arizona Master Electrician Exam Prep Study Guides & Code Book Ultimate Combo is built for experienced electricians, qualifying parties, and.
 ---
@@ -28,7 +28,7 @@ The 2026 Arizona Master Ultimate Combo prepares you for the Arizona master elect
 - 1 optional add-on can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Ultimate Combo
 
@@ -55,63 +55,6 @@ The package is especially useful for candidates who want a full study setup inst
 - **Included Book(s):** 2026 Arizona Master Electrician Study Guide; 2026 Electrician Calculations Study Guide; National Electrical Code 2026 Paperback with Tabs; 2026 Master Electrician Flash Cards; 2026 Master Electrician Exam Questions and Study Guide - Online Test Success Kit.
 - **Course Access:** 1 year of course access.
 
-## Exam Details
-
-Arizona contractor license applicants use the Arizona Registrar of Contractors licensing process. The trade examination program is administered through PSI for Arizona residential and commercial contractor license examinations. Depending on the license classification, the qualifying party may be required to complete the Arizona Statutes and Rules Exam and a trade-specific electrical exam.
-
-For Arizona electrical contractor classifications, applicants should determine the exact exam requirement based on the license classification they are applying for. The Arizona Registrar of Contractors issues separate classifications for residential work, commercial work, and dual residential/commercial work. Electrical candidates may encounter R-11 Electrical Residential, C-11 Electrical Commercial, or CR-11 Electrical Dual classification requirements.
-
-The Arizona R-11 Electrical Residential content outline lists 110 questions, a 70% minimum passing score, and 240 minutes of testing time. The content outline includes general electrical knowledge, service feeders and branch circuits, grounding and bonding, conductors and cables, raceways and boxes, special occupancies and equipment, electrical devices, motors, low voltage, lighting, fire detection and alarm systems, safety, overcurrent protection, and photovoltaics.
-
-The Arizona C-11 Electrical Commercial content outline also lists 110 questions, a 70% minimum passing score, and 240 minutes of testing time. The listed subject areas include general electrical knowledge, service feeders and branch circuits, grounding and bonding, conductors and cables, raceways and boxes, special occupancies and equipment, devices, motors, low voltage, lighting, illuminated signs, fire detection and alarm systems, safety, overcurrent protection, and photovoltaics.
-
-Applicants applying for certain Arizona electrical classifications may have a choice between an Arizona ROC electrical trade exam and an applicable NASCLA Accredited Trade Examination. Candidates should match their study plan to the exam required for their chosen classification. This Ultimate Combo supports broad master-level electrical preparation by focusing on the knowledge areas electricians rely on across electrical contractor exams, including code navigation, electrical calculations, installation rules, safety, and practical exam question review.
-
-## Open Book Test
-
-The Arizona ROC electrical trade exams are open book examinations with specific reference rules. Candidates are responsible for bringing their own approved references to the examination center. Reference materials may be highlighted, underlined, annotated, and indexed before the examination session. Candidates may not write, highlight, underline, or index in their references during the exam.
-
-Arizona PSI electrical exam reference rules also state that references may be tabbed or indexed with permanent tabs only. Temporary tabs, including removable notes or tabs that can be removed without tearing the page, are not allowed. Candidates should prepare their references before exam day and practice using them under timed conditions.
-
-A silent, nonprinting, non-programmable calculator is allowed in the examination center. For electrical exams, this makes calculation practice an important part of preparation. Candidates should be able to work through formulas, conductor sizing concepts, service and feeder questions, motor-related problems, load calculations, and other math-based questions without losing too much exam time.
-
-Open book does not mean easy. Many candidates struggle because they know the material generally but cannot find the correct section quickly enough during the exam. The included **National Electrical Code 2026 Paperback with Tabs** is designed to support code navigation practice, while the study guides and online practice help reinforce the concepts behind the code questions.
-
-## Licensing Steps
-
-The Arizona electrical contractor licensing process begins by identifying the correct license classification. Candidates should determine whether the intended work is residential, commercial, or both. Arizona electrical contractor classifications include residential electrical work, commercial electrical work, and dual classifications that may cover both areas depending on the license selected.
-
-After identifying the correct classification, the applicant must determine the qualifying party. Arizona requires exam requirements to be completed by the person who will act as the qualifying party for the contractor license. The qualifying party is the individual connected to the license who demonstrates the required trade knowledge and qualifications for the classification.
-
-Applicants may be required to complete the Arizona Statutes and Rules Exam. The Arizona Statutes and Rules Exam is a computer-based course and exam provided through the Arizona Registrar of Contractors. Trade-specific exams are scheduled through PSI when required for the selected classification.
-
-Once the required exams have been completed, the applicant submits the contractor license application and required documentation to the Arizona Registrar of Contractors for processing. The Arizona PSI bulletin states that completed license applications and original score reports must be submitted within two years from the date of passing the examination.
-
-The service is designed to support preparation and organization while candidates continue studying for the electrical exam requirements connected to their Arizona contractor license goal.
-
-## State Requirements
-
-Arizona electrical contractor licensing is regulated by the Arizona Registrar of Contractors. The state licenses contracting businesses by classification rather than issuing a separate statewide individual master electrician credential. This means the business license classification, qualifying party requirements, and exam requirements are central to the licensing path.
-
-The R-11 Electrical Residential classification applies to residential electrical work. The C-11 Electrical Commercial classification applies to commercial electrical work. The CR-11 Electrical Dual classification is associated with both residential and commercial electrical work. Candidates should select the classification that matches the scope of work they plan to contract for in Arizona.
-
-The C-11 Electrical Commercial scope includes installation, alteration, and repair of wiring, related electrical material, and equipment used in generating, transmitting, or utilizing electrical energy less than 600 volts. It also includes specific outside, overhead, underground, and building wiring work less than 600 volts within the scope described for the classification.
-
-Arizona candidates should be ready to study both electrical trade knowledge and state licensing requirements. Electrical exam preparation may include NEC topics, OSHA safety references, fire alarm references, photovoltaics, overcurrent protection, service and feeder rules, grounding and bonding, branch circuits, conductors, raceways, boxes, devices, motors, and lighting. Licensing preparation also includes understanding the Arizona ROC process, qualifying party responsibilities, and the exam sequence required for the chosen classification.
-
-## Reference Books
-
-- **Included Book: 2026 Arizona Master Electrician Study Guide**
-A structured study guide designed to help candidates review master-level electrical topics, code application, trade knowledge, and Arizona electrical contractor exam preparation concepts.
-- **Included Book: 2026 Electrician Calculations Study Guide**
-A focused calculations resource for strengthening electrical math, formula setup, load calculation practice, conductor and circuit problem solving, and exam-style calculation confidence.
-- **Included Book: National Electrical Code 2026 Paperback with Tabs**
-A tabbed 2026 NEC paperback used for code study, navigation practice, article lookup, table review, and exam preparation based on the 2026 National Electrical Code.
-- **Included Book: 2026 Master Electrician Flash Cards**
-A repeat-review study tool designed to help candidates reinforce key electrical terms, formulas, code concepts, safety topics, and master-level exam knowledge.
-- **Included Book: 2026 Master Electrician Exam Questions and Study Guide - Online Test Success Kit**
-An online practice and study resource that helps candidates work through exam-style questions, review missed concepts, and build confidence through repeated practice.
-
 ## Exam Room Approved Books
 
 - **Code of Federal Regulations - 29 CFR Part 1926**
@@ -122,32 +65,6 @@ A PSI selections version of OSHA construction safety regulations listed as an al
 The National Electrical Code edition listed in the Arizona PSI electrical content outline as an allowed code reference for electrical code questions.
 - **NFPA 72: National Fire Alarm Code**
 The fire alarm code reference listed by PSI as allowed reference material for Arizona electrical trade examinations.
-
-## Test Information and Study Materials
-
-Arizona electrical contractor exam preparation should be practical, organized, and repetitive. The trade exam content outlines include many of the same core topics electricians use in the field every day, but the exam environment requires fast recall and accurate reference navigation. Candidates should practice finding answers in the code book, interpreting tables, reading exceptions carefully, and applying formulas without rushing.
-
-Service feeders and branch circuits are major study areas. Candidates should review how loads are supplied, how conductors are sized, how overcurrent protection is selected, and how circuits are installed safely. Grounding and bonding is another important area that requires careful attention to definitions, conductor sizing, bonding methods, equipment grounding, grounding electrode systems, and service equipment rules.
-
-Conductors and cables, raceways and boxes, and special occupancies require repeated code navigation practice. Candidates should know where to find wiring methods, box fill rules, raceway requirements, conductor insulation rules, equipment installation requirements, and special rules for locations or equipment that require additional protection.
-
-Electrical calculations deserve a dedicated study routine. The included 2026 Electrician Calculations Study Guide helps candidates practice step-by-step problem solving instead of guessing at answers. Strong calculation preparation includes identifying what the question is asking, selecting the correct formula or table, writing down known values, solving carefully, and checking the answer against realistic electrical values.
-
-The 2026 Arizona Master Electrician Study Guide helps organize the broader review. Candidates can use it to study topic by topic, connect trade concepts to code requirements, and review areas that appear in electrical contractor exams. The flash cards are useful for short daily sessions that build recall over time. The online test success kit gives candidates a practice-focused way to measure progress and identify weak areas before exam day.
-
-For the best results, candidates should build a study schedule that includes reading, code lookup drills, calculations, flash card review, and online practice. Missed questions should be reviewed carefully. The goal is not only to know the answer, but to understand why the answer is correct and how to find the supporting information quickly.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam supports Arizona electrical candidates with organized study guidance, trade-focused review, practice-oriented preparation, and confidence-building study structure. This Ultimate Combo is designed to help candidates move through preparation with a clear plan rather than relying on scattered materials or random question searches.
-
-The included study guides help organize key electrical topics into a more manageable format. The calculations guide supports one of the most important and time-consuming areas of electrical exam preparation. The NEC paperback with tabs supports code navigation and repeated lookup practice. The flash cards help reinforce quick recall. The online test success kit gives candidates a way to practice exam-style questions and keep improving through review.
-
-Open book electrical exams require both knowledge and speed. Pass Your Electrician Exam helps students practice the habits that matter: reading carefully, identifying the topic, locating the correct code section, using tabs effectively, applying formulas accurately, and reviewing mistakes. These habits help candidates build a stronger foundation for exam day.
-
-The included Application Service adds support beyond the study materials by helping candidates stay organized with the application process. Preparing for an Arizona electrical contractor license involves both exam preparation and licensing steps, and this package is built to support both sides of that goal.
-
-Pass Your Electrician Exam does not guarantee a passing score, licensing approval, state acceptance, or a specific exam result. The value of this Ultimate Combo is its complete, structured approach to preparation for motivated candidates who want to study seriously and build confidence before testing.
 
 ## Frequently asked questions
 

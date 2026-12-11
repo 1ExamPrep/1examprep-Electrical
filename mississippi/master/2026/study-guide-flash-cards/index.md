@@ -1,7 +1,7 @@
 ---
 title: Mississippi Master Study Guide + Flash Cards (2026 NEC)
 url: https://passyourmasterelectricianexam.com/mississippi/master/2026/study-guide-flash-cards/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: The 2026 Mississippi Master Electrician Exam Prep and Study Guide + Flash Card Combo is designed for electricians preparing for the Mississippi Master.
 ---
@@ -28,7 +28,7 @@ The 2026 Mississippi Master Study Guide + Flash Cards prepares you for the Missi
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + Flash Cards
 
@@ -62,81 +62,6 @@ Many experienced electricians already understand the work but still need a focus
 - **Combo Study Format:** Study guide review, practice exams, final exams, and flash cards in one preparation package.
 - **Trusted by 50k Electricians:** A practical exam-prep option for electrical professionals who want organized, trade-focused preparation.
 
-## Exam Details
-
-The Mississippi Master Electrician exam is administered by PSI for the Mississippi State Board of Contractors. Eligibility for examination is determined by the Board. Applicants must complete the appropriate licensing application process, receive approval, and then follow PSI’s instructions for registration and scheduling.
-
-The MSBOC Master Electrician state-specific exam covers **Unlimited Electrical work**. The exam contains **80 questions**, requires a **70% passing score**, and allows **3 hours** for completion.
-
-The official content outline for the MSBOC Master Electrician exam includes:
-
-- **General Electrical Knowledge:** 6 questions
-- **Service, Feeders, and Branch Circuits:** 10 questions
-- **Grounding and Bonding:** 7 questions
-- **Conductors and Cables:** 10 questions
-- **Raceways and Boxes:** 7 questions
-- **Special Occupancies and Equipment:** 7 questions
-- **Electrical Power:** 6 questions
-- **Motors:** 6 questions
-- **Low Voltage:** 2 questions
-- **Lighting:** 3 questions
-- **Illuminated Signs:** 2 questions
-- **Fire Detection and Alarm Systems:** 3 questions
-- **Safety Information:** 5 questions
-- **Overcurrent Protection:** 6 questions
-
-This outline shows why balanced preparation matters. Service, feeders, branch circuits, conductors, cables, grounding and bonding, raceways, boxes, special occupancies, and overcurrent protection all require careful study. Candidates should also prepare for safety, motors, low voltage, lighting, signs, alarm systems, and general electrical knowledge.
-
-The Mississippi PSI bulletin lists the National Electrical Code, OSHA construction safety regulations, and Ugly’s Electrical References as exam references for the MSBOC Master Electrician state-specific exam. This product title states that the study package is based on the 2026 National Electrical Code and is built to support NEC-focused electrical exam preparation.
-
-## Open Book Test
-
-The Mississippi Master Electrician exam is an **open book test**. Candidates are responsible for bringing their own approved references to the examination center. Approved reference materials may be highlighted, underlined, and indexed before the examination session, but references may not be written in during the examination.
-
-Permanent tabs are allowed. Temporary tabs, such as Post-it notes, are not allowed and must be removed before the exam begins. Candidates are not permitted to bring additional papers, whether loose or attached, with approved references. A silent, nonprinting, non-programmable calculator may be used in the examination center.
-
-Open-book testing still requires serious preparation. The exam is not simply about bringing reference books into the testing room. Candidates need to know how the National Electrical Code is organized, how to locate information quickly, how to interpret question wording, and how to apply the correct rule within the time allowed.
-
-This combo supports open-book preparation by combining practice exams, full final exams, and flash card review. The practice exams help you recognize the topic being tested. The final exams help you work through longer exam-style sessions. The flash cards help strengthen recall so you do not have to search for every basic concept during the test.
-
-For open-book exam preparation, candidates should practice locating answers efficiently. When a question involves services, feeders, branch circuits, grounding and bonding, conductors, raceways, boxes, overcurrent protection, motors, lighting, low voltage, signs, alarm systems, or safety, you should be able to move toward the correct reference area without wasting time. Repetition helps build that skill.
-
-## Licensing Steps
-
-1. **Review the Mississippi license path.** Mississippi contractor licensing is handled by the Mississippi State Board of Contractors, and the Board determines which exam or exams apply to the license being requested.
-2. **Submit the required application.** Applicants must submit the appropriate commercial or residential contractor license application before taking the required examinations.
-3. **Receive eligibility approval.** MSBOC reviews the application and notifies PSI when the applicant is eligible to test.
-4. **Receive PSI confirmation.** PSI emails a confirmation notice after eligibility is received from the Board.
-5. **Schedule the required exam or exams.** Applicants follow PSI’s scheduling process after receiving confirmation.
-6. **Prepare for the Master Electrician exam.** Use the study guide, flash cards, practice exams, full final exams, and code-based review to build test readiness.
-7. **Take and pass the exam.** The MSBOC Master Electrician state-specific exam contains 80 questions, allows 3 hours, and requires a 70% passing score.
-8. **Complete Board review and license issuance.** After required exams are passed and the application is complete, the Board reviews the application and issues the approved license.
-
-This product supports the exam preparation stage. It does not replace the state application process, PSI scheduling process, documentation requirements, licensing approval, or Mississippi State Board of Contractors instructions.
-
-## State Requirements
-
-Mississippi commercial and residential contractors are licensed and regulated by the Mississippi State Board of Contractors. For contractor licensing, applicants must apply to the Board before taking the required exams. The Board determines eligibility, identifies the required exam portions, and notifies PSI when the candidate is approved to test.
-
-Mississippi requires the Law and Business Management exam for all contractor applicants. A trade exam may also be required based on the type of license being requested. For the Master Electrician classification, Mississippi applicants may elect to take either the NASCLA Accredited Trade Examination for Electrical Contractors or the MSBOC Master Electrician state-specific exam.
-
-The MSBOC Master Electrician scope of work is identified as Unlimited Electrical work. Each company seeking a Certificate of Responsibility is required to designate a qualifying individual to take the examinations. Proof of employment, such as a W-2 or check stub, is required for the qualifying individual. The certificate is granted with the stipulation that the qualifying individual remains with the firm.
-
-If the qualifying individual leaves the firm, the company must notify the Board in writing immediately. A new qualifying individual must be designated and must successfully complete the required examinations within 90 days after the previous qualifying individual’s departure.
-
-New applicants seeking first-time licensure have 6 months from the date of eligibility to take the examination. If a candidate fails, retesting is allowed on an unlimited basis during the 6-month eligibility period. If the candidate does not pass within that period, the applicant must reapply with the Board.
-
-Approved licenses are valid for one year from the date of issuance. License holders are responsible for renewing each year and maintaining current licensing status with the Mississippi State Board of Contractors.
-
-## Reference Books
-
-- **National Electrical Code**
-The National Electrical Code is the primary electrical code reference for services, feeders, branch circuits, grounding and bonding, conductors, wiring methods, raceways, boxes, overcurrent protection, equipment, special occupancies, motors, lighting, and related electrical installation requirements.
-- **Code of Federal Regulations - 29 CFR Part 1926**
-OSHA construction safety regulations used for safety-related exam content and jobsite safety topics. The PSI selections version may also be used when accepted for the exam.
-- **Ugly’s Electrical References, George V. Hart**
-A compact electrical reference used for formulas, tables, conversions, symbols, calculations, and field electrical review.
-
 ## Exam Room Approved Books
 
 - **National Electrical Code**
@@ -145,36 +70,6 @@ Allowed in the examination room for the MSBOC Master Electrician exam. Code ques
 Allowed in the examination room as the OSHA construction safety reference. The PSI selections version is also identified as an accepted option.
 - **Ugly’s Electrical References, George V. Hart**
 Allowed in the examination room for electrical formulas, tables, conversions, symbols, and calculation support.
-
-## Test Information and Study Materials
-
-The Mississippi Master Electrician exam requires preparation across technical electrical topics, safety requirements, and open-book reference use. Candidates should study general electrical knowledge, services, feeders, branch circuits, grounding and bonding, conductors, cables, raceways, boxes, special occupancies, special equipment, electrical power, motors, low voltage, lighting, illuminated signs, fire detection and alarm systems, safety, and overcurrent protection.
-
-The technical portion requires strong code knowledge and practical electrical understanding. Candidates should be comfortable identifying the topic being tested, locating the correct reference area, applying the rule accurately, and working through electrical calculations with care. Services, feeders, branch circuits, grounding and bonding, overcurrent protection, conductors, and raceways are especially important because they appear throughout electrical exam preparation.
-
-The safety content also matters. OSHA construction safety topics may appear in relation to jobsite practices, hazard recognition, equipment safety, and safe work conditions. A strong master electrician preparation routine should include both electrical code review and safety reference familiarity.
-
-The 12 practice exams in this combo are designed to help you build familiarity with exam-style questions over time. After each practice exam, review missed questions carefully. Missed questions show where your next study session should focus. If you miss a calculation question, return to the formula or code method behind it. If you miss a wiring methods question, review the related NEC topic. If you miss a safety question, return to the OSHA reference area being tested.
-
-The 2 full final exams are best used after completing a broader review of the guide and flash cards. Treat each final exam as a readiness checkpoint. Work through the questions in a focused setting, monitor your pacing, and review the results afterward. This helps you identify whether you are ready for longer testing conditions and where final review time should go.
-
-The flash cards support active recall, which is valuable for an open-book exam. Even when reference books are allowed, stronger recall helps you save time and avoid unnecessary searching. Flash cards can help reinforce definitions, formulas, article topics, electrical theory concepts, safety terms, and exam vocabulary.
-
-## Test Information and Study Materials: more detail for the Mississippi Master Study Guide + Flash Cards
-
-A strong study routine may include reviewing one exam topic, working related flash cards, taking a practice exam, reviewing missed questions, and repeating the cycle. This process helps turn scattered study into organized preparation and makes it easier to track improvement over time.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electricians prepare with organized study guidance, trade-focused review, practice-oriented materials, reference navigation support, and confidence-building structure. This combo is designed to give Mississippi Master Electrician candidates a clearer path through exam preparation instead of relying on random review or last-minute cramming.
-
-The study guide helps organize your preparation around important electrical exam topics. The practice exams help you test your knowledge repeatedly and identify weak areas. The full final exams give you a larger checkpoint for pacing and readiness. The flash cards support active recall, which helps you review efficiently between longer study sessions.
-
-For open-book exams, Pass Your Electrician Exam’s structured approach helps candidates become more comfortable moving through code-based questions. You can practice identifying the topic, locating the right reference area, applying the rule, and managing time. These are important skills for electricians preparing for an exam that includes electrical code content, safety topics, and practical trade knowledge.
-
-Many electricians have years of field experience but still need structured exam preparation. The test requires careful reading, accurate interpretation, code familiarity, calculation accuracy, safety awareness, and the ability to recognize how a question is being asked. Pass Your Electrician Exam supports that transition by helping you practice in a format that reflects the demands of exam preparation.
-
-No exam prep product can guarantee a passing score, licensing approval, or state acceptance, but structured preparation can help you use your study time more effectively. With repeated practice, targeted review, flash card reinforcement, and final exam-style preparation, this combo helps you approach the Mississippi Master Electrician exam with a stronger plan.
 
 ## Frequently asked questions
 

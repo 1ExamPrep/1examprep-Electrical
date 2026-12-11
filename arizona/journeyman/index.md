@@ -1,14 +1,14 @@
 ---
 title: Arizona Journeyman Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/arizona/journeyman/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: How to get a Arizona journeyman electrician license: required experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Arizona](https://passyourmasterelectricianexam.com/arizona/) /Journeyman
 
-Last updated December 9, 2026 5 min read
+Last updated December 10, 2026 5 min read
 
 # Arizona journeyman electrician license: requirements and exam
 
@@ -19,7 +19,7 @@ To become a journeyman electrician in Arizona, you apply through the Arizona Reg
 - The Arizona C-11 Electrical Commercial content outline lists a 70% minimum passing score.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Arizona journeyman electrician license at a glance

@@ -1,7 +1,7 @@
 ---
 title: Virginia Master Study Guide + Flash Cards (2026 NEC)
 url: https://passyourmasterelectricianexam.com/virginia/master/2026/study-guide-flash-cards/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: The 2026 Virginia Master Electrician Exam Prep and Study Guide + Flash Card Combo is designed for electricians preparing for the Virginia Master Electrician.
 ---
@@ -28,7 +28,7 @@ The 2026 Virginia Master Study Guide + Flash Cards prepares you for the Virginia
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + Flash Cards
 
@@ -63,65 +63,6 @@ The Virginia Master Electrician examination is administered by PSI after the Boa
 - **Trusted by 50k Electricians:** A practical exam-prep option for electrical professionals who want organized, trade-focused preparation.
 -
 
-## Exam Details
-
-The Virginia Master Electrician examination is administered by PSI for the Virginia Department of Professional and Occupational Regulation. The Board for Contractors approves applications for testing. Candidates must meet the Board’s education and work experience requirements before applying for the examination. After approval, candidates register and schedule the examination through PSI.
-
-The **Virginia Master Electrician examination** contains **90 items**. Candidates are allowed **270 minutes** to complete the examination. The passing score is **63 correct answers**, which equals a **70%** passing score.
-
-The Virginia Master Electrician content outline includes regulatory and technical electrical topics. Candidates should prepare for standards of practice, standards of conduct, renewal and reinstatement, definitions, qualification for licensure, revocation of licensure, general electrical knowledge, requirements for electrical installations, electrical-electronic fundamentals, services, feeders, branch circuits, service and feeder requirements, grounding and bonding, conductors and cables, raceways and boxes, special occupancies, special equipment, electrical signs and outline lighting, motors and controls, utilization equipment, lighting, general low-voltage requirements, communication systems, and fire detection and alarm systems.
-
-The Virginia Master Electrician exam is more advanced than a basic code lookup exercise. It tests the candidate’s ability to understand technical electrical work, use code and reference materials, understand Virginia regulatory requirements, and apply trade knowledge to exam-style scenarios. Candidates should study both the electrical reference material and the Virginia individual license and certification regulations.
-
-The current Virginia tradesman candidate bulletin identifies the National Electrical Code, American Electricians’ Handbook, and Virginia Board for Contractors Individual License and Certification Regulations as references used for the electrician examinations. This product title states that the study package is based on the 2026 National Electrical Code. Candidates should use the exact code edition and reference materials required by PSI and the Virginia Board for Contractors for the scheduled exam while using this combo for structured study, practice exams, final exams, flash card reinforcement, and NEC-focused preparation.
-
-## Open Book Test
-
-The Virginia Master Electrician examination is an **open book test**. Candidates must bring their own approved references because references are not provided at the test site. No study guides are permitted in the examination room.
-
-Virginia exam rules allow references to be highlighted, underlined, and indexed before the examination. Reference materials containing writing are not allowed into the examination. Candidates may not write in reference materials during the examination session. References may be tabbed with permanent tabs only. Removable tabs are not allowed.
-
-No loose papers or unbound references are permitted. Downloaded references must be properly bound, such as spiral bound, hole-punched and placed in a binder, or stapled in the left-hand corner, according to the examination rules. Candidates should follow PSI’s current instructions for identification, scheduling, calculator use, remote proctoring, test center rules, and exam security.
-
-Open-book electrical exams still require serious preparation. The exam is not simply about having reference books available. Candidates need to understand how the National Electrical Code is organized, how definitions control meaning, how tables apply, how exceptions are written, and how to move quickly from the question topic to the correct Article, section, table, or calculation method.
-
-This combo supports open-book preparation by combining practice exams, full final exams, and flash card review. The practice exams help you recognize the subject area being tested. The final exams help you work through longer exam-style sessions. The flash cards help strengthen recall so you do not have to search for every basic concept during the test.
-
-## Licensing Steps
-
-1. **Confirm the Virginia Master Electrician license path.** Virginia Master Electrician licensing is handled through the Virginia Department of Professional and Occupational Regulation and the Board for Contractors.
-2. **Review the individual tradesman requirements.** Candidates must meet the Board’s education and experience requirements for the Master Electrician classification before applying for examination approval.
-3. **Document qualifying experience and education.** Virginia provides multiple qualification pathways based on practical experience, vocational training, apprenticeship training, associate degree or certificate programs, engineering degree paths, and prior journeyman licensing.
-4. **Submit the application to the Board.** Candidates must apply through the Board for Contractors and receive approval before registering for the PSI examination.
-5. **Receive approval to test.** PSI scheduling occurs after the Board approves the candidate’s application.
-6. **Prepare with structured study materials.** Use the study guide, flash cards, 12 practice exams, 2 full final exams, NEC review, American Electricians’ Handbook review, Virginia regulations review, and reference-navigation practice to build readiness.
-7. **Take and pass the examination.** The Virginia Master Electrician exam contains 90 items, allows 270 minutes, and requires 63 correct answers to pass.
-8. **Complete final licensing requirements.** Follow DPOR and Board instructions for license issuance, fees, documentation, and any remaining requirements.
-9. **Maintain the license.** Licensed tradesmen must follow Virginia renewal, continuing education, standards of practice, standards of conduct, and regulatory compliance requirements.
-
-This product supports the exam preparation stage. It does not replace the Virginia DPOR application process, Board approval, PSI scheduling, license issuance, renewal requirements, continuing education obligations, or state-issued license.
-
-## State Requirements
-
-Virginia electrician licensing is regulated by the Virginia Department of Professional and Occupational Regulation through the Board for Contractors. The Board licenses individual tradesmen and contractor businesses. Individual electrician credentials include Journeyman Electrician and Master Electrician classifications, while businesses performing contracting work may also need a contractor license with the proper class and electrical classification or specialty.
-
-Virginia’s Master Electrician license is an individual tradesman license. Candidates must meet the entry requirements set by Virginia law and Board regulations. Eligibility is based on the applicant’s knowledge, skills, abilities, education, practical experience, and other entry requirements established for the license classification.
-
-Virginia provides several routes to qualify for individual tradesman licensure. Candidates may qualify through a combination of practical experience and formal vocational training, apprenticeship completion, an associate degree or certificate of completion from an approved program, a bachelor’s degree in an engineering curriculum related to the trade, or prior licensure and experience. Master Electrician applicants may also qualify based on experience as a licensed journeyman or based on longer verified practical experience in the trade.
-
-Virginia distinguishes individual tradesman licensing from contractor business licensing. A Master Electrician license supports individual trade qualification, but a business that contracts for electrical work may also need the appropriate Virginia contractor license, class, classification, qualified individual, designated employee, and business compliance documents. Candidates should match the license path to the type of work and business activity they plan to perform.
-
-Virginia tradesmen must also follow standards of practice, standards of conduct, renewal rules, reinstatement rules, continuing education requirements, and Board regulations. These regulatory topics are part of the Virginia Master Electrician examination outline and should be included in the study plan along with electrical code and technical trade knowledge.
-
-## Reference Books
-
-- **National Electrical Code**
-The National Electrical Code is the primary electrical code reference for wiring and protection, services, feeders, branch circuits, grounding and bonding, wiring methods, conductors, raceways, equipment, special occupancies, special equipment, calculations, and electrical installation requirements.
-- **American Electricians’ Handbook**
-A comprehensive electrical trade reference covering electrical theory, calculations, installation practices, wiring methods, motors, controls, equipment, power systems, communication systems, and practical electrical knowledge.
-- **Virginia Board for Contractors Individual License and Certification Regulations**
-Virginia regulatory material used for standards of practice, standards of conduct, renewal, reinstatement, definitions, qualification for licensure, revocation of licensure, and individual tradesman licensing responsibilities.
-
 ## Exam Room Approved Books
 
 - **National Electrical Code**
@@ -130,36 +71,6 @@ Allowed as an approved reference for the Virginia Master Electrician examination
 Allowed as an approved electrical trade reference for theory, calculations, wiring methods, equipment, motors, controls, utilization equipment, and practical trade topics.
 - **Virginia Board for Contractors Individual License and Certification Regulations**
 Allowed as the regulatory reference for Virginia tradesman examination topics, including standards of practice, standards of conduct, renewal, reinstatement, qualification, definitions, and disciplinary rules.
-
-## Test Information and Study Materials
-
-Virginia Master Electrician exam preparation should include NEC review, American Electricians’ Handbook review, Virginia individual license and certification regulations, electrical theory, calculations, general trade knowledge, licensing responsibilities, and practical installation knowledge. Candidates should study services, feeders, branch circuits, grounding and bonding, overcurrent protection, wiring methods, conductor sizing, raceways, boxes, equipment, motors, controls, utilization equipment, lighting, low-voltage systems, communication systems, fire detection, and alarm systems.
-
-Because the exam is open book, candidates should practice using references efficiently. The NEC is large, and simply owning the book is not enough. You need to know how Articles are organized, how definitions are used, how tables apply, how exceptions are written, and how to decide which section controls the answer. Open-book exams reward candidates who combine reference familiarity with strong electrical understanding.
-
-The Virginia regulatory portion should not be overlooked. Candidates should review standards of practice, standards of conduct, renewal and reinstatement, definitions, qualification for licensure, and revocation of licensure. These topics are part of the official Master Electrician outline and can affect exam performance.
-
-Electrical calculations deserve focused attention. Candidates should practice conductor sizing, box fill, conduit fill, service and feeder calculations, demand factors, motor calculations, transformer-related calculations, voltage drop concepts, overcurrent protection relationships, and grounding and bonding calculations. Calculation questions require careful reading, correct formulas, and step-by-step accuracy.
-
-The 12 practice exams in this combo are designed to help you build familiarity with exam-style questions over time. After each practice exam, review missed questions carefully. Missed questions show where your next study session should focus. If you miss a grounding question, return to grounding and bonding review. If you miss a regulatory question, return to Virginia licensing regulations. If you miss a motor or utilization equipment question, review the applicable code and trade reference sections.
-
-The 2 full final exams are best used after completing a broader review of the study guide and flash cards. Treat each final exam as a readiness checkpoint. Work through the questions in a focused setting, monitor your pacing, and review the results afterward. This helps identify whether you are ready for longer testing conditions and where final review time should go.
-
-## Test Information and Study Materials: more detail for the Virginia Master Study Guide + Flash Cards
-
-The flash cards support active recall, which is valuable even for open-book testing. Strong recall helps you save time and avoid unnecessary searching. Flash cards can help reinforce definitions, formulas, Article topics, electrical theory concepts, calculation methods, Virginia licensing terms, regulation topics, and exam-specific language.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electricians prepare with organized study guidance, trade-focused review, practice-oriented materials, reference navigation support, and confidence-building structure. This combo is designed to give Virginia Master Electrician candidates a clearer path through exam preparation instead of relying on random review or last-minute cramming.
-
-The study guide helps organize your preparation around important electrical exam topics. The practice exams help you test your knowledge repeatedly and identify weak areas. The full final exams give you a larger checkpoint for pacing and readiness. The flash cards support active recall, which helps you review efficiently between longer study sessions.
-
-For open-book exams, Pass Your Electrician Exam’s structured approach helps candidates become more comfortable moving through NEC-based and reference-based questions. You can practice identifying the topic, locating the right reference area, applying the rule, and managing time. For Virginia regulation questions, repeated review helps strengthen familiarity with standards of practice, standards of conduct, renewal rules, and qualification requirements.
-
-Many electricians have years of field experience but still need structured exam preparation. The test requires careful reading, accurate interpretation, code familiarity, calculation accuracy, regulatory awareness, reference navigation, and the ability to recognize how a question is being asked. Pass Your Electrician Exam supports that transition by helping you practice in a format that reflects the demands of Virginia Master Electrician exam preparation.
-
-No exam prep product can guarantee a passing score, licensing approval, or state acceptance, but structured preparation can help you use your study time more effectively. With repeated practice, targeted review, flash card reinforcement, and final exam-style preparation, this combo helps you approach the Virginia Master Electrician exam with a stronger plan.
 
 ## Frequently asked questions
 

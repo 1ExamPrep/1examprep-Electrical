@@ -1,14 +1,14 @@
 ---
 title: Oklahoma Journeyman Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/oklahoma/journeyman/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: How to get a Oklahoma journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Oklahoma](https://passyourmasterelectricianexam.com/oklahoma/) /Journeyman
 
-Last updated December 9, 2026 6 min read
+Last updated December 10, 2026 6 min read
 
 # Oklahoma journeyman electrician license: requirements and exam
 
@@ -21,7 +21,7 @@ To become a journeyman electrician in Oklahoma, you apply through the Oklahoma C
 - Current Oklahoma information states that the passing grade for electrical contractor and electrical journeyman licensing tests is 70% for exams taken on or after November 1, 2024.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Oklahoma journeyman electrician license at a glance

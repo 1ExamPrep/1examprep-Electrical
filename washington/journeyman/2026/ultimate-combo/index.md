@@ -1,7 +1,7 @@
 ---
 title: Washington Journeyman Ultimate Combo (2026 NEC)
 url: https://passyourmasterelectricianexam.com/washington/journeyman/2026/ultimate-combo/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: The 2026 Washington Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo is a complete study package for candidates preparing for the.
 ---
@@ -28,7 +28,7 @@ The 2026 Washington Journeyman Ultimate Combo prepares you for the Washington jo
 - 1 optional add-on can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Ultimate Combo
 
@@ -57,61 +57,6 @@ This package is designed for apprentices, trainees, working electricians, and qu
 - **Included Book(s):** 2026 Washington Journeyman Electrician Study Guide, 2026 Electrician Calculations Study Guide, National Electrical Code 2026 Paperback with Tabs, 2026 Journeyman Electrician Flash Cards, and 2026 Journeyman Electrician Exam Questions and Study Guide - Online Test Success Kit.
 - **Course Access:** 1 year of course access.
 
-## Exam Details
-
-The Washington 01 General Journey Level Electrician exam is part of the electrical certification process administered through the Washington State Department of Labor & Industries. Electrician candidates must first apply to L&I and receive approval before registering for the PSI exam. After L&I approves an application, the candidate receives an eligibility notice with exam scheduling instructions and an Exam Unique ID used for PSI registration.
-
-The Washington electrical certification exam program is administered by PSI. The exam is computer-based, and candidates receive score reporting after completion. Washington’s PSI bulletin states that candidates must score 70% to pass. If a candidate does not pass, the score report includes diagnostic information by examination type so the candidate can identify weaker areas for additional study.
-
-For the 01 General Electrician classification, the electrician exam is divided into separate sections. The electrician sections listed for 01 General include NEC & Theory and WA Codes. The NEC & Theory section is listed with 60 questions and a 3-hour time allowance. The WA Codes section is listed with 17 questions and a 1-hour time allowance. Candidates should study both national code content and Washington electrical laws and rules because the exam requires knowledge of both.
-
-The NEC & Theory content outline for the 01 General Electrician exam includes NEC introduction, general requirements, wiring and protection, services, overcurrent protection, grounding and bonding, wiring methods, electrical equipment, motors, HVAC, generators, transformers, equipment over 600 volts, hazardous locations, special occupancies, special equipment, emergency and standby systems, special conditions, communication systems, and general trade knowledge and theory.
-
-The WA Codes section focuses on Washington laws and rules, including the state electrical law and administrative code content used for electrical work and electrical certification. A strong Washington journeyman electrician study plan should include both NEC-based review and Washington code review so the candidate is prepared for the full testing structure.
-
-## Open Book Test
-
-Washington electrical certification exams are open book. The PSI bulletin states that candidates may use original copyrighted material and a silent, nonprinting, nonprogrammable calculator. Copies of Washington state RCW and WAC materials downloaded from the internet are acceptable when placed in a binder. Copyrighted materials may have highlighting, underlining, and permanent index tabs before entering the examination area.
-
-Open-book testing makes preparation with the correct materials especially important. The exam does not simply test whether a candidate owns a code book. It tests whether the candidate can identify the subject of a question, locate the correct article or rule, read the requirement carefully, and apply it under time pressure. Candidates who have not practiced code navigation may lose valuable exam time searching through the book.
-
-Washington’s rules do not allow Post-it notes, sticky notes, repositionable tabs, removable notes, or writing in references. Candidates should build study habits around clean, organized, exam-ready reference use. The National Electrical Code 2026 Paperback with Tabs included in this combo helps students practice fast lookup skills, article navigation, table review, definition searches, and code application.
-
-The Washington Journeyman Electrician Study Guide, calculations guide, flash cards, and online test success kit all support the open-book preparation process. Some questions require code lookup, others require theory, calculation setup, or knowledge of Washington electrical rules. A strong preparation plan combines reading, lookup practice, calculation drills, and timed question review.
-
-## Licensing Steps
-
-Washington journeyman electrician candidates begin by reviewing the current L&I electrical certification requirements for the 01 General Journey Level Electrician credential. Candidates must complete the required experience and training for their certificate type before submitting an application for examination. After L&I receives and verifies the application, the candidate is sent an eligibility notice with instructions for scheduling the exam through PSI.
-
-A practical path starts with building qualifying experience and training under Washington’s electrical licensing rules. For those pursuing the 01 journey level electrician certification, Washington has requirements tied to apprenticeship completion and documented experience. Candidates should keep accurate records and follow L&I instructions for documenting the work and training used to qualify for the exam.
-
-Once the candidate is ready to apply, the electrician application is submitted to L&I. After approval, the candidate uses the Exam Unique ID from the eligibility notice to register with PSI and schedule the exam. Candidates have one year from the approval date to pass all sections of the examination. PSI rules also include waiting periods for retesting after failed attempts.
-
-After passing the required exam sections, candidates complete the remaining certification steps through Washington L&I. This Ultimate Combo supports the exam preparation portion of the licensing path by helping candidates study the NEC, review Washington code content, strengthen calculations, practice exam-style questions, and organize their preparation time.
-
-## State Requirements
-
-Washington electrical licensing and certification are handled by the Washington State Department of Labor & Industries. To learn the electrical trade, individuals generally begin as electrical trainees and must work under the supervision of a certified electrician. Those learning to become 01 journey level electricians must follow Washington’s requirements for training, apprenticeship, and experience before qualifying for certification testing.
-
-Washington’s 01 General Journey Level Electrician credential is the broad journeyman-level electrical certification associated with general electrical work. Candidates pursuing this credential should focus on the requirements for the 01 General classification and the exam sections connected to that classification. Washington also has specialty electrical classifications, and the exam content differs by classification.
-
-Electrical candidates should understand that Washington’s exam expects knowledge of the National Electrical Code, Washington laws and rules, and electrical theory. This means preparation should not be limited to one subject area. Candidates should study national code requirements, Washington-specific requirements, electrical calculations, general trade theory, and safe installation practices.
-
-For 01 journey level electrician candidates, Washington law changes have made apprenticeship completion an important part of the path for many applicants. Some exceptions and alternate paths may exist under state rules, but candidates should follow the current L&I instructions for the specific route that applies to their background. Accurate documentation and proper application submission are important parts of the process.
-
-## Reference Books
-
-- **Included Book: 2026 Washington Journeyman Electrician Study Guide**
-A Washington-focused exam preparation guide designed to help candidates review journeyman electrician topics, Washington exam readiness, trade knowledge, code application, and exam-style concepts.
-- **Included Book: 2026 Electrician Calculations Study Guide**
-A calculation-focused study guide created to help candidates practice electrical math, formulas, load calculations, and exam-style problem-solving for electrical licensing preparation.
-- **Included Book: National Electrical Code 2026 Paperback with Tabs**
-The 2026 NEC paperback edition paired with tabs to support code navigation practice, article lookup, table review, definitions, electrical installation rules, and repeated study with the code book.
-- **Included Book: 2026 Journeyman Electrician Flash Cards**
-A quick-review study resource for reinforcing electrical terminology, formulas, code concepts, Washington journeyman exam topics, and key study points through repetition.
-- **Included Book: 2026 Journeyman Electrician Exam Questions and Study Guide - Online Test Success Kit**
-An online practice resource designed to help candidates work through exam-style questions, reinforce study topics, review weak areas, and build familiarity with test preparation routines.
-
 ## Exam Room Approved Books
 
 Washington electrical certification exams are open book, and candidates may use original copyrighted materials that comply with PSI’s examination rules. Copyrighted reference materials may have highlighting, underlining, and permanent index tabs. References may not be written in, and removable notes, sticky notes, Post-it notes, and repositionable tabs are not permitted. Copies of Washington RCW and WAC materials downloaded from the internet may be used when placed in a binder.
@@ -120,32 +65,6 @@ Washington electrical certification exams are open book, and candidates may use 
 A primary NEC reference for code navigation practice, article lookup, table review, and electrical rule application. Candidates should make sure tabs, highlights, and reference preparation comply with Washington PSI exam rules before test day.
 - **Washington RCW 19.28 and WAC 296-46B Materials**
 Washington laws and rules are part of the exam content. Copies downloaded from the internet are acceptable under PSI rules when printed and placed in a binder.
-
-## Test Information and Study Materials
-
-The Washington 01 General Electrician exam content outline makes it clear that candidates need both NEC knowledge and Washington code knowledge. For the NEC & Theory section, students should study the structure of the NEC and practice applying rules across multiple chapters. Major areas include general requirements, wiring and protection, services, overcurrent protection, grounding and bonding, wiring methods, electrical equipment, motors, HVAC, generators, transformers, hazardous locations, special occupancies, special equipment, emergency and standby systems, special conditions, communication systems, and trade theory.
-
-The WA Codes section requires study of Washington laws and rules related to electrical work. Candidates should understand the role of RCW 19.28 and WAC 296-46B in Washington electrical licensing, electrical installations, inspections, and certification requirements. Because the exam includes a dedicated Washington code section, candidates should build study time for state rules instead of focusing only on the NEC.
-
-The 2026 Washington Journeyman Electrician Study Guide helps candidates organize state-focused preparation. The 2026 Electrician Calculations Study Guide provides focused work on electrical math and problem-solving. The National Electrical Code 2026 Paperback with Tabs supports NEC lookup skills. The flash cards provide fast review and memorization support. The online test success kit adds exam-style practice in a digital format that can be used for repeated review.
-
-A strong Washington journeyman electrician study plan should include regular reading, code lookup drills, calculation practice, Washington rule review, and timed question sessions. Candidates should practice using the NEC as a working tool, not just a reading assignment. That means locating articles, using tables, reading definitions, reviewing exceptions, and applying rules to realistic electrical scenarios.
-
-For calculations, students should write out each step and identify what the question is asking before choosing a formula or table. Many electrical mistakes happen because candidates rush, skip units, misread the question, or apply a general rule where a special rule controls. The calculations guide helps students slow down, practice the setup, and build more dependable problem-solving habits.
-
-## Test Information and Study Materials: more detail for the Washington Journeyman Ultimate Combo
-
-For open-book preparation, candidates should practice with the same style of clean reference organization they plan to use on exam day. Permanent tabs, underlining, and highlighting should be used to support fast navigation, while removable notes and written reference notes should be avoided. The goal is to make study habits match the exam environment as closely as possible.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps Washington electrician candidates prepare with organized study guidance, trade-focused review, calculation support, NEC navigation practice, flash card reinforcement, and online exam-style questions. Instead of studying randomly, candidates can work from a complete preparation system that supports the major areas tested on the Washington 01 General Journey Level Electrician exam.
-
-The included Washington study guide helps students focus on journeyman-level electrical topics and exam readiness. The calculations guide supports math-based preparation, which is one of the most important skill areas for electrical testing. The 2026 NEC paperback with tabs helps candidates develop confidence using the code book. Flash cards make quick review easier, while the online test success kit gives students another way to practice and reinforce what they are learning.
-
-The package is designed to help students use their study time more effectively, stay organized, and approach exam preparation with a clearer plan. No exam prep product can guarantee a passing score, licensing approval, or exam outcome, but a structured preparation package can help candidates build stronger habits and more consistent review.
-
-For Washington candidates preparing under 2026 NEC materials, this Ultimate Combo gives a well-rounded study experience. It brings together printed study guides, a tabbed code book, flash cards, online practice and course access. That combination makes it a strong option for candidates who want a more complete preparation path than a single book or one practice test can provide.
 
 ## Frequently asked questions
 

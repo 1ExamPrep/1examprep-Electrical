@@ -1,7 +1,7 @@
 ---
 title: Colorado Journeyman Super Combo (2026 NEC)
 url: https://passyourmasterelectricianexam.com/colorado/journeyman/2026/super-combo/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: This 2026 Colorado Journeyman Electrician Super Combo is designed for apprentices, working electricians, and journeyman candidates who want a complete.
 ---
@@ -28,7 +28,7 @@ The 2026 Colorado Journeyman Super Combo prepares you for the Colorado journeyma
 - 1 optional add-on can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Super Combo
 
@@ -60,85 +60,6 @@ A calculation-focused guide for reviewing electrical formulas, math setup, load 
 The 2026 NEC paperback with tabs for current-code study, faster article navigation, definitions, tables, wiring methods, grounding and bonding, services, feeders, branch circuits, equipment rules, and long-term reference use.
 - **2026 Journeyman Electrician Flash Cards**
 Flash cards designed for quick review of journeyman electrician concepts, electrical terms, formulas, code topics, safety concepts, and exam-style knowledge areas.
-
-## Exam Details
-
-Colorado electrical licensing is administered through the Colorado State Electrical Board within the Division of Professions and Occupations. The Board has contracted with PSI Services LLC to conduct the electrical examination program. PSI administers the Colorado Residential Wireman, Journeyman Wireman, Master Electrician, and related electrical examinations through computer-based testing.
-
-The Colorado Journeyman Wireman examination is listed as 90 scored items with 240 minutes to complete the scored portion. The passing standard is 70%, which equals 63 correct scored items. The exam may also include up to 10 non-scored items with additional time. Non-scored items are used for examination development and do not count toward the candidate’s final score.
-
-The Colorado Journeyman Wireman exam outline includes general electrical knowledge, services, feeders and branch circuits, grounding and bonding, overcurrent protection, conductors and cables, raceways and boxes, special occupancies, special equipment, electrical devices, motors, transformers, photovoltaics, and electrical calculations.
-
-The largest listed subject areas include grounding and bonding, general electrical knowledge, services, feeders and branch circuits, conductors and cables, electrical calculations, overcurrent protection, motors, and special equipment. Candidates should study all content areas, but these larger categories deserve steady attention because they represent important parts of the exam outline.
-
-Colorado’s PSI bulletin advises candidates to review electrical theory and common formulas. It also states that candidates are responsible for knowing and using basic electrical theory formulas because that knowledge may be required for the examination’s calculations content area. This makes a dedicated calculations guide especially useful for Colorado journeyman electrician preparation.
-
-## Open Book Test
-
-The Colorado Journeyman Wireman exam is an open book test using the NEC and formula page provided at the test center. Effective August 1, 2026, the Colorado PSI bulletin states that all examination questions are consistent with the 2026 National Electrical Code and that the 2026 NEC and formula page are provided to candidates at the test center.
-
-Candidates may not write, highlight, underline, or index the references provided during the examination. The bulletin also states that candidates may not use any other materials. This means preparation with your own NEC before test day is important, even though the test center provides the examination reference.
-
-Open book testing still requires serious preparation. A candidate who is unfamiliar with the NEC may lose valuable time searching through definitions, article sections, tables, wiring method rules, grounding and bonding provisions, conductor requirements, service rules, feeder rules, branch-circuit requirements, motor provisions, transformer rules, and special equipment sections. A prepared candidate can move more efficiently because the structure of the code is already familiar.
-
-The National Electrical Code 2026 paperback with tabs included in this Super Combo is intended for study and code navigation practice before the exam. The Colorado Journeyman Electrician Study Guide, Electrician Calculations Study Guide, and Journeyman Electrician Flash Cards are also intended for preparation before test day. Exam-room reference access, provided materials, calculator rules, allowed items, and test-day procedures are controlled by the current Colorado State Electrical Board and PSI examination instructions.
-
-## Licensing Steps
-
-The Colorado journeyman electrician licensing path begins with meeting the state’s experience and education requirements. Colorado lists the Journeyman Electrician experience requirement as 8,000 hours of experience earned in no less than 4 years. Of those hours, 2,000 hours must be in commercial or industrial work.
-
-Colorado also lists an education requirement for journeyman electrician applicants. Applicants must document 288 hours of classroom education with a transcript or similar statement. Candidates should gather their work experience documentation, education records, and application information before beginning the licensing process.
-
-After meeting the qualification basis, the candidate applies through the Colorado Division of Professions and Occupations process. The candidate then schedules and takes the required PSI examination. PSI provides examination scheduling through its Colorado electrical testing program and gives candidates score results immediately after the examination.
-
-Passing the examination does not automatically guarantee licensure. Colorado’s PSI bulletin states that candidates must still demonstrate that they meet the minimum qualifications for licensure according to Colorado law. After passing the exam, the candidate files the license application with the Division of Professions and Occupations and completes the Board’s licensing process.
-
-A practical study path includes reviewing the Colorado exam outline, studying the NEC 2026 structure, practicing calculations, reviewing electrical theory, using flash cards for repeated recall, and building a steady study schedule before the test date. This Super Combo supports that preparation by combining structured reading, calculation practice, code navigation, and quick-review tools.
-
-## State Requirements
-
-Colorado licenses electricians through the Colorado State Electrical Board. The state’s electrical licensing classifications include Residential Wireman, Journeyman Wireman, and Master Electrician. Colorado also requires electrical contractor registration for businesses performing electrical contracting work in the state.
-
-For the Journeyman Electrician license, Colorado lists 8,000 hours of experience earned in no less than 4 years, including 2,000 hours in commercial or industrial work. The state also requires 288 hours of classroom education for all applicants. These requirements are separate from exam preparation, but they determine whether an applicant may qualify for licensure.
-
-Colorado also participates in journeyman electrician reciprocity through the National Electrical Reciprocal Alliance. Reciprocal licensing requires an active qualifying license from a participating state, a state-administered examination, and compliance with Colorado’s reciprocity requirements. Applicants pursuing reciprocity should follow Colorado’s current endorsement and reciprocity application process.
-
-This Super Combo supports the study portion of the Colorado journeyman electrician path. It does not replace the state application, experience verification, education documentation, exam scheduling, license approval, or renewal process. It is designed to help students strengthen electrical knowledge, calculation ability, code familiarity, and exam-style readiness.
-
-## Reference Books
-
-- **2026 Colorado Journeyman Electrician Study Guide**
-A Colorado-focused journeyman electrician study guide for reviewing exam topics, electrical trade knowledge, code concepts, wiring methods, services, feeders, branch circuits, grounding and bonding, safety, calculations, and other exam-relevant areas.
-- **2026 Electrician Calculations Study Guide**
-A focused electrical calculations guide designed to help students practice formulas, math setup, conductor sizing, service and feeder calculations, branch-circuit calculations, motor calculations, transformer calculations, overcurrent protection, voltage drop concepts, and load-related problems.
-- **National Electrical Code 2026 Paperback with Tabs**
-The 2026 NEC paperback with tabs for current-code study, article navigation, definitions, tables, wiring methods, grounding and bonding, overcurrent protection, services, feeders, branch circuits, special occupancies, special equipment, and equipment rules.
-- **2026 Journeyman Electrician Flash Cards**
-Quick-review flash cards designed to reinforce journeyman electrician terminology, electrical concepts, safety topics, calculations, formulas, code navigation points, and exam preparation subjects.
-
-## Test Information and Study Materials
-
-Colorado Journeyman Electrician exam preparation should include code study, trade knowledge review, electrical theory, calculation practice, and repeated quick recall. The exam covers a wide range of journeyman-level subjects, and students often benefit from using several study methods together. Reading builds understanding. Calculations build problem-solving accuracy. NEC lookup practice builds reference navigation speed. Flash cards build recall through repetition.
-
-The 2026 Colorado Journeyman Electrician Study Guide helps organize broad electrical exam content into a more manageable study path. Students can use it to review general electrical knowledge, services, feeders, branch circuits, grounding and bonding, overcurrent protection, conductors, cables, raceways, boxes, special occupancies, special equipment, electrical devices, motors, transformers, photovoltaics, and calculations.
-
-The 2026 Electrician Calculations Study Guide is included because electrical math is an important part of Colorado journeyman preparation. Calculation practice may include conductor sizing, box fill, raceway fill, branch-circuit loads, service and feeder calculations, overcurrent protection, motor calculations, transformer calculations, voltage drop concepts, load balancing, and unit conversions. Students should practice writing out each step, checking units, and reading each question carefully before selecting an answer.
-
-The National Electrical Code 2026 paperback with tabs helps students practice code navigation. Tabs can make it easier to move between major sections during study sessions. Students should become comfortable using Article 100 definitions, conductor tables, grounding and bonding articles, wiring method articles, box and raceway rules, service requirements, feeder requirements, branch-circuit provisions, motor rules, transformer rules, special occupancy rules, and equipment-specific sections.
-
-The 2026 Journeyman Electrician Flash Cards support quick review between longer study sessions. Flash cards are useful for short daily study because they help students repeat definitions, formulas, safety concepts, and code-related terms. A few minutes of flash card review each day can help keep important concepts fresh while the student continues deeper study with the guide and NEC.
-
-A strong study routine may include separate blocks for reading, calculations, NEC lookup practice, and flash card review. One session may focus on grounding and bonding. Another may focus on conductors and cables. Another may focus on services, feeders, and branch circuits. Another may focus on motors and transformers. Calculation sessions should be repeated throughout the study period rather than saved until the end.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps students prepare with organized study guidance, trade-focused review, practice-oriented preparation, reference navigation support, and confidence-building study structure. Journeyman electrician exams can feel overwhelming because the topics are broad, the code book is detailed, and calculation work requires accuracy. A complete study package helps students divide the material into smaller, more manageable sections.
-
-This Colorado Journeyman Electrician Super Combo supports students from several angles. The Colorado Journeyman Electrician Study Guide helps organize exam topics. The Electrician Calculations Study Guide gives dedicated attention to math-based electrical problem solving. The National Electrical Code 2026 paperback with tabs supports code study and faster reference navigation practice. The Journeyman Electrician Flash Cards help reinforce terms, formulas, and key concepts through repetition.
-
-Pass Your Electrician Exam’s approach is practical and realistic. Students are encouraged to study consistently, practice using the NEC, review calculations step by step, strengthen weaker topics, and use flash cards for quick review. The goal is to help students build a stronger preparation routine and approach the exam with better organization and more confidence.
-
-For Colorado journeyman electrician candidates, progress comes from repeated exposure to the material. Repeated code lookups build speed. Repeated calculation practice builds accuracy. Repeated flash card review builds recall. Repeated review of difficult topics builds confidence. This Super Combo gives students a useful foundation for that kind of steady, focused preparation.
 
 ## Frequently asked questions
 

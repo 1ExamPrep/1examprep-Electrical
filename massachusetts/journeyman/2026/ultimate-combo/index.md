@@ -1,7 +1,7 @@
 ---
 title: Massachusetts Journeyman Ultimate Combo (2026 NEC)
 url: https://passyourmasterelectricianexam.com/massachusetts/journeyman/2026/ultimate-combo/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: The 2026 Massachusetts Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo is built for candidates preparing for the Massachusetts.
 ---
@@ -28,7 +28,7 @@ The 2026 Massachusetts Journeyman Ultimate Combo prepares you for the Massachuse
 - 1 optional add-on can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Ultimate Combo
 
@@ -55,57 +55,6 @@ Massachusetts journeyman electrician exam preparation should include reading, re
 - **Included Book(s):** 2026 Massachusetts Journeyman Electrician Study Guide; 2026 Electrician Calculations Study Guide; National Electrical Code 2026 Paperback with Tabs; 2026 Journeyman Electrician Flash Cards; 2026 Journeyman Electrician Exam Questions and Study Guide - Online Test Success Kit.
 - **Course Access:** 1 year of course access.
 
-## Exam Details
-
-The Massachusetts Journeyman Electrician examination is administered by PSI for candidates approved through the Board of State Examiners of Electricians. Candidates are eligible for the two-part examination after their application and supporting documentation are reviewed and approved. Each part of the examination is scored separately, and candidates must pass both parts to obtain licensure.
-
-The Massachusetts Journeyman Electrician Part 1 exam includes 80 questions, requires a 70% passing score, and allows 180 minutes of testing time. Part 1 focuses on electrical trade knowledge and code-related subject areas. The content outline includes general knowledge, services, grounding and bonding, wiring methods and devices, motors, transformers, low-voltage distribution, special occupancies and equipment, overcurrent protection, lighting, alarm systems, photovoltaic systems, and energy storage systems.
-
-The Massachusetts Journeyman Electrician Part 2 applied portion includes 30 questions, requires a 70% passing score, and allows 60 minutes of testing time. Part 2 covers circuit calculations using Ohm’s Law, electrical schematics and plans, materials and components, troubleshooting and testing, Massachusetts amendments, and licensing laws and regulations.
-
-Because the Massachusetts journeyman exam is split into two independently scored parts, candidates should study both broad electrical code knowledge and applied problem solving. A candidate who is strong with code lookup but weak in calculations, plans, troubleshooting, or Massachusetts rules can still struggle on the applied portion. A balanced study routine should include both NEC review and hands-on problem practice.
-
-## Open Book Test
-
-The Massachusetts Journeyman Electrician exam is an open book test. The examination is computer generated and delivered in two parts. Candidates may use allowed reference materials during the exam, subject to the rules issued by PSI and the Board of State Examiners of Electricians.
-
-Open book testing still requires serious preparation. The National Electrical Code is a detailed technical reference, and candidates who are unfamiliar with its structure can lose valuable time searching through unrelated sections. A prepared candidate should know how to identify the topic in the question, locate the correct NEC article or table, understand the wording, and apply the rule accurately.
-
-Massachusetts permits the current adopted edition of the National Electrical Code, the current adopted Massachusetts State Amendments, applicable Massachusetts General Laws, Board Rules and Regulations, NFPA 72, and other allowed references listed in the candidate information. Reference materials may include highlighted or underlined original text. Prior-to-exam formulas may be written on blank pages of the code book, and handwritten notes in the margins of allowed reference materials are listed as allowed. During the exam, candidates may only write on the scrap paper provided by PSI.
-
-The included National Electrical Code 2026 Paperback with Tabs is intended to help candidates practice reference navigation before exam day. Candidates can use it to become familiar with definitions, services, feeders, branch circuits, wiring methods, grounding and bonding, overcurrent protection, motors, transformers, special occupancies, photovoltaic systems, energy storage systems, and Chapter 9 tables.
-
-## Licensing Steps
-
-Massachusetts journeyman electrician licensing begins with meeting the Board’s education and experience requirements. Candidates submit their application and supporting documents through PSI, the Board’s exam vendor. After approval, candidates receive authorization to schedule the examination.
-
-A typical Massachusetts journeyman electrician path includes registering and working as an apprentice, completing the required supervised electrical work experience, completing the required education program, completing the required code update education when applicable, submitting the online exam application to PSI, uploading education and work documentation, receiving approval, scheduling the exam, passing both exam parts, and paying the license fee for issuance of the license.
-
-Applicants for the journeyman electrician exam must document electrical work experience and classroom education. The application documentation includes education records, work experience certification, CORI authorization, and proof of required code update education. Work experience documentation should identify the supervising journeyman electrician and license number when required by the application instructions.
-
-## State Requirements
-
-Massachusetts requires journeyman electrician applicants to meet specific education and experience standards before sitting for the examination. A journeyman electrician applicant must document a minimum of 8,000 clock hours of electrical work experience completed in no less than four years before applying for examination. The work must be performed as an apprentice under the required supervision.
-
-Massachusetts also requires 600 clock hours of approved classroom instruction as a prerequisite for the journeyman electrician examination. The required education includes electrical theory, National Electrical Code application, branch circuit calculations, feeder and service calculations, bonding and grounding, conductor selection, overcurrent protection, wiring methods, motors and controls, transformers, low-voltage systems, Massachusetts Electrical Code and amendments, Massachusetts laws and regulations, inspection requirements, and job-site safety.
-
-The state’s candidate information identifies five key application items: the registration form, education documentation, work experience documentation, CORI authorization, and proof of completing a 15-hour code update from a Board-approved provider when required by regulation. Candidates should keep accurate records of employment, apprenticeship hours, school completion, code update courses, and supervising license information.
-
-Passing both parts of the examination is an important licensing step, but candidates are considered licensed only after receiving notice of passing scores and receiving the printed license or temporary license issued through the Board’s process. Journeyman electrician licensure is separate from electrical business licensing and master electrician qualification.
-
-## Reference Books
-
-- **Included Book: 2026 Massachusetts Journeyman Electrician Study Guide**
-A Massachusetts-focused journeyman electrician exam preparation guide designed to help candidates review electrical theory, trade knowledge, NEC-based topics, Massachusetts rules, and exam-related concepts in an organized format.
-- **Included Book: 2026 Electrician Calculations Study Guide**
-A calculation-focused guide for reviewing electrical math, Ohm’s Law, formulas, load calculations, conductor-related problems, power relationships, conversions, and exam-style problem solving.
-- **Included Book: National Electrical Code 2026 Paperback with Tabs**
-A tabbed paperback edition of the 2026 National Electrical Code for study, reference navigation practice, and preparation for NEC-based journeyman electrician exam concepts.
-- **Included Book: 2026 Journeyman Electrician Flash Cards**
-A quick-review study tool for reinforcing electrical definitions, formulas, code terms, symbols, safety concepts, and journeyman-level exam knowledge through repeated practice.
-- **Included Book: 2026 Journeyman Electrician Exam Questions and Study Guide - Online Test Success Kit**
-An online exam-preparation resource with journeyman electrician exam questions and study support based on the 2026 National Electrical Code.
-
 ## Exam Room Approved Books
 
 - **National Electrical Code**
@@ -118,28 +67,6 @@ These Board rules and regulations support licensing, practice, education, and ex
 Applicable Massachusetts laws may be used when allowed for licensing and state-specific exam questions.
 - **NFPA 72 - National Fire Alarm Code**
 This reference supports fire alarm and related systems content included in electrical examination preparation.
-
-## Test Information and Study Materials
-
-The Massachusetts Journeyman Electrician exam requires preparation for both Part 1 and Part 2. Part 1 includes 80 questions over 180 minutes and covers major electrical code and trade topics. Part 2 includes 30 questions over 60 minutes and focuses on applied knowledge, calculations, plans, troubleshooting, Massachusetts amendments, and licensing laws.
-
-The 2026 Massachusetts Journeyman Electrician Study Guide helps candidates study in a more organized way. Instead of jumping randomly through code sections, candidates can work through exam-related subject areas in a structured format. This helps connect field experience to the wording and reasoning style used on licensing exams.
-
-The 2026 Electrician Calculations Study Guide gives focused attention to electrical math. Calculation questions may involve Ohm’s Law, current, voltage, resistance, power, load calculations, conductor sizing concepts, raceway fill, box fill, motor calculations, transformer concepts, voltage drop, and unit conversions. Repeated calculation practice is especially useful for the applied portion of the exam.
-
-The National Electrical Code 2026 Paperback with Tabs supports NEC study and reference navigation practice. Candidates can use it to learn NEC organization, article numbering, table locations, definitions, general requirements, wiring method sections, service and feeder rules, branch circuit requirements, motor rules, equipment requirements, special occupancies, photovoltaic systems, energy storage systems, and Chapter 9 tables.
-
-The 2026 Journeyman Electrician Flash Cards are useful for short study sessions and repeated review. Flash cards help reinforce formulas, electrical terms, safety concepts, code vocabulary, diagrams, symbols, and trade knowledge. They are helpful for candidates balancing exam preparation with work, apprenticeship responsibilities, and family schedules.
-
-The 2026 Journeyman Electrician Exam Questions and Study Guide - Online Test Success Kit provides practice with exam-style questions. Practice questions help candidates identify weak areas, improve timing, and become more comfortable with how electrical licensing questions are written. Missed questions should be used as study opportunities by reviewing the related topic, studying the reasoning behind the answer, and practicing similar questions.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electrician candidates prepare with organized study guidance, trade-focused review, practice-oriented preparation, reference navigation during study, and confidence-building study structure. For Massachusetts journeyman electrician candidates, that means having resources that support electrical theory, NEC concepts, Massachusetts rules, calculations, timed question practice, and licensing application organization.
-
-This Ultimate Combo gives candidates several ways to study. The Massachusetts study guide supports topic-by-topic review. The calculations guide strengthens electrical math and problem solving. The tabbed NEC helps candidates learn code structure during study. Flash cards reinforce important information through repetition. The online test success kit helps candidates work through exam-style questions and identify areas that need more review.
-
-Pass Your Electrician Exam does not guarantee a passing score, PSI approval, Board approval, license issuance, or employment qualification. This package is designed to help candidates study consistently, strengthen journeyman-level knowledge, improve NEC understanding, practice electrical calculations, and approach the Massachusetts Journeyman Electrician exam process with a clearer plan.
 
 ## Frequently asked questions
 

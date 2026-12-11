@@ -1,7 +1,7 @@
 ---
 title: Texas Master Study Guide + Flash Cards (2026 NEC)
 url: https://passyourmasterelectricianexam.com/texas/master/2026/study-guide-flash-cards/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: The 2026 Texas Master Electrician Exam Prep and Study Guide + Flash Card Combo is designed for electricians preparing for the Texas Master Electrician.
 ---
@@ -28,7 +28,7 @@ The 2026 Texas Master Study Guide + Flash Cards prepares you for the Texas maste
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + Flash Cards
 
@@ -62,124 +62,10 @@ The Texas Master Electrician exam is administered by PSI after TDLR approves the
 - **Combo Study Format:** Study guide review, practice exams, final exams, and flash cards in one preparation package.
 - **Trusted by 50k Electricians:** A practical exam-prep option for electrical professionals who want organized, trade-focused preparation.
 
-## Exam Details
-
-The Texas Master Electrician examination is administered by PSI for the Texas Department of Licensing and Regulation. After TDLR receives and verifies the completed license application and experience documentation, the candidate receives notification of approval to take the licensing exam and may schedule testing through PSI.
-
-The Texas Master Electrician written examination consists of **two portions**: the **NEC Knowledge Portion** and the **Calculations Portion**. Both portions are multiple choice. Candidates must pass each portion with a minimum score of **70%**. Time from one portion does not roll over into the other portion.
-
-The **Texas Master Electrician NEC Knowledge Portion** contains **75 items**, including **5 non-scored items**. Candidates are allowed **150 minutes**, and a score of **70% correct** is required to pass.
-
-The NEC Knowledge Portion content outline includes:
-
-- **Definitions, Theory, and Plans:** 7 items
-- **Electrical Services, Service Equipment, and Separately Derived Systems:** 11 items
-- **Electrical Feeders:** 4 items
-- **Branch Circuit Conductors:** 11 items
-- **Electrical Wiring Methods and Electrical Materials:** 7 items
-- **Electrical Equipment and Devices:** 8 items
-- **Motors and Generators:** 7 items
-- **Electrical Control Devices and Disconnecting Means:** 3 items
-- **Special Occupancies, Equipment, and Conditions:** 8 items
-- **Renewable Energy Technologies:** 4 items
-
-The **Texas Master Electrician Calculations Portion** contains **33 items**, including **3 non-scored items**. Candidates are allowed **170 minutes**, and a score of **70% correct** is required to pass.
-
-The Calculations Portion content outline includes:
-
-- **Calculations and Theory:** 2 items
-- **Electrical Services, Service Equipment, and Separately Derived Systems:** 8 items
-- **Electrical Feeders:** 3 items
-- **Branch Circuit Calculations and Conductors:** 4 items
-- **Electrical Wiring Methods and Electrical Materials:** 2 items
-- **Electrical Equipment and Devices:** 2 items
-- **Motors and Generators:** 6 items
-- **Electrical Control Devices and Disconnecting Means:** 1 item
-- **Special Occupancies, Equipment, and Conditions:** 1 item
-- **Renewable Energy Technologies:** 1 item
-
-The current Texas electrician exam reference material is the **National Electrical Code, 2023 Edition**. This product title states that the study package is based on the 2026 National Electrical Code. Candidates should use the code edition required by TDLR and PSI for the scheduled exam while using this combo for structured review, practice exams, final exams, flash card reinforcement, and NEC-focused preparation.
-
-## Open Book Test
-
-The Texas Master Electrician examination is an **open book test**. Candidates are allowed to reference the National Electrical Code during the examination and are responsible for bringing their own NEC book to the examination site. Electronic notepads are provided during the examination.
-
-Texas examination rules allow any soft-bound edition of the National Electrical Code to be used for the examination, but exam questions are based on the current TDLR-adopted bound edition. Loose-leaf, spiral-bound, and ring-bound copies of the NEC are not allowed in the examination room. The NEC Handbook is not allowed in the examination room.
-
-A candidate’s NEC book may be highlighted, underlined, and may contain notes before the examination session. NEC books may be tabbed only with permanent index tabs manufactured or provided by the NEC book publisher. Candidates may not write, highlight, underline, index, or mark the NEC book during the examination session. Homemade, do-it-yourself, or non-NEC tabs are not permitted. Additional paper, whether loose, taped, adhered, or stapled, is not allowed in the examination room.
-
-Open-book testing still requires serious preparation. The exam is not simply about having a code book available. Candidates need to understand how the NEC is organized, how definitions are used, how tables apply, how exceptions are written, and how to identify the correct rule for the question being asked.
-
-Because the Texas Master Electrician exam separates NEC knowledge and calculations into two portions, candidates should prepare for both reference navigation and calculation accuracy. The practice exams help you recognize the subject area being tested. The full final exams help you work through longer exam-style sessions. The flash cards help strengthen recall so you do not have to search for every basic concept during the test.
-
-## Licensing Steps
-
-1. **Confirm the Texas Master Electrician license path.** Texas Master Electrician licensing is regulated by the Texas Department of Licensing and Regulation.
-2. **Hold a qualifying journeyman license.** Applicants must have held a Journeyman Electrician license for at least 2 years. Journeyman Industrial Electrician experience may not be used to qualify for a Master Electrician license.
-3. **Document required work experience.** Applicants must show at least 12,000 hours of on-the-job training under the supervision of a Texas-licensed Master Electrician.
-4. **Obtain experience verification.** Candidates must obtain verification from each Master Electrician who supervised their qualifying work experience, using the required experience verification documentation.
-5. **Submit the license application.** The initial Texas Master Electrician license application is submitted by mail to TDLR with the required non-refundable application fee.
-6. **Receive approval to test.** After TDLR receives and verifies the application and experience documentation, the candidate receives notification of approval to take the licensing exam.
-7. **Schedule the exam through PSI.** After approval, the candidate schedules the Texas Master Electrician examination through PSI.
-8. **Prepare with structured study materials.** Use the study guide, flash cards, 12 practice exams, 2 full final exams, NEC review, reference-navigation practice, and calculation review to build readiness.
-9. **Pass both exam portions.** The NEC Knowledge Portion and Calculations Portion must each be passed with a minimum score of 70%.
-10. **Maintain the license.** Texas electrician licenses are valid for one year from the date of issuance and must be renewed annually.
-
-This product supports the exam preparation stage. It does not replace the TDLR application process, experience verification, PSI scheduling, license approval, renewal requirements, or state-issued license.
-
-## State Requirements
-
-The Texas Department of Licensing and Regulation regulates electrician licensing in Texas. With limited exemptions, anyone who performs electrical work in Texas must be licensed. Electrical work includes labor or material used in installing, maintaining, or extending electrical wiring systems and related appurtenances, apparatus, or equipment connected with the use of electrical energy, including service entrance conductors as defined by the National Electrical Code.
-
-A Texas Master Electrician is licensed to install, maintain, or extend electrical wiring systems and related appurtenances, apparatus, or equipment used in connection with electrical energy in, on, outside, or attached to buildings, residences, structures, property, or premises. This license represents an advanced individual credential in the Texas electrical licensing structure.
-
-To apply for a Texas Master Electrician license, the applicant must have held a Journeyman Electrician license for at least **2 years**. The applicant must also show completion of at least **12,000 hours** of on-the-job training under the supervision of a Texas-licensed Master Electrician.
-
-Each supervising Master Electrician must verify the applicant’s experience. If the applicant held a municipal or regional master electrician license, the applicant may verify their own on-the-job training for the years they held that license. TDLR may contact individuals to verify the experience listed in the application materials.
-
-The initial application must be submitted by mail with the required fee. After the completed application has been received and verified, the candidate receives approval to take the licensing examination. Test results are sent electronically to TDLR by the testing provider, so candidates do not need to send their exam results to TDLR.
-
-Texas electrician licenses are valid for one year from the date of issuance and must be renewed annually. Licensed electricians should follow TDLR renewal, continuing education, supervision, local permit, inspection, and compliance requirements.
-
-## Reference Books
-
-- **National Electrical Code**
-The National Electrical Code is the primary electrical code reference for Texas Master Electrician exam preparation. It supports review of services, feeders, branch circuits, grounding and bonding, wiring methods, conductors, raceways, boxes, equipment, motors, generators, controls, special occupancies, renewable energy technologies, electrical vehicle chargers, calculations, and related electrical installation requirements.
-
 ## Exam Room Approved Books
 
 - **National Electrical Code**
 The National Electrical Code is allowed in the examination room for the Texas Master Electrician exam. Candidates should bring a compliant soft-bound NEC book and use the edition required by TDLR and PSI for the scheduled examination. Loose-leaf, spiral-bound, and ring-bound copies are not allowed. The NEC Handbook is not allowed.
-
-## Test Information and Study Materials
-
-Texas Master Electrician exam preparation should include NEC review, electrical theory, plan reading, services, feeders, branch circuits, grounding and bonding, overcurrent protection, wiring methods, conductor sizing, raceways, boxes, cabinets, panels, luminaires, receptacles, switches, air conditioning equipment, refrigeration equipment, heating equipment, appliances, motors, generators, control devices, disconnecting means, special occupancies, emergency systems, renewable energy technologies, and electrical vehicle chargers.
-
-Because the exam is open book, candidates should practice using the NEC efficiently. The NEC is large, and simply owning the book is not enough. You need to know how Articles are organized, how definitions control meaning, how tables apply, how exceptions are written, and how to move quickly from a question topic to the correct rule. Strong open-book performance depends on both reference skill and trade knowledge.
-
-The Texas exam’s two-portion structure makes calculation study especially important. Candidates should practice load calculations, service calculations, feeder calculations, branch circuit calculations, conductor sizing, grounding and bonding conductor calculations, raceway calculations, motor calculations, generator-related calculations, transformer calculations, overcurrent protection relationships, and electrical vehicle charger calculations.
-
-Calculations require careful reading, correct formulas, and step-by-step accuracy. Candidates should practice writing out values, identifying what the question is asking, avoiding unnecessary code exceptions unless the question specifically directs their use, and checking units before selecting an answer. The Calculations Portion has its own time limit, so pacing should be part of every study session.
-
-The 12 practice exams in this combo are designed to help you build familiarity with exam-style questions over time. After each practice exam, review missed questions carefully. Missed questions show where your next study session should focus. If you miss a service question, return to service equipment and load calculation review. If you miss a grounding question, return to grounding and bonding. If you miss a motor question, review motors, generators, and related calculations.
-
-## Test Information and Study Materials: more detail for the Texas Master Study Guide + Flash Cards
-
-The 2 full final exams are best used after completing a broader review of the study guide and flash cards. Treat each final exam as a readiness checkpoint. Work through the questions in a focused setting, monitor your pacing, and review the results afterward. This helps identify whether you are ready for longer testing conditions and where final review time should go.
-
-The flash cards support active recall, which is valuable even for open-book testing. Strong recall helps you save time and avoid unnecessary searching. Flash cards can help reinforce definitions, formulas, Article topics, electrical theory concepts, calculation methods, Texas licensing terms, and exam-specific language.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electricians prepare with organized study guidance, trade-focused review, practice-oriented materials, reference navigation support, calculation practice, and confidence-building structure. This combo is designed to give Texas Master Electrician candidates a clearer path through exam preparation instead of relying on random review or last-minute cramming.
-
-The study guide helps organize your preparation around important electrical exam topics. The practice exams help you test your knowledge repeatedly and identify weak areas. The full final exams give you a larger checkpoint for pacing and readiness. The flash cards support active recall, which helps you review efficiently between longer study sessions.
-
-For open-book exams, Pass Your Electrician Exam’s structured approach helps candidates become more comfortable moving through NEC-based questions. You can practice identifying the topic, locating the right reference area, applying the rule, and managing time. For calculation questions, repeated practice helps build the step-by-step accuracy needed for the separate Texas Calculations Portion.
-
-Many electricians have years of field experience but still need structured exam preparation. The test requires careful reading, accurate interpretation, code familiarity, calculation accuracy, reference navigation, and the ability to recognize how a question is being asked. Pass Your Electrician Exam supports that transition by helping you practice in a format that reflects the demands of Texas Master Electrician exam preparation.
-
-No exam prep product can guarantee a passing score, licensing approval, or state acceptance, but structured preparation can help you use your study time more effectively. With repeated practice, targeted review, flash card reinforcement, and final exam-style preparation, this combo helps you approach the Texas Master Electrician exam with a stronger plan.
 
 ## Frequently asked questions
 

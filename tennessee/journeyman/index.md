@@ -1,14 +1,14 @@
 ---
 title: Tennessee Journeyman Electrician License Requirements
 url: https://passyourmasterelectricianexam.com/tennessee/journeyman/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: How to get a Tennessee journeyman electrician license: required experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Tennessee](https://passyourmasterelectricianexam.com/tennessee/) /Journeyman
 
-Last updated December 9, 2026 6 min read
+Last updated December 10, 2026 6 min read
 
 # Tennessee journeyman electrician license: requirements and exam
 
@@ -20,7 +20,7 @@ To become a journeyman electrician in Tennessee, you apply through the Tennessee
 - The Tennessee LLE exam requires 72.5%, which equals 29 correct items.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Tennessee journeyman electrician license at a glance

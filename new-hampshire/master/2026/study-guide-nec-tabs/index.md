@@ -1,7 +1,7 @@
 ---
 title: New Hampshire Master Study Guide + NEC with Tabs (2026 NEC)
 url: https://passyourmasterelectricianexam.com/new-hampshire/master/2026/study-guide-nec-tabs/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: The 2026 New Hampshire Master Electrician Study Guide & National Electrical Code Combo with Tabs is designed for electricians preparing for New Hampshire.
 ---
@@ -28,7 +28,7 @@ The 2026 New Hampshire Master Study Guide + NEC with Tabs prepares you for the N
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + NEC with Tabs
 
@@ -59,61 +59,6 @@ The New Hampshire Master Study Guide + NEC with Tabs is a strong fit for New Ham
 - **Code Navigation Practice:** The tabbed NEC helps students practice locating definitions, services, feeders, branch circuits, grounding, bonding, wiring methods, equipment rules, special occupancies, and tables.
 - **Master-Level Electrical Review:** The combo supports study in general electrical knowledge, equipment for general use, motors and generators, control devices, services, branch circuits, feeders, wiring methods, special conditions, administrative rules, and code-based exam topics.
 
-## Exam Details
-
-The New Hampshire Master Electrician examination is administered through Prov after approval from the New Hampshire Office of Professional Licensure and Certification. Candidates must first complete the appropriate application with the Electricians’ Board. Once approved for testing, the Board provides eligibility to Prov, and the candidate may schedule the examination. Exam eligibility remains active for one year.
-
-The New Hampshire Master Electrician exam is an open book, timed exam. The current candidate information bulletin lists the **Master Electrician exam** with **125 questions** and **5 hours** of testing time. Exams are scored against a **70% cut score**, and candidates who achieve 70% or higher receive a passing grade.
-
-The Master Electrician exam subject outline includes **General Electrical Knowledge**, **Equipment for General Use**, **Motors and Generators**, **Control Devices**, **Special Conditions**, **Special Equipment**, **Special Occupancies**, **Services and Service Equipment**, **Branch Circuits and Conductors**, **Feeders**, **Wiring Methods & Materials**, and **Administrative**. The administrative section is a significant part of the master exam, so candidates should study both technical electrical code topics and New Hampshire licensing laws and rules.
-
-The current New Hampshire exam bulletin lists the Master Electrician exam as based on the **2020 NEC** references and New Hampshire-specific amendments and laws. This product is based on the **2026 NEC**, making it useful for updated code-cycle study, long-term code development, and reference-navigation practice. Candidates should use the official reference edition required for the exam they are scheduled to take.
-
-Students preparing with this **2026 New Hampshire Master Electrician Study Guide & National Electrical Code Combo with Tabs** should build a study plan around both NEC knowledge and administrative content. Strong preparation includes reviewing the study guide, practicing code lookup, working calculations, reviewing New Hampshire rules, and studying missed questions until the reasoning becomes clear.
-
-## Open Book Test
-
-The New Hampshire Master Electrician exam is an **open book test**. All New Hampshire electrician examinations administered through the current Prov bulletin are identified as open book and timed. Candidates may use authorized references while taking the exam, and the approved references are listed in the exam description.
-
-Open book testing still requires serious preparation. Candidates who are unfamiliar with the NEC may spend too much time searching for basic information. The strongest candidates know how to identify a subject area, move to the correct article, read the code language carefully, check related tables or exceptions, and apply the rule to the question being asked.
-
-The included **National Electrical Code 2026 Paperback with Tabs** is especially useful for building those habits during study. Tabs can help students move quickly to major chapters, common articles, definitions, tables, special occupancies, special equipment, and calculation areas. Students should use the tabs during practice sessions so the structure of the NEC becomes familiar before exam day.
-
-The current New Hampshire Master Electrician reference list includes the National Electrical Code, New Hampshire NEC amendments, HB85 Chapter 157 2017 NEC New Hampshire, New Hampshire laws and rules, the American Electrician’s Handbook, and Ugly’s Electrical References. Candidates may bring approved references into the examination according to the testing rules. Printed versions of listed New Hampshire state materials are allowed when identified in the bulletin.
-
-For exam day, candidates should bring only the approved references and editions identified for the New Hampshire exam they are scheduled to take. This 2026 NEC combo is designed for updated study and code-navigation practice, while the official exam reference edition is controlled by the New Hampshire Electricians’ Board and Prov.
-
-## Licensing Steps
-
-The New Hampshire master electrician licensing path begins with applying through the New Hampshire Office of Professional Licensure and Certification. Applicants use the appropriate electrician application for journeyman, master, or high/medium voltage licensing and submit the required forms, documents, and payment to the licensing office.
-
-After the application is reviewed, the Board determines whether the applicant is approved to test. Once approved, the Board provides the candidate’s eligibility information to Prov. The candidate may then schedule the Master Electrician examination through Prov’s scheduling system or by contacting Prov directly.
-
-Candidates may take the written exam remotely or at a Prov testing center, depending on available scheduling options and current testing rules. Remote testing requires proper equipment, a private testing space, and compliance with remote proctoring procedures. Test center exams require candidates to appear at the scheduled location with proper identification and approved materials.
-
-After completing the examination, candidates receive unofficial written results by email within minutes. Official results are sent to the State within three business days. Candidates who do not pass may retake failed examinations as many times as necessary within the one-year eligibility period, with a two-day wait between attempts.
-
-After passing the required examination and satisfying licensing requirements, the candidate completes the licensing process with the New Hampshire Office of Professional Licensure and Certification. Licensees must also follow renewal rules, continuing education requirements, and New Hampshire electrical laws and rules after licensure.
-
-## State Requirements
-
-New Hampshire electrical licensing is regulated statewide through the Electricians’ Board under the Office of Professional Licensure and Certification. The Board develops and maintains professional and educational standards for electrician licensure and handles licensing-related responsibilities for electricians in the state.
-
-New Hampshire law requires state licensing for individuals who are electricians, engage in electrical work, or use a title, sign, advertisement, card, or other device to indicate that they are engaged in electrical work. This statewide licensing structure applies across New Hampshire and is separate from local permitting or inspection requirements that may apply to specific projects.
-
-New Hampshire electrician license categories include apprentice, journeyman, master, and high/medium voltage licensing paths. Applicants seeking master electrician licensure must follow the Board’s application process and satisfy the requirements for examination and licensing. The state also provides reciprocity and endorsement pathways under applicable rules when the applicant meets the experience and licensure conditions required by New Hampshire.
-
-The Master Electrician exam includes a larger administrative component than the journeyman exam, making New Hampshire laws and rules an important study area. Candidates should study the NEC, approved amendments, laws, administrative rules, and trade topics together rather than focusing only on technical code questions.
-
-This study guide and NEC combo supports New Hampshire master electrician exam preparation and code study. Licensing approval, examination eligibility, reference rules, renewal, reciprocity, continuing education, and work authorization remain under the control of the New Hampshire Office of Professional Licensure and Certification and the Electricians’ Board.
-
-## Reference Books
-
-- **2026 New Hampshire Master Electrician Study Guide**
-A New Hampshire-focused master electrician study guide designed to support organized review of NEC-based subjects, electrical theory, calculations, administrative topics, New Hampshire licensing content, and exam-style preparation.
-- **National Electrical Code 2026 Paperback with Tabs**
-A tabbed paperback edition of the 2026 NEC used for updated code-cycle study, article navigation, table review, definitions, calculation practice, and preparation for NEC-based electrical examination topics.
-
 ## Exam Room Approved Books
 
 - **National Electrical Code**
@@ -128,30 +73,6 @@ New Hampshire electrical licensing laws and rules are listed as approved referen
 This electrical reference is listed in the New Hampshire Master Electrician exam reference list up to the latest edition.
 - **Ugly’s Electrical References**
 Ugly’s Electrical References is listed as an approved reference for the New Hampshire Master Electrician exam and supports quick review of formulas, tables, and electrical reference information.
-
-## Test Information and Study Materials
-
-New Hampshire Master Electrician preparation should begin with the exam subject outline. Students should review general electrical knowledge, equipment for general use, motors and generators, control devices, special conditions, special equipment, special occupancies, services and service equipment, branch circuits and conductors, feeders, wiring methods and materials, and administrative rules.
-
-Services, feeders, and branch circuits should receive focused attention. Students should practice service load calculations, feeder sizing, branch-circuit requirements, conductor ampacity, overcurrent protection, grounding and bonding, panelboard requirements, service disconnecting means, and related installation rules.
-
-Wiring methods and materials should include raceways, cables, boxes, fittings, conductor fill, support rules, wet-location requirements, underground installations, cabinets, pull boxes, junction boxes, and Chapter 9 table use. Students should practice reading table notes and article-specific requirements because small details can change the correct answer.
-
-Motors, generators, and control devices are important on the New Hampshire Master Electrician exam. Students should review motor conductor sizing, overload protection, short-circuit and ground-fault protection, disconnecting means, controllers, generator installation rules, transfer equipment, control circuits, and equipment requirements.
-
-Administrative study is also essential. New Hampshire laws and rules, licensing responsibilities, state amendments, and board rules should be part of the study schedule. Because the administrative section represents a major portion of the master exam, students should not wait until the end of preparation to review it.
-
-The **National Electrical Code 2026 Paperback with Tabs** helps students build a practical lookup routine. A strong method is to read the question, identify the subject, use the tabs to reach the likely article, locate the exact section or table, review exceptions or notes, and then answer. Repeating this process during study helps build code-book familiarity and improves preparation for open book testing.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electrical students prepare with organized study materials, trade-focused review, practice-oriented preparation, and code-navigation support. The **2026 New Hampshire Master Electrician Study Guide & National Electrical Code Combo with Tabs** gives students a clear set of resources for reviewing master electrician topics and strengthening familiarity with the NEC.
-
-New Hampshire master electrician preparation requires structure because the exam covers technical code knowledge, electrical theory, motors, wiring methods, services, administrative rules, and New Hampshire-specific materials. The study guide helps students organize their review, while the tabbed NEC helps students practice locating the rules behind the material during study.
-
-Pass Your Electrician Exam encourages students to build confidence through repetition. That means reviewing one topic at a time, answering practice questions, finding the supporting NEC section, checking calculations, studying missed answers, and returning to weak areas until the material becomes more familiar. This approach supports stronger preparation without promising a passing score, licensing approval, or any specific exam outcome.
-
-The tabbed NEC included in this combo is especially useful as a study tool. Students can use it during preparation to learn the structure of the code, improve article lookup habits, and strengthen code-language understanding before exam day. The study guide helps direct the review, while the NEC helps students connect study topics to actual code language.
 
 ## Frequently asked questions
 

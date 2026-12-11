@@ -1,7 +1,7 @@
 ---
 title: New Mexico Master Study Guide + Flash Cards (2026 NEC)
 url: https://passyourmasterelectricianexam.com/new-mexico/master/2026/study-guide-flash-cards/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: The 2026 New Mexico Master Electrician Exam Prep and Study Guide + Flash Card Combo is designed for electricians preparing for New Mexico master-level.
 ---
@@ -28,7 +28,7 @@ The 2026 New Mexico Master Study Guide + Flash Cards prepares you for the New Me
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + Flash Cards
 
@@ -61,69 +61,6 @@ New Mexico does not use the same statewide master electrician license structure 
 - **Trusted by 50k Electricians:** A practical exam-prep option for electrical professionals who want organized, trade-focused preparation.
 -
 
-## Exam Details
-
-The New Mexico EE-98 Residential and Commercial Electrical exam is administered by PSI for contractor licensure through the New Mexico Construction Industries Division. Candidates must be preapproved before scheduling any examination. After approval, candidates contact PSI to schedule the exam and make examination payment arrangements.
-
-The EE-98 Residential and Commercial Electrical examination is a three-part combination exam. Candidates must take and pass all required parts of the combination exam. When a candidate does not pass every part, only the failed part or parts need to be retaken.
-
-**EE-98 Residential and Commercial Electrical Part 1** covers Commercial and Industrial electrical work. This part contains **80 questions**, requires a **75% passing score**, and allows **200 minutes** for completion. The outline includes general knowledge and electrical installation requirements, services, feeders, branch circuits, overcurrent protection, grounding and bonding, conductors and cables, raceways and boxes, hazardous locations, special occupancies, special equipment, lighting, signs, general-use equipment, motors, transformers, generators, and New Mexico state code.
-
-**EE-98 Residential and Commercial Electrical Part 2** covers Residential electrical work. This part contains **40 questions**, requires a **75% passing score**, and allows **100 minutes** for completion. The outline includes general knowledge and electrical installation requirements, services, feeders, branch circuits, overcurrent protection, grounding and bonding, conductors and cables, raceways and boxes, special occupancies and special equipment including pools, lighting and general-use equipment, and New Mexico state code.
-
-**EE-98 Residential and Commercial Electrical Part 3** covers Specialties. This part contains **50 questions**, requires a **75% passing score**, and allows **135 minutes** for completion. The outline includes low voltage including alarms, electrical signs and outline lighting, cathodic protection and lightning protection systems, telephone and computer systems, and sound and communication systems.
-
-New Mexico contractor candidates must also satisfy the Business and Law requirement. Contractors must either pass the Business and Law examination offered by PSI or complete an approved Business and Law course. The Business and Law examination contains **50 questions**, requires a **75% passing score**, and allows **130 minutes** for completion.
-
-## Open Book Test
-
-The New Mexico EE-98 Residential and Commercial Electrical examinations are **open book tests**. Candidates are responsible for bringing their own approved references to the examination center. A silent, nonprinting, nonprogrammable calculator may be used in the examination center.
-
-Reference materials must be bound and may be highlighted, underlined, and indexed before the examination session. Reference materials containing writing are not allowed into the examination. Candidates may not write in references during the examination session. Additional papers, whether loose or attached, are not permitted with approved references.
-
-References may be tabbed or indexed with permanent tabs only. Temporary tabs, including Post-it notes, are not allowed and must be removed before the examination begins. These rules make reference preparation important, but they also make real study essential. An open-book exam still requires candidates to understand the code, recognize the topic being tested, and locate the correct rule quickly.
-
-This combo supports open-book preparation by combining practice exams, full final exams, and flash card review. The practice exams help you recognize the subject area being tested. The final exams help you work through longer exam-style sessions. The flash cards help strengthen recall so you do not have to search for every basic concept during the test.
-
-## Licensing Steps
-
-1. **Confirm the New Mexico electrical license path.** Candidates preparing for residential and commercial electrical contracting commonly review the EE-98 classification and qualifying party requirements.
-2. **Review Construction Industries Division requirements.** New Mexico contractor licensing is handled through the Regulation and Licensing Department, Construction Industries Division.
-3. **Prepare the required application materials.** Candidates must complete the licensing or examination approval process before scheduling PSI examinations.
-4. **Receive preapproval to test.** PSI requires candidates to be preapproved before scheduling any New Mexico contractor examination.
-5. **Schedule the examination through PSI.** Approved candidates contact PSI to schedule the exam and make examination payment arrangements.
-6. **Prepare for all required exam parts.** Use the study guide, flash cards, 12 practice exams, 2 full final exams, NEC review, New Mexico Electrical Code review, and Business and Law preparation when required.
-7. **Pass the required trade examination.** EE-98 candidates must pass the required parts of the Residential and Commercial Electrical combination examination.
-8. **Complete the Business and Law requirement.** Contractor candidates must pass the Business and Law examination or complete an approved Business and Law course.
-9. **Complete final licensing requirements.** Follow New Mexico Construction Industries Division and PSI instructions for final processing, license issuance, renewal, and compliance.
-
-This product supports the exam preparation stage. It does not replace the state application process, PSI scheduling process, qualifying party review, business and law requirement, documentation requirements, licensing approval, or state-issued license.
-
-## State Requirements
-
-New Mexico electrical contractor licensing is regulated through the New Mexico Regulation and Licensing Department, Construction Industries Division. The Electrical Bureau provides licensing, permitting, and code information for electrical work and supports compliance with state electrical standards.
-
-The EE-98 Residential and Commercial Electrical classification is commonly used for electrical contracting work involving residential and commercial electrical systems. Candidates pursuing this path should understand the role of the qualifying party, the trade examination process, the Business and Law requirement, and New Mexico electrical code requirements.
-
-New Mexico contractor applicants must be approved before testing. Once eligible, candidates must test within the required eligibility period. Passing scores are valid for one year from the examination date. Contractor candidates must pass the Business and Law requirement and the trade examination within one year.
-
-The New Mexico examination process is administered through PSI under contract with the Construction Industries Division. PSI provides examination approval processing and testing through computer examination centers in New Mexico and other locations. Candidates should follow the current PSI and state instructions for application, eligibility, scheduling, fees, retakes, and exam-day procedures.
-
-Because New Mexico licensing uses state classifications and qualifying party requirements rather than one universal statewide “master electrician” structure, candidates should match their study plan to the classification and work scope they intend to perform. For residential and commercial electrical contracting, that commonly means preparing for the EE-98 exam path and the required business-law component.
-
-## Reference Books
-
-- **NFPA 70 - National Electrical Code**
-The National Electrical Code is the primary code reference for electrical installation requirements, services, feeders, branch circuits, grounding and bonding, overcurrent protection, conductors, cables, raceways, boxes, hazardous locations, special occupancies, special equipment, lighting, signs, motors, transformers, generators, low voltage, and related electrical work.
-- **New Mexico Electrical Code, NMAC 14.10.4**
-This New Mexico-specific electrical code reference supports state code questions and electrical compliance requirements used in New Mexico electrical examinations.
-- **NASCLA Contractors Guide to Business, Law and Project Management, Basic 14th Edition**
-This business and law reference supports licensing requirements, estimating and bidding, business organization, financial management, tax laws, labor laws, project management, contracts, risk management, and safety topics.
-- **New Mexico Construction Industries Licensing Act, NMSA Chapter 60, Article 13**
-This state-law reference supports New Mexico contractor licensing, regulatory duties, and business-law examination topics.
-- **New Mexico Contractor’s License Requirement, NMAC Title 14, Chapter 6, Part 3**
-This state rule reference supports New Mexico contractor license requirements and business-law examination preparation.
-
 ## Exam Room Approved Books
 
 - **NFPA 70 - National Electrical Code**
@@ -136,32 +73,6 @@ Allowed in the examination room for the Business and Law examination.
 Allowed in the examination room for Business and Law licensing and regulatory content.
 - **New Mexico Contractor’s License Requirement, NMAC Title 14, Chapter 6, Part 3**
 Allowed in the examination room for Business and Law contractor licensing requirement content.
-
-## Test Information and Study Materials
-
-The New Mexico EE-98 electrical examination path requires preparation across technical electrical topics, specialty electrical topics, New Mexico state code, and business-law requirements. Candidates should study general electrical knowledge, installation requirements, services, feeders, branch circuits, overcurrent protection, grounding and bonding, conductors, cables, raceways, boxes, hazardous locations, special occupancies, special equipment, lighting, signs, motors, transformers, generators, low voltage, alarms, communications systems, and state code.
-
-Part 1 focuses on commercial and industrial electrical work and includes a wide range of electrical code and installation topics. Candidates should be comfortable with service and feeder rules, grounding and bonding requirements, conductor and cable rules, raceway and box requirements, hazardous location rules, special occupancies, lighting, signs, motors, transformers, generators, and New Mexico state code.
-
-Part 2 focuses on residential electrical work. Residential preparation should include dwelling services, feeders, branch circuits, overcurrent protection, grounding, conductors, cables, boxes, raceways, pools, lighting, general-use equipment, and New Mexico state code. Residential questions may require careful reading because the correct answer often depends on occupancy type, equipment type, circuit type, or installation condition.
-
-Part 3 focuses on specialties. Candidates should review low voltage, alarms, electrical signs, outline lighting, cathodic protection, lightning protection systems, telephone systems, computer systems, sound systems, and communication systems. Specialty topics require focused review because they may not be part of every electrician’s daily field work.
-
-The 12 practice exams in this combo help you build familiarity with exam-style questions over time. After each practice exam, review missed questions carefully. Missed questions show where your next study session should focus. A missed grounding question should lead back to grounding and bonding review. A missed specialty question should lead back to low-voltage, alarm, communication, sign, or protection-system material. A missed business-law question should lead back to licensing, contracts, project management, or financial management.
-
-The 2 full final exams are best used after completing a broader review of the guide and flash cards. Treat each final exam as a readiness checkpoint. Work through the questions in a focused setting, monitor your pacing, and review the results afterward. This helps identify whether you are ready for longer testing conditions and where final review time should go.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electricians prepare with organized study guidance, trade-focused review, practice-oriented materials, reference navigation support, and confidence-building structure. This combo is designed to give New Mexico electrical exam candidates a clearer path through preparation instead of relying on random review or last-minute cramming.
-
-The study guide helps organize your preparation around important electrical exam topics. The practice exams help you test your knowledge repeatedly and identify weak areas. The full final exams give you a larger checkpoint for pacing and readiness. The flash cards support active recall, which helps you review efficiently between longer study sessions.
-
-For open-book exams, Pass Your Electrician Exam’s structured approach helps candidates become more comfortable moving through code-based questions. You can practice identifying the topic, locating the right reference area, applying the rule, and managing time. These are important skills for electricians preparing for exams that include NEC content, New Mexico state code, specialty systems, and practical trade knowledge.
-
-Many electricians have years of field experience but still need structured exam preparation. The test requires careful reading, accurate interpretation, code familiarity, calculation accuracy, reference navigation, and the ability to recognize how a question is being asked. Pass Your Electrician Exam supports that transition by helping you practice in a format that reflects the demands of electrical exam preparation.
-
-No exam prep product can guarantee a passing score, licensing approval, or state acceptance, but structured preparation can help you use your study time more effectively. With repeated practice, targeted review, flash card reinforcement, and final exam-style preparation, this combo helps you approach New Mexico master-level electrical exam preparation with a stronger plan.
 
 ## Frequently asked questions
 

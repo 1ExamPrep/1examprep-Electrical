@@ -1,7 +1,7 @@
 ---
 title: Maine Master Super Combo (2026 NEC)
 url: https://passyourmasterelectricianexam.com/maine/master/2026/super-combo/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: The 2026 Maine Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo is built for.
 ---
@@ -28,7 +28,7 @@ The 2026 Maine Master Super Combo prepares you for the Maine master electrician 
 - 1 optional add-on can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Super Combo
 
@@ -59,18 +59,6 @@ This package is designed for candidates studying with the 2026 National Electric
 - **National Electrical Code 2026 Paperback with Tabs:** A paperback copy of the 2026 NEC paired with tabs to support organized code study and faster reference navigation during practice.
 - **2026 Master Electrician Flash Cards:** A portable review tool for reinforcing key terms, formulas, definitions, code concepts, and master electrician study points through repetition.
 
-## Exam Details
-
-The Maine Electricians’ Examining Board oversees the licensing process for electricians in Maine, and the State of Maine has contracted with Prov, Inc. to administer its professional licensing examination program. Candidates must receive approval from the Board before scheduling an examination. Prov is not authorized to decide which exam a candidate must take, so candidates should resolve exam eligibility and license classification questions with the licensing authority before registering.
-
-The Maine Master Electrician examination is listed with 100 questions and a 4-hour time limit. Maine’s published information also states that Master Electrician candidates must score at least 70 percent to pass. The exam is computer-based and administered through Prov testing.
-
-The published Maine Master Electrician content outline includes General Electrical Knowledge, Communication Systems, Equipment for General Use, Service Feeders and Branch Circuits, Motors & Controls, Special Conditions, Special Equipment, Special Occupancies, Wiring & Protection, and Wiring Methods & Materials. Wiring Methods & Materials and Wiring & Protection make up a significant share of the listed exam outline, while other categories require focused review as well.
-
-The current Maine candidate bulletin lists references for the Master Electrician exam, including the American Electrician’s Handbook, Maine Laws and Rules, Mike Holt’s Illustrated Guide to Basic Electrical Theory, and NFPA 70 National Electrical Code 2023. This product is based on the 2026 National Electrical Code and is intended for candidates studying with the 2026 NEC. Candidates should match final exam preparation to the code edition and references required for their scheduled exam.
-
-The Super Combo supports the study process by combining broad trade review, calculation practice, NEC study, and flash card repetition. This helps candidates move beyond passive reading and develop a more active study routine focused on recognition, understanding, and problem-solving.
-
 ## Closed Book Test
 
 The State of Maine candidate information bulletin states that electrician examinations are delivered in closed book format unless references are specifically marked as permitted. The listed Maine Master Electrician references are not marked as permitted in the bulletin, so candidates should prepare for the exam as a closed book test unless their official exam authorization or updated bulletin states otherwise.
@@ -80,59 +68,6 @@ A closed book electrical exam requires strong recall, careful reasoning, and rep
 The National Electrical Code 2026 paperback with tabs is still valuable during preparation. Even when the test itself is closed book, studying directly from the NEC helps candidates understand how code rules are written, where topics are located, how tables are used, and how exceptions affect final answers. Tabs make study sessions more organized by helping you move between major NEC areas while reviewing practice questions and explanations.
 
 The flash cards are especially useful for closed book preparation because they help reinforce memory through repetition. Candidates can use flash cards to review terms, formulas, code concepts, and quick-reference knowledge in short sessions. The Electrician Calculations Study Guide also supports closed book readiness by helping candidates practice solving problems step by step without depending on last-minute lookup.
-
-## Licensing Steps
-
-Maine master electrician licensing is handled through the Maine Electricians’ Examining Board. A Master Electrician is described by the Board as a qualified individual engaging in, or about to engage in, the business of installing electrical wires, conduits, apparatus, fixtures, and other electrical equipment.
-
-A practical licensing path begins by confirming that the Master Electrician classification is the correct license for the work you plan to perform. Candidates should review the Board’s current requirements, gather the required education and work experience documentation, submit the examination application, and receive Board approval before scheduling the exam. After passing the exam, candidates complete the license application process through the Board.
-
-Maine’s published Master Electrician examination requirements include either at least 4,000 hours of service as a journeyman electrician or at least 12,000 hours of experience in electrical installations, along with a program of study that includes specified electrical courses and related coursework approved by the Electricians’ Examining Board or from an accredited institution.
-
-Candidates should treat the study portion of the licensing process like a structured project. Start by reviewing the exam categories, then divide study time among code knowledge, trade concepts, calculations, theory, wiring methods, motors and controls, communication systems, equipment, and special installations. Use the study guide for organized review, the calculations guide for repeated math practice, the NEC for code familiarity, and the flash cards for quick reinforcement.
-
-## State Requirements
-
-Maine licenses electricians at the state level through the Electricians’ Examining Board, which is part of the Office of Professional and Occupational Regulation. The Board provides licensing information for Master Electrician, Senior Master Electrician, Limited Electrician, Journeyman Electrician, Apprentice Electrician, Helper Electrician, and related license categories.
-
-For the Master Electrician license, Maine requires candidates pursuing examination to meet the Board’s experience and education requirements before approval to test. The Board also identifies a two-year license term for Master Electricians and requires completion of a 15-hour current National Electrical Code course as adopted by the Board for renewal.
-
-Maine also publishes reciprocity information for Master Electricians. The Board states that Maine presently has reciprocity agreements for Master Electricians with New Hampshire and Vermont, provided the applicant meets the Board’s reciprocity requirements, including licensure from a reciprocating state, a written examination, and active work as an electrician for the required period.
-
-Because licensing requirements, forms, fees, exam references, and code-cycle rules can change, candidates should follow the Board’s current application and examination process. This Super Combo supports exam preparation and study organization for candidates working toward Maine master electrician licensing goals based on the 2026 NEC.
-
-## Reference Books
-
-- **2026 Maine Master Electrician Study Guide**
-A Maine-focused master electrician study guide designed to help organize exam preparation around electrical code topics, trade knowledge, and master-level review.
-- **2026 Electrician Calculations Study Guide**
-A calculation-focused study guide created to help strengthen electrical math practice, including load calculations, conductor sizing, service and feeder work, and related calculation skills.
-- **National Electrical Code 2026 Paperback with Tabs**
-The 2026 NEC paperback paired with tabs to support organized code study, faster navigation during practice, and stronger familiarity with code structure.
-- **2026 Master Electrician Flash Cards**
-A quick-review study tool for reinforcing key terms, formulas, definitions, and electrical concepts through repetition.
-
-## Test Information and Study Materials
-
-A strong Maine Master Electrician study plan should include content review, calculation practice, NEC study, and memory reinforcement. Because the exam is closed book under the current candidate bulletin format, candidates should focus on building both understanding and recall. Reading the material once is not enough. The better approach is to study by topic, answer practice-style questions, review missed items, and repeat weak areas until the reasoning becomes clearer.
-
-For code study, use the NEC during preparation to understand how requirements are organized. Review article structure, definitions, tables, notes, exceptions, and cross-references. Even when a test is closed book, working with the code book during study helps candidates understand the language and logic behind electrical rules. This is especially important for questions involving wiring methods, overcurrent protection, services, feeders, branch circuits, equipment, motors, grounding and bonding, and special conditions.
-
-For calculations, write out each step. Calculation mistakes often come from skipping a conversion, selecting the wrong value, applying the wrong formula, or confusing branch circuit, feeder, and service requirements. The 2026 Electrician Calculations Study Guide gives candidates a focused way to practice these skills repeatedly instead of relying only on general review.
-
-For flash card study, use short sessions throughout the week. Flash cards help reinforce terms, definitions, formulas, and key concepts. They are useful before work, after a longer study session, during breaks, or as final review. Flash cards should not replace full study sessions, but they are an effective way to keep important information fresh.
-
-The 2026 Maine Master Electrician Study Guide helps candidates organize the broader exam topics, while the NEC 2026 paperback with tabs supports deeper code familiarity during study. Together, the materials help create a balanced preparation routine that addresses trade knowledge, calculation ability, and recall.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electrician candidates prepare with organized study guidance, trade-focused review, practice-oriented materials, and confidence-building structure. Master electrician exam preparation can be challenging because the material is broad and technical. A structured study package helps break the process into manageable parts so candidates can review one topic, one calculation type, and one concept at a time.
-
-This Super Combo gives students several tools for building a stronger study routine. The 2026 Maine Master Electrician Study Guide supports organized review across master-level electrical topics. The 2026 Electrician Calculations Study Guide gives focused attention to math and code-application skills. The National Electrical Code 2026 paperback with tabs helps candidates study the structure and language of the NEC. The 2026 Master Electrician Flash Cards help reinforce key material through repeated review.
-
-Pass Your Electrician Exam’s approach is practical and exam-focused. Students are encouraged to read carefully, recognize the subject area being tested, work through calculations step by step, review missed questions, and reinforce important information over time. For closed book exams, recall matters. For calculation questions, accuracy matters. For trade knowledge, repetition matters. This combo supports each part of that preparation process.
-
-The goal is to help candidates feel more prepared, more organized, and more confident as they work toward their Maine master electrician licensing goals. The materials support preparation without guaranteeing exam results, licensing approval, or any specific outcome.
 
 ## Frequently asked questions
 

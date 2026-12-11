@@ -1,7 +1,7 @@
 ---
 title: Virginia Journeyman Ultimate Combo (2026 NEC)
 url: https://passyourmasterelectricianexam.com/virginia/journeyman/2026/ultimate-combo/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: The 2026 Virginia Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo is a complete study package for candidates preparing for the.
 ---
@@ -28,7 +28,7 @@ The 2026 Virginia Journeyman Ultimate Combo prepares you for the Virginia journe
 - 1 optional add-on can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Ultimate Combo
 
@@ -57,77 +57,12 @@ This package is a strong choice for apprentices, working electricians, and exam 
 - **Included Book(s):** 2026 Virginia Journeyman Electrician Study Guide, 2026 Electrician Calculations Study Guide, National Electrical Code 2026 Paperback with Tabs, 2026 Journeyman Electrician Flash Cards, and 2026 Journeyman Electrician Exam Questions and Study Guide - Online Test Success Kit.
 - **Course Access:** 1 year of course access.
 
-## Exam Details
-
-The Virginia Department of Professional and Occupational Regulation Board for Contractors regulates individual tradesmen in electrical, plumbing, HVAC, gas fitting, and other trades. For Virginia tradesman licensing exams, candidates apply for eligibility through the Board before testing, and PSI administers the examination program. The exam is administered by computer, with one question displayed at a time and a score report provided after the exam.
-
-The Virginia Journeyman Electrician exam is a trade licensing exam designed to confirm that candidates have the minimum required knowledge of electrical principles, practices, statutes, and regulations. Electrical exam preparation should include both code-based review and practical trade knowledge. Candidates should be ready for questions involving NEC application, electrical theory, wiring and protection, wiring methods, conductors, grounding and bonding, equipment, motors, calculations, and safe installation practices.
-
-PSI’s Virginia examination information states that individual examination content outlines identify the time limit, minimum score required to pass, subject areas, item counts, and reference materials used to prepare questions. Candidates should use the current outline for the exact Virginia Journeyman Electrician exam they are approved to take. This Ultimate Combo supports the preparation process by giving students organized study guides, code book practice, calculation review, flash cards, online questions, course access, and application service support.
-
-## Open Book Test
-
-The Virginia tradesman examination rules allow candidates to bring reference books. Study guides and sample examinations are not allowed in the exam room. Reference books may be highlighted, underlined, and indexed before the exam, but they must otherwise be unmarked and not written in. This makes preparation with the correct reference material and clean code navigation habits especially important.
-
-Open-book testing does not mean the exam is easy. It means candidates must know how to locate information quickly, understand what the question is asking, and apply the correct rule under time pressure. A candidate who has not practiced with the code book may spend too much time searching and not enough time answering. The National Electrical Code 2026 Paperback with Tabs included in this combo helps students practice finding articles, tables, definitions, exceptions, and common electrical rules before exam day.
-
-The best open-book preparation includes repeated code lookup practice. Students should learn the structure of the NEC, become familiar with commonly tested articles, and practice moving from a question to the correct code section. The included study guides, flash cards, and online test success kit help reinforce that process by combining written review, quick recall, and practice-oriented question work.
-
-## Licensing Steps
-
-Virginia journeyman electrician candidates begin by reviewing the current tradesman application instructions and confirming that their education and work experience meet the Board for Contractors requirements. The Board approves applications for testing, and candidates must receive eligibility before scheduling the exam. Eligibility is issued through the licensing process and is used when registering for the examination.
-
-A practical path begins with gathering experience documentation, training records, and any required application materials. Candidates then submit the Virginia tradesman exam and license application for the electrical classification. After the Board approves the application, the candidate registers for the examination through PSI and selects an available testing option. PSI provides computer-based testing procedures, score reporting, and scheduling support.
-
-After passing the exam, candidates complete the remaining licensing steps required by Virginia. Candidates should also keep renewal requirements in mind after licensure, including continuing education obligations for active journeyman and master tradesman licenses. This Ultimate Combo supports the exam-preparation portion of the process by helping candidates organize their study time and strengthen the knowledge areas needed for journeyman-level electrical testing.
-
-## State Requirements
-
-Virginia regulates individual tradesmen through the Department of Professional and Occupational Regulation Board for Contractors. Electrical tradesmen must hold the appropriate credential before performing regulated electrical work in the Commonwealth. The state’s tradesman licensing structure includes electrical licensing, and candidates must satisfy the Board’s education, experience, application, examination, and licensing requirements.
-
-Virginia’s tradesman application process requires candidates to use the correct application for individuals seeking electrical, plumbing, HVAC, or gas fitting licensure. The application process is separate from business contractor licensing. A journeyman electrician candidate should focus on the individual tradesman license requirements, not a contractor business license, unless they are also pursuing a separate contractor license for a business entity.
-
-Electrical candidates should also be aware that local ordinances or other requirements may apply depending on where they plan to work. State licensure is a major requirement, but local rules may affect work practices, permitting, inspection procedures, or business operations. Strong exam preparation helps candidates build the technical foundation needed for safe and code-compliant electrical work throughout the licensing process.
-
-## Reference Books
-
-- **Included Book: 2026 Virginia Journeyman Electrician Study Guide**
-A Virginia-focused exam preparation guide designed to help candidates review journeyman electrician topics, trade knowledge, code application, and exam-style concepts.
-- **Included Book: 2026 Electrician Calculations Study Guide**
-A calculation-focused study guide created to help candidates practice electrical math and strengthen problem-solving skills used in journeyman electrician exam preparation.
-- **Included Book: National Electrical Code 2026 Paperback with Tabs**
-The 2026 NEC paperback edition paired with tabs to support code navigation practice, article lookup, table review, definitions, and repeated study with the code book.
-- **Included Book: 2026 Journeyman Electrician Flash Cards**
-A quick-review study resource for reinforcing electrical terminology, formulas, code concepts, and important exam preparation topics through repetition.
-- **Included Book: 2026 Journeyman Electrician Exam Questions and Study Guide - Online Test Success Kit**
-An online practice resource designed to help candidates work through exam-style questions, reinforce study topics, and build familiarity with test preparation routines.
-
 ## Exam Room Approved Books
 
 Virginia’s PSI exam rules allow reference books in the exam room, but study guides and sample examinations are not allowed. Reference books may be highlighted, underlined, and indexed before the exam, but they must otherwise be unmarked and not written in. Candidates should bring only materials permitted under the current instructions for their specific Virginia Journeyman Electrician exam appointment.
 
 - **National Electrical Code 2026 Paperback with Tabs**
 A key code reference for NEC-based study and code navigation practice. Candidates should confirm that their exam appointment permits the code edition they plan to bring and that all tabbing, highlighting, and indexing comply with PSI rules.
-
-## Test Information and Study Materials
-
-Virginia journeyman electrician exam preparation should include both technical knowledge and code-navigation practice. Candidates should study electrical theory, wiring and protection, conductor sizing, grounding and bonding, services, feeders, branch circuits, raceways, boxes, fittings, motors, controls, equipment, special occupancies, special equipment, and practical installation rules. Electrical calculations should also be part of the study plan because math-based questions often require careful reading and accurate setup.
-
-The 2026 Virginia Journeyman Electrician Study Guide helps students organize the major study categories and work through trade-focused review. The 2026 Electrician Calculations Study Guide gives extra support for formulas, calculation setup, and problem-solving practice. The National Electrical Code 2026 Paperback with Tabs helps students practice locating answers inside the code book. The flash cards help reinforce key facts, while the online test success kit supports practice-oriented review.
-
-A strong study plan should include scheduled review time, repeated NEC lookup practice, calculation drills, and question review. Candidates should avoid relying only on memorization. Many electrical exam questions require applying a rule, reading a table correctly, identifying the right article, or recognizing when a special condition changes the general requirement. Studying with both printed and online materials gives candidates more ways to reinforce the same knowledge.
-
-For open-book practice, students should work directly from the NEC instead of only reading summaries. Practice locating definitions, reviewing article scope statements, using tables, and reading exceptions carefully. For calculation practice, students should write out the steps, identify the known values, choose the correct formula or code table, and check the answer for reasonableness. These habits can make study sessions more productive and help build exam-day confidence.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps Virginia electrician candidates prepare with organized study guidance, trade-focused review, practical question exposure, and materials designed for repeated use. Instead of studying randomly, candidates can work through a complete preparation system that supports code navigation, calculations, electrical theory, trade knowledge, and exam-style practice.
-
-The included study guides help students focus on the kinds of topics that matter for journeyman electrician licensing preparation. The calculations guide gives extra attention to electrical math, which can be difficult to master without repeated practice. The NEC 2026 paperback with tabs helps candidates become more comfortable moving through the code book. Flash cards support quick review and memory reinforcement, while the online test success kit adds another layer of practice.
-
-The package is designed to help students prepare more confidently and use their study time more effectively. No product can guarantee a passing score, licensing approval, or exam outcome, but a structured preparation package can help candidates stay organized, review more consistently, and approach the exam with a clearer plan.
-
-For Virginia Journeyman Electrician candidates studying under the 2026 NEC, this combo gives a well-rounded preparation experience. It combines printed study materials, code book navigation, flash cards, online questions, course access, and application support in one package. That makes it a strong option for students who want a more complete study path than a single book or practice test can provide.
 
 ## Frequently asked questions
 

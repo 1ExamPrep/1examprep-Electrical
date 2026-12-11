@@ -1,7 +1,7 @@
 ---
 title: Alaska Journeyman Super Combo (2026 NEC)
 url: https://passyourmasterelectricianexam.com/alaska/journeyman/2026/super-combo/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: This 2026 Alaska Journeyman Electrician Super Combo is designed for electrical trainees, apprentices, and working electricians who want a complete printed.
 ---
@@ -28,7 +28,7 @@ The 2026 Alaska Journeyman Super Combo prepares you for the Alaska journeyman el
 - 1 optional add-on can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Super Combo
 
@@ -62,93 +62,6 @@ A calculation-focused guide for reviewing electrical formulas, math setup, load 
 The 2026 NEC paperback with tabs for current-code study, faster article navigation, definitions, tables, wiring methods, grounding and bonding, services, feeders, branch circuits, equipment rules, and long-term reference use.
 - **2026 Journeyman Electrician Flash Cards**
 Flash cards designed for quick review of journeyman electrician concepts, electrical terms, formulas, code topics, safety concepts, and exam-style knowledge areas.
-
-## Exam Details
-
-Alaska electrician Certificates of Fitness are administered by the Alaska Department of Labor and Workforce Development, Labor Standards and Safety, Mechanical Inspection section. The Mechanical Inspection section verifies training, experience, and registration requirements for applicants, conducts testing, and issues Certificates of Fitness in both the plumbing and electrical trades.
-
-The Alaska Department of Labor and Workforce Development testing information states that applicants must have their application packet processed and approved before scheduling a test. Department testing is offered in Anchorage, Juneau, and Fairbanks on the first and third Wednesday of each month. Proctored testing in other Alaska cities is offered through Department of Labor Job Centers, and Alaska-based plumbing and electrical unions may also offer testing at their facilities.
-
-Alaska testing information states that a government-issued picture ID must be presented at the time of testing. The state lists a four-hour maximum time limit on exams and states that a score of at least 70 percent is required for passing all tests except Boiler Operator 2nd Class, which has a different passing standard.
-
-The Alaska electrician journeyman Certificate of Fitness authorizes the holder to perform work subject to the standards of the National Electrical Code established under Alaska electrical safety rules. Because the credential is tied to NEC-based electrical work, exam preparation should include steady code study, reference navigation, and applied trade review.
-
-Students preparing for the Alaska Journeyman Electrician exam should focus on core journeyman-level electrical areas such as general electrical knowledge, wiring methods, conductors, boxes, raceways, services, feeders, branch circuits, grounding and bonding, overcurrent protection, motors, electrical safety, equipment requirements, special occupancies, and calculation-based problem solving.
-
-This Super Combo supports that preparation by giving students multiple study tools. The Alaska Journeyman Electrician Study Guide helps organize exam review. The Electrician Calculations Study Guide helps students work through math-based electrical problems. The NEC 2026 paperback with tabs supports code navigation practice. The Journeyman Electrician Flash Cards help reinforce key information through repeated quick review.
-
-## Open Book Test
-
-The Alaska Journeyman Electrician exam is an open book test. Open-book electrical exams still require serious preparation because candidates must know how to use their references efficiently. The ability to locate information quickly, understand code language, and apply the correct rule is often just as important as knowing that the answer is somewhere in the book.
-
-Open book does not mean easy. A candidate who has not practiced with the NEC may spend too much time searching through articles, definitions, tables, and exceptions. A candidate who has studied consistently can move more efficiently through common sections and use the code book as a working reference instead of a last-minute rescue tool.
-
-The National Electrical Code 2026 paperback with tabs included in this Super Combo helps students build reference navigation habits. Tabs can support faster movement between major code areas during study sessions, including definitions, wiring methods, grounding and bonding, services, feeders, branch circuits, conductor rules, overcurrent protection, motors, special occupancies, and equipment requirements.
-
-The Alaska Journeyman Electrician Study Guide, Electrician Calculations Study Guide, and Journeyman Electrician Flash Cards are intended for preparation before exam day. Exam-room acceptance of any specific book, tabbing method, calculator, code edition, note, or reference is controlled by the current Alaska Department of Labor and Workforce Development exam instructions for the scheduled examination.
-
-## Licensing Steps
-
-The Alaska journeyman electrician licensing path is handled through the Certificate of Fitness process. Applicants seeking an Electrical Journeyman Certificate of Fitness must apply through the Alaska Department of Labor and Workforce Development, Labor Standards and Safety, Mechanical Inspection section.
-
-The current Alaska Certificate of Fitness application materials list the Electrical Journeyman Certificate of Fitness experience requirement as 8,000 hours of work in the trade. A minimum of 6,000 hours must be commercial or industrial. Up to 1,000 hours of trade-related classroom training may be substituted for 1,000 hours of the commercial or industrial requirement. Up to 2,000 hours may be residential. Maintenance hours do not apply toward the Electrical Journeyman requirement.
-
-A practical licensing path begins with gaining qualifying electrical experience under the appropriate supervision. Applicants then complete the Certificate of Fitness application and provide the required documentation. Alaska testing information states that the application packet must be processed and approved before a test is scheduled. After approval, the applicant schedules and takes the examination.
-
-After passing the exam and meeting the state’s licensing requirements, the applicant completes the remaining Certificate of Fitness process through the Department. The issued Certificate of Fitness allows the holder to perform work within the scope of the electrical journeyman classification under Alaska rules.
-
-Students should begin studying before the exam date is selected. Journeyman electrician content is broad, and the best preparation usually comes from consistent review over time. This Super Combo helps students build a study routine that includes guide reading, calculations, NEC lookup practice, and flash card review.
-
-## State Requirements
-
-Alaska regulates hands-on electrical credentials through the Department of Labor and Workforce Development, Labor Standards and Safety, Mechanical Inspection section. The section issues Certificates of Fitness for electrician classifications, including journeyman, residential wireman, trainee, provisional, and related categories.
-
-The Alaska electrician journeyman Certificate of Fitness authorizes the holder to perform work subject to the standards of the National Electrical Code established by Alaska electrical safety requirements. This makes NEC familiarity central to both exam preparation and everyday electrical work.
-
-For the Electrical Journeyman Certificate of Fitness, Alaska application materials list 8,000 hours of qualifying work experience in the trade, with at least 6,000 hours in commercial or industrial work. The rules also allow limited substitution for qualifying classroom training and limited residential hours as described in the state application materials.
-
-Alaska also provides an Electrical Residential Certificate of Fitness with a separate experience requirement and a more limited scope. Students pursuing the journeyman credential should make sure they are preparing for the correct classification and documenting experience that matches the state’s Electrical Journeyman requirements.
-
-This Super Combo supports the study portion of the Alaska journeyman electrician path. It does not replace the state application, experience verification, testing approval, or Certificate of Fitness process. It is designed to help students prepare for electrical knowledge, calculations, code navigation, and exam-style review.
-
-## Reference Books
-
-- **2026 Alaska Journeyman Electrician Study Guide**
-An Alaska-focused journeyman electrician study guide for reviewing exam topics, electrical trade knowledge, code concepts, wiring methods, services, feeders, branch circuits, grounding and bonding, safety, and other exam-relevant areas.
-- **2026 Electrician Calculations Study Guide**
-A focused electrical calculations guide designed to help students practice formulas, math setup, conductor sizing, service and feeder calculations, branch-circuit calculations, motor calculations, overcurrent protection, and load-related problems.
-- **National Electrical Code 2026 Paperback with Tabs**
-The 2026 NEC paperback with tabs for current-code study, article navigation, definitions, tables, wiring methods, grounding and bonding, overcurrent protection, services, feeders, branch circuits, special occupancies, and equipment rules.
-- **2026 Journeyman Electrician Flash Cards**
-Quick-review flash cards designed to reinforce journeyman electrician terminology, electrical concepts, safety topics, calculations, formulas, code navigation points, and exam preparation subjects.
-
-## Test Information and Study Materials
-
-Alaska Journeyman Electrician exam preparation should include code study, trade knowledge review, calculation practice, and repeated quick recall. The journeyman level covers a wide range of electrical subjects, and students benefit from using more than one study method. Reading builds understanding. Calculations build problem-solving accuracy. NEC lookup practice builds reference navigation speed. Flash cards build recall through repetition.
-
-The 2026 Alaska Journeyman Electrician Study Guide helps organize broad electrical exam content into a more manageable study path. Students can use it to review general electrical knowledge, wiring and protection, conductors and cables, grounding and bonding, raceways and boxes, services, feeders, branch circuits, motors, lighting, safety, low voltage topics, special occupancies, special equipment, and wiring methods.
-
-The 2026 Electrician Calculations Study Guide is included because electrical math is an important part of journeyman-level preparation. Calculation practice may include conductor sizing, box fill, raceway fill, branch-circuit loads, service and feeder calculations, overcurrent protection, motor calculations, voltage drop concepts, load balancing, and unit conversions. Students should practice writing out each step and checking the question carefully before selecting an answer.
-
-The National Electrical Code 2026 paperback with tabs helps students practice code navigation. Tabs can make it easier to move between major sections during study sessions. Students should become comfortable using Article 100 definitions, conductor tables, grounding and bonding articles, wiring method articles, box and raceway rules, service requirements, feeder requirements, branch-circuit provisions, motor rules, special occupancy rules, and equipment-specific sections.
-
-The 2026 Journeyman Electrician Flash Cards support quick review between longer study sessions. Flash cards are useful for short daily study because they help students repeat definitions, formulas, safety concepts, and code-related terms. A few minutes of flash card review each day can help keep important concepts fresh while the student continues deeper study with the guide and NEC.
-
-A strong study routine may include separate blocks for reading, calculations, NEC lookup practice, and flash card review. One session may focus on grounding and bonding. Another may focus on conductors and cables. Another may focus on services, feeders, and branch circuits. Calculation sessions should be repeated throughout the study period rather than saved until the end.
-
-## Test Information and Study Materials: more detail for the Alaska Journeyman Super Combo
-
-Students should also track missed questions and difficult subjects. A missed question is useful when it shows what needs more review. When a student misses a question about raceway fill, overcurrent protection, conductor ampacity, grounding rules, or service calculations, that topic should be reviewed in the study guide and then located in the NEC. This approach helps connect the explanation with the actual reference path.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps students prepare with organized study guidance, trade-focused review, practice-oriented preparation, reference navigation support, and confidence-building study structure. Journeyman electrician exams can feel overwhelming because the topics are broad and the code book is detailed. A complete study package helps students divide the material into smaller, more manageable sections.
-
-This Alaska Journeyman Electrician Super Combo supports students from several angles. The Alaska Journeyman Electrician Study Guide helps organize exam topics. The Electrician Calculations Study Guide gives dedicated attention to math-based electrical problem solving. The National Electrical Code 2026 paperback with tabs supports code study and faster reference navigation practice. The Journeyman Electrician Flash Cards help reinforce terms, formulas, and key concepts through repetition.
-
-Pass Your Electrician Exam’s approach is practical and realistic. Students are encouraged to study consistently, practice using the NEC, review calculations step by step, strengthen weaker topics, and use flash cards for quick review. The goal is to help students build a stronger preparation routine and approach the exam with better organization and more confidence.
-
-For Alaska journeyman electrician candidates, progress comes from repeated exposure to the material. Repeated code lookups build speed. Repeated calculation practice builds accuracy. Repeated flash card review builds recall. Repeated review of difficult topics builds confidence. This Super Combo gives students a useful foundation for that kind of steady, focused preparation.
 
 ## Frequently asked questions
 

@@ -1,7 +1,7 @@
 ---
 title: New York Master Super Combo (2026 NEC)
 url: https://passyourmasterelectricianexam.com/new-york/master/2026/super-combo/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: The 2026 New York Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo is designed for.
 ---
@@ -28,7 +28,7 @@ The 2026 New York Master Super Combo prepares you for the New York master electr
 - 1 optional add-on can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Super Combo
 
@@ -61,18 +61,6 @@ The New York Master Super Combo is based on the 2026 National Electrical Code an
 - **National Electrical Code 2026 Paperback with Tabs:** A paperback copy of the 2026 NEC paired with tabs to support faster article lookup, code navigation practice, and more organized study sessions.
 - **2026 Master Electrician Flash Cards:** A portable review tool for reinforcing formulas, terminology, code concepts, definitions, and master electrician study points through repetition.
 
-## Exam Details
-
-New York electrical licensing requirements vary by jurisdiction. New York City is one of the major licensing authorities in the state and issues Master Electrician and Special Electrician licenses through the New York City Department of Buildings. A New York City Master Electrician is licensed to perform electrical work as an independent contractor in or on buildings, lots, or parts of buildings within New York City.
-
-The New York City Master and Special Electrician written examination is listed as a closed book examination with 80 multiple-choice questions, a minimum passing score of 56 correct answers, equal to 70 percent, and 3 hours of testing time. The examination assesses knowledge and experience in applying relevant portions of the New York City Electrical Code, New York City rules and regulations, and trade-specific electrical knowledge.
-
-The written examination content outline includes Wiring and Protection; Wiring Methods, Materials, and Equipment for General Use; Equipment for General Use, Communications, and Conduit Fill; and Special Occupancies, Equipment, and Conditions. These categories include branch circuits, branch-circuit calculations, feeder calculations, service calculations, feeders, grounding and bonding, outside branch circuits and feeders, overcurrent protection, required outlets, services, surge arresters and protector devices, wiring, conduit fill, requirements for electrical installations, special systems, special occupancies, special equipment, and special conditions.
-
-The New York City Master and Special Electrician licensing process also includes a practical examination. The practical examination is divided into two parts and is designed to evaluate applied electrical knowledge and skills. Candidates pursuing New York City licensing should prepare for both the written and practical portions required by the Department of Buildings.
-
-Because New York licensing is locally controlled, candidates outside New York City should confirm the exact exam used by the city, county, town, or municipality where they plan to work. Local authorities may use different exam providers, code editions, application forms, eligibility requirements, experience rules, passing scores, testing formats, or renewal requirements.
-
 ## Closed Book Test
 
 The New York City Master and Special Electrician written examination is identified as a closed book examination. Closed book testing requires strong recall, careful reasoning, and repeated practice. Candidates cannot rely on looking up every answer during the testing session. Instead, they need to build familiarity with electrical theory, NEC structure, local electrical code concepts, formulas, definitions, wiring rules, equipment requirements, calculations, and trade knowledge before exam day.
@@ -82,63 +70,6 @@ The National Electrical Code 2026 paperback with tabs included in this Super Com
 Closed book preparation should include both memory-building and application practice. Candidates should study formulas, definitions, article organization, conductor rules, service requirements, feeder rules, branch circuit requirements, grounding and bonding principles, wiring methods, box and conduit fill, motors, equipment, and special occupancies. The goal is not only to memorize isolated facts, but to understand how electrical concepts connect to practical code application.
 
 The flash cards are especially useful for closed book preparation because they help reinforce memory through repetition. Candidates can use flash cards to review terms, formulas, calculation reminders, and key code concepts in short sessions. The Electrician Calculations Study Guide also supports closed book readiness by helping candidates practice solving problems step by step without depending on last-minute lookup.
-
-## Licensing Steps
-
-A practical New York licensing path begins by identifying the jurisdiction where the candidate plans to work. Because New York does not have one single statewide electrician license covering every location, candidates should first determine whether the required credential is issued by New York City, another city, a county, a town, or another local authority.
-
-For New York City, candidates pursuing a Master Electrician license follow the Department of Buildings licensing process. This includes meeting the experience and qualification requirements, submitting the required application through the licensing system, receiving approval for examination, passing the written examination, completing the practical examination requirement, and satisfying the remaining Department of Buildings licensing steps.
-
-For jurisdictions outside New York City, candidates should contact the local licensing authority connected to the area where they plan to perform electrical work. Local requirements may include a master electrician examination, proof of apprenticeship or journeyman experience, business registration, insurance, bonding, permit registration, continuing education, fees, background documentation, or municipal approval.
-
-The study portion of the licensing path should be treated as a structured project. Candidates should review the required content outline, study the 2026 NEC, practice calculations, work through code topics, review local administrative requirements, and use flash cards for repeated reinforcement. Consistent preparation helps candidates approach New York master electrician study with more organization and confidence.
-
-## State Requirements
-
-New York electrical licensing is largely handled at the local level rather than through one statewide electrician license. Cities, counties, towns, and municipalities may set their own requirements for master electrician licensing, electrical contractor licensing, journeyman recognition, permits, inspections, business registration, and local code compliance.
-
-New York City issues Master Electrician and Special Electrician licenses through the Department of Buildings. A Master Electrician license allows the license holder to perform electrical work as an independent contractor in New York City. A Special Electrician license is tied to electrical work performed for a specific building, property, or employer under the conditions of that license.
-
-Because local rules matter, candidates should confirm the exact licensing authority and exam requirement before scheduling or purchasing exam-room materials. A New York City licensing path may not automatically satisfy another county or municipality, and a local license from another jurisdiction may not automatically authorize electrical contracting work in New York City.
-
-Electrical study topics commonly associated with New York master electrician preparation include wiring and protection, branch circuits, feeder calculations, service calculations, grounding and bonding, outside branch circuits and feeders, overcurrent protection, required outlets, services, wiring methods, conduit fill, equipment for general use, special systems, special occupancies, special equipment, special conditions, communications systems, electrical theory, and calculations. This Super Combo supports preparation across those areas through study guides, code practice, calculation review, and flash cards.
-
-## Reference Books
-
-- **2026 New York Master Electrician Study Guide**
-A New York-focused master electrician study guide designed to help organize preparation around NEC-based electrical topics, local licensing concepts, trade knowledge, calculations, and master-level review.
-- **2026 Electrician Calculations Study Guide**
-A calculation-focused study guide created to help strengthen electrical math practice, including load calculations, conductor sizing, branch circuit work, service and feeder calculations, box fill, raceway fill, motor calculations, transformer calculations, and related problem-solving skills.
-- **National Electrical Code 2026 Paperback with Tabs**
-The 2026 NEC paperback paired with tabs to support faster code navigation during study, article lookup practice, and stronger familiarity with the structure of the National Electrical Code.
-- **2026 Master Electrician Flash Cards**
-A quick-review study tool for reinforcing key terms, formulas, definitions, and electrical concepts through repetition.
-
-## Test Information and Study Materials
-
-A strong New York Master Electrician study plan should include NEC study, calculation practice, trade knowledge review, local code and administrative review, closed book recall practice, and timed question work. Electrical exams can cover a wide range of subjects, so candidates should avoid spending all study time on only one topic. A balanced routine helps build confidence across branch circuits, feeders, services, grounding and bonding, overcurrent protection, wiring methods, equipment, conduit fill, special occupancies, special equipment, special systems, and calculations.
-
-For NEC study, start by learning the structure of the code book. Review article organization, definitions, tables, notes, exceptions, and cross-references. Practice moving from a question to the correct article and reading the surrounding language carefully. Many electrical exam questions are missed because a candidate remembers a related rule but overlooks a condition, exception, table note, or specific wording.
-
-For calculations, write out each step. Electrical calculation mistakes often happen when a candidate skips a conversion, uses the wrong table, applies the wrong value, or confuses branch circuit, feeder, service, motor, transformer, raceway fill, or box fill requirements. The 2026 Electrician Calculations Study Guide gives candidates a dedicated way to practice these skills repeatedly.
-
-For closed book preparation, study in two stages. First, use the NEC and study guide to understand the topic. Then close the reference and answer practice questions from memory. After checking your answer, return to the code book or study guide to review the reason behind the correct response. This helps build recall while still connecting your understanding back to the underlying electrical rule.
-
-For flash card study, use short sessions throughout the week. Flash cards can help reinforce formulas, definitions, code concepts, and common electrical terms. They are useful before work, during breaks, after a longer study block, or as final review. Flash cards should not replace full study sessions, but they help strengthen recall and recognition.
-
-## Test Information and Study Materials: more detail for the New York Master Super Combo
-
-The 2026 New York Master Electrician Study Guide helps organize broad exam review, the calculations guide supports problem-solving, the NEC 2026 paperback with tabs supports code navigation study, and the flash cards help reinforce key material. Together, these materials create a more complete study system for New York master electrician preparation.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electrician candidates prepare with organized study guidance, trade-focused review, practice-oriented materials, reference navigation support during study, and confidence-building structure. New York master electrician preparation can feel overwhelming because candidates may need to study NEC-based electrical topics, calculation work, local electrical code requirements, practical trade knowledge, and jurisdiction-specific licensing rules.
-
-This Super Combo gives candidates several tools for building a stronger study routine. The 2026 New York Master Electrician Study Guide supports organized review across New York master electrician study topics. The 2026 Electrician Calculations Study Guide provides focused practice for math and code-application questions. The National Electrical Code 2026 paperback with tabs helps candidates build code-book familiarity and lookup habits during study. The 2026 Master Electrician Flash Cards support repeated review of key terms, formulas, definitions, and electrical concepts.
-
-Pass Your Electrician Exam’s approach is practical and exam-focused. Students are encouraged to read questions carefully, identify the subject being tested, work through calculations step by step, strengthen recall, and review missed questions until the reasoning becomes clearer. For closed book exams, recall matters. For calculation questions, accuracy matters. For local licensing preparation, matching the correct jurisdiction matters. For trade knowledge, repetition matters.
-
-The goal is to help candidates feel more prepared, more organized, and more confident as they work toward their New York master electrician licensing goals. The materials support preparation without guaranteeing exam results, licensing approval, or any specific outcome.
 
 ## Frequently asked questions
 

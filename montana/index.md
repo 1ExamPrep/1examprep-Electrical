@@ -1,14 +1,14 @@
 ---
 title: Montana Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/montana/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Montana: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Montana
 
-Last updated December 9, 2026 6 min read
+Last updated December 10, 2026 6 min read
 
 # Montana electrician license: journeyman and master
 
@@ -21,7 +21,7 @@ Electrician licenses in Montana are issued through the Montana State Electrical 
 - Montana requires either graduation as an electrical engineer from an accredited college or university plus at least 2,000 hours of legally obtained practical electrical experience, or at least 8,000 hours of legally obtained journeyman-level experience in planning, laying out, or supervising electrical installations and repairs.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Montana journeyman vs master electrician license

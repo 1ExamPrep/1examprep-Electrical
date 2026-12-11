@@ -1,14 +1,14 @@
 ---
 title: North Carolina Journeyman Electrician License Requirements
 url: https://passyourmasterelectricianexam.com/north-carolina/journeyman/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: How to get a North Carolina journeyman electrician license: required experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[North Carolina](https://passyourmasterelectricianexam.com/north-carolina/) /Journeyman
 
-Last updated December 9, 2026 6 min read
+Last updated December 10, 2026 6 min read
 
 # North Carolina journeyman electrician license: requirements and exam
 
@@ -19,7 +19,7 @@ To become a journeyman electrician in North Carolina, you apply through the Nort
 - The Limited, Intermediate, and Unlimited electrical contracting examinations each contain 100 multiple-choice questions.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. North Carolina journeyman electrician license at a glance

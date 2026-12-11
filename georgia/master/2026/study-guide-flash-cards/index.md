@@ -1,7 +1,7 @@
 ---
 title: Georgia Master Study Guide + Flash Cards (2026 NEC)
 url: https://passyourmasterelectricianexam.com/georgia/master/2026/study-guide-flash-cards/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: Prepare for Georgia master-level electrical contractor exam content with a structured study guide and flash card combo built for electricians, qualifying.
 ---
@@ -28,7 +28,7 @@ The 2026 Georgia Master Study Guide + Flash Cards prepares you for the Georgia m
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + Flash Cards
 
@@ -59,103 +59,6 @@ Because this product is based on the 2026 National Electrical Code, it gives stu
 - **2026 Master Electrician Exam Flash Cards & Cram Sheet:** Flash cards based on the 2026 National Electrical Code for active recall and quick review.
 - **Combo Study Format:** Study guide review, practice exams, final exams, and flash cards in one preparation package.
 - **Trusted by 50k Electricians:** A practical exam-prep option for electrical professionals who want organized, trade-focused preparation.
-
-## Exam Details
-
-The Georgia Electrical Contractor licensure examinations are administered through PSI for the Georgia Construction Industry Licensing Board, Division of Electrical Contractors. The Board must approve a candidate before the candidate can schedule an examination appointment. After approval, PSI sends the candidate registration and scheduling instructions for the examination.
-
-Georgia offers two electrical contractor examinations that correspond with the two electrical contractor license classes: Class I Restricted and Class II Unrestricted. Both examinations consist of multiple-choice questions. The exam is administered in two parts, with 8 total hours allotted. Candidates have 4 hours to complete Part I, followed by a break, and 4 hours to complete Part II. The time limit includes beta, or pretest, questions. The Class I exam includes 15 beta questions, and the Class II exam includes 22 beta questions. Beta questions do not count toward the candidate’s score.
-
-The minimum passing final scaled score for each Georgia electrical contractor examination is 70. Scores are scaled, and candidates receive a score report after completing the exam. PSI provides the Board with the official score report, and Board staff communicates with the candidate regarding results and licensing status after the score report is received.
-
-The Georgia electrical contractor content outline includes Regulations, Laws, and Administrative Functions, along with Technical Functions. The administrative area includes complying with laws, complying with regulations, complying with administrative requirements, and planning and organizing work. These topics include workers’ compensation, unemployment insurance, employer tax guide topics, Georgia Construction Industry Licensing Board requirements, sales and use tax, business licensing, OSHA, the National Electrical Code, permits, inspections, bonding, insurance, financing, bookkeeping, estimating, bidding, contracts, purchase orders, drawings, specifications, inventory, scheduling, and project management.
-
-The technical portion includes maintaining basic electrical circuits, installing and maintaining electrical controls and devices, installing and maintaining AC and DC rotating equipment, installing, sizing, and maintaining transformers, and installing and maintaining interior electrical systems. The Class II Unrestricted exam includes broader industrial and commercial topics, including additional motor and transformer tasks marked for Class II candidates only.
-
-## Open Book Test
-
-The Georgia Electrical Contractor examination is an open-book test. Only the reference materials listed in the official candidate handbook may be used during the examination. No other reference materials are allowed. Some questions are based on field experience and trade knowledge, so candidates should not expect every answer to be found word-for-word in a book.
-
-Candidates may bring as many or as few of the listed approved references as desired. References may be highlighted, underlined, or tabbed with permanent tabs. Candidates may not bring other photocopied materials or handwritten notes, even if they are pasted into a reference book. Additional materials may be removed and confiscated, and a candidate may be removed from the examination if prohibited materials are found.
-
-A silent, non-programmable calculator without alpha keys or printing capability is allowed in the testing room. Notes, cameras, recorders, pagers, cell phones, tablets, laptops, and similar electronic devices are not allowed in the testing room. Candidates must follow all PSI test-center security rules and bring only materials allowed for the examination.
-
-The study guide, 12 practice exams, 2 full final exams, and flash cards are preparation tools. They are designed to help you learn before exam day, strengthen recall, and practice applying electrical concepts. They should not be treated as exam-room references unless official PSI instructions specifically allow a material. For open-book success, practice using your approved references during study so you can move quickly when the exam clock is running.
-
-## Licensing Steps
-
-Georgia electrical contractor licensing begins with the Georgia Construction Industry Licensing Board, Division of Electrical Contractors. Candidates must apply to the Board and receive approval before scheduling an examination. A candidate who has not received notice of approval cannot schedule the exam.
-
-After the Board approves the candidate to sit for the exam, the Board notifies PSI. PSI then sends a confirmation notice with instructions for registering and scheduling the examination. The candidate schedules the examination through PSI and reports to the test center according to the testing instructions, identification rules, and appointment requirements.
-
-After completing the examination, the candidate receives a score report. PSI also provides the Board with an official score report. Once the Board receives the official score report, Board staff communicates with the candidate regarding results and the remaining licensing process.
-
-Candidates who fail the examination must retake and pass the examination to be considered for licensure. Georgia’s candidate handbook states that a candidate who fails twice must complete a Board-approved review course before being allowed to test a third time. After submitting proof of completion of the review course, the candidate may test again under the Board’s process.
-
-This product supports the exam preparation portion of the Georgia licensing process. Candidates must still complete the Board application, receive approval, schedule through PSI, follow examination rules, pass the required examination, and satisfy all licensing requirements established by Georgia.
-
-## State Requirements
-
-The Georgia Construction Industry Licensing Board, Division of Electrical Contractors regulates electrical contractor licensing in Georgia. Georgia electrical contractor licenses are divided into Class I Restricted and Class II Unrestricted. The Class I license is limited in scope, while the Class II license is the unrestricted electrical contractor classification.
-
-The Class II Unrestricted Electrical Contractor license is the Georgia license most closely aligned with master-level electrical contracting preparation. Candidates preparing for this path should be ready for both technical electrical topics and contractor administrative responsibilities. The exam includes business, legal, administrative, OSHA, NEC, project management, estimating, and trade knowledge areas.
-
-Georgia’s licensing structure is contractor-focused. A person pursuing electrical contracting authority must follow the Board’s application and approval process before testing. PSI administers the examination, but the Board controls examination approval, licensing decisions, and the application process.
-
-Georgia electrical contractor candidates should keep application materials, approval notices, scheduling information, identification documents, score reports, and Board communications organized throughout the process. The licensing process requires both technical preparation and attention to state administrative requirements.
-
-This exam prep combo does not replace Georgia’s application process, Board approval, PSI scheduling, license issuance, renewal requirements, continuing education requirements, or any decision made by the Georgia Construction Industry Licensing Board or the Division of Electrical Contractors.
-
-## Reference Books
-
-The Georgia Master Study Guide + Flash Cards is based on the 2026 National Electrical Code. Georgia’s official reference list identifies the references allowed during the examination, and candidates should use the approved reference materials required for the exact exam they are approved to take.
-
-- **NFPA 70, National Electrical Code, 2026 Edition**
-The code foundation for this study guide and flash card combo, supporting review of electrical installations, grounding and bonding, wiring methods, services, feeders, branch circuits, overcurrent protection, conductors, raceways, equipment, motors, transformers, and safety concepts.
-- **American Electricians’ Handbook, 17th Edition**
-A comprehensive electrical trade reference used for practical electrical theory, installation methods, equipment, calculations, motors, controls, transformers, and general electrical knowledge.
-- **Contractors Guide to Business, Law, and Project Management - Georgia Construction Industry Licensing Board, 5th Edition**
-A Georgia contractor reference used for business, law, project management, licensing, administrative, and contractor responsibility topics.
-- **Employer’s Tax Guide, Circular E**
-An IRS employer tax reference used for payroll tax, withholding, employer responsibility, and administrative compliance topics.
-- **Code of Federal Regulations Title 29, Part 1926, OSHA**
-Construction safety reference used for OSHA, jobsite safety, worker protection, and regulatory safety topics.
-- **Printreading Based on the NEC**
-A plan-reading reference used for interpreting drawings, specifications, layouts, symbols, and electrical construction documents.
-- **Ugly’s Electrical References**
-A compact electrical reference used for formulas, tables, calculations, symbols, wiring information, and practical electrical review.
-
-## Test Information and Study Materials
-
-Effective Georgia master electrician exam preparation should combine NEC review, technical trade knowledge, business and law review, OSHA safety study, reference navigation, timed practice, and repeated recall. The exam is long, open book, and divided into two 4-hour parts, so candidates need both stamina and organization. Some questions may be answered from knowledge, while others require using approved references efficiently.
-
-Start with the administrative content. Georgia tests regulations, laws, administrative functions, and work organization. Candidates should review workers’ compensation, unemployment insurance, employer tax obligations, Georgia board rules, sales and use tax, business licensing, OSHA regulations, NEC requirements, inspections, permits, bonding, insurance, job cost estimating, bidding, contracts, purchase orders, drawings, specifications, scheduling, and project management.
-
-Next, study basic electrical circuits and troubleshooting. Candidates should be comfortable with grounding systems, ground fault indicators, overloaded circuits, shorted circuits, batteries in series and parallel, simple circuits, schematic diagrams, wire terminations, splices, repairs, meters, and wiring devices. These topics require practical field knowledge as well as exam-focused reading skills.
-
-Controls and devices are a major part of the technical outline. Review relays, drum switches, motor control, starters, overload relays, pressure switches, temperature switches, transmitters, rheostats, potentiometers, rectifiers, time-delay relays, limit switches, selector switches, push buttons, HOA switches, surge protectors, voltage regulators, programmable controllers, panels, circuit breakers, disconnects, lighting controls, and energy management devices.
-
-Motors and rotating equipment deserve focused study, especially for Class II Unrestricted candidates. Study single-phase and three-phase motors, direction of rotation, speed changes, motor connections, delta and wye configurations, capacitors, DC motors, generators, fire pump systems, motor nameplate data, motor diagrams, motor loads, overload protection, short-circuit protection, and branch-circuit wiring for motors.
-
-Transformers are another important Class II area. Candidates should review transformer connections, dual-voltage transformers, current transformers, potential transformers, auto-transformers, distribution transformers, three-phase transformer banks, delta systems, wye systems, and transformer load concepts. Transformer questions may require both trade knowledge and calculation skill.
-
-## Test Information and Study Materials: more detail for the Georgia Master Study Guide + Flash Cards
-
-Use the 12 practice exams as your main repetition tool. After each practice exam, review every missed question. Identify the topic, return to the NEC-based material or approved reference, and understand why the correct answer is best. Do not only memorize the answer. Learn the concept behind it so you can handle similar questions in a different format.
-
-Use the 2 full final exams near the end of your preparation. Treat each final exam like a real testing session. Work without distractions, manage your time, answer every question, and review your results carefully afterward. The final exams help build stamina for a long testing day and reveal remaining weak areas before the actual exam.
-
-Use the flash cards for short, repeated review sessions. Flash cards are helpful before work, after a job, during lunch, or during final review. They reinforce formulas, definitions, electrical terms, code organization, OSHA concepts, business terms, and high-value contractor exam topics that need to stay fresh.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electricians prepare with organized study guidance, trade-focused review, practice-oriented preparation, reference navigation support, and confidence-building study structure. Georgia master-level electrical contractor preparation requires more than field experience. Candidates need to understand electrical concepts, use the NEC, apply OSHA safety rules, review business and law topics, manage time, and work efficiently with approved references during an open-book exam.
-
-This combo gives you a practical system for preparation. The study guide helps organize the content. The 12 practice exams help build repetition and identify weak areas. The 2 full final exams help evaluate readiness after your main review. The flash cards help keep important formulas, terms, safety points, business concepts, and code topics fresh through repeated review.
-
-Because this product is based on the 2026 National Electrical Code, it supports current NEC-based study and helps candidates strengthen their understanding of modern electrical terminology, code layout, and application. The goal is not just to memorize answers. The goal is to build stronger electrical reasoning, better reference habits, and more confident test-taking skills.
-
-Pass Your Electrician Exam does not guarantee a passing score, licensing approval, or any state outcome. Instead, this product gives you a disciplined way to study, practice, review, and approach Georgia master electrician exam preparation with a stronger plan.
 
 ## Frequently asked questions
 

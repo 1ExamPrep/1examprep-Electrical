@@ -1,7 +1,7 @@
 ---
 title: North Dakota Master Study Guide + Flash Cards (2026 NEC)
 url: https://passyourmasterelectricianexam.com/north-dakota/master/2026/study-guide-flash-cards/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: The 2026 North Dakota Master Electrician Exam Prep and Study Guide + Flash Card Combo is designed for electricians preparing for the North Dakota Master.
 ---
@@ -28,7 +28,7 @@ The 2026 North Dakota Master Study Guide + Flash Cards prepares you for the Nort
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + Flash Cards
 
@@ -59,91 +59,6 @@ Many experienced electricians already understand field work but still need a foc
 - **2026 Master Electrician Exam Flash Cards & Cram Sheet:** Flash cards based on the 2026 National Electrical Code for active recall and quick review.
 - **Combo Study Format:** Study guide review, practice exams, final exams, and flash cards in one preparation package.
 - **Trusted by 50k Electricians:** A practical exam-prep option for electrical professionals who want organized, trade-focused preparation.
-
-## Exam Details
-
-The North Dakota Master Electrician examination is administered through the North Dakota State Electrical Board. Candidates must apply and be approved before signing up for an exam date. Approved candidates receive an exam invite with available dates and must test within six months of receiving the invite.
-
-The North Dakota electrical examinations are based on **fundamental electricity**, the **Laws, Rules, and Wiring Standards of North Dakota**, and the **current edition of the National Electrical Code**. The passing grade is **70%**.
-
-The Master Electrician examination includes a closed portion and an open portion. The **Master Closed** portion allows **1 hour**, and the **Master Open** portion allows **3.5 hours**. This structure means candidates should prepare for both strong recall and effective reference use.
-
-North Dakota provides code books, calculators, and pencils for the exam. Candidates should still prepare carefully with the NEC structure, North Dakota wiring standards, electrical laws and rules, and core electrical principles. The open portion requires reference navigation, while the closed portion requires stronger memory of electrical fundamentals and rules.
-
-This product title states that the study package is based on the 2026 National Electrical Code. Candidates should use the code edition required by the North Dakota State Electrical Board for their scheduled exam while using this combo for structured review, practice exams, final exams, flash card reinforcement, and NEC-focused preparation.
-
-## Open Book Test
-
-The North Dakota Master Electrician exam includes an **open book portion** and a **closed portion**. The open portion allows 3.5 hours, while the closed portion allows 1 hour. This makes preparation more balanced than a fully open-book or fully closed-book test.
-
-For the open portion, candidates need to know how to move through the National Electrical Code efficiently. The goal is not simply to have a code book available. Candidates need to recognize whether a question involves services, feeders, branch circuits, grounding and bonding, overcurrent protection, wiring methods, conductors, equipment, boxes, raceways, motors, special occupancies, or calculations, then move toward the correct Article, table, or rule.
-
-For the closed portion, candidates need strong recall of fundamental electricity, important definitions, electrical formulas, trade principles, and North Dakota rules. Flash card review is especially useful for this part of the exam because it strengthens memory and helps candidates review concepts in shorter, repeatable sessions.
-
-This combo supports both parts of the exam. The practice exams help you recognize topics and apply electrical knowledge under test-style conditions. The full final exams help you work through longer study sessions and evaluate readiness. The flash cards help reinforce recall so you can answer more confidently without relying on a reference for every concept.
-
-## Licensing Steps
-
-1. **Review the North Dakota Master Electrician requirements.** Candidates should confirm they meet the required journeyman experience and supervision requirements before applying.
-2. **Hold qualifying journeyman experience.** A Master Electrician applicant must complete one year of experience as a licensed journeyman with at least 2,000 hours working as a licensed journeyman electrician under the supervision of a contracting master electrician or master of record.
-3. **Choose the correct master category.** North Dakota recognizes contracting master, master of record, and non-contracting master categories.
-4. **Apply to the North Dakota State Electrical Board.** Candidates must apply and receive approval before signing up for an exam date.
-5. **Receive an exam invite.** Approved candidates receive an invite with available dates and must test within six months of receiving that invite.
-6. **Prepare for both exam portions.** Use the study guide, flash cards, 12 practice exams, 2 full final exams, NEC review, and North Dakota laws, rules, and wiring standards review to build readiness.
-7. **Take the Master Electrician exam.** The exam includes a 1-hour closed portion and a 3.5-hour open portion.
-8. **Meet the passing standard.** North Dakota identifies 70% as the passing grade.
-9. **Complete final licensing requirements.** Follow the North Dakota State Electrical Board instructions for license issuance, insurance requirements when applicable, renewal, and compliance.
-
-This product supports the exam preparation stage. It does not replace the North Dakota State Electrical Board application process, eligibility review, documentation requirements, license issuance, insurance requirements, or state-issued license.
-
-## State Requirements
-
-North Dakota electrician licensing is regulated by the North Dakota State Electrical Board. The Board examines applicants and issues licenses to individuals who have the necessary qualifications and knowledge of the laws of electricity and electrical codes.
-
-A North Dakota Master Electrician must have completed **one year of experience as a licensed journeyman** and must have at least **2,000 hours of experience working as a licensed journeyman electrician** under the supervision of a contracting master electrician or master of record.
-
-North Dakota identifies three categories of master electricians. A **contracting master** is responsible for adhering to all laws and rules of the North Dakota wiring standards and must show proof of liability insurance. A **master of record** is responsible for adhering to all laws and rules of the North Dakota wiring standards for a partnership, company, corporation, limited liability company, or association and must show proof of liability insurance coverage through that organization. A **non-contracting master** is responsible for adhering to all laws and rules of the North Dakota wiring standards and has the same responsibility as a journeyman electrician.
-
-The journeyman pathway in North Dakota includes 8,000 hours of experience, which may not be obtained in less than three years, while registered as an apprentice electrician under appropriate supervision. Credit may be granted for a graduate of a two-year or longer electrical school accepted by the Board. North Dakota also identifies specific experience-credit categories for practical electrical work, fire alarm technology circuits, process control circuits, power-limited systems, and qualifying armed forces electrical construction experience.
-
-North Dakota also offers a Class B electrician license. A Class B electrician must complete 18 months and 3,000 hours of experience in farmstead or residential wiring in one-family or two-family dwellings under the supervision of a master or Class B electrician. This classification has a restricted scope and is different from the Master Electrician license path.
-
-## Reference Books
-
-- **National Electrical Code**
-The National Electrical Code is the primary electrical code reference for services, feeders, branch circuits, grounding and bonding, overcurrent protection, wiring methods, conductors, raceways, boxes, equipment, motors, transformers, special occupancies, calculations, and related electrical installation requirements.
-- **Laws, Rules, and Wiring Standards of North Dakota**
-This North Dakota-specific reference supports licensing, wiring standards, electrical rules, state requirements, and regulatory topics used in North Dakota electrical exam preparation.
-
-## Test Information and Study Materials
-
-North Dakota Master Electrician exam preparation should include technical electrical review, NEC study, electrical theory, North Dakota rules, and wiring standards. Candidates should study services, feeders, branch circuits, grounding and bonding, overcurrent protection, wiring methods, conductor sizing, raceways, boxes, equipment, motors, transformers, special occupancies, and calculation methods.
-
-Because the exam includes both closed and open portions, study should include recall training and reference navigation. The closed portion rewards memory and understanding. The open portion rewards candidates who can identify the topic being tested and quickly locate the correct rule or table. A strong study plan should prepare for both skills.
-
-Electrical calculations deserve focused attention. Candidates should practice conductor sizing, box fill, conduit fill, service and feeder calculations, dwelling calculations, demand factors, motor calculations, transformer-related calculations, grounding and bonding calculations, and overcurrent protection relationships. Calculation questions require careful reading, correct formulas, and step-by-step accuracy.
-
-North Dakota laws, rules, and wiring standards also matter. Candidates should review license responsibilities, supervision requirements, master electrician categories, wiring standards, board rules, and compliance expectations. Master electricians carry responsibility for code compliance and lawful electrical practice, so state-specific knowledge should be included in the study plan.
-
-The 12 practice exams in this combo are designed to help you build familiarity with exam-style questions over time. After each practice exam, review missed questions carefully. Missed questions show where your next study session should focus. If you miss a grounding question, return to grounding and bonding review. If you miss a wiring methods question, review the applicable NEC Article. If you miss a rule question, return to North Dakota laws, rules, and wiring standards.
-
-The 2 full final exams are best used after completing a broader review of the study guide and flash cards. Treat each final exam as a readiness checkpoint. Work through the questions in a focused setting, monitor your pacing, and review the results afterward. This helps identify whether you are ready for longer testing conditions and where final review time should go.
-
-## Test Information and Study Materials: more detail for the North Dakota Master Study Guide + Flash Cards
-
-The flash cards support active recall, which is valuable for both parts of the exam. Flash cards can help reinforce definitions, formulas, Article topics, electrical theory concepts, calculation methods, North Dakota licensing terms, and exam vocabulary. Short flash card sessions throughout the week can make long-term review easier to maintain.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electricians prepare with organized study guidance, trade-focused review, practice-oriented materials, reference navigation support, and confidence-building structure. This combo is designed to give North Dakota Master Electrician candidates a clearer path through exam preparation instead of relying on random review or last-minute cramming.
-
-The study guide helps organize your preparation around important electrical exam topics. The practice exams help you test your knowledge repeatedly and identify weak areas. The full final exams give you a larger checkpoint for pacing and readiness. The flash cards support active recall, which helps you review efficiently between longer study sessions.
-
-For the open portion of the exam, Pass Your Electrician Exam’s structured approach helps candidates become more comfortable moving through code-based questions. You can practice identifying the topic, locating the right reference area, applying the rule, and managing time. For the closed portion, flash card review and repeated practice help strengthen recall and reduce hesitation.
-
-Many electricians have years of field experience but still need structured exam preparation. The test requires careful reading, accurate interpretation, code familiarity, calculation accuracy, state-rule awareness, and the ability to recognize how a question is being asked. Pass Your Electrician Exam supports that transition by helping you practice in a format that reflects the demands of electrical exam preparation.
-
-No exam prep product can guarantee a passing score, licensing approval, or state acceptance, but structured preparation can help you use your study time more effectively. With repeated practice, targeted review, flash card reinforcement, and final exam-style preparation, this combo helps you approach the North Dakota Master Electrician exam with a stronger plan.
 
 ## Frequently asked questions
 

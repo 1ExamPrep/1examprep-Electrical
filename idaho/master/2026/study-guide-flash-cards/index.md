@@ -1,7 +1,7 @@
 ---
 title: Idaho Master Study Guide + Flash Cards (2026 NEC)
 url: https://passyourmasterelectricianexam.com/idaho/master/2026/study-guide-flash-cards/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: Prepare for the Idaho Master Electrician exam with a structured study guide and flash card combo built for electricians who want serious practice, stronger.
 ---
@@ -28,7 +28,7 @@ The 2026 Idaho Master Study Guide + Flash Cards prepares you for the Idaho maste
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + Flash Cards
 
@@ -60,95 +60,6 @@ Because this product is based on the 2026 National Electrical Code, it gives stu
 - **Combo Study Format:** Study guide review, practice exams, final exams, and flash cards in one preparation package.
 - **Trusted by 50k Electricians:** A practical exam-prep option for electrical professionals who want organized, trade-focused preparation.
 -
-
-## Exam Details
-
-The Idaho Master Electrician exam is part of the Idaho Electrical Board licensing process through the Division of Occupational and Professional Licenses. Idaho’s electrical exam information identifies the Electrical Master Electrical exam as a 4-hour examination. The exam is computer-based and uses multiple-choice and true-or-false question formats.
-
-The Idaho Master Electrician exam has 100 questions. The official exam breakdown lists questions across the NEC introduction, Chapter 1, Chapter 2, Chapter 3, Chapter 4, Chapter 5, Chapter 6, Chapter 7, Chapter 8, Chapter 9, and calculations. The passing score listed for the Master Electrician exam is 75%.
-
-The official subject breakdown for the Idaho Master Electrician exam gives strong weight to Chapter 2, Chapter 3, and Chapter 4. These areas include major electrical topics such as wiring and protection, grounding and bonding, branch circuits, feeders, services, wiring methods, materials, equipment for general use, motors, transformers, and equipment installation rules. Chapter 5, Chapter 6, Chapter 7, Chapter 8, Chapter 9, and calculations also appear on the exam and should be included in a complete study plan.
-
-Because the exam covers the NEC by chapter structure, candidates should prepare with both broad code familiarity and detailed topic review. It is not enough to know a few common articles. Master-level preparation requires familiarity with how the NEC is organized, how definitions affect answers, how tables are used, and how rules change depending on occupancy, equipment type, wiring method, voltage, and installation condition.
-
-This product is based on the 2026 National Electrical Code for current NEC-based study. Idaho candidates should bring and use the approved reference materials required for the official exam they are taking. The study guide, practice exams, full final exams, and flash cards are designed to support exam preparation before test day.
-
-## Open Book Test
-
-Idaho electrical license exams are open book. Candidates must bring their own approved references to the testing site. Code books are not provided for the exam. The approved references for the exam are listed by test type in the Idaho electrical exam information, and no other materials are allowed.
-
-Open-book testing rewards preparation and organization. Candidates may highlight reference books, tab different sections, and leave notes in reference material. Loose paper in reference material is not allowed. Electronic devices, including cell phones, are not allowed in the testing room. Candidates should arrive with proper government-issued photo identification and the approved references required for the examination.
-
-For an open-book master electrician exam, reference navigation should be practiced before exam day. Learn the NEC table of contents, index, chapter organization, definitions, article layout, tables, annex use, and Chapter 9 tables. When you take practice questions, identify the topic first. Then locate the correct rule, table, or calculation method. This habit helps reduce wasted time during the 4-hour testing window.
-
-The study guide, 12 practice exams, 2 full final exams, and flash cards are preparation tools. They are designed to help you study before the official examination. Use them to build confidence, improve recall, and practice applying code concepts. During the actual exam, use only the approved references allowed by the Idaho testing instructions.
-
-## Licensing Steps
-
-Idaho Master Electrician licensing is handled by the Idaho Electrical Board through the Division of Occupational and Professional Licenses. Master Electrician applicants have an experience pathway and a reciprocity pathway. The experience pathway asks whether the applicant has held an Electrical Journeyman license for at least 4 years. The reciprocity pathway requires license verification from the state of licensure showing examination-based licensure, a journeyman license held for at least 4 years, active master license status, and the date the license was originally issued.
-
-Idaho’s current exam process states that applicants are required to take and pass the appropriate examination before applying for licensure. Candidates register for the appropriate exam through the testing process, complete the examination, and then submit the license application with the required passing examination score and supporting documents.
-
-Initial applicants must include a passing examination score with the Master Electrician license application. If the examination was not taken in Idaho, the applicant must include a copy of the test scores. The application also requires the non-refundable processing fee, completed and signed application, license verification when applicable, and any required military or veteran status documentation when used by the applicant.
-
-After the application is submitted, the Division reviews the materials for licensure. A passing exam score may be required before the license is issued, and the state makes the final licensing decision based on the completed application and applicable rules. Candidates should keep application materials, exam score reports, license records, and verification documents organized throughout the process.
-
-This product supports the exam preparation portion of the Idaho licensing process. Candidates must still complete the state application, meet eligibility requirements, pass the required examination, submit required documentation, and satisfy all licensing requirements established by the Idaho Electrical Board.
-
-## State Requirements
-
-The Idaho Electrical Board regulates electrical licensing for individuals and contractors performing electrical work in Idaho. License types include apprentice, journeyman, master, electrical contractor, and limited electrical categories. The Master Electrician license is an advanced credential for electricians who have already met substantial journeyman experience requirements and are prepared to demonstrate master-level code and trade knowledge.
-
-For the experience pathway, Idaho’s Master Electrician application asks whether the applicant has held an active Electrical Journeyman license for at least 4 years. This reflects the state’s expectation that master-level applicants have meaningful field experience before pursuing the credential.
-
-Idaho also recognizes a reciprocity pathway for applicants who hold a current Master Electrician license in another jurisdiction and meet the state’s verification requirements. Reciprocity applicants must submit the required license verification form completed by the licensing state. A copy of the license alone is not accepted as license verification.
-
-Idaho’s electrical licensing rules apply to those making electrical installations, including licensed electrical contractors, limited electrical contractors, and the master, journeyman, apprentice, and other electrical workers employed by them. The state licensing structure is designed to support safe electrical work, code compliance, and qualified supervision within the electrical trade.
-
-This exam prep combo does not replace Idaho’s application process, experience review, reciprocity review, license issuance, renewal requirements, contractor requirements, or any decision made by the Idaho Electrical Board or Division of Occupational and Professional Licenses.
-
-## Reference Books
-
-The Idaho Master Study Guide + Flash Cards is based on the 2026 National Electrical Code. Idaho’s official exam instructions identify approved references for the examination room, and candidates should use the references required for the exact examination they are taking.
-
-- **NFPA 70, National Electrical Code, 2026 Edition**
-The code foundation for this study guide and flash card combo, supporting review of wiring and protection, grounding and bonding, wiring methods, conductors, raceways, boxes, services, feeders, branch circuits, equipment, motors, special occupancies, Chapter 9 tables, and electrical calculations.
-- **Ferm’s Fast Finder Index**
-A code navigation reference used to help locate NEC sections, topics, and article references more efficiently during preparation and approved-reference review.
-- **Ugly’s Electrical References**
-A compact electrical reference used for formulas, tables, calculations, wiring information, symbols, and practical electrical review.
-- **Tom Henry’s Key Word Index**
-A keyword-based NEC navigation reference used to help locate code topics and article references more quickly.
-
-## Test Information and Study Materials
-
-Effective Idaho Master Electrician exam preparation should combine NEC review, reference navigation, calculation practice, timed questions, and repeated recall. The exam includes 100 questions and allows 4 hours, so candidates need to move steadily. Some questions can be answered from knowledge, while others require using the approved references accurately and efficiently.
-
-Start with Chapter 2 topics. This chapter receives major attention in the Idaho Master Electrician exam breakdown. Review wiring and protection, branch circuits, feeders, services, load calculations, grounding and bonding, overcurrent protection, and related definitions. These questions often require careful reading because several answers may appear reasonable until the exact code rule is applied.
-
-Next, study Chapter 3 wiring methods and materials. Review conductors, cables, raceways, boxes, fittings, supports, installation methods, conductor fill, box fill, and wiring method limitations. These are practical field subjects, but master-level exam questions often require precise code application rather than general experience alone.
-
-Chapter 4 is also a major exam area. Study equipment for general use, switches, panelboards, luminaires, appliances, motors, transformers, capacitors, and other equipment topics. Motor and equipment questions may require both code lookup and calculation skills, especially when conductor sizing, overload protection, or overcurrent protection is involved.
-
-Do not ignore Chapters 5, 6, 7, 8, and 9. Special occupancies, special equipment, special conditions, communications systems, and tables can appear in focused questions. Chapter 9 table use and calculation work should be practiced repeatedly, because these areas can slow candidates down if they are not familiar with the layout.
-
-Use the 12 practice exams as your main repetition tool. After each practice exam, review every missed question. Identify the topic, return to the NEC-based material or approved reference, and understand why the correct answer is best. Do not only memorize the answer. Learn the concept behind it so you can handle similar questions in a different format.
-
-## Test Information and Study Materials: more detail for the Idaho Master Study Guide + Flash Cards
-
-Use the 2 full final exams near the end of your preparation. Treat each final exam like a real testing session. Work without distractions, manage your time, answer every question, and review your results carefully afterward. The final exams help build stamina and reveal remaining weak areas before the actual exam.
-
-Use the flash cards for short, repeated review sessions. Flash cards are useful before work, after a job, during lunch, or during final review. They reinforce formulas, definitions, electrical terms, code organization, grounding concepts, equipment topics, and high-value master electrician subjects that need to stay fresh.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electricians prepare with organized study guidance, trade-focused review, practice-oriented preparation, reference navigation support, and confidence-building study structure. Idaho Master Electrician preparation requires more than field experience. Candidates need to understand the NEC, apply electrical rules, complete calculations, manage time, and work efficiently with approved references during an open-book exam.
-
-This combo gives you a practical system for preparation. The study guide helps organize the content. The 12 practice exams help build repetition and identify weak areas. The 2 full final exams help evaluate readiness after your main review. The flash cards help keep important formulas, terms, code topics, and electrical concepts fresh through repeated review.
-
-Because this product is based on the 2026 National Electrical Code, it supports current NEC-based study and helps candidates strengthen their understanding of modern electrical terminology, code layout, and application. The goal is not just to memorize answers. The goal is to build stronger electrical reasoning, better reference habits, and more confident test-taking skills.
-
-Pass Your Electrician Exam does not guarantee a passing score, licensing approval, or any state outcome. Instead, this product gives you a disciplined way to study, practice, review, and approach the Idaho Master Electrician exam with a stronger preparation plan.
 
 ## Frequently asked questions
 

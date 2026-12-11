@@ -1,14 +1,14 @@
 ---
 title: Mississippi Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/mississippi/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Mississippi: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Mississippi
 
-Last updated December 9, 2026 5 min read
+Last updated December 10, 2026 5 min read
 
 # Mississippi electrician license: journeyman and master
 
@@ -19,7 +19,7 @@ Electrician licenses in Mississippi are issued through the Mississippi State Boa
 - Licensing authority: Mississippi State Board of Contractors.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Mississippi journeyman vs master electrician license

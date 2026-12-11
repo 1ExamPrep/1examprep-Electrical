@@ -1,14 +1,14 @@
 ---
 title: Georgia Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/georgia/master/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: How to get a Georgia master electrician license: required experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Georgia](https://passyourmasterelectricianexam.com/georgia/) /Master
 
-Last updated December 9, 2026 6 min read
+Last updated December 10, 2026 6 min read
 
 # Georgia master electrician license: requirements and exam
 
@@ -20,7 +20,7 @@ To become a master electrician in Georgia, you apply through the Georgia State B
 - The minimum passing final scaled score for each Georgia electrical contractor examination is 70.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Georgia master electrician license at a glance

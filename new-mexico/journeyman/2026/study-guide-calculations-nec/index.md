@@ -1,7 +1,7 @@
 ---
 title: New Mexico Journeyman Study Guide + Calculations + NEC
 url: https://passyourmasterelectricianexam.com/new-mexico/journeyman/2026/study-guide-calculations-nec/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: The 2026 New Mexico Journeyman Electrician + Electrician Calculations Study Guides & National Electrical Code Combo is designed for electricians preparing.
 ---
@@ -28,7 +28,7 @@ The 2026 New Mexico Journeyman Study Guide + Calculations + NEC prepares you for
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + Calculations + NEC
 
@@ -58,93 +58,6 @@ A focused study guide designed to support New Mexico journeyman electrician exam
 A dedicated calculations guide created to help students practice electrical math, formulas, code-based calculations, and step-by-step problem solving used in electrician exam preparation and field applications.
 - **National Electrical Code 2026 Paperback**
 The 2026 NEC paperback provides a code reference for studying electrical definitions, wiring methods, installation rules, equipment requirements, tables, and code navigation.
-
-## Exam Details
-
-New Mexico journeyman examinations are administered through PSI for the New Mexico Construction Industries Division. Candidates must be approved before taking a journeyman examination. The application process requires the applicant to determine the proper certificate classification, submit the required application materials, and provide proof of qualifying experience or approved training for the classification requested.
-
-For many electricians seeking residential and commercial journeyman certification, the relevant classification is **EE-98J Journeyman Residential and Commercial Electrical**. This classification is tied to residential and commercial electrical work and is commonly associated with PSI examination components covering electrical code knowledge, trade application, and practical electrical skills.
-
-The New Mexico EE-98J journeyman residential and commercial electrical code examination is commonly listed with **80 scored questions**, a testing time of **200 minutes**, and a required passing score of **75%**. Exam content areas commonly include general knowledge and electrical installation requirements, services, feeders, branch circuits, overcurrent protection, grounding and bonding, conductors and cables, raceways and boxes, hazardous locations, special occupancies, special equipment, lighting, signs, general-use equipment, motors, transformers, generators, and New Mexico state code content.
-
-New Mexico’s journeyman residential and commercial electrical practical examination is a separate practical-style component associated with the EE-98J classification. It commonly includes project-based subjects such as motor control, transformer work, doorbell work, lighting, simple conduit bending, complex conduit bending, and materials identification. Candidates should review the current PSI candidate information bulletin for the exact examination components required for their classification.
-
-This exam path requires both electrical understanding and careful test management. A candidate may need to answer direct theory questions, apply NEC concepts, interpret installation rules, understand New Mexico-specific requirements, work math-based electrical problems, and demonstrate practical knowledge connected to common electrical work. Because the exam is timed, candidates should practice not only the content but also pacing, question reading, calculation accuracy, and decision-making under exam conditions.
-
-## Open Book Test
-
-The New Mexico journeyman residential and commercial electrical code examination is administered as an **open book** examination with approved reference rules. Open book testing allows candidates to use authorized materials during the exam, but it still requires serious preparation. A code book is only useful when the candidate understands how to locate information, read the rule correctly, and apply it within the time allowed.
-
-Open book electrical exams can be challenging because the NEC is large and detailed. Candidates who have not practiced reference navigation may spend too much time searching for answers. Strong preparation includes learning how to use the NEC index, article headings, definitions, tables, notes, exceptions, and related sections. A student should know how to turn a question into a searchable code topic and then apply the rule to the condition described.
-
-The National Electrical Code 2026 Paperback included in this combo gives students a physical code reference for building those skills during study. Students can practice locating common journeyman exam subjects such as conductor ampacity, wiring methods, services, feeders, branch circuits, grounding electrode systems, bonding, equipment grounding conductors, raceways, boxes, motors, transformers, equipment for general use, communication systems, special occupancies, special equipment, and calculation-related provisions.
-
-This product is based on the 2026 NEC and includes the National Electrical Code 2026 Paperback for updated study and code navigation practice. Candidates should follow the current New Mexico Construction Industries Division and PSI instructions for the exact code edition, approved references, tab rules, notes, calculators, and testing room procedures used on exam day.
-
-Open book study should include active practice. Students should answer practice-style questions with the code book open, locate the relevant code section, read the rule carefully, and then check whether the answer matches the question. This builds the habit of using the NEC as a working reference instead of simply reading it from front to back.
-
-## Licensing Steps
-
-New Mexico journeyman electrician candidates begin by identifying the correct certificate classification for the type of electrical work they intend to perform. For residential and commercial electrical work, many candidates pursue the EE-98J Journeyman Residential and Commercial Electrical classification.
-
-After identifying the proper classification, the candidate gathers documentation showing the required experience or approved training. New Mexico requires applicants for journeyman certification to provide proof of work experience in the classification for which the application is made. Technical training from approved or accredited programs may be considered in place of part of the work experience requirement, subject to state limits.
-
-The candidate submits the journeyman certificate application through the Construction Industries Division or its designee. The application must be complete and include the required forms, experience documentation, and certification fee. Incomplete applications may be rejected and returned with an explanation of the issue.
-
-After the application is reviewed and the candidate is approved, the candidate schedules the required examination through PSI. Candidates should review the PSI candidate information bulletin for the classification they are testing for, including the exam format, examination components, approved references, identification requirements, calculator rules, testing procedures, score reporting, and retake rules.
-
-After passing the required examination components, the candidate completes the remaining certification requirements through the New Mexico Construction Industries Division. Passing the exam is an important step, but the certification process is not complete until all state requirements are satisfied and the journeyman certificate is issued.
-
-## State Requirements
-
-New Mexico requires electrical work to be performed by, or under the supervision of, a certified journeyman for the classification of work being performed. The Construction Industries Division oversees journeyman certification for electrical, mechanical, and plumbing classifications. Electrical candidates should apply for the certificate classification that matches the work they plan to perform.
-
-A journeyman may engage in the trade authorized by the certificate of competence only when employed by a properly licensed entity or an entity holding a valid annual permit authorizing that type of work. This means the journeyman certificate is an individual trade certification, while contractor licensing and business authorization are handled separately.
-
-New Mexico’s journeyman certification process requires applicants to provide proof of required experience within the 10 years immediately before application, unless a recognized alternate or expedited path applies. Training classified as technical training by an accredited college, university, manufacturer’s accredited training program, technical vocational institute, or accredited apprenticeship program may be considered in place of work experience. Each year of equivalent training may be applied as one-half year of experience, but accredited training cannot exceed one-half of the total work experience requirement.
-
-For the EE-98J residential and commercial electrical journeyman path, candidates should be prepared to document substantial electrical experience and training connected to residential and commercial electrical work. Candidates should use the current New Mexico application instructions for the exact documentation required for their classification.
-
-New Mexico also has continuing education requirements for journeyman electrician and journeyman lineman certificate renewal. The state requires continuing education during the three-year period between electrical code updates, including code change instruction and other industry-related instruction. License holders should follow the current Construction Industries Division continuing education rules for their classification.
-
-## Reference Books
-
-- **2026 New Mexico Journeyman Electrician Study Guide**
-This study guide supports New Mexico journeyman electrician exam preparation by organizing electrical trade review into a practical study format for candidates preparing for journeyman-level certification.
-- **2026 Electrician Calculations Study Guide**
-This calculations guide helps students review electrical math concepts, formulas, and problem-solving methods used in electrician exam preparation and real-world electrical work.
-- **National Electrical Code 2026 Paperback**
-The 2026 NEC paperback provides a code foundation for studying electrical installations, definitions, wiring methods, equipment rules, tables, and reference navigation.
-
-## Test Information and Study Materials
-
-New Mexico journeyman electrician preparation should include a broad review of electrical trade topics and code-based installation requirements. Important study areas include the National Electrical Code, New Mexico state code content, general electrical knowledge, electrical theory, wiring and protection, wiring methods and materials, equipment for general use, special occupancies, special equipment, grounding and bonding, conductors, services, feeders, branch circuits, raceways, boxes, motors, transformers, generators, lighting, signs, overcurrent protection, safety, and calculations.
-
-The 2026 New Mexico Journeyman Electrician Study Guide helps students organize these subjects into a practical study plan. Instead of studying random code sections without direction, candidates can work through one topic at a time and connect that subject to real electrical work. This approach helps students understand how exam questions may present jobsite conditions, code rules, and installation choices.
-
-The 2026 Electrician Calculations Study Guide supports the math side of preparation. Electrical calculations often require several steps, and students should practice them repeatedly. Useful calculation areas include Ohm’s law, power formulas, conductor sizing, voltage drop concepts, box fill, raceway fill, load calculations, service and feeder calculations, branch circuit calculations, motor calculations, transformer calculations, and overcurrent protection applications.
-
-Calculation study should be active. Students should work problems by hand, write formulas clearly, identify known values, convert units where needed, and check whether the answer makes sense. Reading a solved example may introduce a concept, but repeated practice builds speed and confidence. This is especially important for timed electrical exams because calculation questions can take longer than direct code lookup questions.
-
-The National Electrical Code 2026 Paperback should be used throughout the study process. Students should practice locating definitions, article sections, tables, notes, and exceptions. They should also learn how related code topics connect. A conductor question may involve ampacity, adjustment factors, terminal temperature limitations, overcurrent protection, and equipment rules. A grounding question may involve grounding electrodes, bonding jumpers, equipment grounding conductors, services, and fault-current paths.
-
-## Test Information and Study Materials: more detail for the New Mexico Journeyman Study Guide + Calculations + NEC
-
-A balanced study schedule may rotate between trade review, NEC navigation, New Mexico classification review, and calculation practice. One session might focus on grounding and bonding. Another might focus on wiring methods and materials. Another might involve conductor sizing or box fill calculations. Another might involve services, feeders, motors, transformers, lighting, signs, special occupancies, or special equipment. Another might focus on practical skills such as conduit bending, materials identification, motor control, and transformer concepts.
-
-Students should also include timed practice. Since the New Mexico code exam is timed and open book, pacing matters. Practice sessions should help candidates learn when to look up a rule, when to calculate, when to move forward, and how to manage the exam without spending too long on one question.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electrician candidates prepare with structure, focus, and practical study support. New Mexico journeyman electrician exam preparation can feel demanding because students must review electrical theory, NEC requirements, New Mexico state content, calculations, wiring methods, services, feeders, motors, equipment, practical skills, and timed testing strategy. Pass Your Electrician Exam materials help organize that preparation into a clearer path.
-
-For New Mexico Journeyman Electrician candidates, Pass Your Electrician Exam supports the core areas needed for exam readiness: trade-focused review, reference navigation, calculation practice, and confidence-building study structure. Trade knowledge helps students understand what a question is asking. Code navigation helps students locate and apply rules. Calculation practice helps students solve math-based questions with better accuracy.
-
-The calculation portion of preparation is especially important for many electricians. Field experience is valuable, but exams often require clear formula use and step-by-step problem solving. Pass Your Electrician Exam supports calculation review by giving students a dedicated way to practice electrical math, review mistakes, and improve accuracy before exam day.
-
-Code navigation is another key part of preparation. The NEC is easier to use when students understand how it is organized. Pairing the 2026 NEC paperback with focused study guides helps students connect electrical topics to code sections and build stronger reference habits.
-
-Pass Your Electrician Exam does not guarantee a passing score, certification approval, license approval, or exam outcome. What it provides is organized study guidance, electrical trade review, calculation-focused preparation, and materials designed to help students move toward their New Mexico journeyman electrician certification goal with greater confidence.
 
 ## Frequently asked questions
 

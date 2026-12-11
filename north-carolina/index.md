@@ -1,14 +1,14 @@
 ---
 title: North Carolina Electrician License Guide
 url: https://passyourmasterelectricianexam.com/north-carolina/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: How to get an electrician license in North Carolina: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /North Carolina
 
-Last updated December 9, 2026 5 min read
+Last updated December 10, 2026 5 min read
 
 # North Carolina electrician license: journeyman and master
 
@@ -19,7 +19,7 @@ Electrician licenses in North Carolina are issued through the North Carolina Sta
 - Licensing authority: North Carolina State Board of Examiners of Electrical Contractors.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. North Carolina journeyman vs master electrician license

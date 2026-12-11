@@ -1,7 +1,7 @@
 ---
 title: Rhode Island Master Super Combo (2026 NEC)
 url: https://passyourmasterelectricianexam.com/rhode-island/master/2026/super-combo/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: The 2026 Rhode Island Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo is designed for.
 ---
@@ -28,7 +28,7 @@ The 2026 Rhode Island Master Super Combo prepares you for the Rhode Island maste
 - 1 optional add-on can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Super Combo
 
@@ -60,81 +60,6 @@ The Rhode Island Master Super Combo is based on the 2026 National Electrical Cod
 - **2026 Electrician Calculations Study Guide:** A calculation-focused guide created to help strengthen electrical math, load calculations, conductor sizing, branch circuit work, service and feeder calculations, box fill, raceway fill, motor calculations, transformer calculations, voltage drop, and related problem-solving skills.
 - **National Electrical Code 2026 Paperback with Tabs:** A paperback copy of the 2026 NEC paired with tabs to support faster article lookup, code navigation practice, and more organized study sessions.
 - **2026 Master Electrician Flash Cards:** A portable review tool for reinforcing formulas, terminology, code concepts, definitions, and master electrician study points through repetition.
-
-## Exam Details
-
-Rhode Island electrician licensing and testing are handled through the Rhode Island Department of Labor and Training, Professional Regulation unit, and the Board of Examiners of Electricians. Professional Regulation reviews and licenses applicants for the Board of Examiners of Electricians and gives examinations for electricians and other trade occupations.
-
-Rhode Island regulations state that electrician examinations are based on the edition of the National Electrical Code adopted by the Rhode Island State Building Code Standards Committee at the time of the examination. The Rhode Island Department of Labor and Training also lists the current National Electrical Code Book, latest state-approved edition, as recommended electrician exam study material.
-
-Rhode Island master electrician preparation should include both code knowledge and trade application. Candidates should be ready to study services, feeders, branch circuits, wiring methods, conductors, cables, raceways, boxes, overcurrent protection, grounding and bonding, equipment for general use, motors, transformers, special occupancies, special equipment, safety, and electrical calculations. Candidates should also review Rhode Island laws, rules, licensing requirements, and state electrical standards connected with the licensing process.
-
-The exam preparation process should not be limited to reading the code book from front to back. A master-level candidate needs to practice locating requirements, applying rules to real electrical conditions, working through calculations carefully, and recognizing the type of question being asked. The Rhode Island Master Electrician Study Guide supports broad review, the Electrician Calculations Study Guide supports math-based preparation, the NEC 2026 paperback with tabs helps build code familiarity during study, and the Master Electrician Flash Cards reinforce key material through repetition.
-
-## Open Book Test
-
-Rhode Island master electrician preparation includes code-book related study, and candidates should build strong National Electrical Code navigation skills before exam day. Rhode Island identifies the current state-approved National Electrical Code as recommended electrician exam study material, and Rhode Island regulations connect electrician examinations to the NEC edition adopted by the Rhode Island State Building Code Standards Committee.
-
-Open book style preparation does not make electrical testing easy. It means candidates must know how to use the National Electrical Code efficiently, read code language carefully, understand table notes and exceptions, and apply requirements under exam pressure. Candidates should also prepare for no-book style recall questions, because master-level electrical exams often require knowledge of electrical theory, formulas, definitions, licensing rules, and common trade concepts without depending on lookup for every answer.
-
-The National Electrical Code 2026 paperback with tabs included in this Super Combo supports code-navigation preparation by helping candidates study the structure of the NEC before testing. Tabs help organize the code book and make it easier to move between major articles during study. Tabs are most useful when paired with repeated lookup exercises, practice questions, and calculation work. The goal is to build a mental map of the NEC so you can recognize where information is likely to be found and move through the book with more confidence.
-
-A strong code-book study routine should include locating code sections, reading complete rules, checking table notes, comparing exceptions, and applying the requirement to the exact question being asked. Candidates should also practice answering some questions without immediately opening the code book so they can build recognition and conserve time during the exam.
-
-## Licensing Steps
-
-A practical Rhode Island licensing path begins by confirming the correct license category. Rhode Island electrical licensing includes journeyperson and contractor-level categories. Candidates pursuing a master-level or electrical contractor path should confirm the classification that matches the work, supervision, contracting responsibility, and business role they intend to perform.
-
-Rhode Island electrician applications are handled through the Department of Labor and Training. Applicants submit a completed application, identification, fees, and required documentation. Applications that are incomplete or missing required documents may be returned, so candidates should prepare supporting documents carefully before submission.
-
-Rhode Island electrician application instructions state that all Electrical Contractor tests require verification of experience in the respective trade for at least six years and possession of a Rhode Island Journeyperson’s license. The Electrical Journeyperson’s license must be valid for at least two years before applying for a contractor’s examination.
-
-For journeyperson testing, Rhode Island application instructions state that applicants must verify at least four years of experience in the respective trade and 576 hours of related instruction approved by the Department of Labor and Training. Indentured apprenticeship applicants applying for journeyperson exams must provide the required apprenticeship completion documentation issued by the Rhode Island Department of Labor and Training Apprenticeship Office.
-
-After the application is submitted and reviewed, the candidate follows the Department’s examination scheduling process. Rhode Island trade exams are given on a first-come, first-served basis, and space is limited. Candidates should prepare before selecting an exam date so that study time is focused, organized, and aligned with the license being pursued.
-
-## State Requirements
-
-Rhode Island regulates electricians through the Rhode Island Department of Labor and Training, Professional Regulation unit, and the Board of Examiners of Electricians. Professional Regulation manages licensing, testing, registration, and discipline for trade occupations and reviews applicants connected with the Board of Examiners of Electricians.
-
-Rhode Island electrical contractor testing requires significant experience. The application instructions identify at least six years of verified experience in the trade and possession of a Rhode Island Journeyperson’s license, with that journeyperson license valid for at least two years before applying for a contractor’s examination.
-
-Rhode Island also identifies requirements for journeyperson applicants, including at least four years of experience and 576 hours of related instruction approved by the Department of Labor and Training. These requirements show the step-by-step nature of the Rhode Island licensing path: build supervised experience, complete required instruction, obtain journeyperson status, gain additional qualifying time, and then pursue contractor-level examination when eligible.
-
-Because Rhode Island examinations are tied to the NEC edition adopted by the Rhode Island State Building Code Standards Committee, candidates should align final exam preparation with the currently adopted state code edition and Department instructions. This Super Combo supports the study side of the process with study guides, calculation practice, a tabbed NEC, and flash card review based on the 2026 National Electrical Code.
-
-## Reference Books
-
-- **2026 Rhode Island Master Electrician Study Guide**
-A Rhode Island-focused master electrician study guide designed to help organize preparation around NEC-based electrical topics, Rhode Island licensing concepts, trade knowledge, calculations, and master-level review.
-- **2026 Electrician Calculations Study Guide**
-A calculation-focused study guide created to help strengthen electrical math practice, including load calculations, conductor sizing, branch circuit work, service and feeder calculations, box fill, raceway fill, motor calculations, transformer calculations, voltage drop, and related problem-solving skills.
-- **National Electrical Code 2026 Paperback with Tabs**
-The 2026 NEC paperback paired with tabs to support faster code navigation during study, article lookup practice, and stronger familiarity with the structure of the National Electrical Code.
-- **2026 Master Electrician Flash Cards**
-A quick-review study tool for reinforcing key terms, formulas, definitions, and electrical concepts through repetition.
-
-## Test Information and Study Materials
-
-A strong Rhode Island Master Electrician study plan should include NEC study, calculation practice, trade knowledge review, Rhode Island law and rule review, code navigation, recall practice, and timed question work. Electrical exams can cover a wide range of subjects, so candidates should avoid spending all study time on only one topic. A balanced routine helps build confidence across fundamental electricity, code application, state rules, wiring standards, calculations, and practical installation concepts.
-
-For NEC study, start by learning the structure of the code book. Review article organization, definitions, tables, notes, exceptions, and cross-references. Practice moving from a question to the correct article and reading the surrounding language carefully. Many electrical exam questions are missed because a candidate finds a related section but overlooks a condition, exception, table note, or specific wording.
-
-For Rhode Island licensing preparation, review the state application instructions and rules connected with the license category being pursued. Contractor-level candidates should pay close attention to experience verification, journeyperson license requirements, and the role of the Department of Labor and Training in reviewing applications and administering trade examinations.
-
-For calculations, write out each step. Electrical calculation mistakes often happen when a candidate skips a conversion, uses the wrong table, applies the wrong value, or confuses branch circuit, feeder, service, motor, transformer, raceway fill, box fill, or voltage drop requirements. The 2026 Electrician Calculations Study Guide gives candidates a dedicated way to practice these skills repeatedly.
-
-For flash card study, use short sessions throughout the week. Flash cards can help reinforce formulas, definitions, code concepts, and common electrical terms. They are useful before work, during breaks, after a longer study block, or as final review. Flash cards should not replace full study sessions, but they help strengthen recall and recognition.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electrician candidates prepare with organized study guidance, trade-focused review, practice-oriented materials, reference navigation support during study, and confidence-building structure. Rhode Island master electrician preparation can feel overwhelming because candidates may need to study NEC-based electrical topics, calculation work, state licensing rules, experience requirements, and trade knowledge across several major content areas.
-
-This Super Combo gives candidates several tools for building a stronger study routine. The 2026 Rhode Island Master Electrician Study Guide supports organized review across Rhode Island master electrician study topics. The 2026 Electrician Calculations Study Guide provides focused practice for math and code-application questions. The National Electrical Code 2026 paperback with tabs helps candidates build code-book familiarity and lookup habits during study. The 2026 Master Electrician Flash Cards support repeated review of key terms, formulas, definitions, and electrical concepts.
-
-Pass Your Electrician Exam’s approach is practical and exam-focused. Students are encouraged to read questions carefully, identify the subject being tested, use references efficiently during study, work through calculations step by step, strengthen recall, and review missed questions until the reasoning becomes clearer. For code-book related questions, knowing where to look matters. For no-book style questions, recall matters. For calculation questions, accuracy matters. For Rhode Island licensing preparation, understanding state requirements matters.
-
-The goal is to help candidates feel more prepared, more organized, and more confident as they work toward their Rhode Island Master Electrician licensing goals. The materials support preparation without guaranteeing exam results, licensing approval, or any specific outcome.
 
 ## Frequently asked questions
 

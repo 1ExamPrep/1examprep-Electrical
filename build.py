@@ -925,3 +925,9 @@ if __name__ == "__main__":
         _tb.inject_all(ROOT)
     except Exception as _tb_err:  # never let the badges stop a build
         print("Trust badges skipped:", _tb_err)
+
+# Integrity pass (tools/site_integrity.py, settings in tools/integrity.json): trims license sections repeated on every
+# package page, gives listings their license facts, adds the 1 Exam Prep ownership line, /about/, the free practice
+# test and the electrical calculators. Runs last so it sees the finished pages.
+import subprocess as _ix_sp, sys as _ix_sys
+_ix_sp.run([_ix_sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "tools", "site_integrity.py"), ROOT], check=True)

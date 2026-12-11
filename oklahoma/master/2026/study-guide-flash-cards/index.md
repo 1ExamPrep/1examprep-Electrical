@@ -1,7 +1,7 @@
 ---
 title: Oklahoma Master Study Guide + Flash Cards (2026 NEC)
 url: https://passyourmasterelectricianexam.com/oklahoma/master/2026/study-guide-flash-cards/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: The 2026 Oklahoma Master Electrician Exam Prep and Study Guide + Flash Card Combo is designed for electricians preparing for Oklahoma master-level electrical.
 ---
@@ -28,7 +28,7 @@ The 2026 Oklahoma Master Study Guide + Flash Cards prepares you for the Oklahoma
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + Flash Cards
 
@@ -62,81 +62,6 @@ The Oklahoma Master Study Guide + Flash Cards supports Oklahoma master-level ele
 - **Combo Study Format:** Study guide review, practice exams, final exams, and flash cards in one preparation package.
 - **Trusted by 50k Electricians:** A practical exam-prep option for electrical professionals who want organized, trade-focused preparation.
 
-## Exam Details
-
-The Oklahoma Unlimited Electrical Contractor exam is administered by PSI for the Oklahoma Construction Industries Board. Eligibility for examination is determined by the State of Oklahoma Construction Industries Board. Once approved by the state, candidates are responsible for contacting PSI to schedule the examination.
-
-The **Oklahoma Unlimited Electrical Contractor examination** tests knowledge of the design, plan, layout, installation, repair, and alteration of electrical conductors, fixtures, appliances, apparatus, raceways, conduit, and related equipment and fixtures that use electrical energy for light, heat, power, data, and communications.
-
-The exam contains **100 scored items**, allows **240 minutes** for completion, and requires **70% correct** to pass. PSI’s Oklahoma contractor bulletin lists the examination fee as **$92 per examination portion**.
-
-The Oklahoma Unlimited Electrical Contractor exam content outline includes:
-
-- **General Knowledge:** 4 questions
-- **General Electrical Knowledge:** 10 questions
-- **Electrical Installation Requirements:** 10 questions
-- **Services, Feeders, and Branch Circuits:** 10 questions
-- **Overcurrent Protection:** 9 questions
-- **Grounding and Bonding:** 10 questions
-- **Conductors and Cables:** 8 questions
-- **Raceways and Boxes:** 10 questions
-- **Special Occupancies and Equipment, Including Swimming Pools:** 10 questions
-- **Low Voltage, Alarms, Signaling Systems, and Communications:** 7 questions
-- **Lighting and Signs:** 6 questions
-- **Safety:** 4 questions
-- **Motors and Transformers:** 2 questions
-
-The current PSI bulletin identifies the Oklahoma Unlimited Electrical Contractor exam as based on the 2023 National Electrical Code as revised and adopted by the Oklahoma Uniform Building Code Commission. This product title states that the study package is based on the 2026 National Electrical Code. Candidates should use the code edition required by the Oklahoma Construction Industries Board and PSI for the scheduled exam while using this combo for structured study, practice exams, final exams, flash card reinforcement, and NEC-focused preparation.
-
-## Open Book Test
-
-The Oklahoma Unlimited Electrical Contractor examination is an **open book test**. Candidates are responsible for bringing their own approved references to the examination center. A silent, nonprinting, nonprogrammable calculator may be used in the examination center.
-
-Approved reference materials may be highlighted, underlined, and indexed before the examination session. References may not be written in before or during the examination. Candidates may not bring additional papers with approved references. Any additional materials may be removed from the references and confiscated.
-
-References may be tabbed or indexed with permanent tabs only. Temporary tabs, such as Post-it notes, are not allowed and must be removed before the exam begins. Downloaded references must be spiral bound, hole-punched and placed in a binder, or stapled in the left-hand corner according to exam rules.
-
-Open-book testing still requires serious preparation. The exam is not simply about bringing a code book into the room. Candidates need to understand how the NEC is organized, how to identify the topic being tested, how to locate the correct Article or table quickly, and how to apply the rule accurately within the time allowed.
-
-This combo supports open-book preparation by combining practice exams, full final exams, and flash card review. The practice exams help you recognize the subject area being tested. The final exams help you work through longer exam-style sessions. The flash cards help strengthen recall so you do not have to search for every basic concept during the test.
-
-## Licensing Steps
-
-1. **Confirm the Oklahoma license category.** Oklahoma electrical licensing includes Unlimited Electrical Contractor, Residential Electrical Contractor, Limited Electrical Contractor, journeyman categories, endorsements, and alternative license paths.
-2. **Review the Construction Industries Board requirements.** Oklahoma electrical licensing is handled by the Oklahoma Construction Industries Board.
-3. **Document qualifying experience.** Candidates must meet the experience requirements for the license category being requested.
-4. **Submit the required application.** Applicants must apply through the Construction Industries Board and receive approval before scheduling the examination.
-5. **Schedule the exam through PSI.** Once approved by the state, candidates contact PSI to schedule the required examination.
-6. **Prepare with structured study materials.** Use the study guide, flash cards, 12 practice exams, 2 full final exams, NEC review, OSHA safety review, Ugly’s review, and Oklahoma rule review to build test readiness.
-7. **Take and pass the required exam.** The Unlimited Electrical Contractor exam contains 100 scored items, allows 240 minutes, and requires 70% correct to pass.
-8. **Activate the contractor license.** Contractor license activation may require bond, insurance, workers’ compensation compliance, or an approved exemption or affidavit when applicable.
-9. **Maintain the license.** Licensees must follow Oklahoma renewal, compliance, insurance, bonding, supervision, and electrical regulation requirements.
-
-This product supports the exam preparation stage. It does not replace the Oklahoma Construction Industries Board application process, PSI scheduling process, required documentation, license activation, bond requirements, insurance requirements, or state-issued license.
-
-## State Requirements
-
-Oklahoma electrical licensing is regulated by the Oklahoma Construction Industries Board. The Board protects life and property through licensing and inspection of related trades, including electrical work. Electrical contractors must meet Board requirements before engaging in electrical contracting in the state.
-
-All Oklahoma Electrical Contractors must be an owner, partner, or officer in the electrical firm. Electrical Contractor is the highest-ranking electrical license category in Oklahoma. The Unlimited Electrical Contractor category is unlimited in the type of electrical contracting work the licensee may perform.
-
-For the Unlimited Electrical Contractor category, Oklahoma requires **12,000 verifiable hours** of on-the-job experience in electrical construction work. The candidate must also show proof of **4,000 hours of experience as a licensed Unlimited Electrical Journeyman**. Of the total experience, **6,000 hours must be in commercial industrial work** obtained while employed by a licensed Electrical Contractor. A maximum of **2,000 hours** may be satisfied by formal electrical education.
-
-For the Residential Electrical Contractor category, Oklahoma requires **8,000 verifiable hours total**. Residential Electrical Contractors are limited to contracting for wiring buildings as defined in the NEC for one-family and two-family dwellings. The Residential path includes required hours as a Residential or Unlimited Journeyman Electrician under the employment and supervision of an Electrical Contractor.
-
-The Limited Electrical Contractor category applies to individuals who are an owner, partner, or officer in an electrical firm and who are prohibited from engaging in the work of an apprentice or journeyman electrician. Qualification may be based on a degree in electrical engineering with qualifying commercial or industrial experience, or verification of extensive experience in the electrical trade performing electrical work, estimating, or project management in commercial or industrial work.
-
-## Reference Books
-
-- **NFPA 70 - National Electrical Code**
-The National Electrical Code is the primary electrical code reference for installation requirements, services, feeders, branch circuits, grounding and bonding, overcurrent protection, conductors, cables, raceways, boxes, special occupancies, special equipment, low voltage, alarms, communications, lighting, signs, motors, transformers, and related electrical work.
-- **Code of Federal Regulations - 29 CFR Part 1926**
-OSHA construction safety regulations used for safety-related exam content, including jobsite sanitation, PPE, excavation safety, emergency action plans, ventilation, first aid, signs, ladders, scaffolds, toxic materials, material cleanup, and fall protection.
-- **Code of Federal Regulations - 29 CFR Part 1926 Selections by PSI**
-An accepted OSHA reference option for the Oklahoma Unlimited Electrical Contractor exam when used according to PSI rules.
-- **Ugly’s Electrical References, George V. Hart**
-A compact electrical reference used for formulas, tables, conversions, symbols, electrical calculations, and quick field review.
-
 ## Exam Room Approved Books
 
 - **NFPA 70 - National Electrical Code**
@@ -147,36 +72,6 @@ Allowed in the examination room as the OSHA construction safety reference.
 Allowed in the examination room as an accepted OSHA reference option.
 - **Ugly’s Electrical References, George V. Hart**
 Allowed in the examination room for electrical formulas, tables, conversions, symbols, and calculation support.
-
-## Test Information and Study Materials
-
-Oklahoma Unlimited Electrical Contractor exam preparation should include NEC review, electrical calculations, OSHA safety study, reference navigation, and Oklahoma electrical regulation awareness. Candidates should study permits and inspections, needs analysis, estimating, voltage, current, resistance, power, AC theory, three-phase theory, troubleshooting, NEC definitions, temporary wiring, cranes, hoists, elevators, escalators, and approved electrical installation methods.
-
-Services, feeders, and branch circuits are important exam areas. Candidates should study services, voltage drop, services over 600 volts, feeders, outside branch circuits and feeders, branch circuits, space-heating circuits, snow-melting circuits, pipe-heating circuits, air-conditioning equipment, and refrigeration equipment. These topics often require careful NEC navigation and strong understanding of electrical system layout.
-
-Grounding and bonding, overcurrent protection, conductors, cables, raceways, and boxes also deserve focused preparation. Candidates should practice selecting conductors, using conduit-fill rules, applying box-fill requirements, identifying raceway types, sizing grounding electrode conductors, sizing equipment grounding conductors, and applying overcurrent protection rules.
-
-Safety study is also part of the Oklahoma exam. Candidates should review OSHA construction safety topics, including PPE, excavation safety, emergency action plans, ventilation, first aid kits, signs, signals, barricades, tools, ladders, workplace illumination, scaffolds, toxic materials, cleanup, material safety data sheets, material handling, and fall protection.
-
-The 12 practice exams in this combo help you build familiarity with exam-style questions over time. After each practice exam, review missed questions carefully. Missed questions show where your next study session should focus. If you miss a service question, return to service and feeder review. If you miss a grounding question, review grounding and bonding. If you miss a safety question, return to the OSHA reference area being tested.
-
-The 2 full final exams are best used after completing a broader review of the study guide and flash cards. Treat each final exam as a readiness checkpoint. Work through the questions in a focused setting, monitor your pacing, and review the results afterward. This helps identify whether you are ready for longer testing conditions and where final review time should go.
-
-## Test Information and Study Materials: more detail for the Oklahoma Master Study Guide + Flash Cards
-
-The flash cards support active recall, which is valuable even for open-book testing. Strong recall helps you save time and avoid unnecessary searching. Flash cards can help reinforce definitions, formulas, Article topics, electrical theory concepts, calculation methods, safety terms, Oklahoma contractor terms, and exam-specific language.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electricians prepare with organized study guidance, trade-focused review, practice-oriented materials, reference navigation support, and confidence-building structure. This combo is designed to give Oklahoma electrical contractor candidates a clearer path through exam preparation instead of relying on random review or last-minute cramming.
-
-The study guide helps organize your preparation around important electrical exam topics. The practice exams help you test your knowledge repeatedly and identify weak areas. The full final exams give you a larger checkpoint for pacing and readiness. The flash cards support active recall, which helps you review efficiently between longer study sessions.
-
-For open-book exams, Pass Your Electrician Exam’s structured approach helps candidates become more comfortable moving through code-based questions. You can practice identifying the topic, locating the right reference area, applying the rule, and managing time. These are important skills for electricians preparing for exams that include NEC content, OSHA safety topics, calculations, and practical trade knowledge.
-
-Many electricians have years of field experience but still need structured exam preparation. The test requires careful reading, accurate interpretation, code familiarity, calculation accuracy, reference navigation, safety awareness, and the ability to recognize how a question is being asked. Pass Your Electrician Exam supports that transition by helping you practice in a format that reflects the demands of electrical contractor exam preparation.
-
-No exam prep product can guarantee a passing score, licensing approval, or state acceptance, but structured preparation can help you use your study time more effectively. With repeated practice, targeted review, flash card reinforcement, and final exam-style preparation, this combo helps you approach Oklahoma master-level electrical contractor preparation with a stronger plan.
 
 ## Frequently asked questions
 

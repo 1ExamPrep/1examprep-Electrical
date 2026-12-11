@@ -1,7 +1,7 @@
 ---
 title: Wyoming Master Super Combo (2026 NEC)
 url: https://passyourmasterelectricianexam.com/wyoming/master/2026/super-combo/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: The 2026 Wyoming Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo is designed for.
 ---
@@ -28,7 +28,7 @@ The 2026 Wyoming Master Super Combo prepares you for the Wyoming master electric
 - 1 optional add-on can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Super Combo
 
@@ -60,91 +60,6 @@ The Wyoming Master Super Combo is based on the 2026 National Electrical Code and
 - **2026 Electrician Calculations Study Guide:** A calculation-focused guide created to help strengthen electrical math, load calculations, conductor sizing, branch circuit work, service and feeder calculations, box fill, raceway fill, motor calculations, transformer calculations, voltage drop, and related problem-solving skills.
 - **National Electrical Code 2026 Paperback with Tabs:** A paperback copy of the 2026 NEC paired with tabs to support faster article lookup, code navigation practice, and more organized study sessions.
 - **2026 Master Electrician Flash Cards:** A portable review tool for reinforcing formulas, terminology, code concepts, definitions, and master electrician study points through repetition.
-
-## Exam Details
-
-Wyoming electrical licensing is handled through the Wyoming Department of Fire Prevention and Electrical Safety under the Wyoming State Fire Marshal’s Office. Wyoming licenses electricians in categories that include apprentice electricians, journeyman electricians, master electricians, low voltage technicians, limited technicians, electrical contractors, and related classifications. Candidates preparing for the Wyoming Master Electrician license should understand the state’s license application process, examination process, experience requirements, renewal rules, and the relationship between individual licensure and contractor licensing.
-
-The Wyoming Master Electrician examination is administered through the ICC Contractor/Trades examination program and delivered through Pearson VUE testing centers. The exam is commonly identified as the 701 Wyoming Master Electrician exam or 701_WY. The examination is listed with 100 multiple-choice questions and a 5-hour time limit. Candidates should prepare for a timed, code-driven exam that requires both knowledge and efficient reference use.
-
-The content outline for the Wyoming Master Electrician exam includes General Knowledge and Plan Reading, Services and Service Equipment, Feeders, Branch Circuits and Conductors, Wiring Methods and Materials, Equipment and Devices, Control Devices, Motors and Generators, and Special Occupancies, Equipment, and Conditions. These areas show why a balanced study routine matters. Candidates need to prepare for broad electrical knowledge, code navigation, calculation work, practical installation concepts, and master-level judgment.
-
-Wyoming master electrician candidates should also prepare for questions based on trade knowledge and general industry practices. The exam is not only a page-turning exercise. Candidates may need to identify what a question is asking, choose the correct code topic, apply the proper calculation method, understand equipment requirements, read service and branch circuit questions carefully, and avoid time traps. The strongest exam preparation routines combine reference practice, calculation work, trade review, and repeated question practice.
-
-This Super Combo supports that preparation by combining broad trade review, dedicated calculation practice, NEC navigation, and flash card repetition. The Wyoming Master Electrician Study Guide helps organize the electrical topics. The Electrician Calculations Study Guide supports math-based preparation. The NEC 2026 paperback with tabs helps build reference familiarity during study, and the Master Electrician Flash Cards reinforce key material through repetition.
-
-## Open Book Test
-
-The Wyoming Master Electrician examination is an open book examination. Open book testing does not make the exam easy. It means candidates must know how to use approved references efficiently, read code language carefully, understand table notes and exceptions, and apply requirements under exam pressure.
-
-The Wyoming 701 Master Electrician exam reference list includes the National Electrical Code and Ugly’s Electrical References. Code questions are tied to the code edition identified for the exam, while non-code reference answers may allow later editions when available. Candidates should use the exam bulletin for the scheduled exam date when preparing final exam-room references, since allowed titles, editions, and reference rules can affect what may be used during testing.
-
-Open book electrical exams reward candidates who know their references before the test begins. Candidates who are unfamiliar with NEC organization may lose valuable time searching for definitions, article numbers, tables, exceptions, and calculation rules. A stronger approach is to study the NEC actively before exam day. Practice locating common topics, reading complete sections, reviewing table notes, comparing exceptions, and applying the rule to the exact question being asked.
-
-The National Electrical Code 2026 paperback with tabs included in this Super Combo supports open book preparation by helping candidates study the structure of the NEC. Tabs help organize the code book and make it easier to move between major articles during study. Tabs are most useful when paired with repeated lookup exercises, practice questions, and calculation work. The goal is to build a mental map of the NEC so you can recognize where information is likely to be found and move through the book with more confidence.
-
-Because this Super Combo is based on the 2026 National Electrical Code, candidates can use it for updated NEC-based study. Final exam-room preparation should match the code edition and reference rules listed for the Wyoming exam date. Strong study habits remain important across code editions: learn the structure, practice article lookup, read complete sections, check table notes, and understand how code language applies to the question.
-
-## Licensing Steps
-
-A practical Wyoming licensing path begins by confirming that the Master Electrician license is the correct credential for the candidate’s goal. The master electrician license is the higher-level individual electrician license and is commonly connected with supervision, advanced trade knowledge, and contractor support responsibilities. Candidates who plan to move beyond journeyman-level work should understand the master electrician credential and how it connects with Wyoming’s contractor licensing structure.
-
-The next step is reviewing Wyoming’s licensing-by-examination process through the Department of Fire Prevention and Electrical Safety. Candidates should prepare the required application materials, experience information, identification details, license history when applicable, and any other documentation required for the license category. Wyoming’s licensing system includes examination-based licenses and reciprocal licensing options for qualified journeyman and master electricians.
-
-Wyoming law and licensing materials connect master electrician licensing with qualifying electrical experience and state examination requirements. Candidates pursuing master electrician status should organize employment history, journeyman license history, electrical work documentation, apprenticeship information when relevant, and supervision records before beginning the application process. Clear documentation helps the licensing process move more smoothly.
-
-After the candidate is ready for examination, the candidate follows the current process for the Wyoming 701 Master Electrician exam through the ICC Contractor/Trades program and Pearson VUE. The candidate should review the exam bulletin, approved reference list, registration instructions, testing center rules, identification requirements, calculator policy, and reference preparation rules before the test date.
-
-After passing the required examination and satisfying the remaining licensing requirements, the candidate completes the license issuance process through Wyoming’s electrical licensing authority. Candidates who plan to operate a business should also review Wyoming electrical contractor licensing requirements. A master electrician license is an individual credential, while an electrical contractor license applies to the business side of offering, contracting, or performing electrical work.
-
-## State Requirements
-
-Wyoming regulates electrical licensing through the Department of Fire Prevention and Electrical Safety under the State Fire Marshal’s Office. The state licenses master electricians, journeyman electricians, low voltage technicians, limited technicians, apprentices, electrical contractors, and related categories. Wyoming also provides reciprocal license pathways for qualified journeyman and master electricians from participating states.
-
-Wyoming law addresses the licensing of master electricians, journeyman electricians, low voltage technicians, limited technicians, temporary permits, reciprocal licenses, and the master electrician of record for electrical contractor licensing. A master electrician of record may be tied to only one electrical contractor, making the master electrician role important for contractor compliance and business operations.
-
-Master electrician candidates should understand both the examination and the responsibility connected with the credential. The master electrician license represents a higher level of electrical qualification, and candidates should be comfortable with code application, installation standards, safe work practices, calculations, plan reading, services, feeders, branch circuits, conductors, wiring methods, equipment, motors, generators, and special conditions.
-
-Wyoming also has license renewal and continuing education requirements for electrical license holders. Electricians should follow the current renewal instructions, continuing education requirements, and license maintenance process issued by the Department of Fire Prevention and Electrical Safety. Staying current supports safe electrical work and helps licensees remain aligned with state electrical requirements.
-
-This Super Combo supports the preparation side of Wyoming licensing with study guides, calculation practice, a tabbed NEC, and flash card review based on the 2026 National Electrical Code. Application approval, exam registration, license issuance, contractor licensing, reciprocal licensing, renewal, continuing education, and enforcement remain part of Wyoming’s electrical licensing process.
-
-## Reference Books
-
-- **2026 Wyoming Master Electrician Study Guide**
-A Wyoming-focused master electrician study guide designed to help organize preparation around NEC-based electrical topics, Wyoming licensing concepts, trade knowledge, calculations, and master-level review.
-- **2026 Electrician Calculations Study Guide**
-A calculation-focused study guide created to help strengthen electrical math practice, including load calculations, conductor sizing, branch circuit calculations, service and feeder calculations, box fill, raceway fill, motor calculations, transformer calculations, voltage drop, and related problem-solving skills.
-- **National Electrical Code 2026 Paperback with Tabs**
-The 2026 NEC paperback paired with tabs to support faster code navigation during study, article lookup practice, and stronger familiarity with the structure of the National Electrical Code.
-- **2026 Master Electrician Flash Cards**
-A quick-review study tool for reinforcing key terms, formulas, definitions, code concepts, calculation reminders, and electrical topics through repetition.
-
-## Test Information and Study Materials
-
-A strong Wyoming Master Electrician study plan should include NEC study, calculation practice, trade knowledge review, state licensing review, code navigation, recall practice, and timed question work. Electrical exams can cover a wide range of subjects, so candidates should avoid spending all study time on only one topic. A balanced routine helps build confidence across plan reading, services, service equipment, feeders, branch circuits, conductors, wiring methods, wiring materials, equipment, devices, control devices, motors, generators, special occupancies, special equipment, special conditions, and calculations.
-
-For NEC study, start by learning the structure of the code book. Review article organization, definitions, tables, notes, exceptions, and cross-references. Practice moving from a question to the correct article and reading the surrounding language carefully. Many electrical exam questions are missed because a candidate finds a related section but overlooks a condition, exception, table note, or specific wording.
-
-For Wyoming exam preparation, review the ICC 701_WY exam outline and focus on the largest content areas as part of the study schedule. Branch circuits and conductors, wiring methods and materials, services and service equipment, general knowledge and plan reading, and special occupancies, equipment, and conditions make up major portions of the exam. Smaller categories such as feeders, control devices, motors, generators, equipment, and devices should still be reviewed because every point matters on a timed exam.
-
-For calculations, write out each step. Electrical calculation mistakes often happen when a candidate skips a conversion, uses the wrong table, applies the wrong value, or confuses branch circuit, feeder, service, motor, transformer, raceway fill, box fill, voltage drop, or overcurrent protection requirements. The 2026 Electrician Calculations Study Guide gives candidates a dedicated way to practice these skills repeatedly.
-
-For open book preparation, use the NEC and allowed references actively during study. Practice locating sections, reading tables, and confirming answers in the reference material. Then practice some questions without immediately opening the book so you can build recognition. The stronger your recall becomes, the more time you can save during questions that require deeper lookup.
-
-## Test Information and Study Materials: more detail for the Wyoming Master Super Combo
-
-For flash card study, use short sessions throughout the week. Flash cards can help reinforce formulas, definitions, code concepts, calculation cues, and common electrical terminology. They are useful before work, during breaks, after a longer study block, or as final review. Flash cards should not replace full study sessions, but they help strengthen recall and recognition.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electrician candidates prepare with organized study guidance, trade-focused review, practice-oriented materials, reference navigation support during study, and confidence-building structure. Wyoming master electrician preparation can feel demanding because candidates may need to study NEC-based electrical topics, calculation work, state licensing requirements, plan reading, reference navigation, and broad trade knowledge across several major content areas.
-
-This Super Combo gives candidates several tools for building a stronger study routine. The 2026 Wyoming Master Electrician Study Guide supports organized review across Wyoming master electrician exam topics. The 2026 Electrician Calculations Study Guide provides focused practice for math and code-application questions. The National Electrical Code 2026 paperback with tabs helps candidates build code-book familiarity and lookup habits during study. The 2026 Master Electrician Flash Cards support repeated review of key terms, formulas, definitions, calculation concepts, and electrical topics.
-
-Pass Your Electrician Exam’s approach is practical and exam-focused. Students are encouraged to read questions carefully, identify the subject being tested, use references efficiently during study, work through calculations step by step, strengthen recall, and review missed questions until the reasoning becomes clearer. For open book exams, knowing where to look matters. For calculation questions, accuracy matters. For plan reading and trade knowledge, repeated practice matters. For Wyoming licensing preparation, understanding the state process matters.
-
-The goal is to help candidates feel more prepared, more organized, and more confident as they work toward their Wyoming Master Electrician licensing goals. The materials support preparation without guaranteeing exam results, licensing approval, or any specific outcome.
 
 ## Frequently asked questions
 

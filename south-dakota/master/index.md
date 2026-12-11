@@ -1,14 +1,14 @@
 ---
 title: South Dakota Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/south-dakota/master/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: How to get a South Dakota master electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[South Dakota](https://passyourmasterelectricianexam.com/south-dakota/) /Master
 
-Last updated December 9, 2026 6 min read
+Last updated December 10, 2026 6 min read
 
 # South Dakota master electrician license: requirements and exam
 
@@ -19,7 +19,7 @@ To become a master electrician in South Dakota, you apply through the South Dako
 - South Dakota identifies four years, totaling 8,000 hours, as a licensed apprentice electrician working under the employment and supervision of an electrical contractor before a candidate is ready to write the journeyman’s exam.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. South Dakota master electrician license at a glance

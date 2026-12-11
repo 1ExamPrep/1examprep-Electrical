@@ -1,14 +1,14 @@
 ---
 title: West Virginia Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/west-virginia/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: How to get an electrician license in West Virginia: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /West Virginia
 
-Last updated December 9, 2026 6 min read
+Last updated December 10, 2026 6 min read
 
 # West Virginia electrician license: journeyman and master
 
@@ -21,7 +21,7 @@ Electrician licenses in West Virginia are issued through the West Virginia State
 - West Virginia’s electrician licensing rule states that an applicant for a master electrician license must have two years of experience as a journeyman electrician in electrical work that demonstrates competence to perform all types of electrical work and instruct other electricians.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. West Virginia journeyman vs master electrician license

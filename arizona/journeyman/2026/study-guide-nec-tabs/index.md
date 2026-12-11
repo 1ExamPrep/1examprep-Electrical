@@ -1,7 +1,7 @@
 ---
 title: Arizona Journeyman Study Guide + NEC with Tabs (2026 NEC)
 url: https://passyourmasterelectricianexam.com/arizona/journeyman/2026/study-guide-nec-tabs/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: Prepare for Arizona electrical exam study with a practical printed combo built around code-based review, trade knowledge, and organized National Electrical.
 ---
@@ -28,7 +28,7 @@ The 2026 Arizona Journeyman Study Guide + NEC with Tabs prepares you for the Ari
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + NEC with Tabs
 
@@ -57,18 +57,6 @@ This product is a strong fit for electricians, apprentices, electrical workers, 
 - **Code Navigation Support:** The tabbed NEC helps candidates practice locating important articles, tables, and definitions during study sessions.
 - **Trade-Focused Review:** The study guide supports preparation across electrical topics commonly associated with journeyman-level and contractor-level electrical knowledge.
 
-## Exam Details
-
-The Arizona Registrar of Contractors licenses and regulates residential and commercial contractors in Arizona. For electrical contracting, Arizona uses license classifications rather than a single statewide individual journeyman electrician license. Electrical contractor classifications include residential electrical, commercial electrical, and dual electrical classifications. The appropriate classification depends on the type of electrical work being performed and the scope of the contracting business.
-
-The Arizona Registrar of Contractors has contracted with PSI to conduct its trade examination program. PSI provides trade examinations through computer examination centers in Arizona and in other areas of the United States, and Arizona applicants may also have remote proctored options for certain exams. The PSI Candidate Information Bulletin explains that applicants use the Arizona Registrar of Contractors license classification requirements to determine which examination or examinations apply to the classification they are seeking.
-
-Arizona contractor applicants may be required to complete the Arizona Statutes and Rules Exam and, depending on the classification, a trade-specific examination. For electrical classifications, applicants should confirm whether they are pursuing a residential electrical, commercial electrical, or dual electrical classification. Arizona applicants for CR-11 Electrical, C-11 Electrical, and R-11 Electrical classifications may have an option to use a NASCLA electrical examination in lieu of the AZ ROC trade examination, depending on the classification and current ROC requirements.
-
-The PSI Candidate Information Bulletin states that trade-specific content outlines identify the time limit, subject areas, number of items in each subject area, and references for the specific examination. Electrical candidates should always match their study materials to the classification and exam path they are taking. A candidate preparing for residential electrical work may have a different exam path from a candidate preparing for commercial or dual electrical contracting.
-
-This combo is based on the 2026 National Electrical Code and is intended to help candidates build electrical code familiarity using the 2026 NEC. The NEC is central to electrical exam study because many electrical questions require understanding of safe installation practices, wiring methods, grounding and bonding, overcurrent protection, conductor sizing, service requirements, and code-based calculations.
-
 ## Closed Book Test
 
 Arizona PSI examination security rules prohibit outside references and resources during the exam. The PSI Candidate Information Bulletin also lists reading material, notebooks, paper, electronic devices, and other personal items as prohibited items. Candidates are provided scratch paper and a pencil at the test center, and the bulletin states that candidates may use a basic, silent, nonprinting, nonprogrammable, nonscientific calculator in the examination center.
@@ -78,61 +66,6 @@ A closed book exam places greater importance on preparation before test day. Can
 The tabbed 2026 NEC in this combo helps during preparation by making study sessions more organized. Candidates can use the tabs to move between important sections, return to key tables, and practice identifying where code rules are located. The goal is not to memorize every sentence of the NEC. The goal is to understand the structure, know the common subject areas, and become comfortable applying code-based thinking to electrical questions.
 
 Closed book preparation should include repeated review, self-testing, calculation practice, and careful study of missed questions. When you miss a question, return to the related NEC section during study and identify why the correct answer applies. That habit builds deeper understanding and helps reduce confusion when similar topics appear in a different format.
-
-## Licensing Steps
-
-The Arizona contractor licensing process begins by choosing the correct license classification. Electrical applicants should determine whether the work falls under residential electrical, commercial electrical, or dual electrical contracting. The classification matters because it affects the scope of work and the examination requirements for the qualifying party.
-
-After choosing the classification, applicants review the Arizona Registrar of Contractors license classification requirements to determine the required exams. New license applicants who were not recently listed as a qualifying party on another Arizona contractor license may be required to complete the Arizona Statutes and Rules Exam. Depending on the electrical classification, the qualifying party may also need to pass a trade-specific exam or submit an accepted exam waiver or NASCLA result where allowed.
-
-The PSI Candidate Information Bulletin states that exam requirements must be completed by the person who will act as the qualifying party. Once the required exams are completed, the applicant submits the completed license application and original score report to the Arizona Registrar of Contractors for processing within the required period stated by the testing bulletin.
-
-The Arizona Registrar of Contractors license checklist also identifies additional application items, including forming the legal entity when applicable, choosing the classification, passing exams or obtaining an approved waiver, submitting background checks for required persons, providing government-issued identification, completing the required bond, paying fees, and completing the license application through the ROC process.
-
-Electrical candidates should keep their documentation organized throughout the process. Exam scores, qualifying party information, business entity records, background check materials, bond documents, identification, and application forms should be prepared carefully. Missing or incorrect information can delay application review.
-
-## State Requirements
-
-Arizona regulates electrical contracting through the Arizona Registrar of Contractors. The ROC issues separate licenses for commercial and residential work, as well as dual licenses that cover both commercial and residential work for the applicable trade. This classification system is important because a contractor must hold the proper license classification for the work being offered or performed.
-
-For electrical work, Arizona classifications include residential electrical, commercial electrical, and dual electrical classifications. Residential electrical work is connected to residential structures and residential property. Commercial electrical work applies to commercial electrical contracting within the scope of the classification. A dual classification can cover both residential and commercial work when properly issued.
-
-The qualifying party is a key part of Arizona contractor licensing. The qualifying party is the person responsible for demonstrating the knowledge and experience needed for the classification. The PSI Candidate Information Bulletin explains that examination requirements must be completed by the person who will act as the qualifying party. This makes electrical exam preparation especially important for individuals who will qualify the license.
-
-Arizona does not use the same statewide individual journeyman electrician licensing structure used by some other states. Local jurisdictions, employers, apprenticeship programs, and contractor businesses may still use journeyman-level standards, experience expectations, and trade competency requirements. For that reason, a study guide labeled for Arizona journeyman electrician preparation can still be useful for electrical workers who want to strengthen code knowledge and prepare for electrical exams tied to contractor licensing or local expectations.
-
-Candidates should confirm the exact classification, application path, and exam requirement before scheduling. Electrical licensing details can vary depending on whether the applicant is pursuing R-11, C-11, CR-11, a NASCLA path, an exam waiver, or another approved route. The best preparation begins with knowing the correct exam target and using study materials that match the code cycle and electrical scope being tested.
-
-## Reference Books
-
-- **2026 Arizona Journeyman Electrician Study Guide**
-A state-focused study guide designed to help candidates review electrical concepts, journeyman-level trade knowledge, code application, and exam preparation topics based on the 2026 NEC cycle reflected in this product.
-- **National Electrical Code 2026 Paperback with Tabs**
-The 2026 edition of NFPA 70, the National Electrical Code, in paperback format with tabs. This reference supports NEC study, code navigation practice, and review of electrical installation requirements.
-
-## Test Information and Study Materials
-
-Electrical exam preparation should include both trade knowledge and code-based study. Candidates should review electrical theory, general electrical knowledge, service equipment, feeders, branch circuits, grounding and bonding, conductors and cables, raceways and boxes, overcurrent protection, motors, transformers, special occupancies, special equipment, and electrical calculations.
-
-The NEC is organized by subject area, and candidates should become familiar with that structure. Article 100 definitions help clarify important terms. General installation and wiring rules help support safe electrical work. Conductors, wiring methods, grounding and bonding, equipment requirements, special occupancies, special equipment, communication systems, tables, and annex material all play a role in code-based learning.
-
-When using this combo, begin with a topic in the study guide and then locate the related section in the 2026 NEC. Use the tabs to reinforce the structure of the code book. Repeated lookup during study helps you remember where information is located and how the NEC uses technical language. This type of practice is useful even for closed book exams because it strengthens your understanding of how electrical rules are organized and applied.
-
-For calculation practice, write out each step. Electrical calculation mistakes often happen because the candidate misses a word in the question, chooses the wrong table, overlooks a correction factor, or fails to identify whether the question is asking for a minimum, maximum, ampacity, rating, size, or load. A written process helps you find mistakes and build accuracy.
-
-Study sessions should also include practice with missed questions. Do not simply memorize the answer. Review the concept, locate the relevant code section, and understand why the correct answer is correct. This approach helps prepare for questions that test the same concept in a different way.
-
-Because Arizona electrical contractor exams may involve specific classifications and exam paths, candidates should align preparation with the classification they are pursuing. The study guide and NEC combo supports broad electrical code review, but candidates should also know whether they are preparing for a residential, commercial, dual, or NASCLA electrical examination path.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electrical candidates prepare with organized study guidance, trade-focused review, and practical materials designed for licensing and exam preparation. This Arizona journeyman electrician study guide and NEC combo gives candidates a structured way to review electrical knowledge while building familiarity with the National Electrical Code.
-
-Our preparation approach focuses on realistic study habits. Electrical candidates need to understand the trade, recognize how exam questions are written, and become comfortable applying code-based thinking. This combo supports that process by pairing a focused Arizona electrical study guide with the National Electrical Code 2026 Paperback with Tabs.
-
-The tabbed NEC helps make study time more efficient. Candidates can return to common code areas, organize review sessions, and practice moving through the code book with purpose. That kind of repetition helps reduce stress and builds confidence before test day.
-
-Pass Your Electrician Exam does not guarantee passing scores, license approval, employment outcomes, or state approval. What this package provides is a practical study foundation: organized materials, electrical trade review, code navigation practice, and a preparation structure that helps candidates make better use of their study time.
 
 ## Frequently asked questions
 

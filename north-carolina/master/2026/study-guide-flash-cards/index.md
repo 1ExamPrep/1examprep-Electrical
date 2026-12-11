@@ -1,7 +1,7 @@
 ---
 title: North Carolina Master Study Guide + Flash Cards (2026 NEC)
 url: https://passyourmasterelectricianexam.com/north-carolina/master/2026/study-guide-flash-cards/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: The 2026 North Carolina Master Electrician Exam Prep and Study Guide + Flash Card Combo is designed for electricians preparing for North Carolina.
 ---
@@ -28,7 +28,7 @@ The 2026 North Carolina Master Study Guide + Flash Cards prepares you for the No
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + Flash Cards
 
@@ -62,107 +62,12 @@ The North Carolina Master Study Guide + Flash Cards supports advanced North Caro
 - **Practice-Based Study Structure:** A preparation format that helps you identify weak areas, review missed topics, and improve through repetition.
 - **2026 NEC-Based Review:** Study support built around the 2026 National Electrical Code foundation stated in this product title.
 
-## Exam Details
-
-The North Carolina electrical contractor examinations are administered through PSI for the North Carolina State Board of Examiners of Electrical Contractors. Candidates must apply to the Board, submit the required examination application materials, and receive a Notice of Approval before scheduling the examination through PSI.
-
-The Limited, Intermediate, and Unlimited electrical contracting examinations each contain **100 multiple-choice questions** and allow a maximum of **6 hours** for completion. These classifications are the primary electrical contractor license classifications used by North Carolina for general electrical contracting work.
-
-The examinations test technical and practical knowledge needed for safe and proper electrical work. Exam content includes appropriate provisions of the National Electrical Code as incorporated in the North Carolina State Building Code, analysis of electrical plans and specifications, estimating electrical installations, fundamentals of electrical work and equipment installation, permit and inspection requirements, business practices, and North Carolina statutes and rules applicable to electrical contracting.
-
-North Carolina’s Special Restricted electrical classifications use different exam lengths and scopes. Most Special Restricted examinations contain 40 multiple-choice questions and allow 3 hours. The Fire Alarm/Low Voltage examination contains 50 multiple-choice questions and allows 3 hours. The Swimming Pool Bonding examination contains 25 questions and allows 1 hour. Candidates should prepare for the classification that matches the work they plan to perform.
-
-For candidates using this product for master-level study, the Unlimited electrical contractor classification is the broadest North Carolina electrical contractor classification. The Unlimited license allows the licensee to engage in electrical contracting projects without a project-value limitation. Limited and Intermediate licenses have more restricted scopes and project-value limitations.
-
-This product title states that the study package is based on the 2026 National Electrical Code. Candidates should use the code edition required by the North Carolina State Board of Examiners of Electrical Contractors and PSI for the scheduled exam while using this combo for structured review, practice exams, final exams, flash card reinforcement, and NEC-focused preparation.
-
-## Open Book Test
-
-The North Carolina electrical contractor examinations are **open book tests**. Candidates are responsible for bringing their own approved reference materials to the examination center. The approved exam-room references include the National Electrical Code and, for applicable classifications, the National Fire Alarm Code.
-
-Reference materials must be bound. Loose-leaf references are not allowed. Approved reference materials may be highlighted, underlined, and annotated before the examination session. Notes on the pages of the reference materials are allowed when prepared according to exam rules. Candidates may not write in references during the examination session.
-
-Permanent tabs are allowed. Temporary tabs such as Post-it notes or stapled tabs are not allowed and must be removed before the exam begins. Divider tabs are not allowed. Candidates may not bring additional papers, whether loose or attached, inside approved references. Calculators, scratch paper, and pencils are provided at the test center.
-
-Open-book testing still requires serious preparation. The exam is not simply about bringing a code book into the room. Candidates need to know how the NEC is organized, how to identify the subject being tested, how to locate the correct Article or table quickly, and how to apply the rule accurately within the time allowed.
-
-This combo supports open-book preparation by combining practice exams, full final exams, and flash card review. The practice exams help you recognize the topic being tested. The final exams help you work through longer exam-style sessions. The flash cards help strengthen recall so you do not have to search for every basic concept during the test.
-
-## Licensing Steps
-
-1. **Confirm the North Carolina license classification.** Choose the classification that matches your intended electrical contracting scope, such as Limited, Intermediate, Unlimited, or a Special Restricted classification.
-2. **Review Board requirements.** North Carolina electrical contractor licensing is handled by the North Carolina State Board of Examiners of Electrical Contractors.
-3. **Complete the examination application.** Candidates submit the examination application packet to the Board with the required fee and supporting documents.
-4. **Receive Board approval.** Approved candidates receive a Notice of Approval from the Board and then receive eligibility information from PSI.
-5. **Schedule the examination through PSI.** Candidates must schedule and take the exam within the authorization period listed by the Board.
-6. **Prepare for the examination.** Use the study guide, flash cards, 12 practice exams, 2 full final exams, NEC review, fire alarm review when applicable, and North Carolina rules review to build test readiness.
-7. **Take and pass the required exam.** Candidates must pass the qualifying examination for the classification they are seeking.
-8. **Complete the license application.** After passing the exam, candidates must complete a license application to obtain and activate the license.
-9. **Maintain the license.** Licensees must follow North Carolina renewal, continuing education, supervision, and compliance requirements.
-
-This product supports the exam preparation stage. It does not replace the North Carolina Board application process, PSI scheduling process, documentation requirements, license application, licensing approval, or state-issued license.
-
-## State Requirements
-
-North Carolina electrical contractor licensing is regulated by the North Carolina State Board of Examiners of Electrical Contractors. The Board examines applicants, certifies qualified individuals, issues electrical contracting licenses, administers rules, and disciplines licensees when required to protect the life, health, and property of the public.
-
-North Carolina defines a qualified individual as a person who is qualified in a specific license classification as a result of passing the qualifying examination required for that classification and being certified by the Board. A listed qualified individual is a qualified individual whose name is listed on a license issued by the Board and who has the duty and authority to supervise and direct electrical contracting performed under that license.
-
-Electrical contracting in North Carolina includes engaging or offering to engage in the business of installing, maintaining, altering, or repairing electrical work, wiring, devices, appliances, or equipment. A person, partnership, firm, or corporation may not engage or offer to engage in electrical contracting in North Carolina without receiving a license in the applicable classification from the Board.
-
-The Unlimited license allows the licensee to engage in any electrical contracting project regardless of value. The Intermediate and Limited classifications have more restricted scopes and project-value limitations. North Carolina also offers Special Restricted classifications for limited phases of electrical contracting work.
-
-After passing the qualifying examination, an applicant must complete the licensing process to obtain and activate the license. License applicants must submit the required application, license fee, and information for at least one person to serve as the listed qualified individual for the license. Licensees must also follow Board rules for supervision, license status, renewal, continuing education, and lawful electrical contracting practice.
-
-## Reference Books
-
-- **National Electrical Code**
-The National Electrical Code is the primary electrical code reference for wiring and protection, services, feeders, branch circuits, grounding and bonding, overcurrent protection, wiring methods, conductors, raceways, boxes, equipment, special occupancies, calculations, and related electrical installation requirements.
-- **National Fire Alarm Code**
-This reference supports fire alarm and low-voltage system questions for applicable North Carolina electrical contractor classifications.
-- **Electrical Contractors Licensing Law, General Statutes Chapter 87, Article 4**
-This North Carolina law reference supports licensing, qualified individual duties, electrical contracting requirements, penalties, reciprocity, and Board authority topics.
-- **North Carolina Administrative Code, Title 21, Chapter 18B**
-This reference supports Board rules, license classifications, supervision requirements, license applications, exemptions, renewals, and compliance topics.
-- **NASCLA Contractors’ Guide to Business, Law, and Project Management: North Carolina Electrical Edition**
-This reference supports business practices, project management, licensing responsibilities, estimating, contracts, financial management, risk management, safety, and North Carolina electrical contractor business topics.
-
 ## Exam Room Approved Books
 
 - **National Electrical Code**
 Allowed in the examination room as an approved reference. Candidates must bring their own approved copy and use the code edition required for the scheduled exam.
 - **National Fire Alarm Code**
 Allowed in the examination room for Limited, Intermediate, Unlimited, Single Family Detached Residential Dwelling, and Fire Alarm/Low Voltage classifications when required by the examination rules.
-
-## Test Information and Study Materials
-
-North Carolina electrical contractor exam preparation should include technical NEC review, plan-reading awareness, estimating, fire alarm review when applicable, and North Carolina business and licensing knowledge. Candidates should study services, feeders, branch circuits, grounding and bonding, overcurrent protection, wiring methods, conductor sizing, raceways, boxes, equipment, motors, transformers, special equipment, special occupancies, fire alarm systems, and electrical calculations.
-
-Because the exam is open book, candidates should practice using references efficiently. The NEC is large, and simply owning the book is not enough. You need to know how Articles are organized, how definitions are used, how tables apply, how exceptions are written, and how to decide which section controls the answer. Open-book exams reward candidates who combine reference familiarity with strong electrical understanding.
-
-North Carolina also includes closed-book questions from state-law and business-related references. That means candidates should not rely only on open-book code navigation. Study should also include business practices, permit and inspection requirements, North Carolina statutes and rules, qualified individual responsibilities, licensing requirements, and electrical contractor compliance topics.
-
-Electrical calculations deserve focused attention. Candidates should practice conductor sizing, service and feeder calculations, dwelling calculations, box fill, conduit fill, voltage drop concepts, motor calculations, overcurrent protection relationships, grounding and bonding calculations, and plan-based estimating concepts. Calculation questions require careful reading and step-by-step accuracy.
-
-The 12 practice exams in this combo are designed to help you build familiarity with exam-style questions over time. After each practice exam, review missed questions carefully. Missed questions show where your next study session should focus. If you miss a grounding question, return to grounding and bonding review. If you miss a services question, review service equipment and service conductor rules. If you miss a business-rule question, return to North Carolina licensing and compliance material.
-
-The 2 full final exams are best used after completing a broader review of the study guide and flash cards. Treat each final exam as a readiness checkpoint. Work through the questions in a focused setting, monitor your pacing, and review the results afterward. This helps identify whether you are ready for longer testing conditions and where final review time should go.
-
-## Test Information and Study Materials: more detail for the North Carolina Master Study Guide + Flash Cards
-
-The flash cards support active recall, which is valuable even for open-book testing. Strong recall helps you save time and avoid unnecessary searching. Flash cards can help reinforce definitions, formulas, Article topics, electrical theory concepts, calculation methods, fire alarm terms, North Carolina licensing terms, and exam vocabulary.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electricians prepare with organized study guidance, trade-focused review, practice-oriented materials, reference navigation support, and confidence-building structure. This combo is designed to give North Carolina electrical contractor candidates a clearer path through exam preparation instead of relying on random review or last-minute cramming.
-
-The study guide helps organize your preparation around important electrical exam topics. The practice exams help you test your knowledge repeatedly and identify weak areas. The full final exams give you a larger checkpoint for pacing and readiness. The flash cards support active recall, which helps you review efficiently between longer study sessions.
-
-For open-book exams, Pass Your Electrician Exam’s structured approach helps candidates become more comfortable moving through code-based questions. You can practice identifying the topic, locating the right reference area, applying the rule, and managing time. These are important skills for electricians preparing for exams that include NEC content, fire alarm content, North Carolina rules, business practices, calculations, and practical trade knowledge.
-
-Many electricians have years of field experience but still need structured exam preparation. The test requires careful reading, accurate interpretation, code familiarity, calculation accuracy, reference navigation, and the ability to recognize how a question is being asked. Pass Your Electrician Exam supports that transition by helping you practice in a format that reflects the demands of electrical contractor exam preparation.
-
-No exam prep product can guarantee a passing score, licensing approval, or state acceptance, but structured preparation can help you use your study time more effectively. With repeated practice, targeted review, flash card reinforcement, and final exam-style preparation, this combo helps you approach North Carolina master-level electrical contractor preparation with a stronger plan.
 
 ## Frequently asked questions
 

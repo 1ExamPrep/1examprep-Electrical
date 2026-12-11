@@ -1,7 +1,7 @@
 ---
 title: South Dakota Journeyman Study Guide + Flash Cards (2026 NEC)
 url: https://passyourmasterelectricianexam.com/south-dakota/journeyman/2026/study-guide-flash-cards/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: 2026 South Dakota Journeyman Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams + 2 Full Final Exams: Trusted by 50k Electricians.
 ---
@@ -28,7 +28,7 @@ The 2026 South Dakota Journeyman Study Guide + Flash Cards prepares you for the 
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + Flash Cards
 
@@ -57,103 +57,6 @@ The 2026 South Dakota Journeyman Electrician Exam Prep and Study Guide + Flash C
 - **Journeyman Electrician Flash Cards & Cram Sheet:** Flash cards for active recall, quick review, and daily study of electrical terms, calculations, code concepts, safety rules, and trade knowledge.
 - **Combo Study Format:** Study guide review, practice questions, full final exams, and flash card repetition in one preparation package.
 - **Trusted by 50k Electricians:** A practical study option for electrical professionals who want organized, trade-focused preparation.
-
-## Exam Details
-
-South Dakota electrician licensing is handled through the South Dakota Electrical Commission, which is part of the South Dakota Department of Labor and Regulation. The Commission administers state laws and regulations concerning electrical wiring, inspects wiring installations, investigates electrical wiring complaints, and licenses electricians within the state.
-
-South Dakota has statewide electrical licensing. The licensing structure includes apprentice electricians, journeyman electricians, electrical contractors, Class B electricians, and other electrical classifications. This product is focused on South Dakota journeyman electrician exam preparation and journeyman-level electrical study.
-
-South Dakota electrical exams are based on the 2023 National Electrical Code. The South Dakota Electrical Commission states that starting December 2, 2024, all tests are on the 2023 NEC code. Candidates must meet the requirements for the license selected, submit the appropriate application with the required application fee, and receive examination eligibility before testing.
-
-The South Dakota Journeyman Electrician exam is commonly listed as 80 questions with 4 hours allowed. The passing score is 70%. The exam is open book and should be prepared for as an NEC-based electrical licensing exam that tests both code knowledge and practical electrical understanding.
-
-Students preparing for the South Dakota Journeyman Electrician exam should study general electrical knowledge, services, feeders, branch circuits, grounding and bonding, overcurrent protection, conductors and cables, raceways and boxes, wiring methods and materials, motors, controls, equipment for general use, special occupancies, special equipment, communication systems, calculations, electrical theory, safety, and the structure of the 2023 National Electrical Code.
-
-This combo supports South Dakota journeyman electrician preparation by giving students study guide review, repeated practice exams, full final exams, and flash card review. Students can use the practice exams to build exam familiarity, the final exams to complete longer review sessions, and the flash cards to reinforce theory, calculations, code concepts, and trade terminology between longer study blocks.
-
-## Open Book Test
-
-The South Dakota Journeyman Electrician exam is an open-book examination. Open book does not mean easy. Candidates still need to understand electrical concepts, recognize how questions are written, locate information quickly, apply code rules correctly, and manage time. A student who depends only on searching through references for every answer can lose valuable time during the exam.
-
-Open-book electrical exams reward reference familiarity. Students should practice using the National Electrical Code table of contents, index, article structure, definitions, tables, exceptions, notes, and common code sections before exam day. Students should also practice calculations repeatedly so conductor sizing, load relationships, grounding and bonding rules, motor requirements, box fill, raceway fill, voltage drop concepts, and overcurrent protection requirements become easier to recognize.
-
-South Dakota exam preparation should be tied to the 2023 National Electrical Code. Candidates should become comfortable moving through Articles 90, 100, 110, 200, 210, 215, 220, 225, 230, 240, 250, 300, 310, 314, 320 through 399, 400, 408, 422, 430, 440, 445, 450, 500 through 590, 600, 645, 680, 690, 700, 705, 725, 760, 800, and other areas that commonly appear in journeyman-level electrical review.
-
-Reference rules may vary by the testing provider and current Commission instructions. Approved references may be allowed with limited preparation such as highlighting or tabs, but candidates should follow the current testing rules for book condition, notes, tabs, loose papers, copied materials, calculators, and exam-room conduct. Practice exams, study guides, removable notes, and unauthorized materials should be used before test day and should not be treated as exam-room references.
-
-A strong open-book strategy includes learning where major NEC topics are located before the exam. Students should practice identifying the correct article, checking definitions first, reading table notes carefully, reviewing exceptions, and confirming whether the question asks for a minimum, maximum, permitted condition, prohibited condition, or calculation result. Flash cards help students recall key concepts faster, while practice exams help build the habit of reading questions carefully and choosing the correct reference path.
-
-## Licensing Steps
-
-South Dakota journeyman electrician licensing begins with apprentice registration and supervised electrical work. A candidate must complete qualifying experience as a licensed apprentice electrician while working under the employment and supervision of an electrical contractor. The South Dakota Electrical Commission identifies four years of apprentice work, for a total of 8,000 hours, as the experience needed before a candidate is ready to write the journeyman examination.
-
-A typical South Dakota journeyman path includes registering as an apprentice electrician, gaining supervised on-the-job electrical experience, completing the required apprentice period, documenting work under a licensed electrical contractor, submitting the journeyman examination application, paying the required application fee, receiving exam eligibility, passing the journeyman examination, and completing the remaining licensing steps through the Commission.
-
-Students should keep accurate records during apprenticeship. Helpful records include apprentice registration information, employer names, dates of employment, supervised work hours, work categories, contractor supervision, classroom or apprenticeship training records, application materials, exam notices, and license documents. Accurate records make the application process easier when the candidate is ready to apply for the journeyman examination.
-
-After becoming a licensed journeyman electrician, a person who wants to move toward South Dakota electrical contractor licensing must complete additional qualifying work. South Dakota identifies two years as a licensed journeyman, with 4,000 hours of additional work under the employment and supervision of a contractor, including at least 2,000 hours of commercial work, before writing the electrical contractor examination.
-
-This study guide and flash card combo supports the exam-preparation stage of the licensing process. Students can use it while completing apprenticeship work, while documenting experience, before submitting the journeyman application, after receiving examination approval, or during final review before the scheduled exam date.
-
-## State Requirements
-
-South Dakota has statewide electrician licensing through the South Dakota Electrical Commission. The Commission licenses electricians and administers state rules connected to electrical wiring. This product is focused on the South Dakota journeyman electrician license and the electrical knowledge needed for journeyman-level exam preparation.
-
-For the South Dakota journeyman electrician path, candidates must complete four years, totaling 8,000 hours, as a licensed apprentice electrician working under the employment and supervision of an electrical contractor. Candidates must then apply to the Commission and meet the examination requirements for the license selected.
-
-South Dakota candidates should also prepare for the 2023 National Electrical Code because the Commission states that all tests are based on the 2023 NEC beginning December 2, 2024. Students should make sure their study routine, practice questions, code book, and reference navigation are aligned with the 2023 NEC.
-
-Important items to confirm during the licensing process include apprentice registration, qualifying supervised work experience, application form, application fee, exam eligibility, exam scheduling instructions, approved reference rules, license issuance requirements, renewal requirements, and any current Commission rule changes that apply to the license classification being pursued.
-
-This combo is an exam-prep product and does not replace the South Dakota application process, Commission qualification review, apprentice registration requirements, experience documentation, exam scheduling, license issuance, renewal rules, or electrical contractor licensing requirements. It is designed to help students prepare for the electrical knowledge portion of the journeyman licensing process through organized study, practice exams, final exams, and flash card review.
-
-## Reference Books
-
-- **NFPA 70 - National Electrical Code, 2023 Edition**
-The National Electrical Code is the primary electrical code reference for South Dakota journeyman electrician exam preparation. South Dakota electrical exams are based on the 2023 NEC.
-- **Ugly’s Electrical References**
-A compact electrical reference commonly used for formulas, tables, conversions, symbols, definitions, and quick electrical information during electrical exam preparation.
-- **South Dakota Electrical Commission Licensing Materials**
-State licensing materials help candidates understand application steps, exam eligibility, apprentice experience requirements, license classifications, and South Dakota electrical licensing procedures.
-- **Electrical Theory and Calculation Study Materials**
-Electrical theory, formulas, load calculations, conductor sizing, grounding and bonding concepts, motor calculations, and general trade math are important for journeyman-level preparation.
-
-## Test Information and Study Materials
-
-The 2026 South Dakota Journeyman Electrician Exam Prep and Study Guide + Flash Card Combo is designed to help students prepare with structure. Instead of relying on one study method, this package combines a study guide, 12 practice exams, 2 full final exams, and flash cards for repeated review.
-
-**Study guide review** helps students organize the exam content into major subject areas. South Dakota journeyman candidates should prepare for NEC structure, definitions, general requirements, services, feeders, branch circuits, wiring methods, conductors, cables, raceways, boxes, grounding and bonding, overcurrent protection, motors, controls, equipment, special occupancies, special equipment, communication systems, calculations, electrical theory, and safety.
-
-**Practice exams** help students become more comfortable with exam-style questions. The 12 practice exams in this combo give students repeated exposure to electrical topics and help identify weak areas. Missed questions should be reviewed carefully because each mistake can point to a knowledge gap, a calculation issue, a code-navigation problem, or a misunderstanding of the question wording.
-
-**Full final exams** help students practice longer review sessions. The 2 full final exams can be used after completing topic review and several practice exams. Students should take these final exams in a focused setting, track time, review missed answers, and return to weaker topics before test day.
-
-**Flash cards** support active recall. Journeyman electrician flash cards help students review definitions, calculations, electrical theory, wiring methods, conductors, materials, equipment, services, feeders, branch circuits, grounding and bonding, motors, controls, special occupancies, special equipment, communication systems, safety concepts, and code terminology in a faster format.
-
-**Electrical theory and calculations** should receive consistent attention. Students should review voltage, current, resistance, power, Ohm’s Law, Watt’s Law, series circuits, parallel circuits, load calculations, conductor sizing, motor calculations, transformer concepts, voltage drop concepts, and the basic math skills needed for electrical work.
-
-**Services, feeders, and branch circuits** are major areas of journeyman exam preparation. Students should understand how each system is defined, how conductors are selected, how overcurrent protection applies, and how grounding and bonding rules affect installation decisions.
-
-## Test Information and Study Materials: more detail for the South Dakota Journeyman Study Guide + Flash Cards
-
-**Wiring methods and materials** should receive steady review because these topics are central to journeyman-level electrical work. Students should study conductor types, raceway applications, cable assemblies, box rules, fittings, enclosures, installation conditions, and common NEC rules that affect field installations.
-
-**Grounding, bonding, and overcurrent protection** are key topics for both safety and exam performance. Students should review grounding electrode systems, equipment grounding conductors, bonding jumpers, effective ground-fault current paths, conductor protection, breaker and fuse concepts, and the relationship between code rules and safe installations.
-
-**Special occupancies, special equipment, and communication systems** should also be part of the study routine. These areas may not appear in daily work for every electrician, but they remain important in journeyman-level electrical study and can affect exam performance when included in the question set.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electrical students prepare with organized study tools built around practical exam preparation. This South Dakota Journeyman Electrician combo gives students a study guide, 12 practice exams, 2 full final exams, and flash cards so they can build a more complete and consistent review routine.
-
-Good exam preparation requires repetition and structure. Students need to review the material, practice questions, study missed answers, repeat difficult topics, and become comfortable using approved references under timed conditions. This combo supports that process by giving students several ways to study. The study guide helps organize the content. The practice exams help test understanding. The final exams help students practice longer review sessions. The flash cards help keep important information fresh through active recall.
-
-Pass Your Electrician Exam’s approach is trade-focused and realistic. The goal is to help students strengthen understanding, improve study organization, and build confidence through preparation. This product does not guarantee a passing score, license approval, contractor license approval, job placement, permit approval, or exam outcome. It gives candidates a structured study path to support the work they put into preparing for South Dakota journeyman electrician licensing.
-
-For working electricians and apprentices, flexible study matters. Flash cards can be reviewed before work, after work, during lunch, or in short evening sessions. Practice exams can be saved for longer study periods. Final exams can be used closer to the exam date to measure progress. This makes it easier to stay consistent without relying on last-minute cramming.
-
-Students who use the combo consistently can build a stronger preparation rhythm. Review the study guide, complete practice exams, mark weak areas, use flash cards daily, and return to difficult topics until they become more familiar. That kind of organized review helps turn South Dakota journeyman preparation into a manageable plan and supports stronger exam-day confidence.
 
 ## Frequently asked questions
 

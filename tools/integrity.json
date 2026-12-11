@@ -1,0 +1,66 @@
+{
+ "_comment": "Settings for tools/site_integrity.py, which build.py runs after every build. See the docstring at the top of that file.",
+ "siteUrl": "https://passyourmasterelectricianexam.com",
+ "brand": "Pass Your Electrician Exam",
+ "owner": "1 Exam Prep",
+ "ownerUrl": "https://1examprep.com",
+ "phone": "(877) 775-9400",
+ "phoneTel": "+18777759400",
+ "email": "sales@1examprep.com",
+ "tradeLabel": "journeyman and master electrician licensing exams",
+ "scope": "Pass Your Electrician Exam covers journeyman and master electrician licenses in all 50 states and DC, with a license guide for every state and level and study packages built on the current National Electrical Code.",
+ "quiz": "electrical",
+ "calculators": true,
+ "hub_up": 2,
+ "strip_product_sections": [
+  "^(exam details|open book test|licensing steps|state requirements|test information and study materials)(: more detail.*)?$",
+  "^how .* helps you reach your goal(: more detail.*)?$",
+  "^more on test information.*$",
+  "^reference books$"
+ ],
+ "strip_product_faq": [],
+ "page_rules": [
+  {
+   "path": "^[a-z-]+/(journeyman|master)/20\\d\\d$",
+   "strip": [
+    "^How it works$",
+    "^Every state\\. Both licenses\\.$",
+    "^What happens after you buy\\?$"
+   ]
+  }
+ ],
+ "borrow_rules": [
+  {
+   "path": "^[a-z-]+/(journeyman|master)/20\\d\\d$",
+   "from_up": 1,
+   "heading": "at a glance$",
+   "insert_before": "^Pick a package"
+  }
+ ],
+ "key_links": [
+  [
+   "Electrician license requirements by state",
+   "/electrician-license/"
+  ],
+  [
+   "Electrician exam calculations guide",
+   "/electrician-exam-calculations/"
+  ],
+  [
+   "NEC code book guide for the exam",
+   "/nec-code-book/"
+  ],
+  [
+   "How to pass the electrician exam",
+   "/how-to-pass-the-electrician-exam/"
+  ],
+  [
+   "Free electrical calculators",
+   "/electrical-calculators/"
+  ],
+  [
+   "Electrician exam FAQ",
+   "/faq/"
+  ]
+ ]
+}

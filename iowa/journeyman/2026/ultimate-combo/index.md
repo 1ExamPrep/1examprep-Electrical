@@ -1,7 +1,7 @@
 ---
 title: Iowa Journeyman Ultimate Combo (2026 NEC)
 url: https://passyourmasterelectricianexam.com/iowa/journeyman/2026/ultimate-combo/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: The 2026 Iowa Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo is built for candidates preparing for the Iowa journeyman electrician.
 ---
@@ -28,7 +28,7 @@ The 2026 Iowa Journeyman Ultimate Combo prepares you for the Iowa journeyman ele
 - 1 optional add-on can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Ultimate Combo
 
@@ -54,91 +54,6 @@ Journeyman electrician exam preparation requires more than reading code sections
 
 - **Included Book(s):** 2026 Iowa Journeyman Electrician Study Guide; 2026 Electrician Calculations Study Guide; National Electrical Code 2026 Paperback with Tabs; 2026 Journeyman Electrician Flash Cards; 2026 Journeyman Electrician Exam Questions and Study Guide - Online Test Success Kit.
 - **Course Access:** 1 year of course access.
-
-## Exam Details
-
-The Iowa journeyman electrician examination is part of the statewide licensing process through the Iowa Electrical Examining Board. The Board’s electrical examination program is administered through PSI Services LLC. Candidates must follow the current Iowa and PSI instructions for examination registration, scheduling, testing rules, and licensing steps.
-
-The Iowa journeyman electrician exam requires a passing score of 70%. The State of Iowa testing information states that passing the PSI exam with a score of 70% or higher can qualify a candidate for Iowa electrical license classifications such as Class A Master, Class A Journeyman, Residential Master, Residential Electrician, and certain Special Electrician licenses, depending on the license type and qualification pathway.
-
-Iowa journeyman candidates should prepare for an NEC-based examination that measures both electrical code knowledge and electrical theory. The exam may include questions involving general electrical knowledge, wiring and protection, wiring methods and materials, equipment for general use, special occupancies, special equipment, special conditions, and electrical calculations. Candidates should also be prepared to use the National Electrical Code as a technical reference and apply code rules under timed testing conditions.
-
-Exam fees, scheduling windows, reference rules, code editions, and candidate procedures are controlled by Iowa and PSI. Candidates should make sure they are registered for the correct exam classification and should review the current candidate information before test day.
-
-This Ultimate Combo is based on the 2026 National Electrical Code. Candidates should use it to build journeyman-level NEC knowledge, improve electrical calculation skills, and strengthen code-navigation habits. When scheduling the official exam, candidates should follow the code edition and reference rules listed for their exam appointment.
-
-## Open Book Test
-
-The Iowa electrical licensing exam program uses open-book testing for electrical exams. Candidates are expected to follow the approved reference rules issued by the testing provider and the state. Open book testing allows the use of approved references, but it still requires strong preparation and efficient code navigation.
-
-Open book does not mean the exam is easy. The National Electrical Code is a large technical reference, and candidates who are unfamiliar with its layout can lose time searching through the wrong sections. A prepared candidate should know how to identify the subject of the question, locate the correct article or table, understand the wording, and apply the rule correctly.
-
-The included National Electrical Code 2026 Paperback with Tabs is designed to help candidates practice code navigation before exam day. During study, candidates can use the tabbed NEC to become more familiar with definitions, general requirements, wiring and protection, wiring methods and materials, equipment for general use, special occupancies, special equipment, special conditions, communications systems, tables, and calculation-related provisions.
-
-Good open-book preparation includes timed lookup practice. Candidates should work through practice questions, identify the topic, find the likely NEC article or table, answer the question, and then review the reasoning. This process builds speed and confidence for code-based exam questions.
-
-Exam-room rules may control what references are allowed, how books may be tabbed, whether notes are permitted, and which code edition applies. The NEC included with this package is intended for study and code-navigation preparation. Candidates should follow the official exam instructions for the materials allowed during the actual Iowa examination.
-
-## Licensing Steps
-
-Iowa electrical licensing is handled through the statewide electrical licensing system under the Iowa Electrical Examining Board. Candidates applying for a new license may apply by examination, by apprentice program, or by proof of work experience, depending on the license type and qualification path.
-
-A typical Iowa journeyman electrician path includes completing qualifying supervised electrical work experience, completing an approved apprenticeship or accepted training pathway when applicable, gathering documentation, applying for the proper license classification, taking the required PSI examination if testing is required, receiving a passing score, and completing the remaining Iowa licensing requirements.
-
-Iowa recognizes Class A and Class B journeyman electrician licenses. A Class A journeyman electrician license is commonly associated with completion of an approved apprenticeship training program or another training and experience path accepted by the Board, along with meeting examination requirements. Class B journeyman electrician licensing is tied to specific experience-based pathways and state rules.
-
-Candidates should organize work history, apprenticeship records, classroom training records, employer documentation, identification, and any other materials required for the license application. The licensing application is reviewed by the state, and applicants may be contacted for payment or additional information after submission.
-
-## State Requirements
-
-Iowa issues statewide electrical licenses through the Iowa Electrical Examining Board. License classifications include journeyman electrician, master electrician, residential electrician, electrical contractor, and certain special electrical classifications. Candidates should apply for the classification that matches their experience, training, and career goal.
-
-Journeyman electrician candidates commonly need documented training and supervised work experience. Iowa’s testing sponsorship information identifies journeyman exam candidate requirements tied to completion of a U.S. Department of Labor apprenticeship program or another approved pathway. Candidates using work experience or equivalent training should be prepared to provide documentation that satisfies the Board’s requirements.
-
-The Iowa electrical licensing system is separate from simply passing an exam. Passing the required examination is an important step, but candidates must also satisfy the licensing requirements, complete the application process, and receive state approval. Candidates who plan to operate an electrical contracting business may need a separate electrical contractor license or business-related authorization in addition to an individual electrician license.
-
-Iowa candidates should also pay attention to code-cycle requirements. Electrical exams and state electrical codes may be tied to specific National Electrical Code editions. This Ultimate Combo is based on the 2026 National Electrical Code and is designed to support preparation for NEC-based journeyman electrician exam study.
-
-Because licensing requirements can depend on the specific license type and application pathway, candidates should keep records complete and accurate. Apprenticeship completion, supervised field experience, employer verification, classroom instruction, and past electrical credentials may all be important during the application review process.
-
-## Reference Books
-
-- **Included Book: 2026 Iowa Journeyman Electrician Study Guide**
-An Iowa-focused journeyman electrician exam preparation guide designed to help candidates review NEC-based topics, electrical trade knowledge, and exam-related concepts in an organized format.
-- **Included Book: 2026 Electrician Calculations Study Guide**
-A calculation-focused guide for reviewing electrical math, formulas, load calculations, conductor-related problems, power relationships, voltage drop concepts, and exam-style problem solving.
-- **Included Book: National Electrical Code 2026 Paperback with Tabs**
-A tabbed paperback edition of the 2026 National Electrical Code for study, reference navigation practice, and preparation for NEC-based journeyman electrician exam questions.
-- **Included Book: 2026 Journeyman Electrician Flash Cards**
-A quick-review study tool for reinforcing electrical definitions, formulas, code terms, safety concepts, and journeyman-level exam knowledge through repeated practice.
-- **Included Book: 2026 Journeyman Electrician Exam Questions and Study Guide - Online Test Success Kit**
-An online exam-preparation resource with journeyman electrician exam questions and study support based on the 2026 National Electrical Code.
-
-## Test Information and Study Materials
-
-Iowa journeyman electrician exam preparation should include both code-based and trade-based study. Candidates should be ready for questions involving general electrical knowledge, wiring and protection, wiring methods and materials, conductors, raceways, boxes, equipment for general use, special occupancies, special equipment, special conditions, services, feeders, branch circuits, grounding and bonding, overcurrent protection, motors, safety, and calculations.
-
-The 2026 Iowa Journeyman Electrician Study Guide helps candidates study in a more organized way. Instead of jumping randomly through the NEC, candidates can review journeyman-level topics in a structured format. This helps connect field experience to the wording, reasoning, and problem-solving style used on electrician licensing exams.
-
-The 2026 Electrician Calculations Study Guide gives extra attention to electrical math. Calculation questions may involve current, voltage, resistance, power, conductor sizing concepts, box fill, raceway fill, load calculations, motor calculations, transformer concepts, voltage drop, and other formula-based topics. Candidates should practice calculations regularly because speed and accuracy improve with repetition.
-
-The National Electrical Code 2026 Paperback with Tabs supports code-navigation practice. Candidates should use study time to learn NEC structure, article numbering, definitions, chapter organization, wiring method sections, service and feeder rules, branch circuit requirements, grounding and bonding provisions, conductor tables, motor rules, special occupancies, special equipment, special conditions, and Chapter 9 tables.
-
-The 2026 Journeyman Electrician Flash Cards are useful for short study sessions and repeated review. Flash cards help reinforce formulas, definitions, electrical terms, safety concepts, and code vocabulary. They are especially helpful for candidates balancing exam preparation with work, apprenticeship responsibilities, and family schedules.
-
-The 2026 Journeyman Electrician Exam Questions and Study Guide - Online Test Success Kit provides practice with exam-style questions. Practice questions help candidates identify weak areas, improve timing, and become more comfortable with the way electrical licensing questions are written. Missed questions should be used as study opportunities by reviewing the related topic and locating the applicable NEC section.
-
-## Test Information and Study Materials: more detail for the Iowa Journeyman Ultimate Combo
-
-A strong study routine should combine reading, NEC lookup practice, calculation drills, flash-card review, and timed online practice. This balanced approach helps candidates prepare for both knowledge-based questions and open-book code application questions.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electrician candidates prepare with organized study guidance, trade-focused review, practice-oriented preparation, reference navigation, and confidence-building study structure. For Iowa journeyman electrician candidates, that means having resources that support NEC knowledge, electrical calculations, timed question practice, and licensing application organization.
-
-This Ultimate Combo gives candidates several ways to study. The Iowa study guide supports topic-by-topic review. The calculations guide strengthens electrical math and problem solving. The tabbed NEC helps candidates practice code navigation. Flash cards reinforce important information through repetition. The online test success kit helps candidates work through exam-style questions and identify areas that need more review.
-
-Pass Your Electrician Exam does not guarantee a passing score, PSI exam acceptance, Iowa Board approval, license issuance, or employment qualification. This package is designed to help candidates study consistently, strengthen journeyman-level knowledge, improve NEC familiarity, practice electrical calculations, and approach the Iowa journeyman electrician exam process with a clearer plan.
 
 ## Frequently asked questions
 

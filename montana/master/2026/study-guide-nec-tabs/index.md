@@ -1,7 +1,7 @@
 ---
 title: Montana Master Study Guide + NEC with Tabs (2026 NEC)
 url: https://passyourmasterelectricianexam.com/montana/master/2026/study-guide-nec-tabs/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: The 2026 Montana Master Electrician Study Guide & National Electrical Code Combo with Tabs is designed for electricians preparing for Montana master-level.
 ---
@@ -28,7 +28,7 @@ The 2026 Montana Master Study Guide + NEC with Tabs prepares you for the Montana
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + NEC with Tabs
 
@@ -60,83 +60,6 @@ The Montana Master Study Guide + NEC with Tabs is a strong fit for Montana journ
 - **Helpful Tips to Pass the Test:** Practical study guidance for organizing preparation, improving question-reading habits, using references effectively during study, and building a consistent review routine.
 - **Montana Specific License Requirements for Electricians:** Licensing-focused content to help students understand Montana’s statewide electrical licensing structure and master electrician preparation path.
 - **National Electrical Code 2026 Paperback with Tabs:** A paperback edition of the 2026 NEC with tabs for faster article, chapter, table, and definition navigation during study.
-
-## Exam Details
-
-The Montana Master Electrician exam is administered through PSI after approval by the Montana State Electrical Board. Candidates must first apply through the Board and receive approval before registering for the examination. Approved applicants receive an admission letter and then follow PSI’s scheduling process to select an exam appointment.
-
-Montana law requires the master electrician examination to include at least **80 questions** designed to test the applicant’s knowledge and technical application skills. The required subject areas include the **National Electrical Code** and **board rules and applicable laws under Title 37**. Current Montana board information states that electrical examinations are based on the **2020 NEC**. This product is based on the **2026 NEC**, making it useful for updated code-cycle study, long-term code development, and reference-navigation practice. Candidates should use the NEC edition required by the Montana State Electrical Board for the actual examination they are scheduled to take.
-
-The Montana Master Electrician exam is commonly listed as an 80-question examination with a 4-hour time limit and a 75% passing score. Master-level study should cover National Electrical Code application, electrical theory, wiring and protection, wiring methods and materials, equipment for general use, special occupancies, special equipment, special conditions, communication systems, load calculations, printreading concepts, layout of electrical circuits, estimating concepts, and Montana electrical laws and rules.
-
-Students preparing with the **2026 Montana Master Electrician Study Guide & National Electrical Code Combo with Tabs** should build a study schedule around both code knowledge and exam technique. Strong preparation includes reviewing the study guide, working practice questions, locating the supporting NEC sections, practicing calculations, reviewing missed answers, and studying Montana laws and rules that apply to licensed electrical work.
-
-## Open Book Test
-
-The Montana Master Electrician exam is treated as an **open book test** using approved references. Candidates should follow the current Montana State Electrical Board and PSI instructions for allowed materials, NEC edition, tabs, highlighting, notes, and reference-book condition. Exam-day reference requirements can change when the state updates its adopted code cycle or testing bulletin.
-
-Open book electrical exams still require serious preparation. The NEC is a large technical code book, and candidates who have not practiced with it may lose time searching for basic sections. A strong candidate knows how to identify the subject of a question, move to the correct article, read the section carefully, check tables or exceptions, and apply the requirement under timed conditions.
-
-The included **National Electrical Code 2026 Paperback with Tabs** is especially useful for building those habits during study. Tabs can help students move quickly to major chapters, common articles, definitions, tables, special occupancies, special equipment, and calculation areas. Students should use the tabs during practice sessions so the structure of the NEC becomes familiar before exam day.
-
-Because Montana’s current board information identifies examinations as based on the 2020 NEC, candidates should match their exam-day references to the Board’s current requirements. This 2026 NEC combo is built for updated study and code-navigation practice, while the official exam reference edition is controlled by the Montana State Electrical Board and PSI.
-
-## Licensing Steps
-
-The Montana master electrician licensing path begins with meeting the Board’s qualification requirements. Montana law requires an applicant for a master electrician license to provide written evidence of one qualifying pathway. One pathway is graduation as an electrical engineer from an accredited college or university plus at least **2,000 hours** of legally obtained practical electrical experience. Another pathway is at least **8,000 hours** of legally obtained journeyman-level experience in planning, laying out, or supervising the installation and repair of wiring, apparatus, or equipment for electrical light, heat, and power.
-
-After meeting the qualifying experience or education pathway, the applicant submits the required application and fees to the Montana State Electrical Board. The Board reviews the application and determines whether the evidence submitted is sufficient to qualify the applicant to take the examination. If the application is approved, the Board notifies the applicant and authorizes exam registration.
-
-Once approved, the applicant schedules the examination through PSI. The candidate should review the admission letter, current exam instructions, identification requirements, testing center rules, allowed references, and current NEC edition before the scheduled appointment. On exam day, candidates must follow PSI check-in procedures and bring only the approved materials allowed for the Montana examination.
-
-After passing the examination, the applicant completes the licensing process required by the Board. Master electricians should also understand the relationship between individual licensure and electrical contractor licensing. Montana issues Electrical Contractor licenses, and an electrical contractor applicant must provide proof of compliance with workers’ compensation and unemployment laws and identify a full-time Montana licensed journeyman or master electrician responsible for all work done in Montana.
-
-After licensure, Montana electricians must follow renewal and continuing education requirements. Current board information identifies **16 hours** of Board-approved continuing education per renewal cycle, with a minimum of **8 hours** on code update. Licensees should keep their credentials current and follow the renewal instructions issued by the Montana State Electrical Board.
-
-## State Requirements
-
-Montana electrical licensing is regulated by the Montana State Electrical Board. The Board licenses residential electricians, journeyman electricians, master electricians, and electrical contractors. The state uses a formal application and examination process for electrical licensure, and only applicants approved by the Board may register for the exam.
-
-The Montana Master Electrician license is intended for applicants who meet the state’s advanced qualification requirements and pass the required examination. The examination must test knowledge of the National Electrical Code and applicable Montana board rules and laws. This makes the exam broader than simple code lookup because candidates must also understand the legal and regulatory framework for electrical work in Montana.
-
-Montana’s master electrician qualification pathways include either an accredited electrical engineering background with practical electrical experience or substantial journeyman-level experience in planning, laying out, or supervising electrical installations and repairs. Candidates should prepare their documentation carefully because the Board reviews the evidence before authorizing examination.
-
-Electrical contractors in Montana are licensed separately from individual electricians. A contractor applicant must meet contractor licensing requirements and identify a responsible full-time Montana licensed journeyman or master electrician for work performed in the state. This distinction matters for electricians who plan to move from individual licensure into business operations or contracting.
-
-This study guide and NEC combo supports Montana master electrician exam preparation and code study. Licensing approval, examination eligibility, contractor licensing, renewal, continuing education, and work authorization remain under the control of the Montana State Electrical Board and the state licensing process.
-
-## Reference Books
-
-- **2026 Montana Master Electrician Study Guide**
-A Montana-focused master electrician study guide designed to support organized review of NEC-based subjects, electrical theory, calculations, Montana laws and rules, practice exams, final exams, test tips, and exam-style preparation.
-- **National Electrical Code 2026 Paperback with Tabs**
-A tabbed paperback edition of the 2026 NEC used for updated code-cycle study, article navigation, table review, definitions, calculation practice, and preparation for NEC-based electrical examination topics.
-
-## Test Information and Study Materials
-
-Montana Master Electrician preparation should begin with the core areas identified for master-level electrical licensing: National Electrical Code application, board rules, applicable laws, technical electrical knowledge, and supervisory-level understanding. Students should review the NEC as a working reference, not just as a book to read from front to back.
-
-Wiring and protection should receive steady attention. Students should study branch circuits, feeders, services, overcurrent protection, grounding, bonding, conductor requirements, service disconnecting means, and load calculations. These topics are central to master-level electrical work and often require both code knowledge and calculation skill.
-
-Wiring methods and materials should include raceways, cables, boxes, cabinets, conduit bodies, pull boxes, junction boxes, conductor fill, support rules, wet-location requirements, underground installations, fittings, and Chapter 9 table use. Students should practice reading table notes and article-specific requirements because small details can change the correct answer.
-
-Equipment for general use should include switches, receptacles, luminaires, panelboards, appliances, motors, transformers, capacitors, fixed electric space-heating equipment, and related installation rules. Motors and controls should be reviewed with attention to conductor sizing, overload protection, short-circuit and ground-fault protection, disconnecting means, controllers, and control circuit concepts.
-
-Special occupancies, special equipment, special conditions, and communication systems should also be included in the study plan. These areas may include hazardous locations, health care facilities, assembly occupancies, mobile homes, recreational vehicles, swimming pools, emergency systems, fire alarms, information technology equipment, low-voltage systems, and communications circuits.
-
-Calculation practice is essential. Students should practice Ohm’s Law, Watt’s Law, series and parallel circuits, volt-amperes, service and feeder load calculations, conductor ampacity, adjustment and correction factors, conduit fill, box fill, motor calculations, transformer calculations, grounding electrode conductor sizing, and overcurrent protection sizing. Each calculation should be worked step by step so the student understands the process and not just the answer.
-
-The included **12 Open Book Practice Exams** help students apply what they study. Practice exams should be reviewed carefully after completion. Students should locate the supporting code section for missed questions, understand why the correct answer applies, and return to weak subjects before moving on. The **2 Complete Final Exams with Answers & Analysis** help students measure readiness and practice pacing closer to exam conditions.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electrical students prepare with organized study materials, trade-focused review, practice-oriented preparation, and code-navigation support. The **2026 Montana Master Electrician Study Guide & National Electrical Code Combo with Tabs** gives students a clear set of resources for reviewing master electrician topics and building familiarity with NEC-based exam preparation.
-
-Montana master electrician preparation requires structure because the exam covers code knowledge, laws and rules, technical application, and supervisory-level electrical understanding. The study guide helps students organize their review, while the tabbed NEC helps students practice locating the rules behind the material during study.
-
-Pass Your Electrician Exam encourages students to build confidence through repetition. That means reviewing one topic at a time, answering practice questions, finding the supporting NEC section, checking calculations, studying missed answers, and returning to weak areas until the material becomes more familiar. This approach supports stronger preparation without promising a passing score, licensing approval, or any specific exam outcome.
-
-The tabbed NEC included in this combo is especially useful as a study tool. Students can use it during preparation to learn the structure of the code, improve article lookup habits, and strengthen code-language understanding before exam day. The study guide helps direct the review, while the NEC helps students connect study topics to actual code language.
 
 ## Frequently asked questions
 

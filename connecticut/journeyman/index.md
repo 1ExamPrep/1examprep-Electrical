@@ -1,14 +1,14 @@
 ---
 title: Connecticut Journeyman Electrician License Requirements
 url: https://passyourmasterelectricianexam.com/connecticut/journeyman/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: How to get a Connecticut journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Connecticut](https://passyourmasterelectricianexam.com/connecticut/) /Journeyman
 
-Last updated December 9, 2026 6 min read
+Last updated December 10, 2026 6 min read
 
 # Connecticut journeyman electrician license: requirements and exam
 
@@ -21,7 +21,7 @@ To become a journeyman electrician in Connecticut, you apply through the Connect
 - The current Connecticut examination bulletin lists a 70% required passing score for the E-2 Unlimited Electrical Journeyperson examination.
 - Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Connecticut journeyman electrician license at a glance

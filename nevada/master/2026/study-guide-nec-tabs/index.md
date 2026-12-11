@@ -1,7 +1,7 @@
 ---
 title: Nevada Master Study Guide + NEC with Tabs (2026 NEC)
 url: https://passyourmasterelectricianexam.com/nevada/master/2026/study-guide-nec-tabs/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: The 2026 Nevada Master Electrician Study Guide & National Electrical Code Combo with Tabs is designed for electricians preparing for Nevada master-level.
 ---
@@ -28,7 +28,7 @@ The 2026 Nevada Master Study Guide + NEC with Tabs prepares you for the Nevada m
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + NEC with Tabs
 
@@ -59,59 +59,6 @@ The Nevada Master Study Guide + NEC with Tabs is a strong fit for Nevada electri
 - **Code Navigation Practice:** The tabbed NEC helps students practice locating definitions, services, feeders, branch circuits, grounding, bonding, wiring methods, equipment rules, special occupancies, and tables.
 - **Electrical Contractor and Master-Level Review:** The combo supports study in general electrical knowledge, conductors and cables, raceways and boxes, electrical power, motors, lighting, fire detection and alarm systems, safety, transmission lines, and overcurrent protection.
 
-## Exam Details
-
-Nevada electrical contractor licensing is regulated by the Nevada State Contractors Board. For contractor licensing, Nevada requires applicants to pass a general business and law or CMS examination and a trade examination specific to the classification applied for. The Board determines eligibility after the application is filed and experience is verified. Once approved, the candidate receives an exam eligibility letter and schedules testing through PSI.
-
-The Nevada C-2 Electrical Contractor classification covers the installation of electrical wires, fixtures, appliances, apparatuses, raceways, and conduits. The current Nevada C-2 Electrical Contractor exam outline lists **80 questions**, a **minimum passing score of 56**, and **4 hours** of testing time. The exam content outline includes General Electrical Knowledge, Service, Feeders, and Branch Circuits, Grounding and Bonding, Conductors and Cables, Raceways and Boxes, Special Occupancies and Equipment, Electrical Power, Motors, Low Voltage, Lighting, Illuminated Signs, Fire Detection and Alarm Systems, Safety Information, Transmission Lines, and Overcurrent Protection.
-
-Because this product is written for Nevada master-level electrical study, it is useful for students preparing for local master electrician credentials as well as electrical contractor exam review. Local Nevada jurisdictions may have their own electrician credential rules, so candidates should follow the requirements of the city or county where they plan to work. The Nevada State Contractors Board controls statewide contractor licensing, and local authorities may control individual credentials, permits, registrations, or local work authorization.
-
-Students using this **2026 Nevada Master Electrician Study Guide & National Electrical Code Combo with Tabs** should build a study plan around the major NEC topics and Nevada electrical contractor subject areas. Strong preparation includes reviewing code language, practicing calculations, learning reference organization, studying safety concepts, and working through exam-style questions until the student can locate and apply information with confidence.
-
-## Open Book Test
-
-The Nevada C-2 Electrical Contractor exam is an **open book test**. The Nevada contractor candidate bulletin identifies approved references and states that candidates are responsible for bringing their own approved references to the examination center. Reference materials may be highlighted, underlined, and indexed before the examination session. References may not be written in before or during the exam, and candidates may not bring loose or attached additional papers with approved references.
-
-Permanent tabs are allowed under the Nevada PSI rules. Temporary tabs, including removable notes such as Post-it notes, are not allowed and must be removed before the examination begins. This makes permanent tabbing a useful part of study preparation, especially for students who want to improve speed and organization while practicing code lookup.
-
-For the Nevada C-2 Electrical Contractor exam, the listed exam-room approved references include the **National Electrical Code** or **National Electrical Code Handbook** and **NFPA 72** or the **National Fire Alarm Code Handbook**, in the editions identified by the current exam outline. The bulletin also identifies materials that are not allowed in the testing room for the C-2 exam, including Ugly’s Electrical References, OSHA 29 CFR Part 1926, National Electrical Safety Code, and Lineman’s and Cableman’s Handbook.
-
-This product includes the **National Electrical Code 2026 Paperback with Tabs**. It is designed for updated NEC study and code-navigation practice. Candidates should use this 2026 NEC combo to build stronger knowledge of current code structure while also using the exact NEC edition and references approved for their scheduled Nevada exam.
-
-An open book electrical exam still requires serious preparation. Candidates who have not practiced with the NEC may lose too much time searching. The best approach is to study with the code book regularly, learn where major rules are located, practice moving between articles and tables, and understand the meaning of code language before exam day.
-
-## Licensing Steps
-
-The Nevada licensing path begins with identifying the credential needed. A person who wants to operate as an electrical contractor in Nevada generally works through the Nevada State Contractors Board and applies for the appropriate classification, such as C-2 Electrical Contractor. A person seeking an individual master or journeyman credential should also check the requirements of the local jurisdiction where the work will be performed.
-
-For Nevada contractor licensing, the applicant submits the contractor license application to the Nevada State Contractors Board. The Board reviews the application and verifies the applicant’s qualifications and experience. Nevada contractor applicants are generally tested through PSI after the Board determines eligibility.
-
-Once approved, the applicant receives an eligibility letter and follows the PSI scheduling instructions. The candidate schedules the required examination portion or portions, reports to the examination center with proper identification, and brings only the approved references allowed for that exam. Nevada PSI rules address reference condition, tabs, highlighting, underlining, additional papers, and testing-room security.
-
-After the examination is completed, the score is given immediately. PSI forwards passing results to the Nevada State Contractors Board for processing. If a candidate does not pass, Nevada rules allow three attempts before the application becomes void. After a third failed attempt, the applicant must reapply after the required waiting period.
-
-Students should begin study before the final exam scheduling stage. Electrical contractor and master-level preparation takes time because it involves NEC knowledge, trade knowledge, calculations, safety, low-voltage systems, fire alarm topics, lighting, motors, raceways, grounding, bonding, services, feeders, and branch circuits. The study guide helps organize that review, while the tabbed NEC helps build practical code-navigation skill.
-
-## State Requirements
-
-Nevada electrical contractor licensing is regulated by the Nevada State Contractors Board. The Board licenses contractors by classification and requires applicants to follow the state application, experience verification, examination, and licensing process. Contractor applicants must pass the required examination portions unless a waiver or endorsement pathway applies.
-
-The Nevada C-2 Electrical Contractor classification covers the installation of electrical wires, fixtures, appliances, apparatuses, raceways, and conduits. Electrical contractor applicants should understand that the state contractor license is a business and contracting credential. It is separate from any local individual journeyman or master electrician credential that may be required by a city, county, or local authority.
-
-Nevada contractor exams are administered by PSI. Candidates do not schedule the examination until the Nevada State Contractors Board determines eligibility. The state also provides licensure by endorsement options under certain circumstances when an applicant is licensed in a state that Nevada considers substantially equivalent.
-
-Local requirements matter in Nevada. A contractor license may be necessary for contracting activity, but local jurisdictions may also require permits, registrations, inspections, or individual trade credentials. Candidates should follow both the Nevada State Contractors Board requirements and the local requirements that apply where the electrical work will be performed.
-
-This combo supports Nevada master-level electrical preparation, C-2 Electrical Contractor study, NEC review, and code-navigation practice. Licensing approval, examination eligibility, contractor classification, local credentials, renewal, permit authority, and work authorization remain controlled by the applicable state or local licensing authority.
-
-## Reference Books
-
-- **2026 Nevada Master Electrician Study Guide**
-A Nevada-focused master-level electrical study guide designed to support organized review of NEC-based topics, electrical calculations, trade knowledge, code application, and exam-style preparation.
-- **National Electrical Code 2026 Paperback with Tabs**
-A tabbed paperback edition of the 2026 NEC used for updated code-cycle study, article navigation, table review, definitions, calculations, and practice locating electrical requirements efficiently.
-
 ## Exam Room Approved Books
 
 - **National Electrical Code**
@@ -122,30 +69,6 @@ The NEC Handbook is listed as an approved alternative reference for the Nevada C
 NFPA 72 is listed as an approved fire alarm reference for the Nevada C-2 Electrical Contractor examination in the edition identified by the current exam outline.
 - **National Fire Alarm Code Handbook**
 The National Fire Alarm Code Handbook is listed as an approved alternative fire alarm reference for the Nevada C-2 Electrical Contractor examination in the edition identified by the current exam outline.
-
-## Test Information and Study Materials
-
-Nevada master-level electrical preparation should begin with the C-2 Electrical Contractor subject outline and core NEC organization. Students should review general electrical knowledge, services, feeders, branch circuits, grounding and bonding, conductors and cables, raceways and boxes, special occupancies, electrical power, motors, low voltage, lighting, illuminated signs, fire detection and alarm systems, safety, transmission lines, and overcurrent protection.
-
-Services, feeders, and branch circuits should receive careful attention. Students should practice load calculations, service conductor sizing, feeder sizing, branch-circuit requirements, conductor ampacity, overcurrent protection, panelboard rules, disconnecting means, voltage drop concepts, and grounding and bonding at service equipment.
-
-Grounding and bonding should be studied closely. Important topics include grounding electrode systems, equipment grounding conductors, bonding jumpers, grounding electrode conductor sizing, separately derived systems, service bonding, and special grounding rules. Small wording differences can change the correct answer, so students should practice reading the NEC carefully.
-
-Raceways, boxes, conductors, and cables are also major study areas. Students should review conduit fill, box fill, conductor protection, support rules, wet-location requirements, underground installations, fittings, pull boxes, junction boxes, cable assemblies, and Chapter 9 tables. These topics often require candidates to combine article rules with table information.
-
-Motors, lighting, low voltage, fire alarm systems, illuminated signs, and special equipment should also be included in the study schedule. Students should review motor conductor sizing, overload protection, short-circuit and ground-fault protection, disconnecting means, lighting outlet rules, sign circuits, fire alarm concepts, and low-voltage installation requirements.
-
-The **National Electrical Code 2026 Paperback with Tabs** helps students build a practical lookup routine. A strong method is to read the question, identify the subject, use the tabs to reach the likely article, locate the exact section or table, review exceptions or notes, and then answer. Repeating this process during study helps build code-book familiarity and improves preparation for open book testing.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electrical students prepare with organized study materials, trade-focused review, practice-oriented preparation, and code-navigation support. The **2026 Nevada Master Electrician Study Guide & National Electrical Code Combo with Tabs** gives students a clear set of resources for reviewing master-level electrical topics and strengthening familiarity with the NEC.
-
-Nevada candidates may be preparing for a local master electrician credential, a Nevada C-2 Electrical Contractor license, or another electrical classification. Because requirements can depend on both state contractor licensing and local rules, students benefit from preparation that strengthens the core skills used across electrical exams: code knowledge, calculation practice, reference navigation, and subject recognition.
-
-Pass Your Electrician Exam encourages students to build confidence through repetition. That means reviewing one topic at a time, answering practice questions, locating the supporting NEC section, checking calculations, and returning to weak areas until the material becomes more familiar. This approach supports a more focused preparation routine without promising a passing score, licensing approval, or any specific exam outcome.
-
-The tabbed NEC included in this combo is especially useful for study. It helps students move through the code book more efficiently, learn where major rules are located, and build the reference habits needed for open book electrical exams. The study guide helps organize the review, while the NEC helps students connect study topics to actual code language.
 
 ## Frequently asked questions
 

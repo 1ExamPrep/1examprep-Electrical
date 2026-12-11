@@ -1,7 +1,7 @@
 ---
 title: Tennessee Master Study Guide + NEC with Tabs (2026 NEC)
 url: https://passyourmasterelectricianexam.com/tennessee/master/2026/study-guide-nec-tabs/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: The 2026 Tennessee Master Electrician Study Guide & National Electrical Code Combo with Tabs is designed for electricians preparing for Tennessee.
 ---
@@ -28,7 +28,7 @@ The 2026 Tennessee Master Study Guide + NEC with Tabs prepares you for the Tenne
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + NEC with Tabs
 
@@ -61,63 +61,6 @@ The Tennessee Master Study Guide + NEC with Tabs is a strong fit for Tennessee e
 - **Tennessee Specific License Requirements for Electricians:** Licensing-focused content to help students understand Tennessee’s CE Electrical Contractor classification, Limited Licensed Electrician path, Business and Law exam requirement, and statewide contractor licensing process.
 - **National Electrical Code 2026 Paperback with Tabs:** A paperback edition of the 2026 NEC with tabs for faster chapter, article, definition, and table navigation during study.
 
-## Exam Details
-
-Tennessee electrical examinations are connected to the Tennessee Board for Licensing Contractors. Contractor applicants are required to take the Tennessee Business and Law exam, and a trade exam is required for certain license classifications, including the CE Electrical Contractor classification. Beginning July 1, 2026, Prov begins administering exams for the Tennessee Board for Licensing Contractors, while existing PSI appointments scheduled during the transition may continue under the state’s posted transition rules.
-
-The Tennessee CE Electrical Contractor exam is an open book trade examination. The current PSI contractor bulletin lists the CE Electrical Contractor trade exam with **100 questions**, a required passing score of **73%**, and **260 minutes** of testing time. The exam outline includes **General Knowledge and Electrical Installation Requirements**, **Building Code Requirements**, **Services, Feeders, and Branch Circuits**, **Overcurrent Protection**, **Grounding and Bonding**, **Conductors and Cables**, **Raceways and Boxes**, **Hazardous Locations, Special Occupancies, and Special Equipment**, **Low Voltage, Alarms, Signaling Systems, and Communications**, **Lighting, Signs and General Use Equipment**, **OSHA and NFPA 70E Safety**, and **Motors, Transformers, and Generators**.
-
-Tennessee also has the Limited Licensed Electrician exam for individuals performing covered electrical work in municipalities that use the Division of Fire Prevention for permits or inspections. The LLE license applies to work less than $25,000 per project and is issued to individuals who pass the LLE trade exam. The current LLE bulletin lists the exam with **40 questions**, a required passing score of **72.5%**, and **130 minutes** of testing time.
-
-The LLE exam outline includes general knowledge and electrical installation requirements, services, feeders, branch circuits, overcurrent protection, grounding and bonding, conductors and cables, raceways and boxes, hazardous locations, special occupancies, special equipment, low-voltage systems, alarms, signaling systems, communications, lighting, signs, and general-use equipment. Students preparing for Tennessee electrical work should understand whether the CE Electrical Contractor classification or LLE license fits the work they plan to perform.
-
-## Exam Details: more detail for the Tennessee Master Study Guide + NEC with Tabs
-
-The **2026 Tennessee Master Electrician Study Guide & National Electrical Code Combo with Tabs** supports organized preparation for NEC-based Tennessee electrical study. Candidates should study the official references and code edition required for the exam they are scheduled to take.
-
-## Open Book Test
-
-The Tennessee CE Electrical Contractor exam is an **open book test**. The current exam bulletin identifies approved references and states that candidates are responsible for bringing their own approved references to the examination center. Reference materials may be highlighted, underlined, and indexed before the exam, but references may not be written in. Permanent tabs are allowed. Temporary tabs, including Post-it notes, are not allowed and must be removed before the exam begins.
-
-The Tennessee LLE exam is also an **open book test**. The LLE bulletin identifies approved references and the same type of reference rules: candidates bring their own approved materials, may highlight, underline, or index references before the exam, and may not write in references. Candidates may not bring loose or attached additional papers with approved references.
-
-Open book testing still requires serious preparation. The NEC is large, detailed, and technical. Students who have not practiced with the code book may lose time searching for basic sections, using the wrong table, overlooking an exception, or missing an article-specific requirement. The strongest candidates understand how to move from a question topic to the correct article, read the code language carefully, check the proper table, and apply the rule accurately.
-
-The included **National Electrical Code 2026 Paperback with Tabs** is especially useful during study because it helps students practice moving through the code book efficiently. Tabs can make it easier to locate major chapters, definitions, wiring and protection, wiring methods, equipment for general use, special occupancies, special equipment, communication systems, and Chapter 9 tables.
-
-The current Tennessee PSI bulletins list the 2017 NEC for CE Electrical Contractor and LLE code questions. This combo is based on the **2026 NEC** for updated code-cycle study, long-term electrical knowledge, and reference-navigation practice. Candidates should use the official code edition and approved materials required by the Tennessee Board for Licensing Contractors and the exam provider for the examination they are scheduled to take.
-
-## Licensing Steps
-
-The Tennessee electrical licensing path begins with identifying the correct credential. A person or business contracting for projects of $25,000 or more generally needs a Tennessee contractor license before bidding, negotiating, or contracting. Electrical contracting falls under the CE Electrical Contractor classification. Smaller electrical work may fall under the LLE license in municipalities that use the Division of Fire Prevention for permits or inspections.
-
-For the CE Electrical Contractor classification, contractor applicants follow the Tennessee Board for Licensing Contractors process. Contractor applicants are required to take the Tennessee Business and Law exam, and the CE Electrical Contractor trade exam is required for the electrical classification unless a valid trade exam waiver or accepted exam route applies. The qualifying agent is the person designated to take the exam for the entity seeking licensure and may be an owner, full-time employee, or officer.
-
-After the testing requirement is met, the contractor application process continues through the Board. Contractor applicants complete the required application, submit financial information, provide required insurance information, identify the classification and monetary limit, and satisfy all state licensing requirements. Exam scores are typically valid for two years by the Board.
-
-For the Limited Licensed Electrician license, the applicant completes the Initial Limited Licensed Electrician application through Tennessee’s online licensing system, provides photo identification and Social Security number information, pays the required application fee, and passes the LLE trade exam. Tennessee law states that a person may not act as a contractor with only the LLE license.
-
-After passing the required exam and completing the licensing process, the licensee must continue to follow Tennessee licensing rules, permit requirements, inspection requirements, local jurisdiction rules, renewal requirements, and the scope of work authorized by the credential held.
-
-## State Requirements
-
-Tennessee electrical licensing is regulated by the Tennessee Board for Licensing Contractors. The Board regulates contractor licensing and the Limited Licensed Electrician program. Tennessee’s contractor licensing structure is tied to project cost, classification, monetary limit, business entity requirements, exams, financial statements, and other state licensing responsibilities.
-
-A Tennessee contractor license is required before contracting, bidding, or negotiating a price whenever the total cost of a project is $25,000 or more. This includes electrical work and other construction-related trades. For electrical contracting, the CE Electrical Contractor classification is the main state contractor classification used for electrical contracting work.
-
-The Tennessee LLE license covers electrical work less than $25,000 per project in municipalities that use the Division of Fire Prevention for permits or inspections. Electricians should check the local government where the work will be performed because a municipality may accept the LLE license or may have a separate local licensing requirement for permits and inspections.
-
-Tennessee does not use one statewide “Master Electrician” title for all electricians. The higher-level electrical business path is the CE Electrical Contractor classification, while LLE is an individual limited license for smaller projects under specific local permitting conditions. Local jurisdictions may also have their own requirements, especially for permits, inspections, registrations, and local trade rules.
-
-This combo supports Tennessee master-level electrical study, CE Electrical Contractor exam preparation, LLE exam review, NEC study, safety review, business and law awareness, and code-navigation practice. Licensing approval, examination eligibility, license issuance, trade exam waivers, renewal, permits, inspections, local requirements, and work authorization remain under the control of the Tennessee Board for Licensing Contractors and applicable local authorities.
-
-## Reference Books
-
-- **2026 Tennessee Master Electrician Study Guide**
-A Tennessee-focused master-level electrical study guide designed to support organized review of NEC-based topics, CE Electrical Contractor subjects, LLE review, Tennessee licensing concepts, calculations, open book practice exams, final exams, test tips, and licensing-oriented preparation.
-- **National Electrical Code 2026 Paperback with Tabs**
-A tabbed paperback edition of the 2026 NEC used for updated code-cycle study, article navigation, table review, definitions, calculation practice, and preparation for NEC-based electrical examination topics.
-
 ## Exam Room Approved Books
 
 - **NFPA 70 – National Electrical Code**
@@ -132,32 +75,6 @@ The International Building Code is listed for the CE Electrical Contractor exam 
 OSHA construction safety rules are listed for Tennessee electrical exam preparation and support safety-related questions.
 - **Ugly’s Electrical References**
 Ugly’s Electrical References supports quick review of formulas, tables, conversions, and practical electrical reference information.
-
-## Test Information and Study Materials
-
-Tennessee electrical exam preparation should begin with the license category. Students preparing for the CE Electrical Contractor exam should focus on broader contractor-level electrical topics, building code requirements, safety, motors, transformers, generators, low-voltage systems, communication systems, special occupancies, and contractor responsibilities. Students preparing for the LLE exam should emphasize practical electrical installation requirements and NEC-based limited electrical work.
-
-NEC study should include Article 90, Article 100 definitions, Article 110 general requirements, wiring and protection, wiring methods and materials, equipment for general use, special occupancies, special equipment, special conditions, communication systems, and Chapter 9 tables. Students should learn where topics are located and how the code book is organized before the exam.
-
-Services, feeders, and branch circuits should receive steady attention. Students should practice service load calculations, feeder sizing, branch-circuit requirements, conductor ampacity, overcurrent protection, panelboard rules, service disconnecting means, grounding at service equipment, GFCI protection, AFCI protection, required outlets, and voltage drop concepts.
-
-Grounding and bonding should be studied carefully because these topics often require precise code interpretation. Important areas include grounding electrode systems, grounding electrode conductor sizing, equipment grounding conductors, bonding jumpers, service bonding, separately derived systems, bonding of raceways and enclosures, and special grounding rules.
-
-Wiring methods and materials are central to Tennessee electrical exam preparation. Students should review raceways, cables, boxes, cabinets, fittings, conduit fill, box fill, conductor protection, support rules, wet-location requirements, underground installations, pull boxes, junction boxes, cable assemblies, and Chapter 9 table use. Many exam questions require students to combine article rules with table information.
-
-Contractor-level study should also include building code requirements, OSHA safety, NFPA 70E safety, motors, transformers, generators, controls, low-voltage systems, alarm systems, signaling systems, communications, lighting, signs, and general-use equipment. These topics appear in the CE Electrical Contractor outline and should be part of a complete study plan.
-
-The included **12 Open Book Practice Exams** help students apply what they study. Practice exams should be reviewed carefully after completion. Students should locate the supporting code section for missed questions, understand why the correct answer applies, and return to weak subjects before moving on. The **2 Complete Final Exams with Answers & Analysis** help students measure readiness and practice pacing closer to exam conditions.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electrical students prepare with organized study materials, trade-focused review, practice-oriented preparation, and code-navigation support. The **2026 Tennessee Master Electrician Study Guide & National Electrical Code Combo with Tabs** gives students a clear set of resources for reviewing advanced electrical topics and building familiarity with NEC-based exam preparation.
-
-Tennessee electrical preparation requires structure because the licensing system includes CE Electrical Contractor licensing, LLE licensing, Business and Law testing, trade exams, local permit considerations, open book reference rules, and safety references. The study guide helps students organize the review, while the tabbed NEC helps students practice locating rules during study and connecting exam topics to actual code language.
-
-Pass Your Electrician Exam encourages students to build confidence through repetition. That means reviewing one topic at a time, answering practice questions, finding the supporting NEC section during study, checking calculations, studying missed answers, and returning to weak areas until the material becomes more familiar. This approach supports stronger preparation without promising a passing score, licensing approval, or any specific exam outcome.
-
-The tabbed NEC included in this combo is especially useful as a study tool. Students can use it during preparation to learn the structure of the code, improve article lookup habits, and strengthen code-language understanding before exam day. The study guide helps direct the review, while the NEC helps students connect study topics to actual electrical code requirements.
 
 ## Frequently asked questions
 

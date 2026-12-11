@@ -1,14 +1,14 @@
 ---
 title: Electrician Exam Calculations: Formulas and Worked Steps
 url: https://passyourmasterelectricianexam.com/electrician-exam-calculations/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: The calculations on the journeyman and master electrician exam: load, ampacity, voltage drop, box and conduit fill, motors and transformers, with formulas.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /Exam calculations
 
-Last updated December 9, 2026 5 min read
+Last updated December 10, 2026 5 min read
 
 # Electrician exam calculations: what to know and how to work them
 
@@ -21,7 +21,7 @@ Electrician exam calculations cover seven repeat types: dwelling and commercial 
 - Every calculation starts from an NEC table, so tab Chapter 9 and Articles 220, 310, 314 and 430.
 - Work the same 4 steps every time: find the rule, write the numbers, calculate, check against the table.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Which calculations are on the electrician exam?

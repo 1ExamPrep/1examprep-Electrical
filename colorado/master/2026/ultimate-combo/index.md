@@ -1,7 +1,7 @@
 ---
 title: Colorado Master Ultimate Combo (2026 NEC)
 url: https://passyourmasterelectricianexam.com/colorado/master/2026/ultimate-combo/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: The 2026 Colorado Master Electrician Exam Prep Study Guides & Code Book Ultimate Combo is designed for electricians preparing for the Colorado Master.
 ---
@@ -28,7 +28,7 @@ The 2026 Colorado Master Ultimate Combo prepares you for the Colorado master ele
 - 1 optional add-on can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Ultimate Combo
 
@@ -54,75 +54,6 @@ Many experienced electricians understand the work but still need a focused plan 
 
 - **Included Book(s):** 2026 Colorado Master Electrician Study Guide, 2026 Electrician Calculations Study Guide, National Electrical Code 2026 Paperback with Tabs, 2026 Master Electrician Flash Cards, and 2026 Master Electrician Exam Questions and Study Guide.
 - **Course Access:** 1 year of course access.
-
-## Exam Details
-
-The Colorado State Electrical Board licenses, registers, and regulates electricians, apprentices, and electrical contractors in Colorado. The Board’s licensing exams are administered through PSI Services LLC. The Colorado electrical exam program includes exams for Residential Wireman, Journeyman Wireman, Master Electrician, and the Colorado Journeyman Wireman exam for apprentices with six or more years of apprentice registration.
-
-The Colorado Master Electrician exam is a computer-based exam administered by PSI. The current PSI candidate bulletin lists the Master Electrician exam with 90 scored items and 240 minutes of testing time. The bulletin also lists up to 10 non-scored items with 30 additional minutes. The listed passing standard is 70%, which equals 63 correct scored items.
-
-The Master Electrician examination content outline includes General Electrical Knowledge, Services, Feeders, and Branch Circuits, Grounding and Bonding, Overcurrent Protection, Conductors and Cables, Raceways and Boxes, Special Conditions, Special Occupancies, Special Equipment, Electrical Devices, Motors, Transformers, and Electrical Calculations. Grounding and bonding is one of the largest listed categories, and calculations are also a significant part of the exam outline.
-
-The PSI bulletin states that examination questions are currently consistent with the 2023 National Electrical Code. Effective August 1, 2026, the bulletin states that all examination questions are consistent with the 2026 National Electrical Code, and the 2026 National Electrical Code book and Formula Page are provided at the test center. This product is based on the 2026 NEC for candidates preparing for the 2026 code cycle.
-
-PSI provides score results immediately after completion of the examination. Candidates who do not pass may reregister under PSI’s scheduling rules. Passing the exam is part of the licensing process, and applicants must still meet the Colorado State Electrical Board’s license qualification requirements.
-
-## Open Book Test
-
-The Colorado Master Electrician exam uses reference materials during the examination. The PSI candidate bulletin states that the National Electrical Code book and Formula Page are provided at the test center. For exams effective August 1, 2026, the bulletin identifies the 2026 National Electrical Code book and Formula Page as the test center-provided references.
-
-Candidates may not use other materials during the exam and may not write, highlight, underline, or index on the test center-provided references. This makes preparation especially important. Even though reference materials are available during testing, candidates should not expect to rely on custom notes, personal tabs, loose papers, study guides, or personal reference books in the exam room.
-
-The National Electrical Code 2026 Paperback with Tabs included in this Ultimate Combo is a study tool for building familiarity before exam day. Tabs help candidates practice moving through the NEC during preparation, even though the test center provides the exam reference. Studying with a tabbed NEC can help candidates learn article locations, table organization, definitions, exceptions, wiring method rules, grounding and bonding structure, and calculation references.
-
-An open-book exam still demands strong preparation. Candidates must know how to read the question, identify the code issue, find the correct section, apply the rule, and manage time. The strongest candidates do not simply search the book from scratch on every question. They enter the exam with a working understanding of how the NEC is organized and how common master electrician topics are tested.
-
-## Licensing Steps
-
-Colorado Master Electrician candidates must meet the licensing requirements established by the Colorado State Electrical Board. Practical experience must be documented on the Board’s Affidavit of Experience form and completed by the electrical contractor supervising the work performed. Candidates should gather accurate work documentation before beginning the license application process.
-
-Colorado lists several pathways for Master Electrician experience qualification. Candidates may qualify with 10,000 hours of experience earned in no less than 5 years; a bachelor’s degree in electrical engineering from an accredited college or university plus 2,000 hours of construction experience earned in no less than 1 year; graduation from an electrical trade school or community college plus 8,000 hours of experience earned in no less than 4 years; or 2,000 hours of experience earned in no less than 1 year in addition to the Journeyman Wireman requirements. For the path based on additional experience after the Journeyman Wireman requirements, some hours must include planning and layout, and some must include supervision while in possession of a Journeyman Electrician license.
-
-The Colorado licensing page notes that it is not possible to go directly from Apprentice or Residential Wireman to Master when using experience to qualify for the Master license. Candidates should review which pathway applies to their background before submitting an application.
-
-After meeting the qualification requirements and completing the exam process, applicants file the appropriate license application with the Colorado Division of Professions and Occupations. PSI scheduling is handled through the Colorado electrical examination program. Candidates should use the same legal name that appears on their identification, follow PSI’s scheduling instructions, and bring the required identification to the examination site.
-
-## State Requirements
-
-Colorado’s State Electrical Board regulates electricians, apprentices, and electrical contractors. The Board’s mission includes protecting public health and safety by enforcing Colorado electrical statutes. Colorado recognizes license and registration categories that include apprentice registration, Residential Wireman, Journeyman Electrician, Master Electrician, and Electrical Contractor registration.
-
-To perform electrical contracting in Colorado, a business must be registered as an Electrical Contractor with the State of Colorado. The contractor must hold or employ a licensed master electrician to serve as the responsible individual for the company. The master electrician and company owner, when they are separate individuals, must sign the required acknowledgment of responsibility. The selected master electrician may serve as the responsible party for one company only.
-
-Colorado also requires electricians and electrical contractors to renew on the state’s renewal cycle. Active Residential Wireman, Journeyman Electrician, and Master Electrician license holders must complete at least 24 hours of continuing education during each 3-year license period. License holders should track renewal dates, complete required continuing education, and keep their contact information current with the Division of Professions and Occupations.
-
-## Reference Books
-
-- **Included Book: 2026 Colorado Master Electrician Study Guide**
-A Colorado-focused master electrician study guide designed to help candidates review exam topics, code-based concepts, trade knowledge, and master-level electrical preparation.
-- **Included Book: 2026 Electrician Calculations Study Guide**
-A calculations-focused study guide for reviewing electrical math, formulas, load calculations, service and feeder calculations, conductor sizing, and other calculation skills used in electrician exam preparation.
-- **Included Book: National Electrical Code 2026 Paperback with Tabs**
-A tabbed 2026 NEC paperback for structured study, code navigation practice, article review, and preparation for NEC-based electrical exam questions.
-- **Included Book: 2026 Master Electrician Exam Questions and Study Guide**
-An exam-question and study guide resource designed to help candidates practice question formats, reinforce code application, and identify topics that need additional review.
-
-## Test Information and Study Materials
-
-The Ultimate Combo gives Colorado candidates several ways to prepare. The Colorado Master Electrician Study Guide supports focused review of exam content areas. The Electrician Calculations Study Guide helps candidates practice the math and formula work that appears in electrical licensing exams. The National Electrical Code 2026 Paperback with Tabs supports code study and reference familiarity. The Master Electrician Flash Cards help candidates review important terms and concepts in shorter study sessions. The Online Test Success Kit supports practice-oriented preparation with exam-style questions and study review.
-
-For the Colorado Master Electrician exam, candidates should spend significant time on grounding and bonding, services, feeders, branch circuits, special occupancies, special equipment, motors, calculations, overcurrent protection, raceways, boxes, conductors, cables, electrical devices, and transformers. These categories appear directly in the official content outline, so a balanced study plan should not focus on only one area.
-
-Calculations should be studied regularly, not saved for the final week. Candidates should practice identifying the correct formula, setting up the problem, using the proper NEC table or rule, and checking the answer for reasonableness. The PSI bulletin advises candidates to review electrical theory and common formulas because this knowledge may be required for calculation problems.
-
-Code navigation should also be part of every study session. Candidates should practice using the table of contents, index, article structure, definitions, tables, notes, exceptions, and cross-references. Even when the test center provides the official reference during the exam, familiarity built during study can help reduce wasted time and improve accuracy.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps Colorado Master Electrician candidates prepare with organized study guidance, trade-focused review, practice-oriented preparation, reference navigation support, and confidence-building study structure. This Ultimate Combo brings the major preparation tools together so candidates can study the NEC, review trade topics, practice calculations, and work through exam-style questions with a clearer plan.
-
-The study guides help break exam preparation into manageable sections. The calculations guide gives candidates dedicated practice in a topic area that often requires repetition. The tabbed NEC helps candidates become more comfortable with code organization during study. Flash cards support quick review and memory reinforcement. The Online Test Success Kit gives candidates additional practice with question formats and topic review.
-
-Pass Your Electrician Exam supports realistic preparation. The goal is to help students understand the material, strengthen their study habits, improve reference navigation, and build confidence before exam day. Passing a licensing exam depends on the candidate’s eligibility, experience, study effort, code familiarity, and test-day performance. This package is designed to support the preparation process with practical tools and a structured study approach.
 
 ## Is Colorado’s Master Electrician exam open book?
 

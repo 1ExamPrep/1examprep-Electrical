@@ -1,0 +1,229 @@
+{
+ "title": "Free Electrician Practice Test: 15 NEC and Calculation Questions",
+ "seo_title": "Free Electrician Practice Test (15 Questions)",
+ "description": "Free 15-question electrician practice test with answers: Ohm's law, box fill, conduit fill, ampacity, voltage drop, grounding and GFCI rules.",
+ "about": "Journeyman and master electrician licensing exams",
+ "lead": "This free electrician practice test has 15 original questions on the subjects every journeyman and master exam leans on: Ohm's law and power, box fill, conduit fill, conductor ampacity, voltage drop, transformers, grounding and GFCI rules. Answer them all, check your score, and read the explanation and code section for each one.",
+ "questions_heading": "Electrician practice questions",
+ "next": "Calculations carry the most weight on most electrician exams, so if you missed questions 3, 10 or 14, work more load and voltage drop problems before anything else. Code lookup speed is the other half: time yourself finding Table 310.16, Table 314.16(B) and Chapter 9 Table 1 until each takes under a minute.",
+ "faq": [
+  [
+   "Are these real electrician exam questions?",
+   "No. They are original practice questions written to the same subjects. Testing companies keep real exam questions confidential."
+  ],
+  [
+   "Which NEC edition do the questions use?",
+   "The rules used here read the same in the 2020, 2023 and 2026 NEC. Your exam is written to the edition named in your candidate bulletin, so check section numbers against that book."
+  ],
+  [
+   "What score should I aim for?",
+   "Most state electrician exams need 70% or 75% to pass. Aim for 12 of 15 here before you sit a full timed practice exam."
+  ],
+  [
+   "Do I need an account or an email address?",
+   "No. The test runs in your browser, nothing is saved and nothing is sent anywhere. Refresh the page or press Start over to take it again."
+  ],
+  [
+   "How long does the free practice test take?",
+   "Most people finish in 15 to 25 minutes. Time yourself: licensing exams give roughly 2 to 3 minutes per question, so aim to stay under that pace."
+  ],
+  [
+   "How is it different from the practice exams in the packages?",
+   "The packages include full-length practice exams at the length and time limit of the real exam, with explanations for every question. This free test is a short sample of the same subjects."
+  ]
+ ],
+ "questions": [
+  {
+   "topic": "Theory",
+   "q": "A 20-ohm resistive load is connected to 240 volts. What current does it draw?",
+   "options": [
+    "6 A",
+    "12 A",
+    "24 A",
+    "4,800 A"
+   ],
+   "answer": 1,
+   "why": "Ohm's law: I = E / R = 240 / 20 = 12 amperes."
+  },
+  {
+   "topic": "Theory",
+   "q": "A 120-volt circuit carries 15 amperes to a resistive load. How much power does the load use?",
+   "options": [
+    "8 W",
+    "135 W",
+    "1,800 W",
+    "2,400 W"
+   ],
+   "answer": 2,
+   "why": "P = E x I = 120 x 15 = 1,800 watts."
+  },
+  {
+   "topic": "Calculations",
+   "q": "A balanced 208-volt, three-phase load draws 30 amperes per phase. What is the load in kVA, rounded?",
+   "options": [
+    "6.2 kVA",
+    "10.8 kVA",
+    "12.5 kVA",
+    "18.7 kVA"
+   ],
+   "answer": 1,
+   "why": "Three-phase kVA = E x I x 1.732 / 1,000 = 208 x 30 x 1.732 / 1,000 = 10.8 kVA."
+  },
+  {
+   "topic": "Theory",
+   "q": "Two 10-ohm resistors are connected in parallel. What is the total resistance?",
+   "options": [
+    "5 ohms",
+    "10 ohms",
+    "20 ohms",
+    "100 ohms"
+   ],
+   "answer": 0,
+   "why": "Equal resistors in parallel: R total = R / n = 10 / 2 = 5 ohms."
+  },
+  {
+   "topic": "Box and conduit fill",
+   "q": "Under Table 314.16(B), what volume allowance is required for each 12 AWG conductor in an outlet box?",
+   "options": [
+    "2.00 cubic inches",
+    "2.25 cubic inches",
+    "2.50 cubic inches",
+    "3.00 cubic inches"
+   ],
+   "answer": 1,
+   "why": "Table 314.16(B) lists 2.25 cubic inches for 12 AWG (14 AWG is 2.00, 10 AWG is 2.50)."
+  },
+  {
+   "topic": "Box and conduit fill",
+   "q": "For box fill, how many conductor volumes does a single receptacle on one yoke count as?",
+   "options": [
+    "None",
+    "One, based on the largest conductor in the box",
+    "Two, based on the largest conductor connected to the device",
+    "Two, based on the smallest conductor in the box"
+   ],
+   "answer": 2,
+   "why": "Section 314.16(B)(4): each yoke or strap counts as two conductors, sized by the largest conductor connected to the device."
+  },
+  {
+   "topic": "Box and conduit fill",
+   "q": "What is the maximum percentage fill of a conduit's cross-section for more than two conductors?",
+   "options": [
+    "31%",
+    "40%",
+    "53%",
+    "60%"
+   ],
+   "answer": 1,
+   "why": "Chapter 9, Table 1: 53% for one conductor, 31% for two, 40% for more than two."
+  },
+  {
+   "topic": "Conductors and protection",
+   "q": "Unless specifically permitted otherwise, what is the largest overcurrent device allowed on 12 AWG copper?",
+   "options": [
+    "15 A",
+    "20 A",
+    "25 A",
+    "30 A"
+   ],
+   "answer": 1,
+   "why": "Section 240.4(D) limits 12 AWG copper to 20 amperes, even though its table ampacity is higher."
+  },
+  {
+   "topic": "Conductors and protection",
+   "q": "What is the ampacity of 10 AWG copper in the 75°C column of Table 310.16?",
+   "options": [
+    "30 A",
+    "35 A",
+    "40 A",
+    "50 A"
+   ],
+   "answer": 1,
+   "why": "Table 310.16 lists 10 AWG copper at 30 A (60°C), 35 A (75°C) and 40 A (90°C)."
+  },
+  {
+   "topic": "Calculations",
+   "q": "A 120-volt, single-phase load of 16 A is 100 feet (one way) from the panel on 12 AWG copper (6,530 circular mils, K = 12.9). About how many volts are dropped?",
+   "options": [
+    "3.2 V",
+    "4.8 V",
+    "6.3 V",
+    "12.6 V"
+   ],
+   "answer": 2,
+   "why": "VD = 2 x K x I x L / CM = 2 x 12.9 x 16 x 100 / 6,530 = 6.3 volts, which is 5.3% of 120 V."
+  },
+  {
+   "topic": "Calculations",
+   "q": "An informational note in Article 210 recommends a maximum voltage drop for a branch circuit of:",
+   "options": [
+    "1%",
+    "3%",
+    "5%",
+    "10%"
+   ],
+   "answer": 1,
+   "why": "The note recommends 3% on the branch circuit and 5% total for feeder plus branch circuit. It is a recommendation, not a requirement."
+  },
+  {
+   "topic": "Working space and safety",
+   "q": "What is the minimum depth of working space in front of a 120/240-volt panelboard (0 to 150 volts to ground), Condition 1?",
+   "options": [
+    "2 ft",
+    "3 ft",
+    "3.5 ft",
+    "4 ft"
+   ],
+   "answer": 1,
+   "why": "Table 110.26(A)(1) requires 3 feet for 0 to 150 volts to ground under all three conditions."
+  },
+  {
+   "topic": "Working space and safety",
+   "q": "In a dwelling, where do 125-volt, 15- and 20-ampere receptacles always need GFCI protection?",
+   "options": [
+    "Bedrooms",
+    "Hallways",
+    "Bathrooms",
+    "Living rooms"
+   ],
+   "answer": 2,
+   "why": "Section 210.8(A) lists bathrooms among the dwelling locations that require GFCI protection. Bedrooms need AFCI protection under 210.12, not GFCI."
+  },
+  {
+   "topic": "Calculations",
+   "q": "A 25 kVA single-phase transformer has a 240-volt secondary. What is its full-load secondary current?",
+   "options": [
+    "52 A",
+    "104 A",
+    "125 A",
+    "208 A"
+   ],
+   "answer": 1,
+   "why": "I = VA / E = 25,000 / 240 = 104.2 amperes."
+  },
+  {
+   "topic": "Grounding and bonding",
+   "q": "Under Table 250.66, what size copper grounding electrode conductor is required for 3/0 AWG copper service-entrance conductors?",
+   "options": [
+    "8 AWG",
+    "6 AWG",
+    "4 AWG",
+    "2 AWG"
+   ],
+   "answer": 2,
+   "why": "Table 250.66: 2/0 or 3/0 copper service conductors need a 4 AWG copper grounding electrode conductor (a rod electrode connection never needs larger than 6 AWG, per 250.66(A))."
+  }
+ ],
+ "cite": [
+  [
+   "NFPA 70, the National Electrical Code",
+   "https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70"
+  ]
+ ],
+ "takeaways": [
+  "15 original questions on theory, calculations, box and conduit fill, ampacity, grounding and safety.",
+  "Every answer comes with an explanation and the NEC section to look up.",
+  "Most electrician exams need 70% or 75% to pass, so aim for 12 of 15.",
+  "Free, no account, scored instantly in your browser."
+ ]
+}

@@ -1,7 +1,7 @@
 ---
 title: Washington Master Study Guide + NEC with Tabs (2026 NEC)
 url: https://passyourmasterelectricianexam.com/washington/master/2026/study-guide-nec-tabs/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: The 2026 Washington Master Electrician Study Guide & National Electrical Code Combo with Tabs is designed for electricians preparing for Washington master.
 ---
@@ -28,7 +28,7 @@ The 2026 Washington Master Study Guide + NEC with Tabs prepares you for the Wash
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + NEC with Tabs
 
@@ -63,61 +63,6 @@ This product is a strong fit for Washington journey level electricians preparing
 - **Washington Specific License Requirements for Electricians:** Licensing-focused content to help students understand Washington L&I master electrician certification, specialty categories, examination sections, RCW/WAC study, and statewide electrical compliance responsibilities.
 - **National Electrical Code 2026 Paperback with Tabs:** A paperback edition of the 2026 NEC with tabs for faster chapter, article, definition, and table navigation during study.
 
-## Exam Details
-
-Washington electrical examinations are administered by PSI for the Washington State Department of Labor & Industries. Electrician and master electrician candidates must first apply to L&I and receive approval before registering for a PSI exam. After L&I approves the application, the candidate receives an eligibility notice with instructions and an Exam Unique ID used to schedule the examination.
-
-The Washington electrical exam program uses separate examination sections. Candidates must pass all required sections for the certificate type they are pursuing. A candidate has one year from the approval date to pass all sections of the examination. Candidates must score **70%** to pass. Scores are provided immediately after completion of the examination, and candidates who do not pass receive a diagnostic report showing strengths and weaknesses by examination type.
-
-For the **01 General Master Electrician** exam, the current Washington PSI bulletin lists three sections: **NEC & Theory**, **WA Codes**, and **Major Load Calculations**. The 01 General Master Electrician NEC & Theory section contains **80 questions** and allows **4 hours**. The WA Codes section contains **20 questions** and allows **1 hour**. The Major Load Calculations section contains **10 questions** and allows **2 hours**.
-
-The 01 General Master Electrician NEC & Theory outline includes NEC 90 Introduction, NEC 100–110 General Requirements, wiring and protection, services, overcurrent protection, grounding and bonding, wiring methods, electrical equipment, motors, HVAC, generators, transformers, equipment over 600 volts, hazardous locations, special occupancies, special equipment, emergency and standby systems, special conditions, communication systems, and general trade knowledge and theory. The Washington codes section covers Washington laws and rules based on RCW 19.28 and WAC 296-46B.
-
-The Washington exam bulletin currently identifies exam questions as based on the 2020 NEC, current RCW 19.28, and WAC 296-46B. This product is based on the **2026 NEC**, making it useful for updated code-cycle study, long-term code knowledge, and reference-navigation practice. Candidates should use the official NEC edition and Washington references required for the examination they are scheduled to take.
-
-## Open Book Test
-
-The Washington Master Electrician exam is an **open book test**. The Washington PSI candidate bulletin states that all examinations are open book. Candidates may use original copyrighted material, including material that contains questions and answers, along with a silent, nonprinting, nonprogrammable calculator. If the calculator is in question, the candidate may be required to use a calculator provided at the site.
-
-Washington reference rules are specific. Copies of Washington RCW/WAC materials downloaded from the internet are acceptable if placed in a binder and printed in PDF format. Copyrighted material may have highlighting, underlining, and permanent index tabs before entering the examination area. Post-It notes, sticky notes, repositionable notes, and other removable tabs or notes are not permitted. References may not be written in.
-
-Open book testing still requires serious preparation. The NEC is large, detailed, and technical. Students who have not practiced with the code book may lose time searching for basic sections, using the wrong table, overlooking an exception, or missing an article-specific requirement. The strongest candidates understand how to move from a question topic to the correct article, read the code language carefully, check the proper table, and apply the rule accurately.
-
-The included **National Electrical Code 2026 Paperback with Tabs** is especially useful during study because it helps students practice moving through the code book efficiently. Tabs can make it easier to locate major chapters, definitions, wiring and protection, wiring methods, equipment for general use, motors, transformers, special occupancies, special equipment, communication systems, and Chapter 9 tables.
-
-Because Washington also tests state laws and rules, students should not study the NEC alone. Strong preparation includes repeated review of RCW 19.28, WAC 296-46B, Washington-specific electrical rules, certificate responsibilities, supervision requirements, and compliance obligations. A strong study routine is to answer a question, identify the subject, locate the supporting reference, read the surrounding rule, and review why the answer applies.
-
-## Licensing Steps
-
-The Washington master electrician certification path begins with holding the required Washington electrician certificate for the certificate type being pursued. To become a General Journey Level Master Electrician, an applicant must have been certified by L&I as a General Journey Level Electrician for the required period. To become a Specialty Master Electrician, an applicant must have held the appropriate specialty electrician certificate for the required period.
-
-Washington’s master electrician application process requires the candidate to complete the required experience and training for the certificate type before applying for examination. The candidate submits the application to L&I. L&I reviews and verifies the applicant’s experience before issuing examination eligibility.
-
-After L&I approves the application, the applicant receives an eligibility notice with scheduling instructions and an Exam Unique ID. The candidate then schedules the required exam sections with PSI. The candidate must pass all sections required for the certificate type within one year of approval. If a candidate fails an examination, the candidate must follow the retesting waiting periods. After repeated unsuccessful attempts, longer waiting periods may apply.
-
-After passing all required sections and completing the certification process, the applicant may receive the Washington master electrician certificate. Master electricians may act as administrators for electrical contractors and may work with the tools of the trade as installers within the scope of their certificate.
-
-After certification, the master electrician must continue to follow Washington electrical laws, L&I requirements, renewal rules, continuing education requirements, supervision rules, contractor compliance obligations, permit requirements, inspection requirements, and the scope of work authorized by the certificate held. Electrical contracting as a business requires the proper electrical contractor license, administrator or master electrician assignment, bond or savings assignment, insurance, and business compliance requirements.
-
-## State Requirements
-
-Washington electrical licensing and certification are administered statewide by the Washington State Department of Labor & Industries. L&I regulates electrical trainees, electricians, master electricians, administrators, and electrical contractors. Washington’s electrical program is based on RCW 19.28, WAC 296-46B, and the National Electrical Code edition adopted for the state’s examination and enforcement structure.
-
-Washington master electricians are certified to act as administrators. They help ensure that an electrical contractor’s work is performed in compliance with electrical laws and rules. Master electricians may also work with the tools of the trade as installers, which distinguishes them from administrators who have compliance responsibility but do not hold the same installer authority through an administrator certificate alone.
-
-Washington recognizes two levels of master electrician certification: general journey level master electrician and specialty master electrician. A general journey level master electrician path is connected to the broad general electrical scope. A specialty master electrician path is tied to the specialty certificate held by the applicant and the specialty scope authorized by Washington rules.
-
-Electrical contractors in Washington must hold the appropriate contractor license and designate an administrator or master electrician to ensure compliance. The master electrician certificate supports that compliance role, but contractor licensing and individual master certification remain separate responsibilities. A person may be individually certified while the business must still meet contractor licensing requirements before contracting for electrical work.
-
-This combo supports Washington master electrician exam preparation, NEC review, Washington laws and rules study, major load calculation practice, journey-to-master advancement, specialty master study, and code-navigation practice. Licensing approval, examination eligibility, certificate issuance, renewal, continuing education, contractor licensing, permits, inspections, and work authorization remain under the control of Washington L&I and applicable local authorities.
-
-## Reference Books
-
-- **2026 Washington Master Electrician Study Guide**
-A Washington-focused master electrician study guide designed to support organized review of NEC-based topics, Washington RCW/WAC rules, electrical theory, major load calculations, open book practice exams, final exams, test tips, and licensing-oriented preparation.
-- **National Electrical Code 2026 Paperback with Tabs**
-A tabbed paperback edition of the 2026 NEC used for updated code-cycle study, article navigation, table review, definitions, calculation practice, and preparation for NEC-based electrical examination topics.
-
 ## Exam Room Approved Books
 
 - **National Electrical Code**
@@ -128,36 +73,6 @@ RCW 19.28 covers Washington electrical law and is part of the Washington laws an
 WAC 296-46B contains Washington electrical rules and is part of the state-specific exam content for electrician, master electrician, and administrator examinations.
 - **Original Copyrighted Electrical Reference Materials**
 Washington’s open book rules allow original copyrighted material, including material that contains questions and answers, when the reference complies with the exam-room rules for tabs, markings, and format.
-
-## Test Information and Study Materials
-
-Washington master electrician preparation should begin with the certificate type. A General Journey Level Master Electrician candidate should prepare for the 01 General Master Electrician examination sections. A specialty master candidate should prepare for the specialty master examination tied to the certificate type being pursued. Each category has its own exam scope and should be studied separately.
-
-For the 01 General Master Electrician exam, students should prepare for NEC & Theory, WA Codes, and Major Load Calculations. The NEC & Theory section is the largest section and includes a broad range of NEC articles. The WA Codes section requires careful review of Washington laws and rules. The Major Load Calculations section requires focused calculation practice under timed conditions.
-
-NEC study should include Article 90, Article 100 definitions, Article 110 general requirements, wiring and protection, wiring methods and materials, equipment for general use, special occupancies, special equipment, special conditions, emergency systems, standby systems, communication systems, and Chapter 9 tables. Students should learn where topics are located and how the code book is organized before the exam.
-
-Services, feeders, and branch circuits should receive steady attention. Students should practice service load calculations, feeder sizing, branch-circuit requirements, conductor ampacity, overcurrent protection, panelboard rules, service disconnecting means, grounding at service equipment, GFCI protection, AFCI protection, required outlets, and voltage drop concepts.
-
-Grounding and bonding should be studied carefully because these topics often require precise code interpretation. Important areas include grounding electrode systems, grounding electrode conductor sizing, equipment grounding conductors, bonding jumpers, service bonding, separately derived systems, bonding of raceways and enclosures, and special grounding rules.
-
-Wiring methods and electrical equipment should also be part of the study schedule. Students should review raceways, cables, boxes, cabinets, fittings, conduit fill, box fill, conductor protection, support rules, wet-location requirements, underground installations, pull boxes, junction boxes, motors, HVAC equipment, generators, transformers, equipment over 600 volts, and general trade theory.
-
-## Test Information and Study Materials: more detail for the Washington Master Study Guide + NEC with Tabs
-
-Washington-specific preparation should include RCW 19.28, WAC 296-46B, certificate responsibilities, contractor compliance, administrator responsibilities, supervision, permits, inspections, trainees, specialty scopes, renewal, continuing education, and state enforcement rules. These subjects are not optional because Washington includes a separate WA Codes section.
-
-The included **12 Open Book Practice Exams** help students apply what they study. Practice exams should be reviewed carefully after completion. Students should locate the supporting code section for missed questions, understand why the correct answer applies, and return to weak subjects before moving on. The **2 Complete Final Exams with Answers & Analysis** help students measure readiness and practice pacing closer to exam conditions.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electrical students prepare with organized study materials, trade-focused review, practice-oriented preparation, and code-navigation support. The **2026 Washington Master Electrician Study Guide & National Electrical Code Combo with Tabs** gives students a clear set of resources for reviewing advanced electrical topics and building familiarity with NEC-based exam preparation.
-
-Washington master electrician preparation requires structure because the exam includes NEC & Theory, Washington codes, major load calculations, open book reference rules, state-specific RCW/WAC requirements, and specialty certificate scopes. The study guide helps students organize the review, while the tabbed NEC helps students practice locating rules during study and connecting exam topics to actual code language.
-
-Pass Your Electrician Exam encourages students to build confidence through repetition. That means reviewing one topic at a time, answering practice questions, finding the supporting NEC section during study, checking calculations, studying missed answers, and returning to weak areas until the material becomes more familiar. This approach supports stronger preparation without promising a passing score, certification approval, licensing approval, or any specific exam outcome.
-
-The tabbed NEC included in this combo is especially useful as a study tool. Students can use it during preparation to learn the structure of the code, improve article lookup habits, and strengthen code-language understanding before exam day. The study guide helps direct the review, while the NEC helps students connect study topics to actual electrical code requirements.
 
 ## Frequently asked questions
 

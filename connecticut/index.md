@@ -1,14 +1,14 @@
 ---
 title: Connecticut Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/connecticut/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Connecticut: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Connecticut
 
-Last updated December 9, 2026 5 min read
+Last updated December 10, 2026 5 min read
 
 # Connecticut electrician license: journeyman and master
 
@@ -20,7 +20,7 @@ Electrician licenses in Connecticut are issued through the Connecticut Departmen
 - Connecticut lists 8,000 hours of on-the-job training and 720 classroom hours for the E-2 license.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Connecticut journeyman vs master electrician license

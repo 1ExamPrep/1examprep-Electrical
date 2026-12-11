@@ -1,7 +1,7 @@
 ---
 title: Rhode Island Journeyman Super Combo (2026 NEC)
 url: https://passyourmasterelectricianexam.com/rhode-island/journeyman/2026/super-combo/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: The 2026 Rhode Island Journeyman Electrician Super Combo is a complete study bundle for electrical professionals preparing for Rhode Island journeyperson.
 ---
@@ -28,7 +28,7 @@ The 2026 Rhode Island Journeyman Super Combo prepares you for the Rhode Island j
 - 1 optional add-on can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Super Combo
 
@@ -61,20 +61,6 @@ The included National Electrical Code 2026 Paperback with Tabs supports study by
 - **National Electrical Code 2026 Paperback with Tabs:** A paperback copy of the 2026 NEC with tabs for study, article navigation, table review, and code familiarity during preparation.
 - **2026 Journeyman Electrician Flash Cards:** Flash cards for quick review of journeyman electrician concepts, formulas, definitions, NEC topics, electrical theory, safety ideas, and trade knowledge.
 
-## Exam Details
-
-Rhode Island gives trade license examinations for electricians through the Department of Labor and Training’s Professional Regulation Unit. The Department’s electrician application packet identifies the Journeyperson Electrician B classification and explains the application requirements for electrician exams. Candidates must submit the required application materials and receive approval through the state process before testing.
-
-The Rhode Island electrician application materials state that electrician journeyperson tests require verification of at least four years of experience in the respective trade and 576 hours of related instruction approved by the Department of Labor and Training. Rhode Island indentured apprenticeship candidates applying for electrician journeyperson exams must submit a Certificate of Completion of Apprenticeship issued by the Rhode Island Department of Labor and Training Apprenticeship Office.
-
-The application packet also states that individuals who achieve a passing score of 70 or greater will be invoiced for the license fee. The application processing fee listed for the Journeyperson Electrician B exam is $75, and the two-year license fee listed for the Journeyperson Electrician B license is $72.
-
-Rhode Island’s recommended study material for electrician exams includes the current National Electrical Code book, using the latest state-approved edition, and general trade knowledge. This Super Combo is based on the 2026 National Electrical Code and is designed to support current-code study, calculation practice, and journeyperson-level electrical review.
-
-Journeyperson electrician preparation should include general electrical knowledge, electrical theory, services, feeders, branch circuits, grounding and bonding, wiring methods and materials, conductors and cables, raceways and boxes, overcurrent protection, equipment for general use, motors, transformers, special occupancies, special equipment, special conditions, low-voltage concepts, safety, and electrical calculations.
-
-Because the Rhode Island exam process is tied to state licensing requirements, candidates should prepare for both trade knowledge and code-based understanding. A candidate who studies only formulas may struggle with NEC topic recognition. A candidate who studies only code navigation may struggle with theory and calculations. Balanced preparation gives candidates a stronger foundation for the exam and for licensed electrical work.
-
 ## Closed Book Test
 
 The Rhode Island Journeyperson Electrician examination should be prepared for as a closed-book, knowledge-based licensing exam. Candidates should study the National Electrical Code, general trade knowledge, formulas, electrical theory, and Rhode Island licensing requirements before the examination rather than relying on exam-room reference lookup.
@@ -84,67 +70,6 @@ Closed-book preparation requires a strong command of key concepts. Candidates sh
 The National Electrical Code 2026 Paperback with Tabs included in this Super Combo is intended for study and code familiarity before test day. Tabs help candidates learn the layout of the NEC and understand where major subjects are located. During study, candidates can use the tabbed code book to connect exam topics to real code sections, practice article recognition, review tables, and strengthen their understanding of how the NEC is organized.
 
 A closed-book exam rewards repeated review. Candidates should spend time with flash cards, calculation drills, study guide reading, and practice-style questions. Short daily review sessions can be especially useful because they help important formulas, definitions, and topic patterns become easier to recall. Candidates should also review weaker areas repeatedly instead of focusing only on familiar topics.
-
-## Licensing Steps
-
-Rhode Island candidates should begin by confirming that the Journeyperson Electrician B license is the correct license classification for their work goals. The state application materials list multiple electrician classifications, including electrical contractor, journeyperson electrician, limited maintenance journeyperson, fire alarm, sign, burner, and lightning protection categories. Candidates should apply under the classification that matches their experience and intended work.
-
-A practical licensing path begins with completing the required supervised experience and related instruction. Journeyperson electrician applicants must verify at least four years of experience in the trade and 576 hours of related instruction approved by the Department of Labor and Training. Rhode Island indentured apprenticeship candidates must submit the required apprenticeship completion documentation from the Department’s Apprenticeship Office.
-
-After meeting the experience and education requirements, candidates complete the electrician application for examination and apprenticeship, provide a government-issued identification copy, submit the notarized application, include the non-refundable application processing fee, and provide required employer documentation. Employer statements should include work-related experience and job descriptions that support the license classification requested.
-
-Once the state reviews and approves the application, the candidate follows the Department’s exam scheduling process. After testing, individuals who achieve a passing score of 70 or greater are invoiced for the applicable license fee. The license is issued through the Rhode Island Department of Labor and Training after the candidate completes the required licensing steps.
-
-Passing the examination is an important milestone, but the state licensing process determines when the license is issued. Candidates should keep copies of their application materials, apprenticeship completion documentation, employer verification, related instruction records, exam information, and license payment records.
-
-## State Requirements
-
-Rhode Island requires electrician licensing through the Department of Labor and Training’s Professional Regulations Unit. The Board of Examiners of Electricians is part of the state professional regulation structure, and the Department reviews and licenses applicants for electrician classifications.
-
-For a Journeyperson Electrician B license, Rhode Island application materials require verification of at least four years of trade experience and 576 hours of related instruction approved by the Department of Labor and Training. The state regulations identify the journeyperson Class B requirement as at least 8,000 hours, or four years, of experience as a registered apprentice.
-
-Rhode Island electrical contractor applicants have separate requirements. The application materials state that electrical contractor tests require at least six years of trade experience and possession of a Rhode Island journeyperson license that has been valid for at least two years before applying for a contractor examination. Candidates preparing for the journeyperson license should understand that the journeyperson step can be part of a longer pathway toward contractor-level licensing.
-
-Out-of-state applicants may need to provide a valid copy of an out-of-state electrician trade license and official license verification from the issuing state. The state application packet notes that computer printouts of trade license verification are not accepted as proof. Candidates applying through an out-of-state path should prepare the official documentation required by Rhode Island.
-
-Study materials help candidates prepare, but licensing decisions are made by the Rhode Island Department of Labor and Training based on the applicant’s qualifications, documentation, examination result, and compliance with state requirements.
-
-## Reference Books
-
-- **National Electrical Code 2026 Paperback with Tabs**
-The 2026 NEC is included in this package for code study, article navigation, table review, electrical installation requirements, definitions, calculations, and NEC-based exam preparation. The tabs help candidates practice moving through the code book more efficiently while studying.
-
-## Test Information and Study Materials
-
-The Rhode Island Journeyman Electrician Super Combo supports a complete preparation routine by combining structured study, code review, calculation practice, and quick recall. The Rhode Island Journeyman Electrician Study Guide helps candidates organize preparation around journeyperson-level electrical knowledge. The Electrician Calculations Study Guide strengthens math-based preparation. The NEC paperback with tabs supports code familiarity. The Journeyman Electrician Flash Cards reinforce important information through repetition.
-
-Electrical calculations should be practiced consistently before the exam. Candidates should review Ohm’s Law, power formulas, amperage, voltage, resistance, watts, conductor sizing, branch circuit calculations, feeder concepts, service load concepts, box fill, conduit fill, motor calculations, transformer concepts, overcurrent protection, and voltage drop. Calculation questions can take more time than direct knowledge questions, so repeated practice helps improve both speed and accuracy.
-
-Code familiarity should also be part of every study plan. Candidates should practice using the NEC table of contents, index, article numbers, definitions, tables, notes, and exceptions. Even when preparing for a closed-book exam, code navigation during study helps candidates understand how subjects are organized and how one rule connects to another.
-
-Services, feeders, and branch circuits should receive careful attention. Candidates should review service conductors, service disconnects, grounding at services, feeder sizing, branch circuit ratings, required outlets, conductor ampacity, overcurrent protection, and load calculations. These topics connect code knowledge with practical installation skill.
-
-Grounding and bonding are important areas for journeyperson exam preparation. Candidates should review grounding electrode systems, equipment grounding conductors, bonding jumpers, raceway bonding, panel bonding, grounded conductors, separately derived systems, and related safety requirements. Grounding and bonding questions often require careful reading because similar terms can lead to different code requirements.
-
-Wiring methods and materials should be studied consistently. Candidates should review conductors, cables, raceways, boxes, fittings, supports, conductor ampacity, insulation types, flexible wiring methods, underground wiring, and installation conditions. These topics appear frequently in electrical work and are central to NEC-based study.
-
-## Test Information and Study Materials: more detail for the Rhode Island Journeyman Super Combo
-
-Motors, transformers, controls, and equipment should also be part of the study routine. Candidates should review motor branch circuits, overload protection, short-circuit and ground-fault protection, disconnecting means, controllers, transformer sizing, transformer protection, luminaires, receptacles, switches, appliances, panelboards, and related installation requirements.
-
-Flash cards are useful for shorter study sessions. Candidates can use them to review formulas, definitions, electrical theory, safety concepts, NEC topics, and trade terms before work, after work, during breaks, or between longer study blocks. Flash cards work best when paired with deeper reading, calculation drills, and code review.
-
-A strong study plan should include scheduled reading, NEC familiarity, calculation drills, closed-book review, timed practice, and repeated review of weaker topics. Candidates should avoid studying only familiar material. Journeyperson electrician preparation rewards steady practice, careful reading, and the ability to apply electrical knowledge under exam conditions.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electrical candidates prepare with organized study guidance, trade-focused review, calculation practice, reference navigation support, and confidence-building study structure. For Rhode Island Journeyperson Electrician candidates, preparation should include electrical theory, NEC familiarity, calculation practice, trade knowledge, and consistent closed-book review.
-
-This Super Combo gives candidates several study tools in one package. The Rhode Island Journeyman Electrician Study Guide supports structured exam review. The Electrician Calculations Study Guide helps candidates practice formulas and math-based questions. The National Electrical Code 2026 Paperback with Tabs helps candidates build code familiarity. The Journeyman Electrician Flash Cards reinforce important formulas, definitions, safety concepts, code topics, and trade knowledge through repetition.
-
-Pass Your Electrician Exam’s approach is realistic and preparation-focused. No study material can guarantee a passing score or licensing approval, but organized preparation can make the process more manageable. Candidates who study consistently, practice calculations, review Rhode Island journeyperson-level topics, and work on weaker areas are better positioned to approach exam day with confidence.
-
-This package is especially useful for working electricians who need a complete study setup. Instead of collecting separate resources one at a time, candidates can use this Super Combo to build a routine around reading, code familiarity, calculation drills, flash card review, and timed practice. That structure helps turn a broad exam into a more organized preparation process.
 
 ## Frequently asked questions
 

@@ -1,7 +1,7 @@
 ---
 title: Louisiana Journeyman Super Combo (2026 NEC)
 url: https://passyourmasterelectricianexam.com/louisiana/journeyman/2026/super-combo/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: This 2026 Louisiana Journeyman Electrician Super Combo is designed for apprentices, electrical trainees, helpers, and working electricians who want a.
 ---
@@ -28,7 +28,7 @@ The 2026 Louisiana Journeyman Super Combo prepares you for the Louisiana journey
 - 1 optional add-on can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Super Combo
 
@@ -62,93 +62,6 @@ A calculation-focused guide for reviewing electrical formulas, math setup, load 
 The 2026 NEC paperback with tabs for current-code study, faster article navigation, definitions, tables, wiring methods, grounding and bonding, services, feeders, branch circuits, equipment rules, and long-term reference use.
 - **2026 Journeyman Electrician Flash Cards**
 Flash cards designed for quick review of journeyman electrician concepts, electrical terms, formulas, code topics, safety concepts, and exam-style knowledge areas.
-
-## Exam Details
-
-Louisiana’s statewide contractor licensing program is administered by the Louisiana State Licensing Board for Contractors. The Board licenses electrical contractors for work that falls within the state contractor licensing law, including electrical work above the applicable project value threshold. Journeyman electrician licensing, where required, is commonly handled at the local level by cities, parishes, or municipalities.
-
-Because Louisiana journeyman-level licensing requirements can depend on the local jurisdiction, candidates should identify the authority that controls the credential they are pursuing before scheduling an exam. A local journeyman electrician exam may be administered directly by a city or parish, through an outside testing provider, or through a testing process recognized by the local authority.
-
-Commonly listed Louisiana electrical trade exam formats include open-book testing, multiple-choice questions, a timed testing period, and a required passing score. Electrical trade exams may include National Electrical Code content, electrical theory, installation requirements, wiring methods, services, feeders, branch circuits, grounding and bonding, conductors, raceways, boxes, motors, overcurrent protection, safety, and electrical calculations.
-
-Louisiana statewide electrical contractor testing is commonly associated with the Louisiana State Licensing Board for Contractors and PSI scheduling. Electrical trade exam preparation may include an electrical trade exam and, for contractor licensure, a separate business and law examination. Journeyman-level candidates should follow the local authority’s instructions for the exact exam name, required application steps, approved references, passing score, and test-day requirements.
-
-Journeyman-level electrical exam preparation in Louisiana should focus on the trade knowledge expected of a competent electrician. Important study areas include general electrical knowledge, NEC organization, conductors and cables, wiring methods and materials, raceways and boxes, grounding and bonding, service equipment, feeders, branch circuits, overcurrent protection, motors and controls, utilization equipment, special occupancies, special equipment, low voltage circuits, safety practices, and calculation-based problem solving.
-
-This Super Combo supports the technical preparation side of the process. The Louisiana Journeyman Electrician Study Guide helps organize broad electrical topics. The Electrician Calculations Study Guide helps students practice math-based electrical problems. The NEC 2026 paperback with tabs helps students practice article navigation. The Journeyman Electrician Flash Cards help reinforce key information through repeated short study sessions.
-
-## Open Book Test
-
-Louisiana electrical trade exams are commonly administered as open book exams when the exam bulletin or testing provider identifies approved reference materials. Candidates must follow the bulletin for the exact local, journeyman-level, or statewide electrical exam they are taking. The active bulletin determines whether the exam is open book, which books are allowed, which code edition applies, whether tabs are permitted, and whether local amendments or supplemental rules may be used.
-
-Open-book electrical testing still requires serious preparation. A candidate who is unfamiliar with the National Electrical Code can lose valuable time searching through definitions, article sections, tables, exceptions, and related rules. A prepared candidate can move more efficiently through wiring methods, raceway requirements, box rules, grounding and bonding provisions, conductor requirements, service rules, feeder rules, branch-circuit requirements, motor provisions, special occupancy provisions, safety topics, and equipment-specific requirements.
-
-The National Electrical Code 2026 paperback with tabs included in this Super Combo is intended for study and code navigation practice before the exam. Tabs can make study sessions more efficient by helping students move quickly between major articles and frequently reviewed sections. Students should practice using the table of contents, index, article numbering system, definitions, conductor tables, grounding and bonding articles, wiring method articles, service articles, feeder articles, branch-circuit provisions, and motor sections.
-
-The Louisiana Journeyman Electrician Study Guide, Electrician Calculations Study Guide, and Journeyman Electrician Flash Cards are intended for preparation before test day. Exam-room reference use, code edition, calculator rules, approved books, tabbing rules, highlighting rules, handwritten note rules, local amendments, and test-day procedures are controlled by the current local licensing authority, Louisiana State Licensing Board for Contractors, PSI, or approved examination provider instructions for the specific exam.
-
-## Licensing Steps
-
-The Louisiana journeyman electrician path begins with identifying the correct licensing authority. For many journeyman-level credentials, the controlling authority may be a city, parish, or municipality. For electrical contracting work that falls under Louisiana’s statewide contractor licensing law, the licensing authority is the Louisiana State Licensing Board for Contractors.
-
-A practical journeyman-level path begins with reviewing local application instructions. Many jurisdictions expect applicants to document electrical work experience, apprenticeship training, classroom education, or a combination of training and field experience before approving the applicant for examination. Some jurisdictions may require proof of work under a licensed electrician or electrical contractor.
-
-After reviewing the local or state rules, the candidate submits the required application to the licensing authority or testing provider. Once approved, the candidate schedules the required exam, studies the current reference list, brings the permitted materials, and follows the test-day procedures established by the testing provider or licensing office.
-
-After passing the exam, the candidate completes the remaining local licensing, certificate, or registration steps. These steps may include submitting the score report, paying local fees, completing registration, receiving a license card or certificate, or renewing according to the local schedule. For contractor licensing, applicants must also satisfy the Louisiana State Licensing Board for Contractors’ business, law, classification, application, and financial or insurance-related requirements for the license being pursued.
-
-A strong study plan should begin before the exam is scheduled. Journeyman-level electrical content is broad, and consistent review is more effective than last-minute cramming. This Super Combo helps students build a study routine that includes guide reading, calculation practice, NEC lookup practice, and flash card review.
-
-## State Requirements
-
-Louisiana regulates electrical contractor licensing through the Louisiana State Licensing Board for Contractors. The Board’s electrical classification covers electrical contracting work within the scope of Louisiana contractor licensing law. The classification includes the installation, construction, alteration, improvement, movement, maintenance, repair, or demolition of wiring, cabling, fixtures, appliances, equipment, and hardware for supplying electricity to a structure, building, or project when the work falls within the Board’s jurisdiction.
-
-Louisiana journeyman electrician requirements may be local rather than statewide. Cities, parishes, and municipalities may establish their own journeyman, master, contractor, registration, permit, or inspection requirements. Electricians should follow the rules for the area where they plan to perform regulated electrical work.
-
-Local Louisiana requirements may include apprenticeship completion, documented work experience, classroom training, local examination, contractor sponsorship, local registration, insurance, bonding, or renewal requirements. The exact requirements depend on the jurisdiction and the type of credential being pursued.
-
-For preparation purposes, the core journeyman-level knowledge areas remain consistent across many electrical exams. Students should study NEC organization, electrical theory, conductors, raceways, boxes, wiring methods, services, feeders, branch circuits, grounding and bonding, overcurrent protection, motors, equipment, special occupancies, special equipment, safety, and calculations.
-
-This Super Combo supports the study portion of the Louisiana journeyman electrician path. It does not replace local application approval, experience verification, apprenticeship documentation, exam authorization, certificate issuance, registration, renewal, or any contractor licensing requirement. It is designed to help students strengthen electrical knowledge, calculation ability, code familiarity, and exam-style readiness.
-
-## Reference Books
-
-- **2026 Louisiana Journeyman Electrician Study Guide**
-A Louisiana-focused journeyman-level electrician study guide for reviewing electrical trade knowledge, NEC concepts, wiring methods, services, feeders, branch circuits, grounding and bonding, safety, calculations, and exam preparation topics.
-- **2026 Electrician Calculations Study Guide**
-A focused electrical calculations guide designed to help students practice formulas, math setup, conductor sizing, service and feeder calculations, branch-circuit calculations, motor calculations, overcurrent protection, voltage drop concepts, and load-related problems.
-- **National Electrical Code 2026 Paperback with Tabs**
-The 2026 NEC paperback with tabs for current-code study, article navigation, definitions, tables, wiring methods, grounding and bonding, overcurrent protection, services, feeders, branch circuits, special occupancies, special equipment, and equipment rules.
-- **2026 Journeyman Electrician Flash Cards**
-Quick-review flash cards designed to reinforce journeyman electrician terminology, electrical concepts, safety topics, calculations, formulas, code navigation points, and exam preparation subjects.
-
-## Test Information and Study Materials
-
-Louisiana Journeyman Electrician exam preparation should include code study, trade knowledge review, electrical theory, calculation practice, and repeated quick recall. Journeyman-level electrical exams cover a wide range of subjects, and students often benefit from using several study methods together. Reading builds understanding. Calculations build problem-solving accuracy. NEC lookup practice builds reference navigation speed. Flash cards build recall through repetition.
-
-The 2026 Louisiana Journeyman Electrician Study Guide helps organize broad electrical exam content into a more manageable study path. Students can use it to review general electrical knowledge, services, feeders, branch circuits, grounding and bonding, conductors and cables, raceways and boxes, wiring methods, wiring protection, overcurrent protection, motors, equipment, safety, special occupancies, special equipment, and calculations.
-
-The 2026 Electrician Calculations Study Guide is included because electrical math is an important part of journeyman preparation. Calculation practice may include conductor sizing, box fill, raceway fill, branch-circuit loads, service and feeder calculations, overcurrent protection, motor calculations, voltage drop concepts, load balancing, transformer calculations, and unit conversions. Students should practice writing out each step, checking units, and reading each question carefully before selecting an answer.
-
-The National Electrical Code 2026 paperback with tabs helps students practice code navigation. Tabs can make it easier to move between major sections during study sessions. Students should become comfortable using Article 100 definitions, conductor tables, grounding and bonding articles, wiring method articles, box and raceway rules, service requirements, feeder requirements, branch-circuit provisions, motor rules, special occupancy rules, special equipment rules, and equipment-specific sections.
-
-The 2026 Journeyman Electrician Flash Cards support quick review between longer study sessions. Flash cards are useful for short daily study because they help students repeat definitions, formulas, safety concepts, and code-related terms. A few minutes of flash card review each day can help keep important concepts fresh while the student continues deeper study with the guide and NEC.
-
-## Test Information and Study Materials: more detail for the Louisiana Journeyman Super Combo
-
-A strong study routine may include separate blocks for reading, calculations, NEC lookup practice, and flash card review. One session may focus on grounding and bonding. Another may focus on conductors and cables. Another may focus on services, feeders, and branch circuits. Another may focus on raceways and boxes. Calculation sessions should be repeated throughout the study period rather than saved until the end.
-
-Students should also track missed questions and difficult subjects. A missed question is useful when it shows what needs more review. When a student misses a question about conductor ampacity, raceway fill, overcurrent protection, grounding rules, service calculations, branch-circuit requirements, or motor controls, that topic should be reviewed in the study guide and then located in the NEC. This approach helps connect the explanation with the actual reference path.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps students prepare with organized study guidance, trade-focused review, practice-oriented preparation, reference navigation support, and confidence-building study structure. Journeyman-level electrical study can feel overwhelming because the topics are broad, the code book is detailed, and calculation work requires accuracy. A complete study package helps students divide the material into smaller, more manageable sections.
-
-This Louisiana Journeyman Electrician Super Combo supports students from several angles. The Louisiana Journeyman Electrician Study Guide helps organize exam topics and trade review. The Electrician Calculations Study Guide gives dedicated attention to math-based electrical problem solving. The National Electrical Code 2026 paperback with tabs supports code study and faster reference navigation practice. The Journeyman Electrician Flash Cards help reinforce terms, formulas, and key concepts through repetition.
-
-Pass Your Electrician Exam’s approach is practical and realistic. Students are encouraged to study consistently, practice using the NEC, review calculations step by step, strengthen weaker topics, and use flash cards for quick review. The goal is to help students build a stronger preparation routine and approach local journeyman-level exams, apprenticeship milestones, statewide electrical trade exams, or future licensing steps with better organization and more confidence.
-
-For Louisiana electrical students and journeyman-level workers, progress comes from repeated exposure to the material. Repeated code lookups build speed. Repeated calculation practice builds accuracy. Repeated flash card review builds recall. Repeated review of difficult topics builds confidence. This Super Combo gives students a useful foundation for steady, focused preparation.
 
 ## Frequently asked questions
 

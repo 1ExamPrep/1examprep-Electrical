@@ -1,7 +1,7 @@
 ---
 title: Maine Journeyman Super Combo (2026 NEC)
 url: https://passyourmasterelectricianexam.com/maine/journeyman/2026/super-combo/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: This 2026 Maine Journeyman Electrician Super Combo is designed for apprentices, helpers, journeyman-in-training candidates, and working electricians who want.
 ---
@@ -28,7 +28,7 @@ The 2026 Maine Journeyman Super Combo prepares you for the Maine journeyman elec
 - 1 optional add-on can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Super Combo
 
@@ -62,87 +62,6 @@ A calculation-focused guide for reviewing electrical formulas, math setup, load 
 The 2026 NEC paperback with tabs for current-code study, faster article navigation, definitions, tables, wiring methods, grounding and bonding, services, feeders, branch circuits, equipment rules, and long-term reference use.
 - **2026 Journeyman Electrician Flash Cards**
 Flash cards designed for quick review of journeyman electrician concepts, electrical terms, formulas, code topics, safety concepts, and exam-style knowledge areas.
-
-## Exam Details
-
-The Maine Electricians’ Examining Board oversees the licensing process for electricians in Maine. The State of Maine Office of Professional and Occupational Regulation has contracted with Prov, Inc. to provide examinations for approved candidates. Candidates must receive Board approval before scheduling an exam appointment with Prov.
-
-The Maine Journeyman Electrician exam tests a candidate’s knowledge of the planning, installation, repair, alteration, and maintenance of electric conductors, raceways, and equipment for light, heat, and power while employed by a Master Electrician. The exam is designed to measure practical trade knowledge and code-based understanding for journeyman-level electrical work.
-
-The current Maine candidate bulletin lists the Journeyman Electrician exam as 80 questions with a 3-hour time limit. The subject areas include General Electrical Theory and Principles, Wiring and Protection, Service Feeders and Branch Circuits, Wiring Methods and Materials, Motors and Controls, Equipment for General Use, Special Occupancies, Special Equipment, Special Conditions, and Communication Systems.
-
-The bulletin also identifies the National Electrical Code as the primary reference for the journeyman electrician exam. Maine’s current exam bulletin lists NFPA 70, National Electrical Code 2023, as the exam reference. This Super Combo is based on the 2026 NEC for students who want current-code study materials, updated reference familiarity, and a newer NEC paperback for ongoing study and professional code navigation.
-
-Maine exam preparation should include more than reading the code book. Candidates should practice locating definitions, articles, tables, exceptions, installation rules, grounding requirements, conductor rules, service and feeder rules, branch-circuit rules, wiring method requirements, box and raceway rules, motor rules, and special occupancy provisions. Candidates should also practice electrical calculations so they can work through math-based questions accurately and efficiently.
-
-## Open Book Test
-
-The Maine electrical examinations are delivered in open book format. The current Maine candidate bulletin states that all electrician examinations are delivered in open book format. For electrical exams, the bulletin also states that the only book allowed is the softcover version of the 2023 edition of the National Electrical Code and that the hard cover NEC Handbook is not allowed.
-
-The Maine exam bulletin permits tabs and allows writing, highlighting, and underlining in the book. The book may not have anything stapled, taped, glued, or otherwise inserted into it. Candidates should follow the current Maine Electricians’ Examining Board and Prov rules for the exact exam being taken.
-
-Open-book electrical testing still requires serious preparation. A candidate who is unfamiliar with the National Electrical Code can lose valuable time searching through definitions, article sections, tables, exceptions, and related rules. A prepared candidate can move more efficiently through wiring methods, raceway requirements, box rules, grounding and bonding provisions, conductor requirements, service rules, feeder rules, branch-circuit requirements, motor provisions, special occupancy provisions, safety topics, and equipment-specific requirements.
-
-The National Electrical Code 2026 paperback with tabs included in this Super Combo is intended for study and code navigation practice before the exam. Students should practice using the table of contents, index, article numbering system, definitions, conductor tables, grounding and bonding articles, wiring method articles, service articles, feeder articles, branch-circuit provisions, and motor sections. Exam-room reference use is controlled by the active Maine candidate bulletin.
-
-## Licensing Steps
-
-The Maine journeyman electrician licensing path begins with choosing the correct license classification and meeting the qualification requirements established by the Electricians’ Examining Board. A Journeyman Electrician is a licensed individual making electrical installations in the employment of a Master Electrician, Limited Electrician, or electrical company.
-
-A common Maine journeyman electrician pathway includes completing at least 8,000 hours of service as a licensed apprentice or helper and satisfactorily completing a program of study comprising 576 hours approved by the Electricians’ Examining Board or from an accredited institution. The required study includes courses in Electricity I, Electricity II, Math I, Controls I, and a current National Electrical Code course, along with additional approved trade-related or degree-related coursework.
-
-Maine also provides other qualification pathways. A graduate of an accredited applied technology high school two-year electrical program may qualify with 7,000 hours of work in electrical installations under appropriate supervision and a current National Electrical Code course. A graduate of a Maine community college electrical program or a Department of Corrections vocational-electrical program may qualify with 4,000 hours of electrical installation work under appropriate supervision and a current National Electrical Code course.
-
-After meeting the applicable qualification path, the candidate submits an examination application to the Maine Electricians’ Examining Board. Once approved, the candidate receives exam approval information and schedules the exam through Prov. The candidate then studies the approved exam references, follows the open-book rules, and sits for the journeyman electrician examination.
-
-After passing the required examination and satisfying the remaining licensing requirements, the candidate completes the licensure process through the Maine Electricians’ Examining Board. Passing the exam is an important step, but the applicant must still complete the Board’s licensing process and submit the required application materials.
-
-## State Requirements
-
-Maine regulates electrician licensing through the Electricians’ Examining Board under the State of Maine Office of Professional and Occupational Regulation. The Board’s purpose is to protect the public from hazards arising from the use of electricity for light, heat, power, and other purposes through the regulation of electricians in Maine.
-
-The Board issues licenses to qualified individuals in several classifications, including Master Electrician, Journeyman Electrician, Limited Electrician, Apprentice Electrician, Journeyman-in-Training Electrician, and Helper Electrician. The Board also investigates complaints, handles licensing matters, and administers electrical permitting responsibilities.
-
-Maine currently requires electrical installations commencing on or after July 1, 2024, to comply with the 2023 National Electrical Code as adopted by the Board, along with applicable Maine statutes, Board rules, and local municipal requirements. This product is based on the 2026 NEC for study and current-code familiarity, while Maine exam candidates should follow the code edition listed in the active exam bulletin.
-
-Maine also has reciprocity agreements for journeyman electricians with New Hampshire, Vermont, North Dakota, Idaho, Oregon, and Wyoming. The Board’s reciprocity requirements apply to applicants who are licensed in a reciprocating state, have passed a written examination from that state, and meet the applicable active-work requirements.
-
-## Reference Books
-
-- **2026 Maine Journeyman Electrician Study Guide**
-A Maine-focused journeyman electrician study guide for reviewing exam topics, electrical trade knowledge, code concepts, wiring methods, services, feeders, branch circuits, grounding and bonding, safety, calculations, and other exam-relevant areas.
-- **2026 Electrician Calculations Study Guide**
-A focused electrical calculations guide designed to help students practice formulas, math setup, conductor sizing, service and feeder calculations, branch-circuit calculations, motor calculations, overcurrent protection, voltage drop concepts, and load-related problems.
-- **National Electrical Code 2026 Paperback with Tabs**
-The 2026 NEC paperback with tabs for current-code study, article navigation, definitions, tables, wiring methods, grounding and bonding, overcurrent protection, services, feeders, branch circuits, special occupancies, special equipment, and equipment rules.
-- **2026 Journeyman Electrician Flash Cards**
-Quick-review flash cards designed to reinforce journeyman electrician terminology, electrical concepts, safety topics, calculations, formulas, code navigation points, and exam preparation subjects.
-
-## Test Information and Study Materials
-
-Maine Journeyman Electrician exam preparation should include code study, trade knowledge review, electrical theory, calculation practice, and repeated quick recall. Journeyman-level electrical exams cover a wide range of subjects, and students often benefit from using several study methods together. Reading builds understanding. Calculations build problem-solving accuracy. NEC lookup practice builds reference navigation speed. Flash cards build recall through repetition.
-
-The 2026 Maine Journeyman Electrician Study Guide helps organize broad electrical exam content into a more manageable study path. Students can use it to review general electrical theory and principles, wiring and protection, service feeders and branch circuits, wiring methods and materials, motors and controls, equipment for general use, special occupancies, special equipment, special conditions, communication systems, and practical jobsite code application.
-
-The 2026 Electrician Calculations Study Guide is included because electrical math is an important part of journeyman preparation. Calculation practice may include conductor sizing, box fill, raceway fill, branch-circuit loads, service and feeder calculations, overcurrent protection, motor calculations, voltage drop concepts, load balancing, transformer calculations, and unit conversions. Students should practice writing out each step, checking units, and reading each question carefully before selecting an answer.
-
-The National Electrical Code 2026 paperback with tabs helps students practice code navigation. Tabs can make it easier to move between major sections during study sessions. Students should become comfortable using Article 100 definitions, conductor tables, grounding and bonding articles, wiring method articles, box and raceway rules, service requirements, feeder requirements, branch-circuit provisions, motor rules, special occupancy rules, special condition rules, and equipment-specific sections.
-
-The 2026 Journeyman Electrician Flash Cards support quick review between longer study sessions. Flash cards are useful for short daily study because they help students repeat definitions, formulas, safety concepts, and code-related terms. A few minutes of flash card review each day can help keep important concepts fresh while the student continues deeper study with the guide and NEC.
-
-## Test Information and Study Materials: more detail for the Maine Journeyman Super Combo
-
-A strong study routine may include separate blocks for reading, calculations, NEC lookup practice, and flash card review. One session may focus on wiring and protection. Another may focus on service feeders and branch circuits. Another may focus on wiring methods and materials. Another may focus on motors and controls. Calculation sessions should be repeated throughout the study period rather than saved until the end.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps students prepare with organized study guidance, trade-focused review, practice-oriented preparation, reference navigation support, and confidence-building study structure. Journeyman electrician exams can feel overwhelming because the topics are broad, the code book is detailed, and calculation work requires accuracy. A complete study package helps students divide the material into smaller, more manageable sections.
-
-This Maine Journeyman Electrician Super Combo supports students from several angles. The Maine Journeyman Electrician Study Guide helps organize exam topics. The Electrician Calculations Study Guide gives dedicated attention to math-based electrical problem solving. The National Electrical Code 2026 paperback with tabs supports code study and faster reference navigation practice. The Journeyman Electrician Flash Cards help reinforce terms, formulas, and key concepts through repetition.
-
-Pass Your Electrician Exam’s approach is practical and realistic. Students are encouraged to study consistently, practice using the NEC, review calculations step by step, strengthen weaker topics, and use flash cards for quick review. The goal is to help students build a stronger preparation routine and approach the exam with better organization and more confidence.
-
-For Maine journeyman electrician candidates, progress comes from repeated exposure to the material. Repeated code lookups build speed. Repeated calculation practice builds accuracy. Repeated flash card review builds recall. Repeated review of difficult topics builds confidence. This Super Combo gives students a useful foundation for steady, focused preparation.
 
 ## Frequently asked questions
 

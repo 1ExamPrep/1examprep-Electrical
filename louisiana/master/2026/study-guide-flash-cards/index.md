@@ -1,7 +1,7 @@
 ---
 title: Louisiana Master Study Guide + Flash Cards (2026 NEC)
 url: https://passyourmasterelectricianexam.com/louisiana/master/2026/study-guide-flash-cards/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: The 2026 Louisiana Master Electrician Exam Prep and Study Guide + Flash Card Combo is built for electricians preparing for Louisiana electrical exam success.
 ---
@@ -28,7 +28,7 @@ The 2026 Louisiana Master Study Guide + Flash Cards prepares you for the Louisia
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + Flash Cards
 
@@ -58,83 +58,6 @@ For electricians preparing around a demanding work schedule, this format makes s
 - **Combo Study Format:** Study guide review, practice exams, final exams, and flash cards in one preparation package.
 - **Trusted by 50k Electricians:** A practical exam-prep option for electrical professionals who want organized, trade-focused preparation.
 -
-
-## Exam Details
-
-The Louisiana Electrical Statewide Examination is a trade exam used for Louisiana electrical contractor qualification through the Louisiana State Licensing Board for Contractors. The exam contains **100 questions**, has a **minimum passing score of 70%**, and allows **240 minutes** for completion.
-
-The official content outline includes general knowledge, general electrical knowledge, electrical installation requirements, services, feeders, branch circuits, overcurrent protection, grounding and bonding, conductors and cables, raceways and boxes, special occupancies and equipment, low voltage systems, alarms, signaling systems, communications, lighting and signs, safety, motors, and transformers.
-
-This study guide and flash card combo is designed to help candidates prepare for those types of electrical topics through repeated practice. The 12 practice exams help you work through common exam-style question categories, while the 2 full final exams help you bring the material together in a more complete review format.
-
-Louisiana’s statewide electrical classification covers the installation, construction, alteration, improvement, movement, maintenance, repair, or demolition of wiring, cabling, fixtures, appliances, equipment, and hardware for the supply of electricity to a structure, building, or project when the value exceeds the threshold set by the Louisiana State Licensing Board for Contractors. Electrical work involving certain low-voltage installations may also fall under the Electrical classification when the work involves installing equipment, mounting hardware, wiring, or infrastructure that penetrates walls, ceilings, floors, closed spaces, or the building envelope.
-
-Journeyman and master electrician credentials in Louisiana may also be handled at the local parish or municipal level. Candidates preparing for a Louisiana master-level electrical role should understand both the statewide electrical contractor requirements and any local licensing rules that apply where they plan to work.
-
-## Open Book Test
-
-The Louisiana Electrical Statewide Examination is an **open book test**. Open-book electrical exams require a different kind of preparation than simple memorization. You need to know how the National Electrical Code is organized, how to locate relevant Articles and tables, and how to apply the correct rule to the wording of the question.
-
-This is where repeated practice becomes valuable. When you work through code-based questions, you train yourself to identify whether the question is about grounding and bonding, conductor sizing, services, feeders, branch circuits, boxes, raceways, overcurrent protection, motors, transformers, lighting, special equipment, special occupancies, or safety. Recognizing the topic quickly helps you move to the correct part of your reference material without wasting time.
-
-The practice exams in this combo help build that skill through repetition. The full final exams help you practice pacing and decision-making across a wider range of topics. The flash cards support your memory of important terms and concepts so you are not relying on the book for every basic idea. For open-book testing, the strongest preparation combines code familiarity, trade understanding, and steady exam practice.
-
-Reference materials may be highlighted, underlined, annotated, or indexed before the examination session. Candidates are not permitted to write in the references during the examination session. Permanent tabs are allowed, while temporary tabs such as Post-it notes are not allowed.
-
-## Licensing Steps
-
-1. **Confirm the credential you need.** Louisiana statewide electrical contracting is handled through the Louisiana State Licensing Board for Contractors, while some journeyman and master electrician credentials may be handled locally.
-2. **Review the electrical classification.** The Louisiana Electrical classification applies to qualifying electrical work involving wiring, cabling, fixtures, appliances, equipment, and hardware for the supply of electricity.
-3. **Prepare for the required electrical exam.** Use NEC-based study, practice exams, flash cards, and final exam-style review to build test readiness.
-4. **Schedule and complete the required exam.** Follow the testing provider’s scheduling, identification, reference-material, and exam-day rules.
-5. **Complete the licensing application process.** Statewide contractor licensing requires application materials through the Louisiana State Licensing Board for Contractors.
-6. **Complete any additional required exams.** Some licensing paths may require a Business and Law exam in addition to the trade exam.
-7. **Maintain licensing compliance.** Contractors should keep license status, renewals, classification scope, and business records current with the appropriate licensing authority.
-
-This product supports the exam preparation stage. It does not replace the state application process, local licensing requirements, testing provider instructions, or contractor compliance obligations.
-
-## State Requirements
-
-Louisiana statewide contractor licensing is administered by the Louisiana State Licensing Board for Contractors. The Board identifies Electrical as a classification covering electrical installation, construction, alteration, improvement, movement, maintenance, repair, or demolition work involving wiring, cabling, fixtures, appliances, equipment, and hardware for the supply of electricity to a structure, building, or project when the project value exceeds the applicable threshold.
-
-The Board also identifies exam and testing resources for contractors, including authorized testing centers, licensing process information, study reference lists, Business and Law information, and exam and application expiration information. Candidates preparing for Louisiana electrical contractor qualification should use the current Board process for application, testing, and licensing steps.
-
-Louisiana’s statewide contractor licensing structure is different from states that issue one statewide master electrician license for every electrician. In Louisiana, local jurisdictions may issue journeyman or master electrician credentials, while the Louisiana State Licensing Board for Contractors regulates statewide contractor licensing and classifications. Electricians should follow the requirements that match the work they plan to perform, the jurisdiction where they work, and the license or classification they are seeking.
-
-For electrical contractors, the Electrical classification is especially important because it defines the type of work covered under statewide contractor licensing. Contractors performing electrical work must stay within their approved classification, comply with licensing rules, and follow applicable electrical code, safety, and permitting requirements.
-
-## Reference Books
-
-- **Code of Federal Regulations - 29 CFR Part 1926**
-OSHA construction safety regulations used for safety-related exam content and jobsite compliance topics. Candidates may also use the PSI selections version when accepted for the exam.
-- **NFPA 70 - National Electrical Code**
-The National Electrical Code is the primary code reference for electrical installation rules, wiring methods, services, feeders, branch circuits, grounding and bonding, equipment, special occupancies, and related electrical requirements.
-- **Ugly’s Electrical References, George V. Hart**
-A compact electrical reference used for formulas, tables, conversions, symbols, and field calculations that support electrical exam preparation and trade review.
-
-## Test Information and Study Materials
-
-The Louisiana Electrical Statewide Examination includes a broad range of trade topics. The content outline includes 4 questions on general knowledge, 10 on general electrical knowledge, 10 on electrical installation requirements, 10 on services, feeders, and branch circuits, 9 on overcurrent protection, 10 on grounding and bonding, 8 on conductors and cables, 7 on raceways and boxes, 10 on special occupancies and equipment including swimming pools, 2 on low voltage, alarms, signaling systems, and communications, 10 on lighting and signs, 4 on safety, and 6 on motors and transformers.
-
-This breakdown shows why a balanced study plan matters. Some candidates spend too much time on only one familiar area and overlook topics that appear throughout the exam. A master-level electrical preparation routine should include code navigation, calculations, installation rules, safety awareness, and practical trade knowledge.
-
-The 12 practice exams in this combo help you train across multiple subject areas. After each exam, review every missed question and connect it back to the topic being tested. If you miss a grounding question, return to grounding and bonding concepts. If you miss an overcurrent protection question, review protection rules, conductor relationships, and equipment requirements. If you miss a services or feeders question, spend additional time with load calculations and service equipment concepts.
-
-The 2 full final exams are useful after you have completed a larger portion of the guide and flash cards. Treat them as a readiness checkpoint. Work through the questions carefully, track your pace, and use your results to decide where to focus your final review.
-
-The flash cards help support active recall. Instead of only reading explanations, you are prompted to remember and apply the concept. This is useful for formulas, definitions, common electrical terms, code structure, conductor and raceway ideas, grounding terminology, safety language, and other exam-related knowledge.
-
-For open-book preparation, use the flash cards and practice exams together. The flash cards help strengthen memory, while the practice exams help you apply that knowledge in a test-style format. When reference lookup is needed, practice finding the answer efficiently. Open-book testing rewards candidates who understand both the material and the structure of the reference books.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps electricians prepare with organized study guidance, trade-focused review, practice-oriented preparation, and structured exam training. This combo is designed to give you a clear path through Louisiana electrical exam preparation instead of leaving you to study the NEC without direction.
-
-The study guide helps organize your review around the kinds of electrical topics that matter for exam preparation. The practice exams help you test your knowledge repeatedly and identify weak areas. The final exams give you a stronger checkpoint for pacing and readiness. The flash cards make it easier to reinforce key ideas during short study sessions throughout the week.
-
-This kind of preparation is especially helpful for experienced electricians. Field experience is valuable, but exams require you to translate that experience into code-based answers, timed decisions, and accurate reference use. Pass Your Electrician Exam supports that transition by helping you practice the way the test works.
-
-The goal is steady improvement. You study the material, practice questions, review your mistakes, reinforce concepts with flash cards, and return to the next exam with a better understanding of what to watch for. No exam prep product can guarantee a passing score, licensing approval, or contractor qualification, but structured preparation can help you use your study time more effectively and walk into the exam with greater confidence.
 
 ## Frequently asked questions
 

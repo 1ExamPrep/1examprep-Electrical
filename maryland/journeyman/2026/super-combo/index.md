@@ -1,7 +1,7 @@
 ---
 title: Maryland Journeyman Super Combo (2026 NEC)
 url: https://passyourmasterelectricianexam.com/maryland/journeyman/2026/super-combo/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Electrician Exam
 description: This 2026 Maryland Journeyman Electrician Super Combo is designed for apprentices, electrical trainees, helpers, and working electricians who want a complete.
 ---
@@ -28,7 +28,7 @@ The 2026 Maryland Journeyman Super Combo prepares you for the Maryland journeyma
 - 1 optional add-on can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Super Combo
 
@@ -62,93 +62,6 @@ A calculation-focused guide for reviewing electrical formulas, math setup, load 
 The 2026 NEC paperback with tabs for current-code study, faster article navigation, definitions, tables, wiring methods, grounding and bonding, services, feeders, branch circuits, equipment rules, and long-term reference use.
 - **2026 Journeyman Electrician Flash Cards**
 Flash cards designed for quick review of journeyperson electrician concepts, electrical terms, formulas, code topics, safety concepts, and exam-style knowledge areas.
-
-## Exam Details
-
-The Maryland State Board of Electricians is responsible for the state licensing standards for master, journeyperson, and apprentice electricians. PSI conducts the Maryland master and journeyperson electrician examinations for the Board. The process of obtaining a Maryland journeyperson electrician license by examination includes applying to PSI, passing the required examination, and then applying to the Board for the license after passing.
-
-The Maryland Journeyperson Electrician examination tests an applicant’s knowledge of applicable codes, laws, and principles of electrical installation. The exam is built to measure whether the applicant is prepared for a Maryland state journeyperson electrician license. The exam includes both code-based and trade-knowledge questions, so preparation should include NEC navigation, electrical theory, field practice, and calculations.
-
-The current Maryland PSI bulletin lists the Journeyperson Electrician exam as 70 questions with a 210-minute time limit. The minimum passing score is 49 correct answers, which equals 70%. The examination is open book, and the bulletin lists the National Electrical Code as the only reference allowed in the testing room.
-
-The Maryland content outline includes Electrical Theory, Wiring and Protection, Wiring Methods and Materials, Equipment for General Use, Special Occupancies, Special Equipment, Special Communications, and related calculation-based topics. These areas cover a wide range of NEC articles and electrical principles, including definitions, Ohm’s Law, troubleshooting, devices, materials, math, conversions, diagrams, wiring methods, services, feeders, branch circuits, conductors, raceways, grounding and bonding, equipment rules, special occupancies, and communication systems.
-
-Maryland exam preparation requires more than knowing that answers may be found in the code book. Candidates need to understand how the NEC is organized, how to read a question carefully, how to recognize important keywords, how to use the index and tables, and how to apply formulas correctly. A strong study routine should include reading, practice questions, calculation review, NEC lookup drills, and repeated quick review of definitions and formulas.
-
-## Exam Details: more detail for the Maryland Journeyman Super Combo
-
-The Super Combo supports the technical preparation side of the process. The Maryland Journeyman Electrician Study Guide helps organize broad electrical topics. The Electrician Calculations Study Guide helps students practice math-based electrical problems. The NEC 2026 paperback with tabs helps students practice article navigation. The Journeyman Electrician Flash Cards help reinforce key information through repeated short study sessions.
-
-## Open Book Test
-
-The Maryland Journeyperson Electrician examination is an open book test. The current Maryland PSI bulletin states that candidates may bring reference books into the examination and that no study guides are allowed. The bulletin also states that the National Electrical Code is the only reference allowed in the testing room.
-
-The Maryland PSI bulletin allows reference books to be indexed and to contain highlighting or underlining. All materials must be unmarked, meaning not written in, and may not contain additional loose or attached papers. The bulletin identifies acceptable tabs and does not allow Post-it index flags or Post-it flags. The reference book is not provided at the test center, so candidates must bring the allowed reference listed in the active bulletin.
-
-Open-book electrical testing still requires serious preparation. A candidate who is unfamiliar with the National Electrical Code can lose valuable time searching through definitions, article sections, tables, exceptions, and related rules. A prepared candidate can move more efficiently through wiring methods, raceway requirements, box rules, grounding and bonding provisions, conductor requirements, service rules, feeder rules, branch-circuit requirements, motor provisions, special occupancy provisions, special communications, safety topics, and equipment-specific requirements.
-
-The National Electrical Code 2026 paperback with tabs included in this Super Combo is intended for study and code navigation practice before the exam. Students should practice using the table of contents, index, article numbering system, definitions, conductor tables, grounding and bonding articles, wiring method articles, service articles, feeder articles, branch-circuit provisions, and motor sections. Exam-room reference use is controlled by the active Maryland PSI bulletin.
-
-## Licensing Steps
-
-The Maryland journeyperson electrician licensing path begins with meeting the qualifications to sit for the examination. To take the journeyperson electrician license examination, the applicant must have been engaged or employed regularly and principally in providing electrical services for all types of electrical equipment and apparatuses for at least four years while under the direction and supervision of a master electrician or a similarly qualified employee of a governmental unit.
-
-After meeting the required experience standard, the applicant applies to PSI to sit for the Maryland journeyperson electrician exam. PSI reviews the required documentation and, after approval, provides instructions for paying and scheduling the examination. PSI testing centers are available in Maryland locations listed by PSI and the Maryland Department of Labor.
-
-The candidate then studies the exam content outline, approved reference material, open-book rules, and test-day procedures. Preparation should include electrical theory review, NEC article navigation, wiring and protection study, wiring methods and materials review, equipment rules, special occupancies, special equipment, special communication systems, and calculation practice.
-
-After passing the examination, the candidate applies to the Maryland State Board of Electricians for the appropriate journeyperson electrician license. Passing the exam is an important step, but the applicant must still complete the Board’s licensing process and provide the required application materials.
-
-Maryland also provides a journeyperson license pathway by apprenticeship program. The State Board may waive the experience and examination requirements for an applicant who provides written proof of successful completion of an electrician apprenticeship program approved by the Maryland Apprenticeship and Training Council or the Federal Office of Apprenticeship. The approved program must include at least 576 classroom hours and 8,000 hours of work experience, and the certificate must be received within two years of applying to the Board.
-
-## State Requirements
-
-Maryland regulates electrician licensing through the Maryland State Board of Electricians. The Board is responsible for licensing master electricians, journeyperson electricians, and apprentice electricians, and the state examination process is administered by PSI. Maryland’s statewide journeyperson license is separate from local registration processes that may also apply in certain jurisdictions.
-
-For a Maryland journeyperson electrician license by examination, the applicant must meet the experience requirement and pass the state examination before applying for the license. The exam pathway requires at least four years of qualifying electrical services experience for all types of electrical equipment and apparatuses under the direction and supervision of a master electrician or similarly qualified governmental employee.
-
-Maryland also recognizes certain waiver and reciprocal paths. A journeyperson applicant may qualify for a waiver based on a valid local journeyperson registration obtained by examination in a Maryland local jurisdiction, subject to the Board’s criteria. Maryland also identifies a journeyperson reciprocal pathway with Virginia when the applicant meets the Board’s requirements for a valid Virginia journeyperson-level license obtained by examination or a Virginia apprenticeship program.
-
-For exam preparation, students should understand that state qualification requirements and study preparation are related but separate. State requirements determine whether an applicant may test and become licensed. Study materials help the candidate prepare for the knowledge and code portion of the process. This Super Combo supports preparation by helping students review electrical trade knowledge, calculations, code navigation, and exam-style subject areas.
-
-## Reference Books
-
-- **2026 Maryland Journeyman Electrician Study Guide**
-A Maryland-focused journeyperson electrician study guide for reviewing exam topics, electrical trade knowledge, code concepts, wiring methods, services, feeders, branch circuits, grounding and bonding, safety, calculations, and other exam-relevant areas.
-- **2026 Electrician Calculations Study Guide**
-A focused electrical calculations guide designed to help students practice formulas, math setup, conductor sizing, service and feeder calculations, branch-circuit calculations, motor calculations, overcurrent protection, voltage drop concepts, and load-related problems.
-- **National Electrical Code 2026 Paperback with Tabs**
-The 2026 NEC paperback with tabs for current-code study, article navigation, definitions, tables, wiring methods, grounding and bonding, overcurrent protection, services, feeders, branch circuits, special occupancies, special equipment, and equipment rules.
-- **2026 Journeyman Electrician Flash Cards**
-Quick-review flash cards designed to reinforce journeyperson electrician terminology, electrical concepts, safety topics, calculations, formulas, code navigation points, and exam preparation subjects.
-
-## Test Information and Study Materials
-
-Maryland Journeyperson Electrician exam preparation should include code study, trade knowledge review, electrical theory, calculation practice, and repeated quick recall. Journeyperson-level electrical exams cover a wide range of subjects, and students often benefit from using several study methods together. Reading builds understanding. Calculations build problem-solving accuracy. NEC lookup practice builds reference navigation speed. Flash cards build recall through repetition.
-
-The 2026 Maryland Journeyman Electrician Study Guide helps organize broad electrical exam content into a more manageable study path. Students can use it to review electrical theory, wiring and protection, wiring methods and materials, equipment for general use, special occupancies, special equipment, special communications, services, feeders, branch circuits, grounding and bonding, conductors, raceways, boxes, overcurrent protection, motors, safety, and calculations.
-
-The 2026 Electrician Calculations Study Guide is included because electrical math is an important part of Maryland journeyperson preparation. Calculation practice may include conductor sizing, box fill, raceway fill, branch-circuit loads, service and feeder calculations, overcurrent protection, motor calculations, voltage drop concepts, load balancing, transformer calculations, and unit conversions. Students should practice writing out each step, checking units, and reading each question carefully before selecting an answer.
-
-The National Electrical Code 2026 paperback with tabs helps students practice code navigation. Tabs can make it easier to move between major sections during study sessions. Students should become comfortable using Article 100 definitions, conductor tables, grounding and bonding articles, wiring method articles, box and raceway rules, service requirements, feeder requirements, branch-circuit provisions, motor rules, special occupancy rules, special equipment rules, communication system articles, and equipment-specific sections.
-
-The 2026 Journeyman Electrician Flash Cards support quick review between longer study sessions. Flash cards are useful for short daily study because they help students repeat definitions, formulas, safety concepts, and code-related terms. A few minutes of flash card review each day can help keep important concepts fresh while the student continues deeper study with the guide and NEC.
-
-## Test Information and Study Materials: more detail for the Maryland Journeyman Super Combo
-
-A strong study routine may include separate blocks for reading, calculations, NEC lookup practice, and flash card review. One session may focus on electrical theory. Another may focus on wiring and protection. Another may focus on wiring methods and materials. Another may focus on services, feeders, and branch circuits. Another may focus on motors, equipment, or communications. Calculation sessions should be repeated throughout the study period rather than saved until the end.
-
-Students should also track missed questions and difficult subjects. A missed question is useful when it shows what needs more review. When a student misses a question about conductor ampacity, raceway fill, overcurrent protection, grounding rules, service calculations, branch-circuit requirements, or motor controls, that topic should be reviewed in the study guide and then located in the NEC. This approach helps connect the explanation with the actual reference path.
-
-## How Pass Your Electrician Exam Helps You Reach Your Goal
-
-Pass Your Electrician Exam helps students prepare with organized study guidance, trade-focused review, practice-oriented preparation, reference navigation support, and confidence-building study structure. Journeyperson electrician exams can feel overwhelming because the topics are broad, the code book is detailed, and calculation work requires accuracy. A complete study package helps students divide the material into smaller, more manageable sections.
-
-This Maryland Journeyman Electrician Super Combo supports students from several angles. The Maryland Journeyman Electrician Study Guide helps organize exam topics. The Electrician Calculations Study Guide gives dedicated attention to math-based electrical problem solving. The National Electrical Code 2026 paperback with tabs supports code study and faster reference navigation practice. The Journeyman Electrician Flash Cards help reinforce terms, formulas, and key concepts through repetition.
-
-Pass Your Electrician Exam’s approach is practical and realistic. Students are encouraged to study consistently, practice using the NEC, review calculations step by step, strengthen weaker topics, and use flash cards for quick review. The goal is to help students build a stronger preparation routine and approach the Maryland journeyperson electrician exam with better organization and more confidence.
-
-For Maryland journeyperson electrician candidates, progress comes from repeated exposure to the material. Repeated code lookups build speed. Repeated calculation practice builds accuracy. Repeated flash card review builds recall. Repeated review of difficult topics builds confidence. This Super Combo gives students a useful foundation for steady, focused preparation.
 
 ## Frequently asked questions
 
