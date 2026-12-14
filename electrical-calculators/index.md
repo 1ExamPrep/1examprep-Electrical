@@ -80,7 +80,7 @@ K is the resistance of a one-circular-mil, one-foot conductor at about 75°C: 12
 
 - [NFPA 70, National Electrical Code](https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70)
 
-Last updated December 11, 2026
+Last updated December 14, 2026
 
 ---
 
