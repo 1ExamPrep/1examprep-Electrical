@@ -1,7 +1,7 @@
 ---
 title: Free Electrician Practice Test (15 Questions)
 url: https://passyourmasterelectricianexam.com/free-practice-test/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your Electrician Exam
 description: Free 15-question electrician practice test with answers: Ohm's law, box fill, conduit fill, ampacity, voltage drop, grounding and GFCI rules.
 ---
@@ -76,7 +76,7 @@ The packages include full-length practice exams at the length and time limit of 
 
 - [NFPA 70, the National Electrical Code](https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70)
 
-Last updated December 10, 2026
+Last updated December 11, 2026
 
 ---
 
