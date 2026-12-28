@@ -1,7 +1,7 @@
 ---
 title: About Pass Your Electrician Exam
 url: https://passyourmasterelectricianexam.com/about/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: Who runs Pass Your Electrician Exam, how the license facts are checked, who ships the orders and how to reach the team. A 1 Exam Prep website.
 ---

@@ -1,14 +1,14 @@
 ---
 title: West Virginia Master Electrician License Requirements
 url: https://passyourmasterelectricianexam.com/west-virginia/master/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a West Virginia master electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[West Virginia](https://passyourmasterelectricianexam.com/west-virginia/) /Master
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # West Virginia master electrician license: requirements and exam
 
@@ -18,9 +18,9 @@ To become a master electrician in West Virginia, you apply through the West Virg
 
 - West Virginia’s electrician licensing rule states that an applicant for a master electrician license must have two years of experience as a journeyman electrician in electrical work that demonstrates competence to perform all types of electrical work and instruct other electricians.
 - The West Virginia State Fire Marshal’s 2026 electrical exam update states that the Master, Journeyman, and Single Family Dwelling exams contain 50 multiple-choice questions.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. West Virginia master electrician license at a glance
@@ -46,7 +46,7 @@ Questions | The West Virginia State Fire Marshal’s 2026 electrical exam update
 Time allowed | Listed in the candidate bulletin
 Passing score | Usually 70 to 75 percent
 Code book | As of January 1, 2026, West Virginia electrical examinations are based on the 2023 Edition of NFPA 70, National Electrical Code.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the West Virginia master electrician license?
 
@@ -108,8 +108,8 @@ Every West Virginia master package below includes the 2026 study guide with 12 p
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/west-virginia/master/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/west-virginia/master/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/west-virginia/master/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/west-virginia/master/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/west-virginia/master/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/west-virginia/master/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/west-virginia/master/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [West Virginia master packages page](https://passyourmasterelectricianexam.com/west-virginia/master/2026/).
 

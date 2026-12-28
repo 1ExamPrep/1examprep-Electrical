@@ -1,14 +1,14 @@
 ---
 title: Hawaii Journeyman Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/hawaii/journeyman/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a Hawaii journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Hawaii](https://passyourmasterelectricianexam.com/hawaii/) /Journeyman
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Hawaii journeyman electrician license: requirements and exam
 
@@ -19,9 +19,9 @@ To become a journeyman electrician in Hawaii, you apply through the Hawaii Board
 - Hawaii requires at least five years of full-time experience, or its equivalent, but not less than 10,000 hours in residential or commercial wiring under the supervision of a journey worker electrician or supervising electrician.
 - The Hawaii Journey Worker Electrician exam contains 70 questions. A small number of unscored experimental questions may also be administered for examination development.
 - The minimum passing score for the Hawaii Journey Worker Electrician exam is 70%.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Hawaii journeyman electrician license at a glance
@@ -47,7 +47,7 @@ Questions | The Hawaii Journey Worker Electrician exam contains 70 questions. A 
 Time allowed | The time allowed for the Hawaii Journey Worker Electrician exam is 180 minutes.
 Passing score | The minimum passing score for the Hawaii Journey Worker Electrician exam is 70%.
 Code book | The current PSI bulletin lists the National Electrical Code, 2020 edition, as the provided reference material for the Hawaii Journey Worker Electrician examination.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the Hawaii journeyman electrician license?
 
@@ -107,8 +107,8 @@ Every Hawaii journeyman package below includes the 2026 study guide with 12 prac
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/hawaii/journeyman/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/hawaii/journeyman/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/hawaii/journeyman/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/hawaii/journeyman/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/hawaii/journeyman/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/hawaii/journeyman/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/hawaii/journeyman/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [Hawaii journeyman packages page](https://passyourmasterelectricianexam.com/hawaii/journeyman/2026/).
 

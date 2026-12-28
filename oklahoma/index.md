@@ -1,14 +1,14 @@
 ---
 title: Oklahoma Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/oklahoma/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Oklahoma: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Oklahoma
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Oklahoma electrician license: journeyman and master
 
@@ -21,7 +21,7 @@ Electrician licenses in Oklahoma are issued through the Oklahoma Construction In
 - Oklahoma requires 12,000 verifiable hours of on-the-job electrical construction experience, proof of 4,000 hours as a licensed Unlimited Electrical Journeyman, and 6,000 hours in commercial industrial work obtained while employed by a licensed Electrical Contractor.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Oklahoma journeyman vs master electrician license
@@ -44,7 +44,7 @@ Experience | The Unlimited Electrical Journeyman category requires 8,000 verifia
 Exam vendor | In the candidate bulletin | In the candidate bulletin
 Questions and time | Current exam information commonly identifies the Oklahoma Journeyman Electrician examination as an 80-question exam. The Oklahoma Unlimited Journeyman Electrician exam is commonly listed with a testing time of 4 hours. | The Oklahoma Unlimited Electrical Contractor examination is listed with 100 scored items. The Oklahoma Unlimited Electrical Contractor examination is listed with 240 minutes of testing time.
 Passing score | Current Oklahoma information states that the passing grade for electrical contractor and electrical journeyman licensing tests is 70% for exams taken on or after November 1, 2024. | The passing score is 70% correct.
-Prep packages | $109.95 to $399.95 | $109.95 to $399.95
+Prep packages | $109.95 to $419.95 | $109.95 to $419.95
 
 ## Who regulates electricians in Oklahoma?
 
@@ -98,8 +98,8 @@ Licenses do not transfer automatically; each board decides which states it recog
 
 Every Oklahoma package includes the 2026 state study guide with 12 practice exams and 2 full-length final exams, built on the 2026 National Electrical Code.
 
-- [Oklahoma journeyman packages](https://passyourmasterelectricianexam.com/oklahoma/journeyman/2026/): 5 options from $109.95 to $399.95.
-- [Oklahoma master packages](https://passyourmasterelectricianexam.com/oklahoma/master/2026/): 5 options from $109.95 to $399.95.
+- [Oklahoma journeyman packages](https://passyourmasterelectricianexam.com/oklahoma/journeyman/2026/): 5 options from $109.95 to $419.95.
+- [Oklahoma master packages](https://passyourmasterelectricianexam.com/oklahoma/master/2026/): 5 options from $109.95 to $419.95.
 
 ## Oklahoma electrician license FAQ
 

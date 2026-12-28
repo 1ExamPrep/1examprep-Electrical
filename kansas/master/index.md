@@ -1,14 +1,14 @@
 ---
 title: Kansas Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/kansas/master/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a Kansas master electrician license: required experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Kansas](https://passyourmasterelectricianexam.com/kansas/) /Master
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Kansas master electrician license: requirements and exam
 
@@ -18,9 +18,9 @@ To become a master electrician in Kansas, you apply through your city or county 
 
 - Question counts vary by jurisdiction and testing provider. A common ICC Master Electrician format uses 100 multiple-choice questions.
 - Passing scores vary by jurisdiction and exam provider. Some Kansas jurisdictions recognize master electrician exams that use a 75% passing standard.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Kansas master electrician license at a glance
@@ -46,7 +46,7 @@ Questions | Question counts vary by jurisdiction and testing provider. A common 
 Time allowed | Time limits vary by local authority. A common ICC Master Electrician format allows 5 hours.
 Passing score | Passing scores vary by jurisdiction and exam provider. Some Kansas jurisdictions recognize master electrician exams that use a 75% passing standard.
 Code book | The 2026 NEC helps students build updated code-cycle knowledge and practice navigating the newest NEC structure. Candidates should also use the exam-day NEC edition required by their local jurisdiction or testing provider.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the Kansas master electrician license?
 
@@ -112,8 +112,8 @@ Every Kansas master package below includes the 2026 study guide with 12 practice
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/kansas/master/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/kansas/master/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/kansas/master/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/kansas/master/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/kansas/master/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/kansas/master/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/kansas/master/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [Kansas master packages page](https://passyourmasterelectricianexam.com/kansas/master/2026/).
 

@@ -1,14 +1,14 @@
 ---
 title: New Hampshire Master Electrician License Requirements
 url: https://passyourmasterelectricianexam.com/new-hampshire/master/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a New Hampshire master electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[New Hampshire](https://passyourmasterelectricianexam.com/new-hampshire/) /Master
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # New Hampshire master electrician license: requirements and exam
 
@@ -19,9 +19,9 @@ To become a master electrician in New Hampshire, you apply through the New Hamps
 - New Hampshire requires master electrician candidates to pass the journeyman examination and obtain 2,000 hours of field experience as a journeyman performing electrical installations before taking the master examination.
 - Published New Hampshire master electrician exam preparation information identifies the Master Electrician exam as 125 questions.
 - The New Hampshire Master Electrician exam is scored against a 70% cut score. Candidates who achieve 70% or higher receive a passing grade.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. New Hampshire master electrician license at a glance
@@ -47,7 +47,7 @@ Questions | Published New Hampshire master electrician exam preparation informat
 Time allowed | Published New Hampshire master electrician exam preparation information identifies the Master Electrician exam as a 5-hour examination.
 Passing score | The New Hampshire Master Electrician exam is scored against a 70% cut score. Candidates who achieve 70% or higher receive a passing grade.
 Code book | The current New Hampshire candidate bulletin lists the Master Electrician exam references using the 2020 NEC and related New Hampshire amendments.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the New Hampshire master electrician license?
 
@@ -111,8 +111,8 @@ Every New Hampshire master package below includes the 2026 study guide with 12 p
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/new-hampshire/master/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/new-hampshire/master/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/new-hampshire/master/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/new-hampshire/master/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/new-hampshire/master/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/new-hampshire/master/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/new-hampshire/master/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [New Hampshire master packages page](https://passyourmasterelectricianexam.com/new-hampshire/master/2026/).
 

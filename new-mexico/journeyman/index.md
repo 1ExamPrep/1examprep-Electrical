@@ -1,14 +1,14 @@
 ---
 title: New Mexico Journeyman Electrician License Requirements
 url: https://passyourmasterelectricianexam.com/new-mexico/journeyman/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a New Mexico journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[New Mexico](https://passyourmasterelectricianexam.com/new-mexico/) /Journeyman
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # New Mexico journeyman electrician license: requirements and exam
 
@@ -19,9 +19,9 @@ To become a journeyman electrician in New Mexico, you apply through the New Mexi
 - The EE-98J Journeyman Residential and Commercial Electrical classification commonly requires four years, or 8,000 hours, of qualifying electrical experience.
 - The EE-98J Part 1 Code examination is listed with 50 questions, and the EE-98J Part 2 Theory examination is listed with 50 questions.
 - The New Mexico EE-98J journeyman residential and commercial electrical code examination is commonly listed with a required passing score of 75%.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. New Mexico journeyman electrician license at a glance
@@ -47,7 +47,7 @@ Questions | The EE-98J Part 1 Code examination is listed with 50 questions, and 
 Time allowed | The EE-98J Part 1 Code examination is listed with 145 minutes allowed. The EE-98J Part 2 Theory examination is listed with 120 minutes allowed.
 Passing score | The New Mexico EE-98J journeyman residential and commercial electrical code examination is commonly listed with a required passing score of 75%.
 Code book | The EE-98J Part 1 Code examination is open book. The EE-98J Part 2 Theory examination is closed book. Candidates must follow current PSI rules for references, tabs, markings, calculators, and exam-room materials.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the New Mexico journeyman electrician license?
 
@@ -109,8 +109,8 @@ Every New Mexico journeyman package below includes the 2026 study guide with 12 
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/new-mexico/journeyman/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/new-mexico/journeyman/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/new-mexico/journeyman/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/new-mexico/journeyman/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/new-mexico/journeyman/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/new-mexico/journeyman/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/new-mexico/journeyman/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [New Mexico journeyman packages page](https://passyourmasterelectricianexam.com/new-mexico/journeyman/2026/).
 

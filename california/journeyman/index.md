@@ -1,14 +1,14 @@
 ---
 title: California Journeyman Electrician License Requirements
 url: https://passyourmasterelectricianexam.com/california/journeyman/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a California journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[California](https://passyourmasterelectricianexam.com/california/) /Journeyman
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # California journeyman electrician license: requirements and exam
 
@@ -19,9 +19,9 @@ To become a journeyman electrician in California, you apply through the Californ
 - California identifies 8,000 hours of qualifying work experience for the General Electrician classification.
 - The current California General Electrician exam outline lists 100 questions with 4 hours and 30 minutes allowed.
 - A minimum score of 70% is required to pass the California electrician certification examination.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. California journeyman electrician license at a glance
@@ -47,7 +47,7 @@ Questions | The current California General Electrician exam outline lists 100 qu
 Time allowed | The time allowed for the California General Electrician exam is 4 hours and 30 minutes.
 Passing score | A minimum score of 70% is required to pass the California electrician certification examination.
 Code book | The California General Electrician exam is treated as an open book test because reference materials are available during the exam. Current exam preparation information identifies the references as provided at the testing center.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the California journeyman electrician license?
 
@@ -109,8 +109,8 @@ Every California journeyman package below includes the 2026 study guide with 12 
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/california/journeyman/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/california/journeyman/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/california/journeyman/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/california/journeyman/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/california/journeyman/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/california/journeyman/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/california/journeyman/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [California journeyman packages page](https://passyourmasterelectricianexam.com/california/journeyman/2026/).
 

@@ -1,14 +1,14 @@
 ---
 title: Wyoming Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/wyoming/master/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a Wyoming master electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Wyoming](https://passyourmasterelectricianexam.com/wyoming/) /Master
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Wyoming master electrician license: requirements and exam
 
@@ -18,9 +18,9 @@ To become a master electrician in Wyoming, you apply through the Wyoming Departm
 
 - Wyoming requires 8 years, or 16,000 hours, of work experience in the electrical wiring industry, including 4 years, or 8,000 hours, documented as a licensed journeyman.
 - The ICC Wyoming Electrical Contractor/Trades bulletin lists the Wyoming Master Electrician exam as 100 multiple-choice questions.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Wyoming master electrician license at a glance
@@ -46,7 +46,7 @@ Questions | The ICC Wyoming Electrical Contractor/Trades bulletin lists the Wyom
 Time allowed | The current ICC Wyoming electrical bulletin lists a 5-hour time limit for the Wyoming Master Electrician exam.
 Passing score | Usually 70 to 75 percent
 Code book | Wyoming licensing information states that examinations are based on the current edition of the National Electrical Code, and the current ICC Wyoming electrical bulletin lists the 2023 National Electrical Code as the exam reference.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the Wyoming master electrician license?
 
@@ -112,8 +112,8 @@ Every Wyoming master package below includes the 2026 study guide with 12 practic
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/wyoming/master/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/wyoming/master/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/wyoming/master/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/wyoming/master/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/wyoming/master/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/wyoming/master/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/wyoming/master/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [Wyoming master packages page](https://passyourmasterelectricianexam.com/wyoming/master/2026/).
 

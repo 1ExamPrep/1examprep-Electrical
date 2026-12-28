@@ -1,14 +1,14 @@
 ---
 title: Tennessee Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/tennessee/master/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a Tennessee master electrician license: required experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Tennessee](https://passyourmasterelectricianexam.com/tennessee/) /Master
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Tennessee master electrician license: requirements and exam
 
@@ -18,9 +18,9 @@ To become a master electrician in Tennessee, you apply through the Tennessee Boa
 
 - The Tennessee CE – Electrical Contractor examination is listed with 100 questions.
 - The Tennessee CE – Electrical Contractor examination requires a 73 percent score, which equals 73 correct items.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Tennessee master electrician license at a glance
@@ -46,7 +46,7 @@ Questions | The Tennessee CE – Electrical Contractor examination is listed wit
 Time allowed | The Tennessee CE – Electrical Contractor examination is listed with 260 minutes of testing time.
 Passing score | The Tennessee CE – Electrical Contractor examination requires a 73 percent score, which equals 73 correct items.
 Code book | The 2026 NEC is useful for updated code-cycle study, reference-navigation practice, calculations, and long-term electrical knowledge. Candidates should use the official NEC edition required for their scheduled exam.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the Tennessee master electrician license?
 
@@ -110,8 +110,8 @@ Every Tennessee master package below includes the 2026 study guide with 12 pract
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/tennessee/master/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/tennessee/master/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/tennessee/master/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/tennessee/master/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/tennessee/master/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/tennessee/master/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/tennessee/master/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [Tennessee master packages page](https://passyourmasterelectricianexam.com/tennessee/master/2026/).
 

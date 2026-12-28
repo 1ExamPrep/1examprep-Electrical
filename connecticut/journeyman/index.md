@@ -1,14 +1,14 @@
 ---
 title: Connecticut Journeyman Electrician License Requirements
 url: https://passyourmasterelectricianexam.com/connecticut/journeyman/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a Connecticut journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Connecticut](https://passyourmasterelectricianexam.com/connecticut/) /Journeyman
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Connecticut journeyman electrician license: requirements and exam
 
@@ -19,9 +19,9 @@ To become a journeyman electrician in Connecticut, you apply through the Connect
 - Connecticut lists 8,000 hours of on-the-job training and 720 classroom hours for the E-2 license.
 - The current Connecticut electrical examination bulletin lists the E-2 Unlimited Electrical Journeyperson exam as 80 questions with 3.5 hours allowed.
 - The current Connecticut examination bulletin lists a 70% required passing score for the E-2 Unlimited Electrical Journeyperson examination.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Connecticut journeyman electrician license at a glance
@@ -47,7 +47,7 @@ Questions | The current Connecticut electrical examination bulletin lists the E-
 Time allowed | The time allowed for the Connecticut E-2 Unlimited Electrical Journeyperson exam is 3.5 hours.
 Passing score | The current Connecticut examination bulletin lists a 70% required passing score for the E-2 Unlimited Electrical Journeyperson examination.
 Code book | The Connecticut E-2 Unlimited Electrical Journeyperson exam is listed as an open-book examination.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the Connecticut journeyman electrician license?
 
@@ -111,8 +111,8 @@ Every Connecticut journeyman package below includes the 2026 study guide with 12
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/connecticut/journeyman/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/connecticut/journeyman/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/connecticut/journeyman/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/connecticut/journeyman/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/connecticut/journeyman/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/connecticut/journeyman/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/connecticut/journeyman/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [Connecticut journeyman packages page](https://passyourmasterelectricianexam.com/connecticut/journeyman/2026/).
 

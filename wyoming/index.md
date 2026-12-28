@@ -1,14 +1,14 @@
 ---
 title: Wyoming Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/wyoming/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Wyoming: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Wyoming
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Wyoming electrician license: journeyman and master
 
@@ -21,7 +21,7 @@ Electrician licenses in Wyoming are issued through the Wyoming Department of Fir
 - Wyoming requires 8 years, or 16,000 hours, of work experience in the electrical wiring industry, including 4 years, or 8,000 hours, documented as a licensed journeyman.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Wyoming journeyman vs master electrician license
@@ -44,7 +44,7 @@ Experience | Wyoming requires evidence of a four-year, 8,000-hour apprenticeship
 Exam vendor | In the candidate bulletin | The Wyoming Master Electrician exam is part of the ICC contractor/trades testing program and is scheduled through Pearson VUE after the Wyoming licensing agency approves the candidate’s eligibility.
 Questions and time | The Wyoming Journeyman Electrician exam is listed with 80 questions and a 4-hour time allowance. The Wyoming Journeyman Electrician exam has a 4-hour time allowance. | The ICC Wyoming Electrical Contractor/Trades bulletin lists the Wyoming Master Electrician exam as 100 multiple-choice questions. The current ICC Wyoming electrical bulletin lists a 5-hour time limit for the Wyoming Master Electrician exam.
 Passing score | Wyoming journeyman electrician applicants must receive a passing grade of 70% on the examination. | Usually 70 to 75 percent
-Prep packages | $109.95 to $399.95 | $109.95 to $399.95
+Prep packages | $109.95 to $419.95 | $109.95 to $419.95
 
 ## Who regulates electricians in Wyoming?
 
@@ -94,8 +94,8 @@ Licenses do not transfer automatically; each board decides which states it recog
 
 Every Wyoming package includes the 2026 state study guide with 12 practice exams and 2 full-length final exams, built on the 2026 National Electrical Code.
 
-- [Wyoming journeyman packages](https://passyourmasterelectricianexam.com/wyoming/journeyman/2026/): 5 options from $109.95 to $399.95.
-- [Wyoming master packages](https://passyourmasterelectricianexam.com/wyoming/master/2026/): 5 options from $109.95 to $399.95.
+- [Wyoming journeyman packages](https://passyourmasterelectricianexam.com/wyoming/journeyman/2026/): 5 options from $109.95 to $419.95.
+- [Wyoming master packages](https://passyourmasterelectricianexam.com/wyoming/master/2026/): 5 options from $109.95 to $419.95.
 
 ## Wyoming electrician license FAQ
 

@@ -1,14 +1,14 @@
 ---
 title: Utah Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/utah/master/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a Utah master electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Utah](https://passyourmasterelectricianexam.com/utah/) /Master
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Utah master electrician license: requirements and exam
 
@@ -19,9 +19,9 @@ To become a master electrician in Utah, you apply through the Utah Division of P
 - A common pathway requires 8,000 hours of experience as a licensed journeyman electrician.
 - The Utah Master Electrician Law and Rule examination is listed with 80 questions.
 - The Utah Master Electrician Law and Rule examination requires a passing score of 75 percent.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Utah master electrician license at a glance
@@ -47,7 +47,7 @@ Questions | The Utah Master Electrician Law and Rule examination is listed with 
 Time allowed | The Utah Master Electrician Law and Rule examination is listed with 240 minutes of testing time.
 Passing score | The Utah Master Electrician Law and Rule examination requires a passing score of 75 percent.
 Code book | The 2026 NEC is useful for updated code-cycle study, reference-navigation practice, calculations, and long-term electrical knowledge. Candidates should use the official NEC edition required for their scheduled exam.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the Utah master electrician license?
 
@@ -111,8 +111,8 @@ Every Utah master package below includes the 2026 study guide with 12 practice e
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/utah/master/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/utah/master/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/utah/master/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/utah/master/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/utah/master/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/utah/master/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/utah/master/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [Utah master packages page](https://passyourmasterelectricianexam.com/utah/master/2026/).
 

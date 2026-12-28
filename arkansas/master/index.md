@@ -1,14 +1,14 @@
 ---
 title: Arkansas Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/arkansas/master/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a Arkansas master electrician license: required experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Arkansas](https://passyourmasterelectricianexam.com/arkansas/) /Master
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Arkansas master electrician license: requirements and exam
 
@@ -18,9 +18,9 @@ To become a master electrician in Arkansas, you apply through the Arkansas Board
 
 - The Arkansas Master Electrician exam is listed as 60 questions with a time allowance of 3 hours. The passing score for Arkansas electrical exams administered through Prov is 70%.
 - Arkansas electrical exams are scored against a cut score of 70%. Candidates who achieve that score or higher receive a passing grade.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Arkansas master electrician license at a glance
@@ -46,7 +46,7 @@ Questions | The Arkansas Master Electrician exam is listed as 60 questions with 
 Time allowed | The current Arkansas candidate bulletin lists a 3-hour time limit for the Arkansas Master Electrician exam.
 Passing score | Arkansas electrical exams are scored against a cut score of 70%. Candidates who achieve that score or higher receive a passing grade.
 Code book | The current Arkansas candidate bulletin lists NFPA 70, National Electrical Code 2023, as the reference for the Arkansas Master Electrician exam.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the Arkansas master electrician license?
 
@@ -112,8 +112,8 @@ Every Arkansas master package below includes the 2026 study guide with 12 practi
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/arkansas/master/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/arkansas/master/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/arkansas/master/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/arkansas/master/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/arkansas/master/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/arkansas/master/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/arkansas/master/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [Arkansas master packages page](https://passyourmasterelectricianexam.com/arkansas/master/2026/).
 

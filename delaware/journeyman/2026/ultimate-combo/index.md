@@ -1,7 +1,7 @@
 ---
 title: Delaware Journeyman Ultimate Combo (2026 NEC)
 url: https://passyourmasterelectricianexam.com/delaware/journeyman/2026/ultimate-combo/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: The 2026 Delaware Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo is built for candidates preparing for the Delaware Journeyperson.
 ---
@@ -13,7 +13,7 @@ Delaware · Journeyman · 2026 NEC
 # Ultimate Combo
 
 2026 Delaware Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo
-$399.95 (was $495.00) Save 19% [Buy now — go to checkout](https://1examprep.com/cart/46453995175993:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
+$419.95 (was $495.00) Save 15% [Buy now — go to checkout](https://1examprep.com/cart/46453995175993:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
@@ -23,12 +23,12 @@ The 2026 Delaware Journeyman Ultimate Combo prepares you for the Delaware journe
 
 ## Key takeaways
 
-- Delaware journeyman Ultimate Combo: $399.95, down from $495.00 (save 19%).
+- Delaware journeyman Ultimate Combo: $419.95, down from $495.00 (save 15%).
 - 5 items in the box: Delaware Journeyman Electrician Study Guide; Electrician Calculations Study Guide; National Electrical Code paperback with tabs; Journeyman Electrician Exam Flash Cards; Journeyman Electrician Exam Questions and Study Guide: Online Test Success Kit.
 - 1 optional add-on can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Ultimate Combo
 
@@ -38,7 +38,7 @@ Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 - 2026 Journeyman Electrician Exam Flash Cards
 - 2026 Journeyman Electrician Exam Questions and Study Guide: Online Test Success Kit
 
-**Optional add-ons at checkout:** Ultimate Electrician Package + NEC Instructor Led Videos [+$100]. Pick one above and the price updates.
+**Optional add-ons at checkout:** Ultimate Electrician Package + NEC Instructor Led Videos [+$80]. Pick one above and the price updates.
 
 ## About this package
 
@@ -48,11 +48,11 @@ Delaware journeyperson electrician candidates need to prepare for more than simp
 
 This Ultimate Combo gives candidates multiple ways to study. The 2026 Delaware Journeyman Electrician Study Guide supports trade and code review in an organized format. The 2026 Electrician Calculations Study Guide helps strengthen electrical math and formula-based problem solving. The National Electrical Code 2026 Paperback with Tabs supports NEC navigation during study sessions. The 2026 Journeyman Electrician Flash Cards help reinforce important terms and concepts through repetition, while the 2026 Journeyman Electrician Exam Questions and Study Guide - Online Test Success Kit gives candidates online practice for exam-style preparation.
 
-Delaware electrical licensing is handled through the Delaware Division of Professional Regulation and the Board of Electrical Examiners. The exam is administered by Prov, Inc. and is computer-based. For candidates who want a structured way to prepare for the Delaware journeyperson electrician license path, this package combines printed study tools, code-book preparation, online practice, and application support in one place.
+Delaware electrical licensing is handled through the Delaware Division of Professional Regulation and the Board of Electrical Examiners. The exam is administered by Prov, Inc. and is computer-based. For candidates who want a structured way to prepare for the Delaware journeyperson electrician license path, this package combines printed study tools, code-book preparation, and online practice in one place.
 
 ## What You Get
 
-- **Included Book(s):** 2026 Delaware Journeyman Electrician Study Guide; 2026 Electrician Calculations Study Guide; National Electrical Code 2026 Paperback with Tabs; 2026 Journeyman Electrician Flash Cards; 2026 Journeyman Electrician Exam Questions and Study Guide - Online Test Success Kit.
+- **Included Book(s):** 2026 Delaware Journeyman Electrician Study Guide; 2026 Electrician Calculations Study Guide; National Electrical Code 2026 Paperback with Tabs; 2026 Journeyman Electrician Flash Cards + Cram Sheet; 2026 Journeyman Electrician Exam Questions and Study Guide - Online Test Success Kit.
 - **Course Access:** 1 year of course access.
 
 ## Exam Room Approved Books
@@ -106,7 +106,7 @@ Examination applicants must submit Verification of Employment forms showing at l
 
 ## Other Delaware Journeyman packages
 
-[**Study Guide + Flash Cards** 2026 Delaware Journeyman Electrician Exam Prep and Study Gui… $109.95](https://passyourmasterelectricianexam.com/delaware/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Delaware Journeyman Electrician Study Guide & National … $249.95](https://passyourmasterelectricianexam.com/delaware/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Delaware Journeyman Electrician + Electrician Calculati… $279.95](https://passyourmasterelectricianexam.com/delaware/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Delaware Journeyman Electrician + Electrician Calculati… $349.95](https://passyourmasterelectricianexam.com/delaware/journeyman/2026/super-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/delaware/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+[**Study Guide + Flash Cards** 2026 Delaware Journeyman Electrician Exam Prep and Study Gui… $109.95](https://passyourmasterelectricianexam.com/delaware/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Delaware Journeyman Electrician Study Guide & National … $249.95](https://passyourmasterelectricianexam.com/delaware/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Delaware Journeyman Electrician + Electrician Calculati… $279.95](https://passyourmasterelectricianexam.com/delaware/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Delaware Journeyman Electrician + Electrician Calculati… $359.95](https://passyourmasterelectricianexam.com/delaware/journeyman/2026/super-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/delaware/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
 
 ### License guides
 [Delaware journeyman license requirements](https://passyourmasterelectricianexam.com/delaware/journeyman/) · [Delaware electrician license overview](https://passyourmasterelectricianexam.com/delaware/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Delaware Board of Electrical Examiners](https://dpr.delaware.gov/boards/electrician/)

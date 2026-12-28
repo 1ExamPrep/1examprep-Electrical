@@ -1,14 +1,14 @@
 ---
 title: Massachusetts Journeyman Electrician License Requirements
 url: https://passyourmasterelectricianexam.com/massachusetts/journeyman/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a Massachusetts journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Massachusetts](https://passyourmasterelectricianexam.com/massachusetts/) /Journeyman
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Massachusetts journeyman electrician license: requirements and exam
 
@@ -19,9 +19,9 @@ To become a journeyman electrician in Massachusetts, you apply through the Massa
 - The Massachusetts journeyman pathway commonly requires 8,000 hours of supervised electrical work experience and 600 hours of Board-approved electrical education before examination approval.
 - The commonly listed format includes 70 questions for Part 1 and 30 questions for Part 2, for a total of 100 questions across both parts.
 - A passing score of 70% is required for the Massachusetts Journeyman Electrician examination.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Massachusetts journeyman electrician license at a glance
@@ -47,7 +47,7 @@ Questions | The commonly listed format includes 70 questions for Part 1 and 30 q
 Time allowed | Part 1 allows 180 minutes of testing time, and Part 2 allows 60 minutes of testing time.
 Passing score | A passing score of 70% is required for the Massachusetts Journeyman Electrician examination.
 Code book | The Massachusetts journeyman electrician examination is an open book test. Candidates may use approved references according to the current PSI Candidate Information Bulletin and Board rules.
-Prep packages | 4 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 4 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the Massachusetts journeyman electrician license?
 
@@ -112,8 +112,8 @@ Every Massachusetts journeyman package below includes the 2026 study guide with 
 
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/massachusetts/journeyman/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/massachusetts/journeyman/2026/study-guide-nec-tabs/): $249.95
-- [Super Combo](https://passyourmasterelectricianexam.com/massachusetts/journeyman/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/massachusetts/journeyman/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/massachusetts/journeyman/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/massachusetts/journeyman/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [Massachusetts journeyman packages page](https://passyourmasterelectricianexam.com/massachusetts/journeyman/2026/).
 

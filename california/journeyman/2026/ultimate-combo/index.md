@@ -1,7 +1,7 @@
 ---
 title: California Journeyman Ultimate Combo (2026 NEC)
 url: https://passyourmasterelectricianexam.com/california/journeyman/2026/ultimate-combo/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: The 2026 California Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo is designed for candidates preparing for California electrician.
 ---
@@ -13,7 +13,7 @@ California · Journeyman · 2026 NEC
 # Ultimate Combo
 
 2026 California Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo
-$399.95 (was $495.00) Save 19% [Buy now — go to checkout](https://1examprep.com/cart/46453990981689:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
+$419.95 (was $495.00) Save 15% [Buy now — go to checkout](https://1examprep.com/cart/46453990981689:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
@@ -23,12 +23,12 @@ The 2026 California Journeyman Ultimate Combo prepares you for the California jo
 
 ## Key takeaways
 
-- California journeyman Ultimate Combo: $399.95, down from $495.00 (save 19%).
+- California journeyman Ultimate Combo: $419.95, down from $495.00 (save 15%).
 - 5 items in the box: California Journeyman Electrician Study Guide; Electrician Calculations Study Guide; National Electrical Code paperback with tabs; Journeyman Electrician Exam Flash Cards; Journeyman Electrician Exam Questions and Study Guide: Online Test Success Kit.
 - 1 optional add-on can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Ultimate Combo
 
@@ -38,11 +38,11 @@ Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 - 2026 Journeyman Electrician Exam Flash Cards
 - 2026 Journeyman Electrician Exam Questions and Study Guide: Online Test Success Kit
 
-**Optional add-ons at checkout:** Ultimate Electrician Package + NEC Instructor Led Videos [+$100]. Pick one above and the price updates.
+**Optional add-ons at checkout:** Ultimate Electrician Package + NEC Instructor Led Videos [+$80]. Pick one above and the price updates.
 
 ## About this package
 
-The **2026 California Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo** is designed for candidates preparing for California electrician certification with a complete, organized study system based on the 2026 National Electrical Code. This Ultimate Combo brings together California-focused journeyman electrician study materials, calculation practice, the National Electrical Code 2026 Paperback with Tabs, journeyman electrician flash cards, online exam questions, course access, and application support in one complete preparation package.
+The **2026 California Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo** is designed for candidates preparing for California electrician certification with a complete, organized study system based on the 2026 National Electrical Code. This Ultimate Combo brings together California-focused journeyman electrician study materials, calculation practice, the National Electrical Code 2026 Paperback with Tabs, journeyman electrician flash cards, online exam questions, and course access in one complete preparation package.
 
 California uses the term General Electrician for the statewide electrician certification classification commonly associated with journeyman-level electrical work. A California General Electrician performs work for an electrical contractor installing, constructing, or maintaining electrical systems covered by the National Electrical Code. Candidates preparing for this exam need strong code knowledge, practical field understanding, calculation skills, safety awareness, and the ability to apply electrical rules under timed testing conditions.
 
@@ -52,7 +52,7 @@ California’s current General Electrician candidate information identifies the 
 
 ## What You Get
 
-- **Included Book(s):** 2026 California Journeyman Electrician Study Guide; 2026 Electrician Calculations Study Guide; National Electrical Code 2026 Paperback with Tabs; 2026 Journeyman Electrician Flash Cards; 2026 Journeyman Electrician Exam Questions and Study Guide - Online Test Success Kit.
+- **Included Book(s):** 2026 California Journeyman Electrician Study Guide; 2026 Electrician Calculations Study Guide; National Electrical Code 2026 Paperback with Tabs; 2026 Journeyman Electrician Flash Cards + Cram Sheet; 2026 Journeyman Electrician Exam Questions and Study Guide - Online Test Success Kit.
 - **Course Access:** 1 year of course access.
 
 ## Frequently asked questions
@@ -91,11 +91,11 @@ Yes. This Ultimate Combo includes 1 year of course access.
 
 ### Who should use this California Journeyman Electrician Ultimate Combo?
 
-This combo is designed for California General Electrician candidates who want study guides, calculation review, a tabbed NEC for study, flash cards, online practice, course access, and application support in one organized package.
+This combo is designed for California General Electrician candidates who want study guides, calculation review, a tabbed NEC for study, flash cards, online practice, and course access in one organized package.
 
 ## Other California Journeyman packages
 
-[**Study Guide + Flash Cards** 2026 California Journeyman Electrician Exam Prep and Study G… $109.95](https://passyourmasterelectricianexam.com/california/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 California Journeyman Electrician Study Guide & Nationa… $249.95](https://passyourmasterelectricianexam.com/california/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 California Journeyman Electrician + Electrician Calcula… $279.95](https://passyourmasterelectricianexam.com/california/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 California Journeyman Electrician + Electrician Calcula… $349.95](https://passyourmasterelectricianexam.com/california/journeyman/2026/super-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/california/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+[**Study Guide + Flash Cards** 2026 California Journeyman Electrician Exam Prep and Study G… $109.95](https://passyourmasterelectricianexam.com/california/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 California Journeyman Electrician Study Guide & Nationa… $249.95](https://passyourmasterelectricianexam.com/california/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 California Journeyman Electrician + Electrician Calcula… $279.95](https://passyourmasterelectricianexam.com/california/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 California Journeyman Electrician + Electrician Calcula… $359.95](https://passyourmasterelectricianexam.com/california/journeyman/2026/super-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/california/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
 
 ### License guides
 [California journeyman license requirements](https://passyourmasterelectricianexam.com/california/journeyman/) · [California electrician license overview](https://passyourmasterelectricianexam.com/california/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [California Department of Industrial Relations, Electrician Certification Unit](https://www.dir.ca.gov/dlse/ecu/electricaltop.html)

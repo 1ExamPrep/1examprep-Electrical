@@ -1,14 +1,14 @@
 ---
 title: Tennessee Journeyman Electrician License Requirements
 url: https://passyourmasterelectricianexam.com/tennessee/journeyman/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a Tennessee journeyman electrician license: required experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Tennessee](https://passyourmasterelectricianexam.com/tennessee/) /Journeyman
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Tennessee journeyman electrician license: requirements and exam
 
@@ -18,9 +18,9 @@ To become a journeyman electrician in Tennessee, you apply through the Tennessee
 
 - The Tennessee LLE exam contains 40 questions. Candidates must answer 29 questions correctly, or 72.5%, to pass. The time allowed is 130 minutes.
 - The Tennessee LLE exam requires 72.5%, which equals 29 correct items.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Tennessee journeyman electrician license at a glance
@@ -46,7 +46,7 @@ Questions | The Tennessee LLE exam contains 40 questions. Candidates must answer
 Time allowed | The Tennessee LLE exam allows 130 minutes.
 Passing score | The Tennessee LLE exam requires 72.5%, which equals 29 correct items.
 Code book | The Tennessee Limited Licensed Electrician exam administered by PSI is open book. Candidates are responsible for bringing approved references and must follow PSI rules for highlighting, underlining, indexing, tabs, and prohibited notes.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the Tennessee journeyman electrician license?
 
@@ -110,8 +110,8 @@ Every Tennessee journeyman package below includes the 2026 study guide with 12 p
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/tennessee/journeyman/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/tennessee/journeyman/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/tennessee/journeyman/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/tennessee/journeyman/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/tennessee/journeyman/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/tennessee/journeyman/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/tennessee/journeyman/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [Tennessee journeyman packages page](https://passyourmasterelectricianexam.com/tennessee/journeyman/2026/).
 

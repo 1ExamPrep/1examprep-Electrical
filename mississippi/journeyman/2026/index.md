@@ -1,9 +1,9 @@
 ---
 title: Mississippi Journeyman Electrician Exam Prep (2026 NEC)
 url: https://passyourmasterelectricianexam.com/mississippi/journeyman/2026/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
-description: 2026 journeyman electrician exam prep for Mississippi: 5 packages from $109.95 to $399.95. Study guide, flash cards, 2026 NEC with tabs, calculations guide.
+description: 2026 journeyman electrician exam prep for Mississippi: 5 packages from $109.95 to $419.95. Study guide, flash cards, 2026 NEC with tabs, calculations guide.
 ---
 
 # Mississippi. Journeyman. 2026 code.
@@ -14,11 +14,11 @@ Journeyman electrician exam prep for Mississippi, built on the 2026 National Ele
 
 ### How much does Mississippi journeyman electrician exam prep cost?
 
-Mississippi journeyman electrician exam prep runs from $109.95 to $399.95: Study Guide + Flash Cards $109.95; Study Guide + NEC with Tabs $249.95; Study Guide + Calculations + NEC $279.95; Super Combo $349.95; Ultimate Combo $399.95.
+Mississippi journeyman electrician exam prep runs from $109.95 to $419.95: Study Guide + Flash Cards $109.95; Study Guide + NEC with Tabs $249.95; Study Guide + Calculations + NEC $279.95; Super Combo $359.95; Ultimate Combo $419.95.
 
 ### Which Mississippi journeyman exam prep package should I choose?
 
-Pick by how much help you want. The Study Guide + Flash Cards at $109.95 is the lightest option, and the Ultimate Combo at $399.95 is the most complete, adding the NEC with tabs, flash cards and the online test success kit. Every package includes the 2026 journeyman study guide with 12 practice exams and 2 full-length final exams.
+Pick by how much help you want. The Study Guide + Flash Cards at $109.95 is the lightest option, and the Ultimate Combo at $419.95 is the most complete, adding the NEC with tabs, flash cards and the online test success kit. Every package includes the 2026 journeyman study guide with 12 practice exams and 2 full-length final exams.
 
 ### Which NEC edition are these Mississippi journeyman packages built on?
 
@@ -26,12 +26,12 @@ The 2026 National Electrical Code. If your state still tests on an earlier editi
 
 ## Key takeaways
 
-- 5 journeyman electrician exam prep packages for Mississippi, from $109.95 to $399.95, all built on the 2026 National Electrical Code.
+- 5 journeyman electrician exam prep packages for Mississippi, from $109.95 to $419.95, all built on the 2026 National Electrical Code.
 - Every package includes the 2026 Mississippi Journeyman study guide with 12 practice exams and 2 full-length final exams.
-- The Ultimate Combo at $399.95 is the most complete option, 19% below the $495.00 price of its parts.
+- The Ultimate Combo at $419.95 is the most complete option, 15% below the $495.00 price of its parts.
 - Buy now goes straight to secure checkout; books ship from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 
 ## Pick a package. Buy now. Done.
 
@@ -80,7 +80,7 @@ Mississippi · Journeyman · 2026
 
 This 2026 Mississippi Journeyman Electrician Super Combo is designed for apprentices, electrical trainees, helpers, and working electricians who want a complete printed…
 
-$349.95 (was $395.00) Save 11%
+$359.95 (was $395.00) Save 9%
 [Buy now](https://1examprep.com/cart/46213807767609:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com) · [What’s inside](https://passyourmasterelectricianexam.com/mississippi/journeyman/2026/super-combo/)
 
 Mississippi · Journeyman · 2026
@@ -91,7 +91,7 @@ Mississippi · Journeyman · 2026
 
 The 2026 Mississippi Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo is designed for electrical workers preparing for journeyman-level…
 
-$399.95 (was $495.00) Save 19%
+$419.95 (was $495.00) Save 15%
 [Buy now](https://1examprep.com/cart/46454039216185:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com) · [What’s inside](https://passyourmasterelectricianexam.com/mississippi/journeyman/2026/ultimate-combo/)
 
 ## What's in each package
@@ -218,6 +218,20 @@ Journeyman
 
 $99.45
 [Buy now](https://1examprep.com/cart/45264116875321:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
+
+Journeyman
+
+###
+
+$1199.00
+[Buy now](https://1examprep.com/cart/51845560729657:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
+
+Master
+
+###
+
+$1499.00
+[Buy now](https://1examprep.com/cart/51845521997881:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 ## Before you buy
 

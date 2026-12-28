@@ -1,14 +1,14 @@
 ---
 title: Arkansas Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/arkansas/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Arkansas: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Arkansas
 
-Last updated December 14, 2026 5 min read
+Last updated December 28, 2026 5 min read
 
 # Arkansas electrician license: journeyman and master
 
@@ -20,7 +20,7 @@ Electrician licenses in Arkansas are issued through the Arkansas Board of Electr
 - Arkansas journeyman electrician applicants generally need four years, or 8,000 hours, of electrical work experience, or a four-year combination of board-approved training and experience.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Arkansas journeyman vs master electrician license
@@ -43,7 +43,7 @@ Experience | Arkansas journeyman electrician applicants generally need four year
 Exam vendor | Prov, Inc. administers the Arkansas electrical licensing examination program for the Arkansas Department of Labor and Licensing. | Prov, Inc. administers Arkansas electrical licensing examinations under contract with the Arkansas Board of Electrical Examiners and the Arkansas Department of Labor and Licensing.
 Questions and time | The current Arkansas electrical candidate bulletin lists the Arkansas Journeyman Electrician exam as 60 questions. The time allowed for the Arkansas Journeyman Electrician exam is 3 hours. | The Arkansas Master Electrician exam is listed as 60 questions with a time allowance of 3 hours. The current Arkansas candidate bulletin lists a 3-hour time limit for the Arkansas Master Electrician exam.
 Passing score | The Arkansas Journeyman Electrical exam has been listed with a required passing score of 70%. | Arkansas electrical exams are scored against a cut score of 70%.
-Prep packages | $109.95 to $399.95 | $109.95 to $399.95
+Prep packages | $109.95 to $419.95 | $109.95 to $419.95
 
 ## Who regulates electricians in Arkansas?
 
@@ -93,8 +93,8 @@ Licenses do not transfer automatically; each board decides which states it recog
 
 Every Arkansas package includes the 2026 state study guide with 12 practice exams and 2 full-length final exams, built on the 2026 National Electrical Code.
 
-- [Arkansas journeyman packages](https://passyourmasterelectricianexam.com/arkansas/journeyman/2026/): 5 options from $109.95 to $399.95.
-- [Arkansas master packages](https://passyourmasterelectricianexam.com/arkansas/master/2026/): 5 options from $109.95 to $399.95.
+- [Arkansas journeyman packages](https://passyourmasterelectricianexam.com/arkansas/journeyman/2026/): 5 options from $109.95 to $419.95.
+- [Arkansas master packages](https://passyourmasterelectricianexam.com/arkansas/master/2026/): 5 options from $109.95 to $419.95.
 
 ## Arkansas electrician license FAQ
 

@@ -1,7 +1,7 @@
 ---
 title: Oklahoma Journeyman Study Guide + NEC with Tabs (2026 NEC)
 url: https://passyourmasterelectricianexam.com/oklahoma/journeyman/2026/study-guide-nec-tabs/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: 2026 Oklahoma Journeyman Electrician Study Guide & National Electrical Code Combo with Tabs The 2026 Oklahoma Journeyman Electrician Study Guide & National.
 ---
@@ -28,7 +28,7 @@ The 2026 Oklahoma Journeyman Study Guide + NEC with Tabs prepares you for the Ok
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + NEC with Tabs
 
@@ -105,7 +105,7 @@ No. This combo supports study, code navigation, and exam preparation. Passing de
 
 ## Other Oklahoma Journeyman packages
 
-[**Study Guide + Flash Cards** 2026 Oklahoma Journeyman Electrician Exam Prep and Study Gui… $109.95](https://passyourmasterelectricianexam.com/oklahoma/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + Calculations + NEC** 2026 Oklahoma Journeyman Electrician + Electrician Calculati… $279.95](https://passyourmasterelectricianexam.com/oklahoma/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Oklahoma Journeyman Electrician + Electrician Calculati… $349.95](https://passyourmasterelectricianexam.com/oklahoma/journeyman/2026/super-combo/) · [**Ultimate Combo** 2026 Oklahoma Journeyman Electrician Exam Prep Study Guides … $399.95](https://passyourmasterelectricianexam.com/oklahoma/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/oklahoma/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+[**Study Guide + Flash Cards** 2026 Oklahoma Journeyman Electrician Exam Prep and Study Gui… $109.95](https://passyourmasterelectricianexam.com/oklahoma/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + Calculations + NEC** 2026 Oklahoma Journeyman Electrician + Electrician Calculati… $279.95](https://passyourmasterelectricianexam.com/oklahoma/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Oklahoma Journeyman Electrician + Electrician Calculati… $359.95](https://passyourmasterelectricianexam.com/oklahoma/journeyman/2026/super-combo/) · [**Ultimate Combo** 2026 Oklahoma Journeyman Electrician Exam Prep Study Guides … $419.95](https://passyourmasterelectricianexam.com/oklahoma/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/oklahoma/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
 
 ### License guides
 [Oklahoma journeyman license requirements](https://passyourmasterelectricianexam.com/oklahoma/journeyman/) · [Oklahoma electrician license overview](https://passyourmasterelectricianexam.com/oklahoma/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Oklahoma Construction Industries Board](https://oklahoma.gov/cib.html)

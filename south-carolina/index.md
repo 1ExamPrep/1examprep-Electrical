@@ -1,14 +1,14 @@
 ---
 title: South Carolina Electrician License Guide
 url: https://passyourmasterelectricianexam.com/south-carolina/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get an electrician license in South Carolina: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /South Carolina
 
-Last updated December 14, 2026 5 min read
+Last updated December 28, 2026 5 min read
 
 # South Carolina electrician license: journeyman and master
 
@@ -19,7 +19,7 @@ Electrician licenses in South Carolina are issued through the South Carolina Con
 - Licensing authority: South Carolina Contractor's Licensing Board.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. South Carolina journeyman vs master electrician license
@@ -42,7 +42,7 @@ Experience | About 8,000 hours in most states | Usually 12,000 hours or years as
 Exam vendor | PROV is the contracted examination provider for the CAGC SC Trades Certification Program. Approved applicants receive notification from PROV and schedule their own exam date. | PSI administers the South Carolina commercial contractor examination program for the South Carolina Contractor’s Licensing Board.
 Questions and time | The South Carolina Journeyman Electrician exam is listed as 70 questions. The South Carolina Journeyman Electrician exam is listed as a 3-hour exam. | The South Carolina Electrician - Commercial Contractor examination contains 80 questions. The exam allows 5 hours for completion.
 Passing score | The passing score for the South Carolina Journeyman Electrician certification exam is 70%. | Candidates must answer 56 questions correctly out of 80, which equals a 70% passing score.
-Prep packages | $109.95 to $399.95 | $109.95 to $399.95
+Prep packages | $109.95 to $419.95 | $109.95 to $419.95
 
 ## Who regulates electricians in South Carolina?
 
@@ -90,8 +90,8 @@ Licenses do not transfer automatically; each board decides which states it recog
 
 Every South Carolina package includes the 2026 state study guide with 12 practice exams and 2 full-length final exams, built on the 2026 National Electrical Code.
 
-- [South Carolina journeyman packages](https://passyourmasterelectricianexam.com/south-carolina/journeyman/2026/): 5 options from $109.95 to $399.95.
-- [South Carolina master packages](https://passyourmasterelectricianexam.com/south-carolina/master/2026/): 5 options from $109.95 to $399.95.
+- [South Carolina journeyman packages](https://passyourmasterelectricianexam.com/south-carolina/journeyman/2026/): 5 options from $109.95 to $419.95.
+- [South Carolina master packages](https://passyourmasterelectricianexam.com/south-carolina/master/2026/): 5 options from $109.95 to $419.95.
 
 ## South Carolina electrician license FAQ
 

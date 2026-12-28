@@ -1,7 +1,7 @@
 ---
 title: Wisconsin Master Study Guide + NEC with Tabs (2026 NEC)
 url: https://passyourmasterelectricianexam.com/wisconsin/master/2026/study-guide-nec-tabs/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: The 2026 Wisconsin Master Electrician Study Guide & National Electrical Code Combo with Tabs is a focused exam-preparation package for electricians studying.
 ---
@@ -28,7 +28,7 @@ The 2026 Wisconsin Master Study Guide + NEC with Tabs prepares you for the Wisco
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + NEC with Tabs
 
@@ -96,7 +96,7 @@ Yes. This combo is well suited for self-paced study because it gives students a 
 
 ## Other Wisconsin Master packages
 
-[**Study Guide + Flash Cards** 2026 Wisconsin Master Electrician Exam Prep and Study Guide … $109.95](https://passyourmasterelectricianexam.com/wisconsin/master/2026/study-guide-flash-cards/) · [**Study Guide + Calculations + NEC** 2026 Wisconsin Master Electrician + Electrician Calculations… $279.95](https://passyourmasterelectricianexam.com/wisconsin/master/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Wisconsin Master Electrician + Electrician Calculations… $349.95](https://passyourmasterelectricianexam.com/wisconsin/master/2026/super-combo/) · [**Ultimate Combo** 2026 Wisconsin Master Electrician Exam Prep Study Guides & C… $399.95](https://passyourmasterelectricianexam.com/wisconsin/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/wisconsin/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+[**Study Guide + Flash Cards** 2026 Wisconsin Master Electrician Exam Prep and Study Guide … $109.95](https://passyourmasterelectricianexam.com/wisconsin/master/2026/study-guide-flash-cards/) · [**Study Guide + Calculations + NEC** 2026 Wisconsin Master Electrician + Electrician Calculations… $279.95](https://passyourmasterelectricianexam.com/wisconsin/master/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Wisconsin Master Electrician + Electrician Calculations… $359.95](https://passyourmasterelectricianexam.com/wisconsin/master/2026/super-combo/) · [**Ultimate Combo** 2026 Wisconsin Master Electrician Exam Prep Study Guides & C… $419.95](https://passyourmasterelectricianexam.com/wisconsin/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/wisconsin/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
 
 ### License guides
 [Wisconsin master license requirements](https://passyourmasterelectricianexam.com/wisconsin/master/) · [Wisconsin electrician license overview](https://passyourmasterelectricianexam.com/wisconsin/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Wisconsin Department of Safety and Professional Services](https://dsps.wi.gov/)

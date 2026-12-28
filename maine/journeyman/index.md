@@ -1,14 +1,14 @@
 ---
 title: Maine Journeyman Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/maine/journeyman/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a Maine journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Maine](https://passyourmasterelectricianexam.com/maine/) /Journeyman
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Maine journeyman electrician license: requirements and exam
 
@@ -19,9 +19,9 @@ To become a journeyman electrician in Maine, you apply through the Maine Electri
 - A common Maine pathway requires at least 8,000 hours of service as a licensed apprentice or helper and 576 hours of approved study.
 - The current Maine candidate bulletin lists the Journeyman Electrician exam as 80 questions.
 - The Maine Journeyman Electrician exam requires a score of 70% or higher to pass.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Maine journeyman electrician license at a glance
@@ -47,7 +47,7 @@ Questions | The current Maine candidate bulletin lists the Journeyman Electricia
 Time allowed | The current Maine candidate bulletin lists a 3-hour time limit for the Journeyman Electrician exam.
 Passing score | The Maine Journeyman Electrician exam requires a score of 70% or higher to pass.
 Code book | The current Maine candidate bulletin lists NFPA 70, National Electrical Code 2023, as the exam reference for electrical examinations. This product is based on the 2026 NEC for current-code study and practice.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the Maine journeyman electrician license?
 
@@ -111,8 +111,8 @@ Every Maine journeyman package below includes the 2026 study guide with 12 pract
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/maine/journeyman/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/maine/journeyman/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/maine/journeyman/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/maine/journeyman/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/maine/journeyman/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/maine/journeyman/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/maine/journeyman/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [Maine journeyman packages page](https://passyourmasterelectricianexam.com/maine/journeyman/2026/).
 

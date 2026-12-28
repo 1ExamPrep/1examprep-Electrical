@@ -1,7 +1,7 @@
 ---
 title: Free Electrical Calculators: Voltage Drop, Box Fill
 url: https://passyourmasterelectricianexam.com/electrical-calculators/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: Free electrical calculators for exam practice: Ohm's law and power, voltage drop, box fill (Table 314.16(B)) and EMT conduit fill (Chapter 9), with the formul
 ---

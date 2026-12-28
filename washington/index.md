@@ -1,14 +1,14 @@
 ---
 title: Washington Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/washington/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Washington: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Washington
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Washington electrician license: journeyman and master
 
@@ -21,7 +21,7 @@ Electrician licenses in Washington are issued through the Washington State Depar
 - To qualify for the journey level master electrician exam, a candidate must be certified as a general journey level electrician by Labor and Industries for at least 4 years.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Washington journeyman vs master electrician license
@@ -44,7 +44,7 @@ Experience | Washington identifies 8,000 hours of experience for the general jou
 Exam vendor | PSI administers Washington electrical certification examinations under contract with the Washington State Department of Labor & Industries. | PSI administers Washington electrical certification examinations for the Washington State Department of Labor and Industries.
 Questions and time | The 01 General Electrician content outline lists 60 questions for NEC & Theory and 17 questions for WA Codes. The NEC & Theory section has a 3-hour time allowance, and the Washington Codes section has a 1-hour time allowance. | The current Washington PSI bulletin lists 80 questions for NEC & Theory, 20 questions for WA Codes, and 10 questions for Major Load Calculations for the 01 General Master Electrician exam. The NEC & Theory section is listed with 4 hours, the WA Codes section with 1 hour, and the Major Load Calculations section with 2 hours, for 7 total hours when all three sections are taken.
 Passing score | Washington’s PSI electrical certification bulletin states that candidates must score 70% to pass. | Washington requires candidates to pass each section of the examination with a score of 70% or greater.
-Prep packages | $109.95 to $399.95 | $109.95 to $399.95
+Prep packages | $109.95 to $419.95 | $109.95 to $419.95
 
 ## Who regulates electricians in Washington?
 
@@ -96,8 +96,8 @@ Licenses do not transfer automatically; each board decides which states it recog
 
 Every Washington package includes the 2026 state study guide with 12 practice exams and 2 full-length final exams, built on the 2026 National Electrical Code.
 
-- [Washington journeyman packages](https://passyourmasterelectricianexam.com/washington/journeyman/2026/): 5 options from $109.95 to $399.95.
-- [Washington master packages](https://passyourmasterelectricianexam.com/washington/master/2026/): 5 options from $109.95 to $399.95.
+- [Washington journeyman packages](https://passyourmasterelectricianexam.com/washington/journeyman/2026/): 5 options from $109.95 to $419.95.
+- [Washington master packages](https://passyourmasterelectricianexam.com/washington/master/2026/): 5 options from $109.95 to $419.95.
 
 ## Washington electrician license FAQ
 

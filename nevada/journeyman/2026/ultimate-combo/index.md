@@ -1,7 +1,7 @@
 ---
 title: Nevada Journeyman Ultimate Combo (2026 NEC)
 url: https://passyourmasterelectricianexam.com/nevada/journeyman/2026/ultimate-combo/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: The 2026 Nevada Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo is a complete preparation package for electrical professionals.
 ---
@@ -13,7 +13,7 @@ Nevada · Journeyman · 2026 NEC
 # Ultimate Combo
 
 2026 Nevada Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo
-$399.95 (was $495.00) Save 19% [Buy now — go to checkout](https://1examprep.com/cart/46454054092857:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
+$419.95 (was $495.00) Save 15% [Buy now — go to checkout](https://1examprep.com/cart/46454054092857:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
@@ -23,12 +23,12 @@ The 2026 Nevada Journeyman Ultimate Combo prepares you for the Nevada journeyman
 
 ## Key takeaways
 
-- Nevada journeyman Ultimate Combo: $399.95, down from $495.00 (save 19%).
+- Nevada journeyman Ultimate Combo: $419.95, down from $495.00 (save 15%).
 - 5 items in the box: Nevada Journeyman Electrician Study Guide; Electrician Calculations Study Guide; National Electrical Code paperback with tabs; Journeyman Electrician Exam Flash Cards; Journeyman Electrician Exam Questions and Study Guide: Online Test Success Kit.
 - 1 optional add-on can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Ultimate Combo
 
@@ -38,7 +38,7 @@ Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 - 2026 Journeyman Electrician Exam Flash Cards
 - 2026 Journeyman Electrician Exam Questions and Study Guide: Online Test Success Kit
 
-**Optional add-ons at checkout:** Ultimate Electrician Package + NEC Instructor Led Videos [+$100]. Pick one above and the price updates.
+**Optional add-ons at checkout:** Ultimate Electrician Package + NEC Instructor Led Videos [+$80]. Pick one above and the price updates.
 
 ## About this package
 
@@ -54,7 +54,7 @@ Nevada candidates should be prepared to review electrical theory, services, feed
 
 ## What You Get
 
-- **Included Book(s):** 2026 Nevada Journeyman Electrician Study Guide, 2026 Electrician Calculations Study Guide, National Electrical Code 2026 Paperback with Tabs, 2026 Journeyman Electrician Flash Cards, 2026 Journeyman Electrician Exam Questions and Study Guide - Online Test Success Kit.
+- **Included Book(s):** 2026 Nevada Journeyman Electrician Study Guide, 2026 Electrician Calculations Study Guide, National Electrical Code 2026 Paperback with Tabs, 2026 Journeyman Electrician Flash Cards + Cram Sheet, 2026 Journeyman Electrician Exam Questions and Study Guide - Online Test Success Kit.
 - **Course Access:** 1 year of course access.
 
 ## Frequently asked questions
@@ -70,10 +70,6 @@ The package includes the 2026 Nevada Journeyman Electrician Study Guide, 2026 El
 ### How long is the course access?
 
 This Ultimate Combo includes 1 year of course access.
-
-### Is Application Service included?
-
-Yes. Application Service is included with this Ultimate Combo to help support the administrative side of the licensing process.
 
 ### Who should use this Nevada exam prep package?
 
@@ -95,11 +91,11 @@ Exam-room reference rules are controlled by the current testing instructions for
 
 NEC tabs help candidates locate major articles, chapters, tables, and subject areas faster during study. This supports stronger code-navigation practice and helps candidates become more comfortable using the NEC as a reference.
 
-## Frequently asked questions: more detail for the Nevada Journeyman Ultimate Combo
-
 ### Does this package include calculation practice?
 
 Yes. The 2026 Electrician Calculations Study Guide is included to help candidates review calculation topics that commonly appear on journeyman electrician exams.
+
+## Frequently asked questions: more detail for the Nevada Journeyman Ultimate Combo
 
 ### Does this package include Nevada-specific preparation?
 
@@ -119,7 +115,7 @@ Yes. Candidates should confirm the required license classification, eligibility 
 
 ## Other Nevada Journeyman packages
 
-[**Study Guide + Flash Cards** 2026 Nevada Journeyman Electrician Exam Prep and Study Guide… $109.95](https://passyourmasterelectricianexam.com/nevada/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Nevada Journeyman Electrician Study Guide & National El… $249.95](https://passyourmasterelectricianexam.com/nevada/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Nevada Journeyman Electrician + Electrician Calculation… $279.95](https://passyourmasterelectricianexam.com/nevada/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Nevada Journeyman Electrician + Electrician Calculation… $349.95](https://passyourmasterelectricianexam.com/nevada/journeyman/2026/super-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/nevada/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+[**Study Guide + Flash Cards** 2026 Nevada Journeyman Electrician Exam Prep and Study Guide… $109.95](https://passyourmasterelectricianexam.com/nevada/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Nevada Journeyman Electrician Study Guide & National El… $249.95](https://passyourmasterelectricianexam.com/nevada/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Nevada Journeyman Electrician + Electrician Calculation… $279.95](https://passyourmasterelectricianexam.com/nevada/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Nevada Journeyman Electrician + Electrician Calculation… $359.95](https://passyourmasterelectricianexam.com/nevada/journeyman/2026/super-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/nevada/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
 
 ### License guides
 [Nevada journeyman license requirements](https://passyourmasterelectricianexam.com/nevada/journeyman/) · [Nevada electrician license overview](https://passyourmasterelectricianexam.com/nevada/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Nevada State Contractors Board](https://www.nvcontractorsboard.com/)

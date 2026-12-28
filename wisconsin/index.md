@@ -1,14 +1,14 @@
 ---
 title: Wisconsin Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/wisconsin/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Wisconsin: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Wisconsin
 
-Last updated December 14, 2026 5 min read
+Last updated December 28, 2026 5 min read
 
 # Wisconsin electrician license: journeyman and master
 
@@ -21,7 +21,7 @@ Electrician licenses in Wisconsin are issued through the Wisconsin Department of
 - Wisconsin DSPS identifies qualifying experience as at least 10,000 hours of experience in installing, repairing, and maintaining electrical wiring during a period of at least 60 months, or at least 1,000 hours per year for at least seven years.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Wisconsin journeyman vs master electrician license
@@ -44,7 +44,7 @@ Experience | Wisconsin applicants may qualify through completion of a recognized
 Exam vendor | In the candidate bulletin | In the candidate bulletin
 Questions and time | In the candidate bulletin | In the candidate bulletin
 Passing score | The passing score for the Wisconsin Journeyman Electrician examination is 70%. | Wisconsin DSPS identifies the Master Electrician exam passing score as 70 percent.
-Prep packages | $109.95 to $399.95 | $109.95 to $399.95
+Prep packages | $109.95 to $419.95 | $109.95 to $419.95
 
 ## Who regulates electricians in Wisconsin?
 
@@ -94,8 +94,8 @@ Licenses do not transfer automatically; each board decides which states it recog
 
 Every Wisconsin package includes the 2026 state study guide with 12 practice exams and 2 full-length final exams, built on the 2026 National Electrical Code.
 
-- [Wisconsin journeyman packages](https://passyourmasterelectricianexam.com/wisconsin/journeyman/2026/): 5 options from $109.95 to $399.95.
-- [Wisconsin master packages](https://passyourmasterelectricianexam.com/wisconsin/master/2026/): 5 options from $109.95 to $399.95.
+- [Wisconsin journeyman packages](https://passyourmasterelectricianexam.com/wisconsin/journeyman/2026/): 5 options from $109.95 to $419.95.
+- [Wisconsin master packages](https://passyourmasterelectricianexam.com/wisconsin/master/2026/): 5 options from $109.95 to $419.95.
 
 ## Wisconsin electrician license FAQ
 

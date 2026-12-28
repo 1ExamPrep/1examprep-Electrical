@@ -1,14 +1,14 @@
 ---
 title: Texas Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/texas/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Texas: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Texas
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Texas electrician license: journeyman and master
 
@@ -21,7 +21,7 @@ Electrician licenses in Texas are issued through the Texas Department of Licensi
 - A Texas Master Electrician applicant must have at least 12,000 hours of on-the-job training under the supervision of a master electrician and must have held a journeyman electrician license for at least two years before taking the master electrician exam.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Texas journeyman vs master electrician license
@@ -44,7 +44,7 @@ Experience | Applicants must complete at least 7,000 hours of on-the-job trainin
 Exam vendor | The Texas Journeyman Electrician examination is administered through PSI for the Texas Department of Licensing and Regulation. | PSI administers the Texas Master Electrician examination after TDLR approves the candidate’s eligibility.
 Questions and time | The Texas Journeyman Electrician exam is split into two portions. The NEC Knowledge portion allows 130 minutes. The Calculations portion allows 110 minutes. | The NEC Knowledge Portion contains 75 items, including 5 non-scored items, and allows 150 minutes. The NEC Knowledge Portion is listed with 150 minutes of testing time.
 Passing score | The Texas Journeyman Electrician exam is commonly listed with a required passing score of 70%. | Candidates must pass each portion of the Texas Master Electrician examination with a minimum score of 70 percent.
-Prep packages | $109.95 to $399.95 | $109.95 to $399.95
+Prep packages | $109.95 to $419.95 | $109.95 to $419.95
 
 ## Who regulates electricians in Texas?
 
@@ -96,8 +96,8 @@ Licenses do not transfer automatically; each board decides which states it recog
 
 Every Texas package includes the 2026 state study guide with 12 practice exams and 2 full-length final exams, built on the 2026 National Electrical Code.
 
-- [Texas journeyman packages](https://passyourmasterelectricianexam.com/texas/journeyman/2026/): 5 options from $109.95 to $399.95.
-- [Texas master packages](https://passyourmasterelectricianexam.com/texas/master/2026/): 5 options from $109.95 to $399.95.
+- [Texas journeyman packages](https://passyourmasterelectricianexam.com/texas/journeyman/2026/): 5 options from $109.95 to $419.95.
+- [Texas master packages](https://passyourmasterelectricianexam.com/texas/master/2026/): 5 options from $109.95 to $419.95.
 
 ## Texas electrician license FAQ
 

@@ -1,14 +1,14 @@
 ---
 title: Alabama Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/alabama/master/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a Alabama master electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Alabama](https://passyourmasterelectricianexam.com/alabama/) /Master
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Alabama master electrician license: requirements and exam
 
@@ -19,9 +19,9 @@ To become a master electrician in Alabama, you apply through the Alabama Electri
 - Alabama Electrical Contractor applicants must document 8,000 hours of qualifying experience in overall design, planning, layout, and direct supervision of electrical construction activities and the soliciting and installing of electrical power or control systems.
 - The Alabama Electrical Contractor examination listed in the current Prov bulletin contains 110 questions.
 - The candidate bulletin states that candidates must achieve a 75% score to pass the exams.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Alabama master electrician license at a glance
@@ -47,7 +47,7 @@ Questions | The Alabama Electrical Contractor examination listed in the current 
 Time allowed | The Alabama Electrical Contractor examination has a 5-hour time limit.
 Passing score | The candidate bulletin states that candidates must achieve a 75% score to pass the exams.
 Code book | Alabama’s current Board testing information states that all exams currently reference the 2023 NFPA 70 National Electrical Code and that testing on the 2026 NFPA 70 National Electrical Code begins January 1, 2027.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the Alabama master electrician license?
 
@@ -115,8 +115,8 @@ Every Alabama master package below includes the 2026 study guide with 12 practic
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/alabama/master/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/alabama/master/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/alabama/master/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/alabama/master/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/alabama/master/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/alabama/master/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/alabama/master/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [Alabama master packages page](https://passyourmasterelectricianexam.com/alabama/master/2026/).
 

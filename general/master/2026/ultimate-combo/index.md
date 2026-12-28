@@ -1,7 +1,7 @@
 ---
 title: Master Ultimate Combo (2026 NEC)
 url: https://passyourmasterelectricianexam.com/general/master/2026/ultimate-combo/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: 2026 MASTER ELECTRICIAN & ELECTRICIAN CALCULATIONS STUDY GUIDES + FLASH CARDS & NATIONAL ELECTRICAL CODE + TABS + ONLINE COURSE ULTIMATE COMBO (BASED ON 2026.
 ---
@@ -13,7 +13,7 @@ Any state · Master · 2026 NEC
 # Ultimate Combo
 
 2026 Master Electrician Exam Prep Study Guides & Code Book Ultimate Combo
-$399.95 (was $495.00) Save 19% [Buy now — go to checkout](https://1examprep.com/cart/46454036365369:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
+$419.95 (was $495.00) Save 15% [Buy now — go to checkout](https://1examprep.com/cart/46454036365369:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
@@ -23,12 +23,12 @@ The 2026 Master Ultimate Combo prepares you for the master electrician licensing
 
 ## Key takeaways
 
-- Any state master Ultimate Combo: $399.95, down from $495.00 (save 19%).
+- Any state master Ultimate Combo: $419.95, down from $495.00 (save 15%).
 - 5 items in the box: Master Electrician Study Guide; Electrician Calculations Study Guide; National Electrical Code paperback with tabs; Master Electrician Exam Flash Cards; Master Electrician Exam Questions and Study Guide: Online Test Success Kit.
 - 1 optional add-on can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Ultimate Combo
 
@@ -38,7 +38,7 @@ Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 - 2026 Master Electrician Exam Flash Cards
 - 2026 Master Electrician Exam Questions and Study Guide: Online Test Success Kit
 
-**Optional add-ons at checkout:** Ultimate Electrician Package + NEC Instructor Led Videos [+$100]. Pick one above and the price updates.
+**Optional add-ons at checkout:** Ultimate Electrician Package + NEC Instructor Led Videos [+$80]. Pick one above and the price updates.
 
 ## About this package
 
@@ -87,7 +87,7 @@ This set includes the NEC 2026 Code and the affixable tabs that go along with it
 
 4) **2026 Master Electrician Flash CardsKey Features:**
 
-- **200+ Comprehensive Flash Cards:** Organized to cover critical subject areas, ensuring thorough exam preparation.
+- **200+ Comprehensive Flash Cards + Cram Sheet:** Organized to cover critical subject areas, ensuring thorough exam preparation.
 - **Simulated Exam Experience:** Reinforces your ability to navigate the NEC and recall essential information under pressure.
 - **Targeted Study Topics:**
 
@@ -115,7 +115,7 @@ An excellent ONLINE study-aid for the helper, apprentice, or electrician in prep
 
 ## Other Any state Master packages
 
-[**Study Guide + Flash Cards** 2026 Master Electrician Exam Prep and Study Guide + Flash Ca… $99.95](https://passyourmasterelectricianexam.com/general/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC** 2026 Master Electrician Study Guide & National Electrical Co… $229.95](https://passyourmasterelectricianexam.com/general/master/2026/study-guide-nec/) · [**Study Guide + NEC with Tabs** 2026 Master Electrician Study Guide & National Electrical Co… $249.95](https://passyourmasterelectricianexam.com/general/master/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Master Electrician + Electrician Calculations Study Gui… $279.95](https://passyourmasterelectricianexam.com/general/master/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Master Electrician + Electrician Calculations Study Gui… $349.95](https://passyourmasterelectricianexam.com/general/master/2026/super-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/general/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+[**Study Guide + Flash Cards** 2026 Master Electrician Exam Prep and Study Guide + Flash Ca… $99.95](https://passyourmasterelectricianexam.com/general/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC** 2026 Master Electrician Study Guide & National Electrical Co… $229.95](https://passyourmasterelectricianexam.com/general/master/2026/study-guide-nec/) · [**Study Guide + NEC with Tabs** 2026 Master Electrician Study Guide & National Electrical Co… $249.95](https://passyourmasterelectricianexam.com/general/master/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Master Electrician + Electrician Calculations Study Gui… $279.95](https://passyourmasterelectricianexam.com/general/master/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Master Electrician + Electrician Calculations Study Gui… $359.95](https://passyourmasterelectricianexam.com/general/master/2026/super-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/general/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
 
 ### Same exam, other options
 [Any state journeyman Ultimate Combo edition](https://passyourmasterelectricianexam.com/general/journeyman/2026/ultimate-combo/) · [Texas master Ultimate Combo](https://passyourmasterelectricianexam.com/texas/master/2026/ultimate-combo/) · [Florida master Ultimate Combo](https://passyourmasterelectricianexam.com/florida/master/2026/ultimate-combo/) · [California master Ultimate Combo](https://passyourmasterelectricianexam.com/california/master/2026/ultimate-combo/)

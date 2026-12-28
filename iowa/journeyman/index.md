@@ -1,14 +1,14 @@
 ---
 title: Iowa Journeyman Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/iowa/journeyman/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a Iowa journeyman electrician license: required experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Iowa](https://passyourmasterelectricianexam.com/iowa/) /Journeyman
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Iowa journeyman electrician license: requirements and exam
 
@@ -18,9 +18,9 @@ To become a journeyman electrician in Iowa, you apply through the Iowa Electrica
 
 - The Iowa Journeyman Electrician exam is listed with 80 scored items. It may also include 8 non-scored items used for examination development.
 - The Iowa Journeyman Electrician exam is listed with a required passing score of 70%.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Iowa journeyman electrician license at a glance
@@ -46,7 +46,7 @@ Questions | The Iowa Journeyman Electrician exam is listed with 80 scored items.
 Time allowed | The Iowa Journeyman Electrician exam allows 180 minutes for the scored portion of the exam.
 Passing score | The Iowa Journeyman Electrician exam is listed with a required passing score of 70%.
 Code book | The flash cards included in this combo are based on the 2026 National Electrical Code.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the Iowa journeyman electrician license?
 
@@ -112,8 +112,8 @@ Every Iowa journeyman package below includes the 2026 study guide with 12 practi
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/iowa/journeyman/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/iowa/journeyman/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/iowa/journeyman/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/iowa/journeyman/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/iowa/journeyman/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/iowa/journeyman/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/iowa/journeyman/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [Iowa journeyman packages page](https://passyourmasterelectricianexam.com/iowa/journeyman/2026/).
 

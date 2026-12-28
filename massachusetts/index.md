@@ -1,14 +1,14 @@
 ---
 title: Massachusetts Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/massachusetts/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Massachusetts: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Massachusetts
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Massachusetts electrician license: journeyman and master
 
@@ -21,7 +21,7 @@ Electrician licenses in Massachusetts are issued through the Massachusetts Board
 - A licensed Journeyman Electrician applying for the Master Electrician license examination must document at least one year of experience as the holder of a Massachusetts Journeyman Electrician license while actively engaged in electrical work.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Massachusetts journeyman vs master electrician license
@@ -44,7 +44,7 @@ Experience | The Massachusetts journeyman pathway commonly requires 8,000 hours 
 Exam vendor | The Massachusetts Journeyman Electrician exam is administered by PSI for candidates approved through the Board of State Examiners of Electricians. | In the candidate bulletin
 Questions and time | The commonly listed format includes 70 questions for Part 1 and 30 questions for Part 2, for a total of 100 questions across both parts. Part 1 allows 180 minutes of testing time, and Part 2 allows 60 minutes of testing time. | Massachusetts Master Electrician Part 1 is listed with 90 questions. Massachusetts Master Electrician Part 1 is listed with 240 minutes of testing time.
 Passing score | A passing score of 70% is required for the Massachusetts Journeyman Electrician examination. | Each listed Massachusetts master electrician examination part requires a 70 percent passing score.
-Prep packages | $109.95 to $399.95 | $109.95 to $399.95
+Prep packages | $109.95 to $419.95 | $109.95 to $419.95
 
 ## Who regulates electricians in Massachusetts?
 
@@ -98,8 +98,8 @@ Licenses do not transfer automatically; each board decides which states it recog
 
 Every Massachusetts package includes the 2026 state study guide with 12 practice exams and 2 full-length final exams, built on the 2026 National Electrical Code.
 
-- [Massachusetts journeyman packages](https://passyourmasterelectricianexam.com/massachusetts/journeyman/2026/): 4 options from $109.95 to $399.95.
-- [Massachusetts master packages](https://passyourmasterelectricianexam.com/massachusetts/master/2026/): 5 options from $109.95 to $399.95.
+- [Massachusetts journeyman packages](https://passyourmasterelectricianexam.com/massachusetts/journeyman/2026/): 4 options from $109.95 to $419.95.
+- [Massachusetts master packages](https://passyourmasterelectricianexam.com/massachusetts/master/2026/): 5 options from $109.95 to $419.95.
 
 ## Massachusetts electrician license FAQ
 

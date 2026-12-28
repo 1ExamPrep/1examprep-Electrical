@@ -1,14 +1,14 @@
 ---
 title: Connecticut Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/connecticut/master/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a Connecticut master electrician license: required experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Connecticut](https://passyourmasterelectricianexam.com/connecticut/) /Master
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Connecticut master electrician license: requirements and exam
 
@@ -18,9 +18,9 @@ To become a master electrician in Connecticut, you apply through the Connecticut
 
 - The Connecticut E-1 Unlimited Electrical Contractor trade examination has 100 questions.
 - A 70 percent score is required to pass the Connecticut E-1 Unlimited Electrical Contractor examination.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Connecticut master electrician license at a glance
@@ -46,7 +46,7 @@ Questions | The Connecticut E-1 Unlimited Electrical Contractor trade examinatio
 Time allowed | The time allowed for the Connecticut E-1 Unlimited Electrical Contractor examination is 4 hours.
 Passing score | A 70 percent score is required to pass the Connecticut E-1 Unlimited Electrical Contractor examination.
 Code book | The Connecticut E-1 Unlimited Electrical Contractor examination is open book. Candidates are responsible for bringing approved references to the examination center and must follow PSI rules for reference materials.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the Connecticut master electrician license?
 
@@ -112,8 +112,8 @@ Every Connecticut master package below includes the 2026 study guide with 12 pra
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/connecticut/master/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/connecticut/master/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/connecticut/master/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/connecticut/master/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/connecticut/master/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/connecticut/master/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/connecticut/master/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [Connecticut master packages page](https://passyourmasterelectricianexam.com/connecticut/master/2026/).
 

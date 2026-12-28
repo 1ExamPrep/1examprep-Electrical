@@ -1,14 +1,14 @@
 ---
 title: California Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/california/master/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a California master electrician license: required experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[California](https://passyourmasterelectricianexam.com/california/) /Master
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # California master electrician license: requirements and exam
 
@@ -18,9 +18,9 @@ To become a master electrician in California, you apply through the California D
 
 - The California General Electrician certification exam is listed as 100 questions with a time allowance of 4 hours and 30 minutes.
 - California electrician certification examinations require a minimum score of 70% to pass.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. California master electrician license at a glance
@@ -46,7 +46,7 @@ Questions | The California General Electrician certification exam is listed as 1
 Time allowed | Current California electrician certification materials list a 4-hour and 30-minute time limit for the General Electrician certification exam.
 Passing score | California electrician certification examinations require a minimum score of 70% to pass.
 Code book | The California C-10 Electrical contractor examination is closed book. No reference materials may be used during the exam, and a calculator is provided when computation is required.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the California master electrician license?
 
@@ -110,8 +110,8 @@ Every California master package below includes the 2026 study guide with 12 prac
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/california/master/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/california/master/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/california/master/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/california/master/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/california/master/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/california/master/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/california/master/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [California master packages page](https://passyourmasterelectricianexam.com/california/master/2026/).
 

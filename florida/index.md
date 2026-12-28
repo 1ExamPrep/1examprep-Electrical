@@ -1,14 +1,14 @@
 ---
 title: Florida Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/florida/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Florida: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Florida
 
-Last updated December 14, 2026 5 min read
+Last updated December 28, 2026 5 min read
 
 # Florida electrician license: journeyman and master
 
@@ -19,7 +19,7 @@ Electrician licenses in Florida are issued through the Florida Electrical Contra
 - Licensing authority: Florida Electrical Contractors' Licensing Board.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Florida journeyman vs master electrician license
@@ -42,7 +42,7 @@ Experience | About 8,000 hours in most states | Usually 12,000 hours or years as
 Exam vendor | In the candidate bulletin | In the candidate bulletin
 Questions and time | A commonly used journeyman electrical exam outline lists 80 questions. A commonly used journeyman electrical exam outline lists a 3-hour time limit. | The Technical/Safety section for the Unlimited Electrical Contractor exam has 100 scored questions. The Technical/Safety section allows 5 hours of testing time.
 Passing score | A commonly used journeyman electrical exam outline and local application instructions list a 75% passing score. | Florida requires a passing score of at least 75% on each of the two examination parts required for certification.
-Prep packages | $109.95 to $399.95 | $109.95 to $399.95
+Prep packages | $109.95 to $419.95 | $109.95 to $419.95
 
 ## Who regulates electricians in Florida?
 
@@ -90,8 +90,8 @@ Licenses do not transfer automatically; each board decides which states it recog
 
 Every Florida package includes the 2026 state study guide with 12 practice exams and 2 full-length final exams, built on the 2026 National Electrical Code.
 
-- [Florida journeyman packages](https://passyourmasterelectricianexam.com/florida/journeyman/2026/): 5 options from $109.95 to $399.95.
-- [Florida master packages](https://passyourmasterelectricianexam.com/florida/master/2026/): 5 options from $109.95 to $399.95.
+- [Florida journeyman packages](https://passyourmasterelectricianexam.com/florida/journeyman/2026/): 5 options from $109.95 to $419.95.
+- [Florida master packages](https://passyourmasterelectricianexam.com/florida/master/2026/): 5 options from $109.95 to $419.95.
 
 ## Florida electrician license FAQ
 

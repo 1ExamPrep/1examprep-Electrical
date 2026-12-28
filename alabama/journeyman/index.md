@@ -1,14 +1,14 @@
 ---
 title: Alabama Journeyman Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/alabama/journeyman/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a Alabama journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Alabama](https://passyourmasterelectricianexam.com/alabama/) /Journeyman
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Alabama journeyman electrician license: requirements and exam
 
@@ -19,9 +19,9 @@ To become a journeyman electrician in Alabama, you apply through the Alabama Ele
 - The Alabama journeyman examination application identifies a minimum of 8,000 hours of experience.
 - The Alabama Electrical Journeyman exam is listed with 80 questions and 4 hours of testing time.
 - The Alabama electrical examination bulletin states that candidates must achieve a 75% score to pass the exams.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Alabama journeyman electrician license at a glance
@@ -47,7 +47,7 @@ Questions | The Alabama Electrical Journeyman exam is listed with 80 questions a
 Time allowed | The time allowed for the Alabama Electrical Journeyman exam is 4 hours.
 Passing score | The Alabama electrical examination bulletin states that candidates must achieve a 75% score to pass the exams.
 Code book | The Alabama Electrical Contractors Board states that current exams reference the 2023 NFPA 70 National Electrical Code and that beginning January 1, 2027, the Board will begin testing on the 2026 NFPA 70 National Electrical Code.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the Alabama journeyman electrician license?
 
@@ -109,8 +109,8 @@ Every Alabama journeyman package below includes the 2026 study guide with 12 pra
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/alabama/journeyman/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/alabama/journeyman/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/alabama/journeyman/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/alabama/journeyman/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/alabama/journeyman/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/alabama/journeyman/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/alabama/journeyman/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [Alabama journeyman packages page](https://passyourmasterelectricianexam.com/alabama/journeyman/2026/).
 

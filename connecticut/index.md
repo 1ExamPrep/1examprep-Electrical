@@ -1,14 +1,14 @@
 ---
 title: Connecticut Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/connecticut/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Connecticut: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Connecticut
 
-Last updated December 14, 2026 5 min read
+Last updated December 28, 2026 5 min read
 
 # Connecticut electrician license: journeyman and master
 
@@ -20,7 +20,7 @@ Electrician licenses in Connecticut are issued through the Connecticut Departmen
 - Connecticut lists 8,000 hours of on-the-job training and 720 classroom hours for the E-2 license.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Connecticut journeyman vs master electrician license
@@ -43,7 +43,7 @@ Experience | Connecticut lists 8,000 hours of on-the-job training and 720 classr
 Exam vendor | PSI Services LLC administers Connecticut electrical trades examinations for the Connecticut Department of Consumer Protection. | In the candidate bulletin
 Questions and time | The current Connecticut electrical examination bulletin lists the E-2 Unlimited Electrical Journeyperson exam as 80 questions with 3.5 hours allowed. The time allowed for the Connecticut E-2 Unlimited Electrical Journeyperson exam is 3.5 hours. | The Connecticut E-1 Unlimited Electrical Contractor trade examination has 100 questions. The time allowed for the Connecticut E-1 Unlimited Electrical Contractor examination is 4 hours.
 Passing score | The current Connecticut examination bulletin lists a 70% required passing score for the E-2 Unlimited Electrical Journeyperson examination. | A 70 percent score is required to pass the Connecticut E-1 Unlimited Electrical Contractor examination.
-Prep packages | $109.95 to $399.95 | $109.95 to $399.95
+Prep packages | $109.95 to $419.95 | $109.95 to $419.95
 
 ## Who regulates electricians in Connecticut?
 
@@ -93,8 +93,8 @@ Licenses do not transfer automatically; each board decides which states it recog
 
 Every Connecticut package includes the 2026 state study guide with 12 practice exams and 2 full-length final exams, built on the 2026 National Electrical Code.
 
-- [Connecticut journeyman packages](https://passyourmasterelectricianexam.com/connecticut/journeyman/2026/): 5 options from $109.95 to $399.95.
-- [Connecticut master packages](https://passyourmasterelectricianexam.com/connecticut/master/2026/): 5 options from $109.95 to $399.95.
+- [Connecticut journeyman packages](https://passyourmasterelectricianexam.com/connecticut/journeyman/2026/): 5 options from $109.95 to $419.95.
+- [Connecticut master packages](https://passyourmasterelectricianexam.com/connecticut/master/2026/): 5 options from $109.95 to $419.95.
 
 ## Connecticut electrician license FAQ
 

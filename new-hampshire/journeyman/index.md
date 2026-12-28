@@ -1,14 +1,14 @@
 ---
 title: New Hampshire Journeyman Electrician License Requirements
 url: https://passyourmasterelectricianexam.com/new-hampshire/journeyman/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a New Hampshire journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[New Hampshire](https://passyourmasterelectricianexam.com/new-hampshire/) /Journeyman
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # New Hampshire journeyman electrician license: requirements and exam
 
@@ -19,9 +19,9 @@ To become a journeyman electrician in New Hampshire, you apply through the New H
 - The common New Hampshire journeyman pathway includes approximately 8,000 hours of qualifying supervised electrical experience, along with the required application, examination, and licensing steps established by the Electricians’ Board.
 - The New Hampshire Journeyman Electrician examination is listed with 110 questions and a 4.5-hour time allowance.
 - The passing score for the New Hampshire Journeyman Electrician exam is commonly listed as 70%.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. New Hampshire journeyman electrician license at a glance
@@ -47,7 +47,7 @@ Questions | The New Hampshire Journeyman Electrician examination is listed with 
 Time allowed | The New Hampshire Journeyman Electrician exam is commonly listed with 4 hours allowed for testing.
 Passing score | The passing score for the New Hampshire Journeyman Electrician exam is commonly listed as 70%.
 Code book | New Hampshire Journeyman Electrician exam preparation should include open-book code navigation and reference-use practice.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the New Hampshire journeyman electrician license?
 
@@ -109,8 +109,8 @@ Every New Hampshire journeyman package below includes the 2026 study guide with 
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/new-hampshire/journeyman/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/new-hampshire/journeyman/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/new-hampshire/journeyman/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/new-hampshire/journeyman/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/new-hampshire/journeyman/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/new-hampshire/journeyman/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/new-hampshire/journeyman/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [New Hampshire journeyman packages page](https://passyourmasterelectricianexam.com/new-hampshire/journeyman/2026/).
 

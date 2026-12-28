@@ -1,7 +1,7 @@
 ---
 title: Pennsylvania Journeyman Study Guide + Flash Cards (2026 NEC)
 url: https://passyourmasterelectricianexam.com/pennsylvania/journeyman/2026/study-guide-flash-cards/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: 2026 Pennsylvania Journeyman Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams + 2 Full Final Exams: Trusted by 50k Electricians.
 ---
@@ -28,7 +28,7 @@ The 2026 Pennsylvania Journeyman Study Guide + Flash Cards prepares you for the 
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + Flash Cards
 
@@ -114,7 +114,7 @@ No. This is an exam-prep product. Candidates must follow the application process
 
 ## Other Pennsylvania Journeyman packages
 
-[**Study Guide + NEC with Tabs** 2026 Pennsylvania Journeyman Electrician Study Guide & Natio… $249.95](https://passyourmasterelectricianexam.com/pennsylvania/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Pennsylvania Journeyman Electrician + Electrician Calcu… $279.95](https://passyourmasterelectricianexam.com/pennsylvania/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Pennsylvania Journeyman Electrician + Electrician Calcu… $349.95](https://passyourmasterelectricianexam.com/pennsylvania/journeyman/2026/super-combo/) · [**Ultimate Combo** 2026 Pennsylvania Journeyman Electrician Exam Prep Study Gui… $399.95](https://passyourmasterelectricianexam.com/pennsylvania/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/pennsylvania/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+[**Study Guide + NEC with Tabs** 2026 Pennsylvania Journeyman Electrician Study Guide & Natio… $249.95](https://passyourmasterelectricianexam.com/pennsylvania/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Pennsylvania Journeyman Electrician + Electrician Calcu… $279.95](https://passyourmasterelectricianexam.com/pennsylvania/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Pennsylvania Journeyman Electrician + Electrician Calcu… $359.95](https://passyourmasterelectricianexam.com/pennsylvania/journeyman/2026/super-combo/) · [**Ultimate Combo** 2026 Pennsylvania Journeyman Electrician Exam Prep Study Gui… $419.95](https://passyourmasterelectricianexam.com/pennsylvania/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/pennsylvania/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
 
 ### License guides
 [Pennsylvania journeyman license requirements](https://passyourmasterelectricianexam.com/pennsylvania/journeyman/) · [Pennsylvania electrician license overview](https://passyourmasterelectricianexam.com/pennsylvania/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [NFPA 70, National Electrical Code](https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70)

@@ -1,14 +1,14 @@
 ---
 title: Delaware Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/delaware/master/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a Delaware master electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Delaware](https://passyourmasterelectricianexam.com/delaware/) /Master
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Delaware master electrician license: requirements and exam
 
@@ -19,9 +19,9 @@ To become a master electrician in Delaware, you apply through the Delaware Board
 - The Delaware Master Electrician pathway includes six years of full-time experience, or four years of full-time experience under a Master Electrician and an official transcript showing two years of technical training.
 - The Delaware Master Electrician exam contains 80 questions with a time allowance of 3 hours.
 - A minimum score of 75% is required to pass the Delaware electrical licensing examination.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Delaware master electrician license at a glance
@@ -47,7 +47,7 @@ Questions | The Delaware Master Electrician exam contains 80 questions with a ti
 Time allowed | The time allowed for the Delaware Master Electrician examination is 3 hours.
 Passing score | A minimum score of 75% is required to pass the Delaware electrical licensing examination.
 Code book | Delaware electrical licensing exams are open book and timed. Candidates must follow ProV’s reference rules for approved books, tabs, highlighting, underlining, notes, and exam-room materials.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the Delaware master electrician license?
 
@@ -113,8 +113,8 @@ Every Delaware master package below includes the 2026 study guide with 12 practi
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/delaware/master/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/delaware/master/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/delaware/master/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/delaware/master/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/delaware/master/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/delaware/master/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/delaware/master/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [Delaware master packages page](https://passyourmasterelectricianexam.com/delaware/master/2026/).
 

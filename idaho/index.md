@@ -1,14 +1,14 @@
 ---
 title: Idaho Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/idaho/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Idaho: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Idaho
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Idaho electrician license: journeyman and master
 
@@ -21,7 +21,7 @@ Electrician licenses in Idaho are issued through the Idaho Division of Occupatio
 - The Idaho Master Electrician application identifies an experience pathway for applicants who have held an active Electrical Journeyman license for at least 4 years.
 - Prep packages from $99.95, built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Idaho journeyman vs master electrician license
@@ -44,7 +44,7 @@ Experience | Idaho’s initial journeyman pathway includes 8,000 hours of work e
 Exam vendor | Idaho’s electrical examination process is offered through PSI. Candidates should follow the current DOPL and PSI instructions for registration, scheduling, and exam rules. | The Idaho Master Electrician examination is administered through PSI and is identified as NASCLA’s ID Master Electrician Examination.
 Questions and time | The Idaho journeyman exam breakdown lists 100 total questions across National Electrical Code subject areas and calculations. The Idaho Electrical Journeyman exam is listed as a 4-hour examination. | The Idaho Electrical Master exam breakdown lists 100 total questions, with questions covering Intro, NEC Chapters 1 through 9, and Calculations. The time allowed for the Idaho Master Electrician examination is 270 minutes.
 Passing score | The passing score listed for the Idaho Journeyman Electrician exam is 70%. | The minimum passing score for the Idaho Master Electrician examination is 75.
-Prep packages | $109.95 to $399.95 | $99.95 to $399.95
+Prep packages | $109.95 to $419.95 | $99.95 to $419.95
 
 ## Who regulates electricians in Idaho?
 
@@ -98,8 +98,8 @@ Licenses do not transfer automatically; each board decides which states it recog
 
 Every Idaho package includes the 2026 state study guide with 12 practice exams and 2 full-length final exams, built on the 2026 National Electrical Code.
 
-- [Idaho journeyman packages](https://passyourmasterelectricianexam.com/idaho/journeyman/2026/): 5 options from $109.95 to $399.95.
-- [Idaho master packages](https://passyourmasterelectricianexam.com/idaho/master/2026/): 5 options from $99.95 to $399.95.
+- [Idaho journeyman packages](https://passyourmasterelectricianexam.com/idaho/journeyman/2026/): 5 options from $109.95 to $419.95.
+- [Idaho master packages](https://passyourmasterelectricianexam.com/idaho/master/2026/): 5 options from $99.95 to $419.95.
 
 ## Idaho electrician license FAQ
 

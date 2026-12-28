@@ -1,14 +1,14 @@
 ---
 title: North Dakota Journeyman Electrician License Requirements
 url: https://passyourmasterelectricianexam.com/north-dakota/journeyman/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a North Dakota journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[North Dakota](https://passyourmasterelectricianexam.com/north-dakota/) /Journeyman
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # North Dakota journeyman electrician license: requirements and exam
 
@@ -19,9 +19,9 @@ To become a journeyman electrician in North Dakota, you apply through the North 
 - The standard journeyman pathway requires 8,000 hours of experience registered as an apprentice electrician, completed in not less than three years, under qualifying supervision.
 - The North Dakota Journeyman Electrician exam is commonly listed with 80 questions.
 - The North Dakota State Electrical Board lists a passing grade of 70% for electrical examinations.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. North Dakota journeyman electrician license at a glance
@@ -47,7 +47,7 @@ Questions | The North Dakota Journeyman Electrician exam is commonly listed with
 Time allowed | The North Dakota Journeyman Electrician exam is commonly listed with a testing time of 4 hours.
 Passing score | The North Dakota State Electrical Board lists a passing grade of 70% for electrical examinations.
 Code book | The North Dakota Journeyman Electrician examination is administered as an open book examination with approved reference rules.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the North Dakota journeyman electrician license?
 
@@ -111,8 +111,8 @@ Every North Dakota journeyman package below includes the 2026 study guide with 1
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/north-dakota/journeyman/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/north-dakota/journeyman/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/north-dakota/journeyman/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/north-dakota/journeyman/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/north-dakota/journeyman/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/north-dakota/journeyman/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/north-dakota/journeyman/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [North Dakota journeyman packages page](https://passyourmasterelectricianexam.com/north-dakota/journeyman/2026/).
 

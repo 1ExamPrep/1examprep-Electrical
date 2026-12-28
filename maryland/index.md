@@ -1,14 +1,14 @@
 ---
 title: Maryland Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/maryland/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Maryland: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Maryland
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Maryland electrician license: journeyman and master
 
@@ -21,7 +21,7 @@ Electrician licenses in Maryland are issued through the Maryland State Board of 
 - An applicant must have at least seven years of regular and principal experience providing electrical services for all types of electrical equipment and apparatuses under the direction and supervision of a Maryland licensed master electrician or a similarly qualified employee of a governmental unit.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Maryland journeyman vs master electrician license
@@ -44,7 +44,7 @@ Experience | Maryland requires at least four years of qualifying experience prov
 Exam vendor | In the candidate bulletin | In the candidate bulletin
 Questions and time | The Maryland Journeyperson Electrician exam is listed with 70 questions. The current Maryland PSI bulletin lists a 210-minute time limit for the Journeyperson Electrician exam. | The Maryland Master Electrician exam is listed with 90 questions, scored as 100 points, with a 70 percent minimum passing score. The Maryland Master Electrician exam is listed with 240 minutes of testing time.
 Passing score | The Maryland Journeyperson Electrician exam is listed with a required passing score of 70%. | The minimum passing score for the Maryland Master Electrician exam is 70%.
-Prep packages | $109.95 to $399.95 | $109.95 to $399.95
+Prep packages | $109.95 to $419.95 | $109.95 to $419.95
 
 ## Who regulates electricians in Maryland?
 
@@ -96,8 +96,8 @@ Licenses do not transfer automatically; each board decides which states it recog
 
 Every Maryland package includes the 2026 state study guide with 12 practice exams and 2 full-length final exams, built on the 2026 National Electrical Code.
 
-- [Maryland journeyman packages](https://passyourmasterelectricianexam.com/maryland/journeyman/2026/): 5 options from $109.95 to $399.95.
-- [Maryland master packages](https://passyourmasterelectricianexam.com/maryland/master/2026/): 5 options from $109.95 to $399.95.
+- [Maryland journeyman packages](https://passyourmasterelectricianexam.com/maryland/journeyman/2026/): 5 options from $109.95 to $419.95.
+- [Maryland master packages](https://passyourmasterelectricianexam.com/maryland/master/2026/): 5 options from $109.95 to $419.95.
 
 ## Maryland electrician license FAQ
 

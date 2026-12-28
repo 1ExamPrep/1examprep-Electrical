@@ -1,7 +1,7 @@
 ---
 title: Kentucky Master Study Guide + Flash Cards (2026 NEC)
 url: https://passyourmasterelectricianexam.com/kentucky/master/2026/study-guide-flash-cards/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: The 2026 Kentucky Master Electrician Exam Prep and Study Guide + Flash Card Combo is designed for electricians preparing for the Kentucky Master Electrician.
 ---
@@ -28,7 +28,7 @@ The 2026 Kentucky Master Study Guide + Flash Cards prepares you for the Kentucky
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + Flash Cards
 
@@ -108,7 +108,7 @@ No study product can guarantee an exam result or licensing approval. This combo 
 
 ## Other Kentucky Master packages
 
-[**Study Guide + NEC with Tabs** 2026 Kentucky Master Electrician Study Guide & National Elec… $249.95](https://passyourmasterelectricianexam.com/kentucky/master/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Kentucky Master Electrician + Electrician Calculations … $279.95](https://passyourmasterelectricianexam.com/kentucky/master/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Kentucky Master Electrician + Electrician Calculations … $349.95](https://passyourmasterelectricianexam.com/kentucky/master/2026/super-combo/) · [**Ultimate Combo** 2026 Kentucky Master Electrician Exam Prep Study Guides & Co… $399.95](https://passyourmasterelectricianexam.com/kentucky/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/kentucky/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+[**Study Guide + NEC with Tabs** 2026 Kentucky Master Electrician Study Guide & National Elec… $249.95](https://passyourmasterelectricianexam.com/kentucky/master/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Kentucky Master Electrician + Electrician Calculations … $279.95](https://passyourmasterelectricianexam.com/kentucky/master/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Kentucky Master Electrician + Electrician Calculations … $359.95](https://passyourmasterelectricianexam.com/kentucky/master/2026/super-combo/) · [**Ultimate Combo** 2026 Kentucky Master Electrician Exam Prep Study Guides & Co… $419.95](https://passyourmasterelectricianexam.com/kentucky/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/kentucky/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
 
 ### License guides
 [Kentucky master license requirements](https://passyourmasterelectricianexam.com/kentucky/master/) · [Kentucky electrician license overview](https://passyourmasterelectricianexam.com/kentucky/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Kentucky Department of Housing, Buildings and Construction](https://dhbc.ky.gov/)

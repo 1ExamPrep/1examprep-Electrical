@@ -1,7 +1,7 @@
 ---
 title: Journeyman Study Guide + NEC with Tabs (2026 NEC)
 url: https://passyourmasterelectricianexam.com/general/journeyman/2026/study-guide-nec-tabs/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: 2026 JOURNEYMAN ELECTRICIAN STUDY GUIDE & NATIONAL ELECTRICAL CODE COMBO WITH TABS (BASED ON THE 2026 NATIONAL ELECTRICAL CODE) The from 1 Exam Prep provides.
 ---
@@ -28,7 +28,7 @@ The 2026 Journeyman Study Guide + NEC with Tabs prepares you for the journeyman 
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + NEC with Tabs
 
@@ -66,7 +66,7 @@ This set includes the NEC 2026 Code and the affixable tabs that go along with it
 
 ## Other Any state Journeyman packages
 
-[**Study Guide + Flash Cards** 2026 Journeyman Electrician Exam Prep and Study Guide + Flas… $99.95](https://passyourmasterelectricianexam.com/general/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC** 2026 Journeyman Electrician Study Guide & National Electrica… $229.95](https://passyourmasterelectricianexam.com/general/journeyman/2026/study-guide-nec/) · [**Study Guide + Calculations + NEC** 2026 Journeyman Electrician + Electrician Calculations Study… $279.95](https://passyourmasterelectricianexam.com/general/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Journeyman Electrician + Electrician Calculations Study… $349.95](https://passyourmasterelectricianexam.com/general/journeyman/2026/super-combo/) · [**Ultimate Combo** 2026 Journeyman Electrician Exam Prep Study Guides & Code Bo… $399.95](https://passyourmasterelectricianexam.com/general/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/general/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+[**Study Guide + Flash Cards** 2026 Journeyman Electrician Exam Prep and Study Guide + Flas… $99.95](https://passyourmasterelectricianexam.com/general/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC** 2026 Journeyman Electrician Study Guide & National Electrica… $229.95](https://passyourmasterelectricianexam.com/general/journeyman/2026/study-guide-nec/) · [**Study Guide + Calculations + NEC** 2026 Journeyman Electrician + Electrician Calculations Study… $279.95](https://passyourmasterelectricianexam.com/general/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Journeyman Electrician + Electrician Calculations Study… $359.95](https://passyourmasterelectricianexam.com/general/journeyman/2026/super-combo/) · [**Ultimate Combo** 2026 Journeyman Electrician Exam Prep Study Guides & Code Bo… $419.95](https://passyourmasterelectricianexam.com/general/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/general/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
 
 ### Same exam, other options
 [Any state master Study Guide + NEC with Tabs edition](https://passyourmasterelectricianexam.com/general/master/2026/) · [Texas journeyman Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/texas/journeyman/2026/study-guide-nec-tabs/) · [Florida journeyman Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/florida/journeyman/2026/study-guide-nec-tabs/) · [California journeyman Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/california/journeyman/2026/study-guide-nec-tabs/)

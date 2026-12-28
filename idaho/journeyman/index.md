@@ -1,14 +1,14 @@
 ---
 title: Idaho Journeyman Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/idaho/journeyman/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a Idaho journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Idaho](https://passyourmasterelectricianexam.com/idaho/) /Journeyman
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Idaho journeyman electrician license: requirements and exam
 
@@ -19,9 +19,9 @@ To become a journeyman electrician in Idaho, you apply through the Idaho Divisio
 - Idaho’s initial journeyman pathway includes 8,000 hours of work experience and 4 years of approved schooling, or an alternate pathway of 16,000 hours of electrical work experience.
 - The Idaho journeyman exam breakdown lists 100 total questions across National Electrical Code subject areas and calculations.
 - The passing score listed for the Idaho Journeyman Electrician exam is 70%.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Idaho journeyman electrician license at a glance
@@ -47,7 +47,7 @@ Questions | The Idaho journeyman exam breakdown lists 100 total questions across
 Time allowed | The Idaho Electrical Journeyman exam is listed as a 4-hour examination.
 Passing score | The passing score listed for the Idaho Journeyman Electrician exam is 70%.
 Code book | The flash cards included in this combo are based on the 2026 National Electrical Code.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the Idaho journeyman electrician license?
 
@@ -115,8 +115,8 @@ Every Idaho journeyman package below includes the 2026 study guide with 12 pract
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/idaho/journeyman/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/idaho/journeyman/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/idaho/journeyman/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/idaho/journeyman/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/idaho/journeyman/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/idaho/journeyman/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/idaho/journeyman/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [Idaho journeyman packages page](https://passyourmasterelectricianexam.com/idaho/journeyman/2026/).
 

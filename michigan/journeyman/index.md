@@ -1,14 +1,14 @@
 ---
 title: Michigan Journeyman Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/michigan/journeyman/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a Michigan journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Michigan](https://passyourmasterelectricianexam.com/michigan/) /Journeyman
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Michigan journeyman electrician license: requirements and exam
 
@@ -19,9 +19,9 @@ To become a journeyman electrician in Michigan, you apply through the Michigan B
 - The standard Michigan journeyperson pathway requires at least 8,000 hours of qualifying electrical experience obtained over at least 4 years under the direct supervision of a properly licensed individual.
 - The Michigan Electrical Journeyman exam is listed with 80 questions.
 - The Michigan Electrical Journeyman exam is listed with a required passing score of 75%.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Michigan journeyman electrician license at a glance
@@ -47,7 +47,7 @@ Questions | The Michigan Electrical Journeyman exam is listed with 80 questions.
 Time allowed | The Michigan Electrical Journeyman exam allows 150 minutes of testing time.
 Passing score | The Michigan Electrical Journeyman exam is listed with a required passing score of 75%.
 Code book | Michigan electrical examinations are currently based on the 2023 National Electrical Code, 2023 Michigan Electrical Code Rules Part 8, state construction code law, skilled trades law, and associated rules.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the Michigan journeyman electrician license?
 
@@ -111,8 +111,8 @@ Every Michigan journeyman package below includes the 2026 study guide with 12 pr
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/michigan/journeyman/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/michigan/journeyman/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/michigan/journeyman/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/michigan/journeyman/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/michigan/journeyman/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/michigan/journeyman/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/michigan/journeyman/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [Michigan journeyman packages page](https://passyourmasterelectricianexam.com/michigan/journeyman/2026/).
 

@@ -1,14 +1,14 @@
 ---
 title: Virginia Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/virginia/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Virginia: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Virginia
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Virginia electrician license: journeyman and master
 
@@ -20,7 +20,7 @@ Electrician licenses in Virginia are issued through the Virginia Department of P
 - A common pathway is four years of practical experience in the electrical trade and 240 hours of formal vocational training.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Virginia journeyman vs master electrician license
@@ -43,7 +43,7 @@ Experience | A common pathway is four years of practical experience in the elect
 Exam vendor | The Virginia Journeyman Electrician examination is administered by PSI for the Commonwealth of Virginia Department of Professional and Occupational Regulation. | The Virginia tradesman examinations are administered through PSI for the Commonwealth of Virginia Department of Professional and Occupational Regulation.
 Questions and time | The Virginia Journeyman Electrician exam is listed as 70 questions with a 210-minute time limit. Candidates are allowed 210 minutes to complete the Virginia Journeyman Electrician portion. | The current Virginia PSI candidate bulletin lists the Master Electrician portion as 90 items with 270 minutes to complete the portion. The current Virginia PSI candidate bulletin lists 270 minutes for the Master Electrician exam.
 Passing score | The passing score is 70%, which equals 49 correct answers on the 70-question journeyman electrician exam. | The Virginia Master Electrician examination requires a passing score of 70 percent, which equals 63 correct answers.
-Prep packages | $109.95 to $399.95 | $109.95 to $399.95
+Prep packages | $109.95 to $419.95 | $109.95 to $419.95
 
 ## Who regulates electricians in Virginia?
 
@@ -93,8 +93,8 @@ Licenses do not transfer automatically; each board decides which states it recog
 
 Every Virginia package includes the 2026 state study guide with 12 practice exams and 2 full-length final exams, built on the 2026 National Electrical Code.
 
-- [Virginia journeyman packages](https://passyourmasterelectricianexam.com/virginia/journeyman/2026/): 5 options from $109.95 to $399.95.
-- [Virginia master packages](https://passyourmasterelectricianexam.com/virginia/master/2026/): 5 options from $109.95 to $399.95.
+- [Virginia journeyman packages](https://passyourmasterelectricianexam.com/virginia/journeyman/2026/): 5 options from $109.95 to $419.95.
+- [Virginia master packages](https://passyourmasterelectricianexam.com/virginia/master/2026/): 5 options from $109.95 to $419.95.
 
 ## Virginia electrician license FAQ
 

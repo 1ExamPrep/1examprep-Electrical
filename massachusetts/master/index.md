@@ -1,14 +1,14 @@
 ---
 title: Massachusetts Master Electrician License Requirements
 url: https://passyourmasterelectricianexam.com/massachusetts/master/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a Massachusetts master electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Massachusetts](https://passyourmasterelectricianexam.com/massachusetts/) /Master
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Massachusetts master electrician license: requirements and exam
 
@@ -19,9 +19,9 @@ To become a master electrician in Massachusetts, you apply through the Massachus
 - A licensed Journeyman Electrician applying for the Master Electrician license examination must document at least one year of experience as the holder of a Massachusetts Journeyman Electrician license while actively engaged in electrical work.
 - Massachusetts Master Electrician Part 1 is listed with 90 questions. The Business and Law portion for Master Electrician and Systems Contractor licensing is listed with 50 questions.
 - Each listed Massachusetts master electrician examination part requires a 70 percent passing score.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Massachusetts master electrician license at a glance
@@ -47,7 +47,7 @@ Questions | Massachusetts Master Electrician Part 1 is listed with 90 questions.
 Time allowed | Massachusetts Master Electrician Part 1 is listed with 240 minutes of testing time. The Business and Law portion is listed with 120 minutes of testing time.
 Passing score | Each listed Massachusetts master electrician examination part requires a 70 percent passing score.
 Code book | The 2026 NEC helps students build updated code-cycle knowledge and practice navigating the newest NEC structure. Candidates should also use the NEC edition required by the current Massachusetts exam instructions for their scheduled test.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the Massachusetts master electrician license?
 
@@ -109,8 +109,8 @@ Every Massachusetts master package below includes the 2026 study guide with 12 p
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/massachusetts/master/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/massachusetts/master/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/massachusetts/master/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/massachusetts/master/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/massachusetts/master/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/massachusetts/master/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/massachusetts/master/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [Massachusetts master packages page](https://passyourmasterelectricianexam.com/massachusetts/master/2026/).
 

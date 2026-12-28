@@ -1,14 +1,14 @@
 ---
 title: Utah Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/utah/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Utah: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Utah
 
-Last updated December 14, 2026 5 min read
+Last updated December 28, 2026 5 min read
 
 # Utah electrician license: journeyman and master
 
@@ -21,7 +21,7 @@ Electrician licenses in Utah are issued through the Utah Division of Professiona
 - A common pathway requires 8,000 hours of experience as a licensed journeyman electrician.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Utah journeyman vs master electrician license
@@ -44,7 +44,7 @@ Experience | The standard Utah pathway requires completion of a four-year electr
 Exam vendor | In the candidate bulletin | In the candidate bulletin
 Questions and time | The Utah journeyman electrician written examination includes 100 questions. The Utah journeyman electrician written examination allows 240 minutes. | The Utah Master Electrician Law and Rule examination is listed with 80 questions. The Utah Master Electrician Law and Rule examination is listed with 240 minutes of testing time.
 Passing score | The passing score for the Utah journeyman electrician written examination is 75%. | The Utah Master Electrician Law and Rule examination requires a passing score of 75 percent.
-Prep packages | $109.95 to $399.95 | $109.95 to $399.95
+Prep packages | $109.95 to $419.95 | $109.95 to $419.95
 
 ## Who regulates electricians in Utah?
 
@@ -96,8 +96,8 @@ Licenses do not transfer automatically; each board decides which states it recog
 
 Every Utah package includes the 2026 state study guide with 12 practice exams and 2 full-length final exams, built on the 2026 National Electrical Code.
 
-- [Utah journeyman packages](https://passyourmasterelectricianexam.com/utah/journeyman/2026/): 5 options from $109.95 to $399.95.
-- [Utah master packages](https://passyourmasterelectricianexam.com/utah/master/2026/): 5 options from $109.95 to $399.95.
+- [Utah journeyman packages](https://passyourmasterelectricianexam.com/utah/journeyman/2026/): 5 options from $109.95 to $419.95.
+- [Utah master packages](https://passyourmasterelectricianexam.com/utah/master/2026/): 5 options from $109.95 to $419.95.
 
 ## Utah electrician license FAQ
 

@@ -1,7 +1,7 @@
 ---
 title: Delaware Master Ultimate Combo (2026 NEC)
 url: https://passyourmasterelectricianexam.com/delaware/master/2026/ultimate-combo/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: The 2026 Delaware Master Electrician Exam Prep Study Guides & Code Book Ultimate Combo is designed for experienced electricians preparing for the Delaware.
 ---
@@ -13,7 +13,7 @@ Delaware · Master · 2026 NEC
 # Ultimate Combo
 
 2026 Delaware Master Electrician Exam Prep Study Guides & Code Book Ultimate Combo
-$399.95 (was $495.00) Save 19% [Buy now — go to checkout](https://1examprep.com/cart/46453996748857:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
+$419.95 (was $495.00) Save 15% [Buy now — go to checkout](https://1examprep.com/cart/46453996748857:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
@@ -23,12 +23,12 @@ The 2026 Delaware Master Ultimate Combo prepares you for the Delaware master ele
 
 ## Key takeaways
 
-- Delaware master Ultimate Combo: $399.95, down from $495.00 (save 19%).
+- Delaware master Ultimate Combo: $419.95, down from $495.00 (save 15%).
 - 5 items in the box: Delaware Master Electrician Study Guide; Electrician Calculations Study Guide; National Electrical Code paperback with tabs; Master Electrician Exam Flash Cards; Master Electrician Exam Questions and Study Guide: Online Test Success Kit.
 - 1 optional add-on can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Ultimate Combo
 
@@ -38,7 +38,7 @@ Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 - 2026 Master Electrician Exam Flash Cards
 - 2026 Master Electrician Exam Questions and Study Guide: Online Test Success Kit
 
-**Optional add-ons at checkout:** Ultimate Electrician Package + NEC Instructor Led Videos [+$100]. Pick one above and the price updates.
+**Optional add-ons at checkout:** Ultimate Electrician Package + NEC Instructor Led Videos [+$80]. Pick one above and the price updates.
 
 ## About this package
 
@@ -52,7 +52,7 @@ A strong exam preparation routine should include reading, calculations practice,
 
 ## What You Get
 
-- **Included Book(s):** 2026 Delaware Master Electrician Study Guide, 2026 Electrician Calculations Study Guide, National Electrical Code 2026 Paperback with Tabs, 2026 Master Electrician Flash Cards, and 2026 Master Electrician Exam Questions and Study Guide.
+- **Included Book(s):** 2026 Delaware Master Electrician Study Guide, 2026 Electrician Calculations Study Guide, National Electrical Code 2026 Paperback with Tabs, 2026 Master Electrician Flash Cards + Cram Sheet, and 2026 Master Electrician Exam Questions and Study Guide.
 - **Course Access:** 1 year of course access.
 
 ## Is the Delaware Master Electrician exam open book?
@@ -97,7 +97,7 @@ The tabbed 2026 NEC helps candidates study code structure, practice reference na
 
 ## Other Delaware Master packages
 
-[**Study Guide + Flash Cards** 2026 Delaware Master Electrician Exam Prep and Study Guide +… $109.95](https://passyourmasterelectricianexam.com/delaware/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Delaware Master Electrician Study Guide & National Elec… $249.95](https://passyourmasterelectricianexam.com/delaware/master/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Delaware Master Electrician + Electrician Calculations … $279.95](https://passyourmasterelectricianexam.com/delaware/master/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Delaware Master Electrician + Electrician Calculations … $349.95](https://passyourmasterelectricianexam.com/delaware/master/2026/super-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/delaware/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+[**Study Guide + Flash Cards** 2026 Delaware Master Electrician Exam Prep and Study Guide +… $109.95](https://passyourmasterelectricianexam.com/delaware/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Delaware Master Electrician Study Guide & National Elec… $249.95](https://passyourmasterelectricianexam.com/delaware/master/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Delaware Master Electrician + Electrician Calculations … $279.95](https://passyourmasterelectricianexam.com/delaware/master/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Delaware Master Electrician + Electrician Calculations … $359.95](https://passyourmasterelectricianexam.com/delaware/master/2026/super-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/delaware/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
 
 ### License guides
 [Delaware master license requirements](https://passyourmasterelectricianexam.com/delaware/master/) · [Delaware electrician license overview](https://passyourmasterelectricianexam.com/delaware/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Delaware Board of Electrical Examiners](https://dpr.delaware.gov/boards/electrician/)

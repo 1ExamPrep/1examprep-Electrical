@@ -1,7 +1,7 @@
 ---
 title: Massachusetts Journeyman Study Guide + NEC with Tabs
 url: https://passyourmasterelectricianexam.com/massachusetts/journeyman/2026/study-guide-nec-tabs/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: Prepare for the Massachusetts journeyman electrician exam with a focused printed study combo designed for electrical code review, trade knowledge.
 ---
@@ -28,7 +28,7 @@ The 2026 Massachusetts Journeyman Study Guide + NEC with Tabs prepares you for t
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + NEC with Tabs
 
@@ -103,7 +103,7 @@ No. No study guide, code book, or exam preparation product can guarantee a passi
 
 ## Other Massachusetts Journeyman packages
 
-[**Study Guide + Flash Cards** 2026 Massachusetts Journeyman Electrician Exam Prep and Stud… $109.95](https://passyourmasterelectricianexam.com/massachusetts/journeyman/2026/study-guide-flash-cards/) · [**Super Combo** 2026 Massachusetts Journeyman Electrician + Electrician Calc… $349.95](https://passyourmasterelectricianexam.com/massachusetts/journeyman/2026/super-combo/) · [**Ultimate Combo** 2026 Massachusetts Journeyman Electrician Exam Prep Study Gu… $399.95](https://passyourmasterelectricianexam.com/massachusetts/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/massachusetts/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+[**Study Guide + Flash Cards** 2026 Massachusetts Journeyman Electrician Exam Prep and Stud… $109.95](https://passyourmasterelectricianexam.com/massachusetts/journeyman/2026/study-guide-flash-cards/) · [**Super Combo** 2026 Massachusetts Journeyman Electrician + Electrician Calc… $359.95](https://passyourmasterelectricianexam.com/massachusetts/journeyman/2026/super-combo/) · [**Ultimate Combo** 2026 Massachusetts Journeyman Electrician Exam Prep Study Gu… $419.95](https://passyourmasterelectricianexam.com/massachusetts/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/massachusetts/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
 
 ### License guides
 [Massachusetts journeyman license requirements](https://passyourmasterelectricianexam.com/massachusetts/journeyman/) · [Massachusetts electrician license overview](https://passyourmasterelectricianexam.com/massachusetts/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Massachusetts Board of State Examiners of Electricians](https://www.mass.gov/orgs/board-of-state-examiners-of-electricians)

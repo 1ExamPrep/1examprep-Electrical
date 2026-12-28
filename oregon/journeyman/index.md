@@ -1,14 +1,14 @@
 ---
 title: Oregon Journeyman Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/oregon/journeyman/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a Oregon journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Oregon](https://passyourmasterelectricianexam.com/oregon/) /Journeyman
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Oregon journeyman electrician license: requirements and exam
 
@@ -19,9 +19,9 @@ To become a journeyman electrician in Oregon, you apply through the Oregon Build
 - Oregon applicants must complete the work history and submit experience verification forms.
 - The Oregon journeyman examination is commonly identified as a 52-question examination.
 - The passing score for Oregon licensing examinations is 75 percent correct or better.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Oregon journeyman electrician license at a glance
@@ -47,7 +47,7 @@ Questions | The Oregon journeyman examination is commonly identified as a 52-que
 Time allowed | Oregon’s General Journeyman Electrician examination information lists a 3-hour testing period.
 Passing score | The passing score for Oregon licensing examinations is 75 percent correct or better.
 Code book | The Oregon General Journeyman Electrician examination is administered as an open book examination with approved reference rules.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the Oregon journeyman electrician license?
 
@@ -115,8 +115,8 @@ Every Oregon journeyman package below includes the 2026 study guide with 12 prac
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/oregon/journeyman/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/oregon/journeyman/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/oregon/journeyman/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/oregon/journeyman/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/oregon/journeyman/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/oregon/journeyman/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/oregon/journeyman/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [Oregon journeyman packages page](https://passyourmasterelectricianexam.com/oregon/journeyman/2026/).
 

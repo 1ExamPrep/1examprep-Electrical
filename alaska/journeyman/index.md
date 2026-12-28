@@ -1,14 +1,14 @@
 ---
 title: Alaska Journeyman Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/alaska/journeyman/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a Alaska journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Alaska](https://passyourmasterelectricianexam.com/alaska/) /Journeyman
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Alaska journeyman electrician license: requirements and exam
 
@@ -18,9 +18,9 @@ To become a journeyman electrician in Alaska, you apply through the Alaska Depar
 
 - Alaska requires 8,000 hours of qualifying experience for the electrician journeyman certificate of fitness.
 - Alaska testing information states that a score of at least 70 percent is required for passing.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Alaska journeyman electrician license at a glance
@@ -46,7 +46,7 @@ Questions | Listed in the candidate bulletin
 Time allowed | Alaska testing information lists a four-hour maximum time limit for exams.
 Passing score | Alaska testing information states that a score of at least 70 percent is required for passing.
 Code book | Alaska testing information lists the Electrical Journeyman exam as open book. Candidates should follow the current testing instructions for approved reference materials and exam-day procedures.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the Alaska journeyman electrician license?
 
@@ -110,8 +110,8 @@ Every Alaska journeyman package below includes the 2026 study guide with 12 prac
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/alaska/journeyman/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/alaska/journeyman/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/alaska/journeyman/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/alaska/journeyman/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/alaska/journeyman/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/alaska/journeyman/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/alaska/journeyman/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [Alaska journeyman packages page](https://passyourmasterelectricianexam.com/alaska/journeyman/2026/).
 

@@ -1,7 +1,7 @@
 ---
 title: North Dakota Journeyman Super Combo (2026 NEC)
 url: https://passyourmasterelectricianexam.com/north-dakota/journeyman/2026/super-combo/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: The 2026 North Dakota Journeyman Electrician Super Combo is a complete study bundle for electrical professionals preparing for the North Dakota Journeyman.
 ---
@@ -13,7 +13,7 @@ North Dakota · Journeyman · 2026 NEC
 # Super Combo
 
 2026 North Dakota Journeyman Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
-$349.95 (was $395.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/45302377840697:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
+$359.95 (was $395.00) Save 9% [Buy now — go to checkout](https://1examprep.com/cart/45302377840697:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
@@ -23,12 +23,12 @@ The 2026 North Dakota Journeyman Super Combo prepares you for the North Dakota j
 
 ## Key takeaways
 
-- North Dakota journeyman Super Combo: $349.95, down from $395.00 (save 11%).
+- North Dakota journeyman Super Combo: $359.95, down from $395.00 (save 9%).
 - 5 items in the box: North Dakota Journeyman Electrician Study Guide; Electrician Calculations Study Guide; Journeyman Electrician Exam Flash Cards; National Electrical Code paperback; Pre-printed NEC tabs.
-- Built on the 2026 National Electrical Code; check your candidate bulletin for the edition your state tests on.
+- 1 optional add-on can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Super Combo
 
@@ -37,6 +37,8 @@ Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 - 2026 Journeyman Electrician Exam Flash Cards
 - National Electrical Code 2026 paperback
 - Pre-printed NEC tabs
+
+**Optional add-ons at checkout:** Electrician Study Package + Online Course [+$50]. Pick one above and the price updates.
 
 ## About this package
 
@@ -57,7 +59,7 @@ The included National Electrical Code 2026 Paperback with Tabs supports study by
 - **2026 North Dakota Journeyman Electrician Study Guide:** A North Dakota-focused study guide for journeyman electrician preparation, including NEC-based review, fundamental electricity, laws, rules, wiring standards, electrical theory, safety concepts, and practical installation topics.
 - **2026 Electrician Calculations Study Guide:** A calculation-focused study resource for reviewing Ohm’s Law, electrical math, formulas, conductor sizing, load calculations, motor concepts, transformer concepts, voltage drop, and exam-style problem solving.
 - **National Electrical Code 2026 Paperback with Tabs:** A paperback copy of the 2026 NEC with tabs for study, article navigation, table review, and code familiarity during preparation.
-- **2026 Journeyman Electrician Flash Cards:** Flash cards for quick review of journeyman electrician concepts, formulas, definitions, NEC topics, electrical theory, safety ideas, and trade knowledge.
+- **2026 Journeyman Electrician Flash Cards + Cram Sheet:** Flash cards + Cram Sheet for quick review of journeyman electrician concepts, formulas, definitions, NEC topics, electrical theory, safety ideas, and trade knowledge.
 
 ## Frequently asked questions
 
@@ -109,7 +111,7 @@ Yes. This Super Combo is based on the 2026 National Electrical Code and includes
 
 ## Other North Dakota Journeyman packages
 
-[**Study Guide + Flash Cards** 2026 North Dakota Journeyman Electrician Exam Prep and Study… $109.95](https://passyourmasterelectricianexam.com/north-dakota/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 North Dakota Journeyman Electrician Study Guide & Natio… $249.95](https://passyourmasterelectricianexam.com/north-dakota/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 North Dakota Journeyman Electrician + Electrician Calcu… $279.95](https://passyourmasterelectricianexam.com/north-dakota/journeyman/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 North Dakota Journeyman Electrician Exam Prep Study Gui… $399.95](https://passyourmasterelectricianexam.com/north-dakota/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/north-dakota/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+[**Study Guide + Flash Cards** 2026 North Dakota Journeyman Electrician Exam Prep and Study… $109.95](https://passyourmasterelectricianexam.com/north-dakota/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 North Dakota Journeyman Electrician Study Guide & Natio… $249.95](https://passyourmasterelectricianexam.com/north-dakota/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 North Dakota Journeyman Electrician + Electrician Calcu… $279.95](https://passyourmasterelectricianexam.com/north-dakota/journeyman/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 North Dakota Journeyman Electrician Exam Prep Study Gui… $419.95](https://passyourmasterelectricianexam.com/north-dakota/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/north-dakota/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
 
 ### License guides
 [North Dakota journeyman license requirements](https://passyourmasterelectricianexam.com/north-dakota/journeyman/) · [North Dakota electrician license overview](https://passyourmasterelectricianexam.com/north-dakota/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [North Dakota State Electrical Board](https://www.ndseb.com/)

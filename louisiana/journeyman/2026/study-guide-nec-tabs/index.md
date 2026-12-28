@@ -1,7 +1,7 @@
 ---
 title: Louisiana Journeyman Study Guide + NEC with Tabs (2026 NEC)
 url: https://passyourmasterelectricianexam.com/louisiana/journeyman/2026/study-guide-nec-tabs/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: Prepare for Louisiana journeyman-level electrical exam study with a focused printed combo designed for electrical code review, trade knowledge reinforcement.
 ---
@@ -28,7 +28,7 @@ The 2026 Louisiana Journeyman Study Guide + NEC with Tabs prepares you for the L
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + NEC with Tabs
 
@@ -103,7 +103,7 @@ No. No study guide, code book, or exam preparation product can guarantee a passi
 
 ## Other Louisiana Journeyman packages
 
-[**Study Guide + Flash Cards** 2026 Louisiana Journeyman Electrician Exam Prep and Study Gu… $109.95](https://passyourmasterelectricianexam.com/louisiana/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + Calculations + NEC** 2026 Louisiana Journeyman Electrician + Electrician Calculat… $279.95](https://passyourmasterelectricianexam.com/louisiana/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Louisiana Journeyman Electrician + Electrician Calculat… $349.95](https://passyourmasterelectricianexam.com/louisiana/journeyman/2026/super-combo/) · [**Ultimate Combo** 2026 Louisiana Journeyman Electrician Exam Prep Study Guides… $399.95](https://passyourmasterelectricianexam.com/louisiana/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/louisiana/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+[**Study Guide + Flash Cards** 2026 Louisiana Journeyman Electrician Exam Prep and Study Gu… $109.95](https://passyourmasterelectricianexam.com/louisiana/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + Calculations + NEC** 2026 Louisiana Journeyman Electrician + Electrician Calculat… $279.95](https://passyourmasterelectricianexam.com/louisiana/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Louisiana Journeyman Electrician + Electrician Calculat… $359.95](https://passyourmasterelectricianexam.com/louisiana/journeyman/2026/super-combo/) · [**Ultimate Combo** 2026 Louisiana Journeyman Electrician Exam Prep Study Guides… $419.95](https://passyourmasterelectricianexam.com/louisiana/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/louisiana/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
 
 ### License guides
 [Louisiana journeyman license requirements](https://passyourmasterelectricianexam.com/louisiana/journeyman/) · [Louisiana electrician license overview](https://passyourmasterelectricianexam.com/louisiana/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Louisiana State Licensing Board for Contractors](https://lslbc.gov/)

@@ -1,14 +1,14 @@
 ---
 title: New Jersey Journeyman Electrician License Requirements
 url: https://passyourmasterelectricianexam.com/new-jersey/journeyman/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a New Jersey journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[New Jersey](https://passyourmasterelectricianexam.com/new-jersey/) /Journeyman
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # New Jersey journeyman electrician license: requirements and exam
 
@@ -19,9 +19,9 @@ To become a journeyman electrician in New Jersey, you apply through the New Jers
 - New Jersey materials identify 8,000 hours of practical electrical experience working with tools in the installation, alteration, or repair of wiring for electric light, heat, or power, along with 576 classroom hours of related instruction.
 - The New Jersey Electrical Contractor examination has 100 questions.
 - The required passing score for the New Jersey Electrical Contractor examination is 70%.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. New Jersey journeyman electrician license at a glance
@@ -47,7 +47,7 @@ Questions | The New Jersey Electrical Contractor examination has 100 questions.
 Time allowed | Listed in the candidate bulletin
 Passing score | The required passing score for the New Jersey Electrical Contractor examination is 70%.
 Code book | The National Electrical Code is the primary reference for journeyman-level electrical study.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the New Jersey journeyman electrician license?
 
@@ -109,8 +109,8 @@ Every New Jersey journeyman package below includes the 2026 study guide with 12 
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/new-jersey/journeyman/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/new-jersey/journeyman/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/new-jersey/journeyman/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/new-jersey/journeyman/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/new-jersey/journeyman/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/new-jersey/journeyman/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/new-jersey/journeyman/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [New Jersey journeyman packages page](https://passyourmasterelectricianexam.com/new-jersey/journeyman/2026/).
 

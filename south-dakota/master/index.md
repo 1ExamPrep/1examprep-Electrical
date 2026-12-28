@@ -1,14 +1,14 @@
 ---
 title: South Dakota Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/south-dakota/master/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a South Dakota master electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[South Dakota](https://passyourmasterelectricianexam.com/south-dakota/) /Master
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # South Dakota master electrician license: requirements and exam
 
@@ -17,9 +17,9 @@ To become a master electrician in South Dakota, you apply through the South Dako
 ## Key takeaways
 
 - South Dakota identifies four years, totaling 8,000 hours, as a licensed apprentice electrician working under the employment and supervision of an electrical contractor before a candidate is ready to write the journeyman’s exam.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. South Dakota master electrician license at a glance
@@ -45,7 +45,7 @@ Questions | Listed in the candidate bulletin
 Time allowed | Listed in the candidate bulletin
 Passing score | Usually 70 to 75 percent
 Code book | South Dakota states that, as of December 2, 2024, all tests are on the 2023 NEC code. Candidates should use the code edition required by the South Dakota Electrical Commission for their scheduled exam.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the South Dakota master electrician license?
 
@@ -109,8 +109,8 @@ Every South Dakota master package below includes the 2026 study guide with 12 pr
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/south-dakota/master/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/south-dakota/master/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/south-dakota/master/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/south-dakota/master/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/south-dakota/master/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/south-dakota/master/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/south-dakota/master/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [South Dakota master packages page](https://passyourmasterelectricianexam.com/south-dakota/master/2026/).
 

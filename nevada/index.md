@@ -1,14 +1,14 @@
 ---
 title: Nevada Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/nevada/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Nevada: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Nevada
 
-Last updated December 14, 2026 5 min read
+Last updated December 28, 2026 5 min read
 
 # Nevada electrician license: journeyman and master
 
@@ -19,7 +19,7 @@ Electrician licenses in Nevada are issued through the Nevada State Contractors B
 - Licensing authority: Nevada State Contractors Board.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Nevada journeyman vs master electrician license
@@ -42,7 +42,7 @@ Experience | About 8,000 hours in most states | Usually 12,000 hours or years as
 Exam vendor | Journeyman electrician qualification testing in Nevada commonly uses ICC electrician examinations, which are scheduled through ICC and administered through Pearson VUE testing options. | In the candidate bulletin
 Questions and time | The ICC National Standard Journeyman Electrician examination has 80 multiple-choice questions. The ICC National Standard Journeyman Electrician examination has a 4-hour time limit. | The current Nevada C-2 Electrical Contractor exam outline lists 80 questions. The published Nevada C-2 Electrical Contractor outline lists 3.5 hours of testing time.
 Passing score | Usually 70 to 75 percent | The minimum passing score is 56 correct answers out of 80 questions, which equals 70%.
-Prep packages | $109.95 to $399.95 | $109.95 to $399.95
+Prep packages | $109.95 to $419.95 | $109.95 to $419.95
 
 ## Who regulates electricians in Nevada?
 
@@ -86,8 +86,8 @@ Licenses do not transfer automatically; each board decides which states it recog
 
 Every Nevada package includes the 2026 state study guide with 12 practice exams and 2 full-length final exams, built on the 2026 National Electrical Code.
 
-- [Nevada journeyman packages](https://passyourmasterelectricianexam.com/nevada/journeyman/2026/): 5 options from $109.95 to $399.95.
-- [Nevada master packages](https://passyourmasterelectricianexam.com/nevada/master/2026/): 5 options from $109.95 to $399.95.
+- [Nevada journeyman packages](https://passyourmasterelectricianexam.com/nevada/journeyman/2026/): 5 options from $109.95 to $419.95.
+- [Nevada master packages](https://passyourmasterelectricianexam.com/nevada/master/2026/): 5 options from $109.95 to $419.95.
 
 ## Nevada electrician license FAQ
 

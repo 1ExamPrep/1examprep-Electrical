@@ -1,7 +1,7 @@
 ---
 title: Indiana Journeyman Ultimate Combo (2026 NEC)
 url: https://passyourmasterelectricianexam.com/indiana/journeyman/2026/ultimate-combo/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: The 2026 Indiana Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo is designed for electrical workers preparing for journeyman-level.
 ---
@@ -13,7 +13,7 @@ Indiana · Journeyman · 2026 NEC
 # Ultimate Combo
 
 2026 Indiana Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo
-$399.95 (was $495.00) Save 19% [Buy now — go to checkout](https://1examprep.com/cart/46454004252729:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
+$419.95 (was $495.00) Save 15% [Buy now — go to checkout](https://1examprep.com/cart/46454004252729:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
@@ -23,12 +23,12 @@ The 2026 Indiana Journeyman Ultimate Combo prepares you for the Indiana journeym
 
 ## Key takeaways
 
-- Indiana journeyman Ultimate Combo: $399.95, down from $495.00 (save 19%).
+- Indiana journeyman Ultimate Combo: $419.95, down from $495.00 (save 15%).
 - 5 items in the box: Indiana Journeyman Electrician Study Guide; Electrician Calculations Study Guide; National Electrical Code paperback with tabs; Journeyman Electrician Exam Flash Cards; Journeyman Electrician Exam Questions and Study Guide: Online Test Success Kit.
 - 1 optional add-on can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Ultimate Combo
 
@@ -38,11 +38,11 @@ Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 - 2026 Journeyman Electrician Exam Flash Cards
 - 2026 Journeyman Electrician Exam Questions and Study Guide: Online Test Success Kit
 
-**Optional add-ons at checkout:** Ultimate Electrician Package + NEC Instructor Led Videos [+$100]. Pick one above and the price updates.
+**Optional add-ons at checkout:** Ultimate Electrician Package + NEC Instructor Led Videos [+$80]. Pick one above and the price updates.
 
 ## About this package
 
-The **2026 Indiana Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo** is designed for electrical workers preparing for journeyman-level electrician exam requirements in Indiana using organized study materials based on the 2026 National Electrical Code. This Ultimate Combo brings together an Indiana-focused journeyman electrician study guide, electrical calculations review, a tabbed 2026 NEC, journeyman electrician flash cards, online exam practice, 1 year of course access, and Application Service in one complete preparation package.
+The **2026 Indiana Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo** is designed for electrical workers preparing for journeyman-level electrician exam requirements in Indiana using organized study materials based on the 2026 National Electrical Code. This Ultimate Combo brings together an Indiana-focused journeyman electrician study guide, electrical calculations review, a tabbed 2026 NEC, journeyman electrician flash cards, online exam practice, and 1 year of course access in one complete preparation package.
 
 Indiana electrical licensing is different from states that issue one statewide journeyman electrician license. Electrical licensing and contractor registration requirements in Indiana are commonly handled by local cities, counties, and municipalities. That means the exact exam requirement, application process, work experience standard, approved references, and licensing steps can depend on the local jurisdiction where the candidate plans to work.
 
@@ -52,14 +52,14 @@ The 2026 Indiana Journeyman Electrician Study Guide supports organized review of
 
 ## What You Get
 
-- **Included Book(s):** 2026 Indiana Journeyman Electrician Study Guide; 2026 Electrician Calculations Study Guide; National Electrical Code 2026 Paperback with Tabs; 2026 Journeyman Electrician Flash Cards; 2026 Journeyman Electrician Exam Questions and Study Guide - Online Test Success Kit.
+- **Included Book(s):** 2026 Indiana Journeyman Electrician Study Guide; 2026 Electrician Calculations Study Guide; National Electrical Code 2026 Paperback with Tabs; 2026 Journeyman Electrician Flash Cards + Cram Sheet; 2026 Journeyman Electrician Exam Questions and Study Guide - Online Test Success Kit.
 - **Course Access:** 1 year of course access.
 
 ## Frequently asked questions
 
 ### What is included in this Indiana Journeyman Electrician Ultimate Combo?
 
-This Ultimate Combo includes the 2026 Indiana Journeyman Electrician Study Guide, 2026 Electrician Calculations Study Guide, National Electrical Code 2026 Paperback with Tabs, 2026 Journeyman Electrician Flash Cards, 2026 Journeyman Electrician Exam Questions and Study Guide - Online Test Success Kit, 1 year of course access, and Application Service.
+This Ultimate Combo includes the 2026 Indiana Journeyman Electrician Study Guide, 2026 Electrician Calculations Study Guide, National Electrical Code 2026 Paperback with Tabs, 2026 Journeyman Electrician Flash Cards, 2026 Journeyman Electrician Exam Questions and Study Guide - Online Test Success Kit, and 1 year of course access.
 
 ### Is this package based on the 2026 NEC?
 
@@ -95,7 +95,7 @@ The included NEC book is for study and code-navigation preparation. Whether it m
 
 ## Other Indiana Journeyman packages
 
-[**Study Guide + Flash Cards** 2026 Indiana Journeyman Electrician Exam Prep and Study Guid… $109.95](https://passyourmasterelectricianexam.com/indiana/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Indiana Journeyman Electrician Study Guide & National E… $249.95](https://passyourmasterelectricianexam.com/indiana/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Indiana Journeyman Electrician + Electrician Calculatio… $279.95](https://passyourmasterelectricianexam.com/indiana/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Indiana Journeyman Electrician + Electrician Calculatio… $349.95](https://passyourmasterelectricianexam.com/indiana/journeyman/2026/super-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/indiana/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+[**Study Guide + Flash Cards** 2026 Indiana Journeyman Electrician Exam Prep and Study Guid… $109.95](https://passyourmasterelectricianexam.com/indiana/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Indiana Journeyman Electrician Study Guide & National E… $249.95](https://passyourmasterelectricianexam.com/indiana/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Indiana Journeyman Electrician + Electrician Calculatio… $279.95](https://passyourmasterelectricianexam.com/indiana/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Indiana Journeyman Electrician + Electrician Calculatio… $359.95](https://passyourmasterelectricianexam.com/indiana/journeyman/2026/super-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/indiana/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
 
 ### License guides
 [Indiana journeyman license requirements](https://passyourmasterelectricianexam.com/indiana/journeyman/) · [Indiana electrician license overview](https://passyourmasterelectricianexam.com/indiana/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [NFPA 70, National Electrical Code](https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70)

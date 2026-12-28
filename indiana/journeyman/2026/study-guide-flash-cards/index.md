@@ -1,7 +1,7 @@
 ---
 title: Indiana Journeyman Study Guide + Flash Cards (2026 NEC)
 url: https://passyourmasterelectricianexam.com/indiana/journeyman/2026/study-guide-flash-cards/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: 2026 Indiana Journeyman Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams + 2 Full Final Exams: Trusted by 50k Electricians The.
 ---
@@ -28,7 +28,7 @@ The 2026 Indiana Journeyman Study Guide + Flash Cards prepares you for the India
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + Flash Cards
 
@@ -112,7 +112,7 @@ No. This is an exam-prep product. Candidates must follow the application process
 
 ## Other Indiana Journeyman packages
 
-[**Study Guide + NEC with Tabs** 2026 Indiana Journeyman Electrician Study Guide & National E… $249.95](https://passyourmasterelectricianexam.com/indiana/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Indiana Journeyman Electrician + Electrician Calculatio… $279.95](https://passyourmasterelectricianexam.com/indiana/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Indiana Journeyman Electrician + Electrician Calculatio… $349.95](https://passyourmasterelectricianexam.com/indiana/journeyman/2026/super-combo/) · [**Ultimate Combo** 2026 Indiana Journeyman Electrician Exam Prep Study Guides &… $399.95](https://passyourmasterelectricianexam.com/indiana/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/indiana/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+[**Study Guide + NEC with Tabs** 2026 Indiana Journeyman Electrician Study Guide & National E… $249.95](https://passyourmasterelectricianexam.com/indiana/journeyman/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Indiana Journeyman Electrician + Electrician Calculatio… $279.95](https://passyourmasterelectricianexam.com/indiana/journeyman/2026/study-guide-calculations-nec/) · [**Super Combo** 2026 Indiana Journeyman Electrician + Electrician Calculatio… $359.95](https://passyourmasterelectricianexam.com/indiana/journeyman/2026/super-combo/) · [**Ultimate Combo** 2026 Indiana Journeyman Electrician Exam Prep Study Guides &… $419.95](https://passyourmasterelectricianexam.com/indiana/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/indiana/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
 
 ### License guides
 [Indiana journeyman license requirements](https://passyourmasterelectricianexam.com/indiana/journeyman/) · [Indiana electrician license overview](https://passyourmasterelectricianexam.com/indiana/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [NFPA 70, National Electrical Code](https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70)

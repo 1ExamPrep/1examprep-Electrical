@@ -1,14 +1,14 @@
 ---
 title: New York Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/new-york/master/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a New York master electrician license: required experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[New York](https://passyourmasterelectricianexam.com/new-york/) /Master
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # New York master electrician license: requirements and exam
 
@@ -18,9 +18,9 @@ To become a master electrician in New York, you apply through local licensing of
 
 - The New York City Master and Special Electrician written examination contains 80 multiple-choice questions.
 - The written examination requires 56 correct answers, which equals a 70% passing standard.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. New York master electrician license at a glance
@@ -46,7 +46,7 @@ Questions | The New York City Master and Special Electrician written examination
 Time allowed | The written examination allows 3 hours for completion.
 Passing score | The written examination requires 56 correct answers, which equals a 70% passing standard.
 Code book | The 2026 NEC is useful for updated code-cycle study, code-navigation practice, calculations, and long-term electrical knowledge. Candidates should also study any local code edition, amendments, or rules required by their licensing authority.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the New York master electrician license?
 
@@ -110,8 +110,8 @@ Every New York master package below includes the 2026 study guide with 12 practi
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/new-york/master/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/new-york/master/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/new-york/master/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/new-york/master/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/new-york/master/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/new-york/master/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/new-york/master/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [New York master packages page](https://passyourmasterelectricianexam.com/new-york/master/2026/).
 

@@ -1,14 +1,14 @@
 ---
 title: Nebraska Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/nebraska/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Nebraska: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Nebraska
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Nebraska electrician license: journeyman and master
 
@@ -21,7 +21,7 @@ Electrician licenses in Nebraska are issued through the Nebraska State Electrica
 - Nebraska identifies a pathway requiring at least one year of experience acceptable to the Board as a licensed journeyman electrician.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Nebraska journeyman vs master electrician license
@@ -44,7 +44,7 @@ Experience | Nebraska requires at least four years of verifiable experience, equ
 Exam vendor | Nebraska uses PSI as the exam provider for Electrical Contractor, Journeyman, and Residential Wireman examinations. Candidates must receive state approval before scheduling through PSI. | Nebraska electrical exams are scheduled through PSI after the candidate submits an exam application and receives approval to test through the Nebraska State Electrical Division.
 Questions and time | The Nebraska Journeyman Electrician exam is commonly listed with 80 questions. The Nebraska Journeyman Electrician exam is commonly listed with 240 minutes allowed for testing. | The NASCLA Electrical Contractor/Master Electrician examination is listed with 100 scored questions, plus 10 non-scored experimental questions. The NASCLA Electrical Contractor/Master Electrician examination is listed with 270 minutes of testing time.
 Passing score | The Nebraska Journeyman Electrician exam is commonly listed with a required passing score of 70%. | The NASCLA Electrical Contractor/Master Electrician examination is listed with a minimum passing score of 75.
-Prep packages | $109.95 to $399.95 | $109.95 to $399.95
+Prep packages | $109.95 to $419.95 | $109.95 to $419.95
 
 ## Who regulates electricians in Nebraska?
 
@@ -98,8 +98,8 @@ Licenses do not transfer automatically; each board decides which states it recog
 
 Every Nebraska package includes the 2026 state study guide with 12 practice exams and 2 full-length final exams, built on the 2026 National Electrical Code.
 
-- [Nebraska journeyman packages](https://passyourmasterelectricianexam.com/nebraska/journeyman/2026/): 5 options from $109.95 to $399.95.
-- [Nebraska master packages](https://passyourmasterelectricianexam.com/nebraska/master/2026/): 5 options from $109.95 to $399.95.
+- [Nebraska journeyman packages](https://passyourmasterelectricianexam.com/nebraska/journeyman/2026/): 5 options from $109.95 to $419.95.
+- [Nebraska master packages](https://passyourmasterelectricianexam.com/nebraska/master/2026/): 5 options from $109.95 to $419.95.
 
 ## Nebraska electrician license FAQ
 

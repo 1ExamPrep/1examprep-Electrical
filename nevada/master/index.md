@@ -1,14 +1,14 @@
 ---
 title: Nevada Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/nevada/master/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a Nevada master electrician license: required experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Nevada](https://passyourmasterelectricianexam.com/nevada/) /Master
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Nevada master electrician license: requirements and exam
 
@@ -18,9 +18,9 @@ To become a master electrician in Nevada, you apply through the Nevada State Con
 
 - The current Nevada C-2 Electrical Contractor exam outline lists 80 questions.
 - The minimum passing score is 56 correct answers out of 80 questions, which equals 70%.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Nevada master electrician license at a glance
@@ -46,7 +46,7 @@ Questions | The current Nevada C-2 Electrical Contractor exam outline lists 80 q
 Time allowed | The published Nevada C-2 Electrical Contractor outline lists 3.5 hours of testing time.
 Passing score | The minimum passing score is 56 correct answers out of 80 questions, which equals 70%.
 Code book | The published Nevada C-2 Electrical Contractor outline identifies the examination as open book and lists the National Electrical Code or National Electrical Code Handbook as allowed reference material.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the Nevada master electrician license?
 
@@ -110,8 +110,8 @@ Every Nevada master package below includes the 2026 study guide with 12 practice
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/nevada/master/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/nevada/master/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/nevada/master/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/nevada/master/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/nevada/master/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/nevada/master/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/nevada/master/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [Nevada master packages page](https://passyourmasterelectricianexam.com/nevada/master/2026/).
 

@@ -1,14 +1,14 @@
 ---
 title: Oregon Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/oregon/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Oregon: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Oregon
 
-Last updated December 14, 2026 5 min read
+Last updated December 28, 2026 5 min read
 
 # Oregon electrician license: journeyman and master
 
@@ -21,7 +21,7 @@ Electrician licenses in Oregon are issued through the Oregon Building Codes Divi
 - Oregon lists a pathway requiring a current Oregon journeyman electrician license and verification of an additional 8,000 hours of on-the-job journeyman experience.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Oregon journeyman vs master electrician license
@@ -44,7 +44,7 @@ Experience | Oregon applicants must complete the work history and submit experie
 Exam vendor | In the candidate bulletin | In the candidate bulletin
 Questions and time | The Oregon journeyman examination is commonly identified as a 52-question examination. Oregon’s General Journeyman Electrician examination information lists a 3-hour testing period. | The Oregon General Supervising Electrician examination is listed as a two-section exam with 52 code questions and 12 calculation questions. The Oregon supervising electrician examination is listed as a 4-hour, two-section exam.
 Passing score | The passing score for Oregon licensing examinations is 75 percent correct or better. | Oregon electrical examinations use a 75% passing standard.
-Prep packages | $109.95 to $399.95 | $109.95 to $399.95
+Prep packages | $109.95 to $419.95 | $109.95 to $419.95
 
 ## Who regulates electricians in Oregon?
 
@@ -96,8 +96,8 @@ Licenses do not transfer automatically; each board decides which states it recog
 
 Every Oregon package includes the 2026 state study guide with 12 practice exams and 2 full-length final exams, built on the 2026 National Electrical Code.
 
-- [Oregon journeyman packages](https://passyourmasterelectricianexam.com/oregon/journeyman/2026/): 5 options from $109.95 to $399.95.
-- [Oregon master packages](https://passyourmasterelectricianexam.com/oregon/master/2026/): 5 options from $109.95 to $399.95.
+- [Oregon journeyman packages](https://passyourmasterelectricianexam.com/oregon/journeyman/2026/): 5 options from $109.95 to $419.95.
+- [Oregon master packages](https://passyourmasterelectricianexam.com/oregon/master/2026/): 5 options from $109.95 to $419.95.
 
 ## Oregon electrician license FAQ
 

@@ -1,14 +1,14 @@
 ---
 title: Vermont Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/vermont/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Vermont: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Vermont
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Vermont electrician license: journeyman and master
 
@@ -21,7 +21,7 @@ Electrician licenses in Vermont are issued through the Vermont Division of Fire 
 - Vermont law requires a master electrician applicant to have been licensed as a journeyman electrician for at least 2 years, or to have comparable experience and training acceptable to the Board, and to pass the required examination.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Vermont journeyman vs master electrician license
@@ -44,7 +44,7 @@ Experience | Vermont journeyman preparation commonly includes 8,000 hours of on-
 Exam vendor | In the candidate bulletin | In the candidate bulletin
 Questions and time | Published Vermont journeyman electrician exam information commonly lists the exam as 80 multiple-choice questions with a 4-hour time limit. The Vermont Journeyman Electrician exam has a 4-hour time allowance. | The Vermont Master Electrician exam outline used in exam-preparation materials lists 105 questions. The Vermont Master Electrician exam outline used in exam-preparation materials lists a 5-hour testing window.
 Passing score | The Vermont journeyman electrician exam is commonly listed with a 70% passing score. | Usually 70 to 75 percent
-Prep packages | $109.95 to $399.95 | $109.95 to $399.95
+Prep packages | $109.95 to $419.95 | $109.95 to $419.95
 
 ## Who regulates electricians in Vermont?
 
@@ -96,8 +96,8 @@ Licenses do not transfer automatically; each board decides which states it recog
 
 Every Vermont package includes the 2026 state study guide with 12 practice exams and 2 full-length final exams, built on the 2026 National Electrical Code.
 
-- [Vermont journeyman packages](https://passyourmasterelectricianexam.com/vermont/journeyman/2026/): 5 options from $109.95 to $399.95.
-- [Vermont master packages](https://passyourmasterelectricianexam.com/vermont/master/2026/): 5 options from $109.95 to $399.95.
+- [Vermont journeyman packages](https://passyourmasterelectricianexam.com/vermont/journeyman/2026/): 5 options from $109.95 to $419.95.
+- [Vermont master packages](https://passyourmasterelectricianexam.com/vermont/master/2026/): 5 options from $109.95 to $419.95.
 
 ## Vermont electrician license FAQ
 

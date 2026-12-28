@@ -1,9 +1,9 @@
 ---
 title: Massachusetts Journeyman Electrician Exam Prep (2026 NEC)
 url: https://passyourmasterelectricianexam.com/massachusetts/journeyman/2026/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
-description: 2026 journeyman electrician exam prep for Massachusetts: 4 packages from $109.95 to $399.95. Study guide, flash cards, 2026 NEC with tabs, calculations guide.
+description: 2026 journeyman electrician exam prep for Massachusetts: 4 packages from $109.95 to $419.95. Study guide, flash cards, 2026 NEC with tabs, calculations guide.
 ---
 
 # Massachusetts. Journeyman. 2026 code.
@@ -14,11 +14,11 @@ Journeyman electrician exam prep for Massachusetts, built on the 2026 National E
 
 ### How much does Massachusetts journeyman electrician exam prep cost?
 
-Massachusetts journeyman electrician exam prep runs from $109.95 to $399.95: Study Guide + Flash Cards $109.95; Study Guide + NEC with Tabs $249.95; Super Combo $349.95; Ultimate Combo $399.95.
+Massachusetts journeyman electrician exam prep runs from $109.95 to $419.95: Study Guide + Flash Cards $109.95; Study Guide + NEC with Tabs $249.95; Super Combo $359.95; Ultimate Combo $419.95.
 
 ### Which Massachusetts journeyman exam prep package should I choose?
 
-Pick by how much help you want. The Study Guide + Flash Cards at $109.95 is the lightest option, and the Ultimate Combo at $399.95 is the most complete, adding the NEC with tabs, flash cards and the online test success kit. Every package includes the 2026 journeyman study guide with 12 practice exams and 2 full-length final exams.
+Pick by how much help you want. The Study Guide + Flash Cards at $109.95 is the lightest option, and the Ultimate Combo at $419.95 is the most complete, adding the NEC with tabs, flash cards and the online test success kit. Every package includes the 2026 journeyman study guide with 12 practice exams and 2 full-length final exams.
 
 ### Which NEC edition are these Massachusetts journeyman packages built on?
 
@@ -26,12 +26,12 @@ The 2026 National Electrical Code. If your state still tests on an earlier editi
 
 ## Key takeaways
 
-- 4 journeyman electrician exam prep packages for Massachusetts, from $109.95 to $399.95, all built on the 2026 National Electrical Code.
+- 4 journeyman electrician exam prep packages for Massachusetts, from $109.95 to $419.95, all built on the 2026 National Electrical Code.
 - Every package includes the 2026 Massachusetts Journeyman study guide with 12 practice exams and 2 full-length final exams.
-- The Ultimate Combo at $399.95 is the most complete option, 19% below the $495.00 price of its parts.
+- The Ultimate Combo at $419.95 is the most complete option, 15% below the $495.00 price of its parts.
 - Buy now goes straight to secure checkout; books ship from our fulfillment center, 1 Exam Prep, and online kits arrive by email.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 
 ## Pick a package. Buy now. Done.
 
@@ -69,7 +69,7 @@ Massachusetts · Journeyman · 2026
 
 This 2026 Massachusetts Journeyman Electrician Super Combo is designed for apprentices, electrical trainees, helpers, and working electricians who want a complete printed…
 
-$349.95 (was $395.00) Save 11%
+$359.95 (was $395.00) Save 9%
 [Buy now](https://1examprep.com/cart/46213804687417:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com) · [What’s inside](https://passyourmasterelectricianexam.com/massachusetts/journeyman/2026/super-combo/)
 
 Massachusetts · Journeyman · 2026
@@ -80,7 +80,7 @@ Massachusetts · Journeyman · 2026
 
 The 2026 Massachusetts Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo is built for candidates preparing for the Massachusetts…
 
-$399.95 (was $495.00) Save 19%
+$419.95 (was $495.00) Save 15%
 [Buy now](https://1examprep.com/cart/46454034595897:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com) · [What’s inside](https://passyourmasterelectricianexam.com/massachusetts/journeyman/2026/ultimate-combo/)
 
 ## What's in each package
@@ -207,6 +207,20 @@ Journeyman
 
 $99.45
 [Buy now](https://1examprep.com/cart/45264116875321:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
+
+Journeyman
+
+###
+
+$1199.00
+[Buy now](https://1examprep.com/cart/51845560729657:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
+
+Master
+
+###
+
+$1499.00
+[Buy now](https://1examprep.com/cart/51845521997881:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 ## Before you buy
 

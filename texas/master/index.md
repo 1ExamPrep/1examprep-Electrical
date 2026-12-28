@@ -1,14 +1,14 @@
 ---
 title: Texas Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/texas/master/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a Texas master electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Texas](https://passyourmasterelectricianexam.com/texas/) /Master
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Texas master electrician license: requirements and exam
 
@@ -19,9 +19,9 @@ To become a master electrician in Texas, you apply through the Texas Department 
 - A Texas Master Electrician applicant must have at least 12,000 hours of on-the-job training under the supervision of a master electrician and must have held a journeyman electrician license for at least two years before taking the master electrician exam.
 - The NEC Knowledge Portion contains 75 items, including 5 non-scored items, and allows 150 minutes.
 - Candidates must pass each portion of the Texas Master Electrician examination with a minimum score of 70 percent.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Texas master electrician license at a glance
@@ -47,7 +47,7 @@ Questions | The NEC Knowledge Portion contains 75 items, including 5 non-scored 
 Time allowed | The NEC Knowledge Portion is listed with 150 minutes of testing time. The Calculations Portion is listed with 170 minutes of testing time.
 Passing score | Candidates must pass each portion of the Texas Master Electrician examination with a minimum score of 70 percent.
 Code book | The current Texas PSI bulletin lists the National Electrical Code, 2023 Edition, as the allowed exam reference. This combo uses the 2026 NEC for updated code-cycle study and code-navigation practice.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the Texas master electrician license?
 
@@ -113,8 +113,8 @@ Every Texas master package below includes the 2026 study guide with 12 practice 
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/texas/master/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/texas/master/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/texas/master/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/texas/master/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/texas/master/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/texas/master/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/texas/master/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [Texas master packages page](https://passyourmasterelectricianexam.com/texas/master/2026/).
 

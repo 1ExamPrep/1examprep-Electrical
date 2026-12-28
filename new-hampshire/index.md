@@ -1,14 +1,14 @@
 ---
 title: New Hampshire Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/new-hampshire/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get an electrician license in New Hampshire: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /New Hampshire
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # New Hampshire electrician license: journeyman and master
 
@@ -21,7 +21,7 @@ Electrician licenses in New Hampshire are issued through the New Hampshire Board
 - New Hampshire requires master electrician candidates to pass the journeyman examination and obtain 2,000 hours of field experience as a journeyman performing electrical installations before taking the master examination.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. New Hampshire journeyman vs master electrician license
@@ -44,7 +44,7 @@ Experience | The common New Hampshire journeyman pathway includes approximately 
 Exam vendor | Prov administers the New Hampshire Journeyman Electrician examination for the New Hampshire Office of Professional Licensure and Certification and the State of New Hampshire Electrician Board. | In the candidate bulletin
 Questions and time | The New Hampshire Journeyman Electrician examination is listed with 110 questions and a 4.5-hour time allowance. The New Hampshire Journeyman Electrician exam is commonly listed with 4 hours allowed for testing. | Published New Hampshire master electrician exam preparation information identifies the Master Electrician exam as 125 questions. Published New Hampshire master electrician exam preparation information identifies the Master Electrician exam as a 5-hour examination.
 Passing score | The passing score for the New Hampshire Journeyman Electrician exam is commonly listed as 70%. | The New Hampshire Master Electrician exam is scored against a 70% cut score.
-Prep packages | $109.95 to $399.95 | $109.95 to $399.95
+Prep packages | $109.95 to $419.95 | $109.95 to $419.95
 
 ## Who regulates electricians in New Hampshire?
 
@@ -96,8 +96,8 @@ Licenses do not transfer automatically; each board decides which states it recog
 
 Every New Hampshire package includes the 2026 state study guide with 12 practice exams and 2 full-length final exams, built on the 2026 National Electrical Code.
 
-- [New Hampshire journeyman packages](https://passyourmasterelectricianexam.com/new-hampshire/journeyman/2026/): 5 options from $109.95 to $399.95.
-- [New Hampshire master packages](https://passyourmasterelectricianexam.com/new-hampshire/master/2026/): 5 options from $109.95 to $399.95.
+- [New Hampshire journeyman packages](https://passyourmasterelectricianexam.com/new-hampshire/journeyman/2026/): 5 options from $109.95 to $419.95.
+- [New Hampshire master packages](https://passyourmasterelectricianexam.com/new-hampshire/master/2026/): 5 options from $109.95 to $419.95.
 
 ## New Hampshire electrician license FAQ
 

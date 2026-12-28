@@ -1,14 +1,14 @@
 ---
 title: Arizona Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/arizona/master/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a Arizona master electrician license: required experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Arizona](https://passyourmasterelectricianexam.com/arizona/) /Master
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Arizona master electrician license: requirements and exam
 
@@ -18,9 +18,9 @@ To become a master electrician in Arizona, you apply through the Arizona Registr
 
 - PSI lists the Arizona C-11 and CR-11 Electrical Commercial exam as 110 questions with a minimum passing score of 70% and a time allowance of 240 minutes.
 - PSI lists a 70 percent minimum passing score for the AZ ROC R-11 Electrical Residential and C-11 Electrical Commercial examinations.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Arizona master electrician license at a glance
@@ -46,7 +46,7 @@ Questions | PSI lists the Arizona C-11 and CR-11 Electrical Commercial exam as 1
 Time allowed | PSI lists 240 minutes for the AZ ROC R-11 Electrical Residential examination and 240 minutes for the AZ ROC C-11 Electrical Commercial examination.
 Passing score | PSI lists a 70 percent minimum passing score for the AZ ROC R-11 Electrical Residential and C-11 Electrical Commercial examinations.
 Code book | The NASCLA Electrical Contractor/Master Electrician exam pathway is open book. Arizona electrical trade exams also use approved reference materials according to the applicable PSI and state exam instructions.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the Arizona master electrician license?
 
@@ -108,8 +108,8 @@ Every Arizona master package below includes the 2026 study guide with 12 practic
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/arizona/master/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/arizona/master/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/arizona/master/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/arizona/master/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/arizona/master/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/arizona/master/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/arizona/master/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [Arizona master packages page](https://passyourmasterelectricianexam.com/arizona/master/2026/).
 

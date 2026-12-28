@@ -1,14 +1,14 @@
 ---
 title: South Dakota Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/south-dakota/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get an electrician license in South Dakota: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /South Dakota
 
-Last updated December 14, 2026 5 min read
+Last updated December 28, 2026 5 min read
 
 # South Dakota electrician license: journeyman and master
 
@@ -21,7 +21,7 @@ Electrician licenses in South Dakota are issued through the South Dakota Electri
 - South Dakota identifies four years, totaling 8,000 hours, as a licensed apprentice electrician working under the employment and supervision of an electrical contractor before a candidate is ready to write the journeyman’s exam.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. South Dakota journeyman vs master electrician license
@@ -44,7 +44,7 @@ Experience | South Dakota requires four years, totaling 8,000 hours, as a licens
 Exam vendor | In the candidate bulletin | In the candidate bulletin
 Questions and time | The South Dakota Journeyman Electrician exam is commonly identified as an 80-question examination. The South Dakota Journeyman Electrician exam is commonly listed as a 4-hour exam. | In the candidate bulletin
 Passing score | The South Dakota Journeyman Electrician exam is commonly listed with a required passing score of 70%. | Usually 70 to 75 percent
-Prep packages | $109.95 to $399.95 | $109.95 to $399.95
+Prep packages | $109.95 to $419.95 | $109.95 to $419.95
 
 ## Who regulates electricians in South Dakota?
 
@@ -92,8 +92,8 @@ Licenses do not transfer automatically; each board decides which states it recog
 
 Every South Dakota package includes the 2026 state study guide with 12 practice exams and 2 full-length final exams, built on the 2026 National Electrical Code.
 
-- [South Dakota journeyman packages](https://passyourmasterelectricianexam.com/south-dakota/journeyman/2026/): 5 options from $109.95 to $399.95.
-- [South Dakota master packages](https://passyourmasterelectricianexam.com/south-dakota/master/2026/): 5 options from $109.95 to $399.95.
+- [South Dakota journeyman packages](https://passyourmasterelectricianexam.com/south-dakota/journeyman/2026/): 5 options from $109.95 to $419.95.
+- [South Dakota master packages](https://passyourmasterelectricianexam.com/south-dakota/master/2026/): 5 options from $109.95 to $419.95.
 
 ## South Dakota electrician license FAQ
 

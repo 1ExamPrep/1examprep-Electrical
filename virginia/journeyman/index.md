@@ -1,14 +1,14 @@
 ---
 title: Virginia Journeyman Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/virginia/journeyman/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a Virginia journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Virginia](https://passyourmasterelectricianexam.com/virginia/) /Journeyman
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Virginia journeyman electrician license: requirements and exam
 
@@ -19,9 +19,9 @@ To become a journeyman electrician in Virginia, you apply through the Virginia D
 - A common pathway is four years of practical experience in the electrical trade and 240 hours of formal vocational training.
 - The Virginia Journeyman Electrician exam is listed as 70 questions with a 210-minute time limit.
 - The passing score is 70%, which equals 49 correct answers on the 70-question journeyman electrician exam.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Virginia journeyman electrician license at a glance
@@ -47,7 +47,7 @@ Questions | The Virginia Journeyman Electrician exam is listed as 70 questions w
 Time allowed | Candidates are allowed 210 minutes to complete the Virginia Journeyman Electrician portion.
 Passing score | The passing score is 70%, which equals 49 correct answers on the 70-question journeyman electrician exam.
 Code book | Virginia’s published exam reference information currently identifies the 2017 National Electrical Code. This product is based on the 2026 NEC and supports updated code study and navigation practice.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the Virginia journeyman electrician license?
 
@@ -117,8 +117,8 @@ Every Virginia journeyman package below includes the 2026 study guide with 12 pr
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/virginia/journeyman/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/virginia/journeyman/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/virginia/journeyman/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/virginia/journeyman/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/virginia/journeyman/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/virginia/journeyman/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/virginia/journeyman/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [Virginia journeyman packages page](https://passyourmasterelectricianexam.com/virginia/journeyman/2026/).
 

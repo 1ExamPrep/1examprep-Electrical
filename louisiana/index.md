@@ -1,14 +1,14 @@
 ---
 title: Louisiana Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/louisiana/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Louisiana: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Louisiana
 
-Last updated December 14, 2026 5 min read
+Last updated December 28, 2026 5 min read
 
 # Louisiana electrician license: journeyman and master
 
@@ -19,7 +19,7 @@ Electrician licenses in Louisiana are issued through the Louisiana State Licensi
 - Licensing authority: Louisiana State Licensing Board for Contractors.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Louisiana journeyman vs master electrician license
@@ -42,7 +42,7 @@ Experience | About 8,000 hours in most states | Usually 12,000 hours or years as
 Exam vendor | In the candidate bulletin | In the candidate bulletin
 Questions and time | The Louisiana Electrical Statewide Examination is listed as 100 questions. The Louisiana Electrical Statewide Examination has a time allowance of 240 minutes. | Published PSI information for the Louisiana Electrical Statewide Examination lists 100 questions, a minimum passing score of 70 percent, and 240 minutes of testing time. The Louisiana Electrical Statewide exam allows 240 minutes of testing time.
 Passing score | The Louisiana Electrical Statewide Examination requires a minimum passing score of 70%. | The listed minimum passing score is 70%.
-Prep packages | $109.95 to $399.95 | $109.95 to $399.95
+Prep packages | $109.95 to $419.95 | $109.95 to $419.95
 
 ## Who regulates electricians in Louisiana?
 
@@ -90,8 +90,8 @@ Licenses do not transfer automatically; each board decides which states it recog
 
 Every Louisiana package includes the 2026 state study guide with 12 practice exams and 2 full-length final exams, built on the 2026 National Electrical Code.
 
-- [Louisiana journeyman packages](https://passyourmasterelectricianexam.com/louisiana/journeyman/2026/): 5 options from $109.95 to $399.95.
-- [Louisiana master packages](https://passyourmasterelectricianexam.com/louisiana/master/2026/): 5 options from $109.95 to $399.95.
+- [Louisiana journeyman packages](https://passyourmasterelectricianexam.com/louisiana/journeyman/2026/): 5 options from $109.95 to $419.95.
+- [Louisiana master packages](https://passyourmasterelectricianexam.com/louisiana/master/2026/): 5 options from $109.95 to $419.95.
 
 ## Louisiana electrician license FAQ
 

@@ -1,14 +1,14 @@
 ---
 title: North Dakota Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/north-dakota/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get an electrician license in North Dakota: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /North Dakota
 
-Last updated December 14, 2026 5 min read
+Last updated December 28, 2026 5 min read
 
 # North Dakota electrician license: journeyman and master
 
@@ -21,7 +21,7 @@ Electrician licenses in North Dakota are issued through the North Dakota State E
 - A North Dakota master electrician applicant must have completed one year as a licensed journeyman and must have at least 2,000 hours of experience working as a licensed journeyman electrician under the supervision of a contracting master electrician or master of record.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. North Dakota journeyman vs master electrician license
@@ -44,7 +44,7 @@ Experience | The standard journeyman pathway requires 8,000 hours of experience 
 Exam vendor | The North Dakota Journeyman Electrician examination is administered through the North Dakota State Electrical Board. Applicants must apply and be approved before selecting an exam date. | In the candidate bulletin
 Questions and time | The North Dakota Journeyman Electrician exam is commonly listed with 80 questions. The North Dakota Journeyman Electrician exam is commonly listed with a testing time of 4 hours. | In the candidate bulletin
 Passing score | The North Dakota State Electrical Board lists a passing grade of 70% for electrical examinations. | The North Dakota State Electrical Board lists 70 percent as the passing grade for electrical examinations.
-Prep packages | $109.95 to $399.95 | $109.95 to $399.95
+Prep packages | $109.95 to $419.95 | $109.95 to $419.95
 
 ## Who regulates electricians in North Dakota?
 
@@ -92,8 +92,8 @@ Licenses do not transfer automatically; each board decides which states it recog
 
 Every North Dakota package includes the 2026 state study guide with 12 practice exams and 2 full-length final exams, built on the 2026 National Electrical Code.
 
-- [North Dakota journeyman packages](https://passyourmasterelectricianexam.com/north-dakota/journeyman/2026/): 5 options from $109.95 to $399.95.
-- [North Dakota master packages](https://passyourmasterelectricianexam.com/north-dakota/master/2026/): 5 options from $109.95 to $399.95.
+- [North Dakota journeyman packages](https://passyourmasterelectricianexam.com/north-dakota/journeyman/2026/): 5 options from $109.95 to $419.95.
+- [North Dakota master packages](https://passyourmasterelectricianexam.com/north-dakota/master/2026/): 5 options from $109.95 to $419.95.
 
 ## North Dakota electrician license FAQ
 

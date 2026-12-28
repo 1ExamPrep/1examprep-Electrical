@@ -1,14 +1,14 @@
 ---
 title: Delaware Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/delaware/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Delaware: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Delaware
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Delaware electrician license: journeyman and master
 
@@ -21,7 +21,7 @@ Electrician licenses in Delaware are issued through the Delaware Board of Electr
 - The Delaware Master Electrician pathway includes six years of full-time experience, or four years of full-time experience under a Master Electrician and an official transcript showing two years of technical training.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Delaware journeyman vs master electrician license
@@ -44,7 +44,7 @@ Experience | Delaware rules address 8,000 hours of full-time electrical experien
 Exam vendor | Delaware uses Prov, Inc. to administer required licensure examinations for the electrical trade after the Board approves the candidate to sit for the exam. | Delaware uses ProV as the external testing vendor for required electrical licensure examinations after approval by the Delaware Board of Electrical Examiners.
 Questions and time | The current Delaware Candidate Information Bulletin lists the Journeyperson Electrician exam as 70 questions with 3 hours allowed. The Delaware ProV candidate bulletin lists 3 hours for the Journeyperson Electrician exam. | The Delaware Master Electrician exam contains 80 questions with a time allowance of 3 hours. The time allowed for the Delaware Master Electrician examination is 3 hours.
 Passing score | The Delaware Division of Professional Regulation examination page lists a minimum passing score of 75%. | A minimum score of 75% is required to pass the Delaware electrical licensing examination.
-Prep packages | $109.95 to $399.95 | $109.95 to $399.95
+Prep packages | $109.95 to $419.95 | $109.95 to $419.95
 
 ## Who regulates electricians in Delaware?
 
@@ -94,8 +94,8 @@ Licenses do not transfer automatically; each board decides which states it recog
 
 Every Delaware package includes the 2026 state study guide with 12 practice exams and 2 full-length final exams, built on the 2026 National Electrical Code.
 
-- [Delaware journeyman packages](https://passyourmasterelectricianexam.com/delaware/journeyman/2026/): 5 options from $109.95 to $399.95.
-- [Delaware master packages](https://passyourmasterelectricianexam.com/delaware/master/2026/): 5 options from $109.95 to $399.95.
+- [Delaware journeyman packages](https://passyourmasterelectricianexam.com/delaware/journeyman/2026/): 5 options from $109.95 to $419.95.
+- [Delaware master packages](https://passyourmasterelectricianexam.com/delaware/master/2026/): 5 options from $109.95 to $419.95.
 
 ## Delaware electrician license FAQ
 

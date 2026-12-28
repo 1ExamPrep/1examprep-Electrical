@@ -1,14 +1,14 @@
 ---
 title: Maryland Journeyman Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/maryland/journeyman/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a Maryland journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Maryland](https://passyourmasterelectricianexam.com/maryland/) /Journeyman
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Maryland journeyman electrician license: requirements and exam
 
@@ -19,9 +19,9 @@ To become a journeyman electrician in Maryland, you apply through the Maryland S
 - Maryland requires at least four years of qualifying experience providing electrical services for all types of electrical equipment and apparatuses under the direction and supervision of a Maryland licensed master electrician or a similarly qualified employee of a governmental unit.
 - The Maryland Journeyperson Electrician exam is listed with 70 questions. A small number of unscored experimental questions may also be administered.
 - The Maryland Journeyperson Electrician exam is listed with a required passing score of 70%.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Maryland journeyman electrician license at a glance
@@ -47,7 +47,7 @@ Questions | The Maryland Journeyperson Electrician exam is listed with 70 questi
 Time allowed | The current Maryland PSI bulletin lists a 210-minute time limit for the Journeyperson Electrician exam.
 Passing score | The Maryland Journeyperson Electrician exam is listed with a required passing score of 70%.
 Code book | The current Maryland PSI bulletin lists NFPA 70, National Electrical Code 2020, as the allowed reference for the examination. This product is based on the 2026 NEC for current-code study and practice.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the Maryland journeyman electrician license?
 
@@ -111,8 +111,8 @@ Every Maryland journeyman package below includes the 2026 study guide with 12 pr
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/maryland/journeyman/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/maryland/journeyman/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/maryland/journeyman/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/maryland/journeyman/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/maryland/journeyman/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/maryland/journeyman/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/maryland/journeyman/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [Maryland journeyman packages page](https://passyourmasterelectricianexam.com/maryland/journeyman/2026/).
 

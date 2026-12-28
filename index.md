@@ -1,7 +1,7 @@
 ---
 title: Pass Your Electrician Exam: 2026 Prep for All 50 States
 url: https://passyourmasterelectricianexam.com/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: 2026 journeyman and master electrician exam prep for all 50 states. Pick your state, pick your level, pick a package. Study guides, flash cards, NEC code.
 ---
@@ -13,11 +13,11 @@ Journeyman and master electrician exam prep for all 50 states, built on the 2026
 ## Key takeaways
 
 - Journeyman and master electrician exam prep for all 50 states plus a general edition, built on the 2026 National Electrical Code.
-- 5 package levels per state and level, from the study guide with flash cards at $99.95 to the Ultimate Combo at $399.95.
+- 5 package levels per state and level, from the study guide with flash cards at $99.95 to the Ultimate Combo at $419.95.
 - Every package includes the state study guide with 12 practice exams and 2 full-length final exams.
 - Pick a state and level, press Buy now, and checkout opens at our fulfillment center, 1 Exam Prep.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 
 ## Pick a package. Buy now. Done.
 
@@ -66,7 +66,7 @@ Texas · Journeyman · 2026
 
 The 2026 Texas Journeyman Electrician Super Combo is a complete study bundle for electrical professionals preparing for the Texas Journeyman Electrician licensing…
 
-$349.95 (was $395.00) Save 11%
+$359.95 (was $395.00) Save 9%
 [Buy now](https://1examprep.com/cart/46213822709817:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com) · [What’s inside](https://passyourmasterelectricianexam.com/texas/journeyman/2026/super-combo/)
 
 Texas · Journeyman · 2026
@@ -77,7 +77,7 @@ Texas · Journeyman · 2026
 
 The 2026 Texas Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo is a complete preparation package for electrical professionals…
 
-$399.95 (was $495.00) Save 19%
+$419.95 (was $495.00) Save 15%
 [Buy now](https://1examprep.com/cart/46454112026681:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com) · [What’s inside](https://passyourmasterelectricianexam.com/texas/journeyman/2026/ultimate-combo/)
 
 ## What's in each package
@@ -204,6 +204,20 @@ Journeyman
 
 $99.45
 [Buy now](https://1examprep.com/cart/45264116875321:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
+
+Journeyman
+
+###
+
+$1199.00
+[Buy now](https://1examprep.com/cart/51845560729657:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
+
+Master
+
+###
+
+$1499.00
+[Buy now](https://1examprep.com/cart/51845521997881:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 ## Before you buy
 

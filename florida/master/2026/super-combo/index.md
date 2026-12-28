@@ -1,7 +1,7 @@
 ---
 title: Florida Master Super Combo (2026 NEC)
 url: https://passyourmasterelectricianexam.com/florida/master/2026/super-combo/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: The 2026 Florida Master Electrician Super Combo is a complete study bundle for electrical professionals preparing for Florida electrical contractor licensing.
 ---
@@ -13,7 +13,7 @@ Florida · Master · 2026 NEC
 # Super Combo
 
 2026 Florida Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
-$349.95 (was $395.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46213687115833:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
+$359.95 (was $395.00) Save 9% [Buy now — go to checkout](https://1examprep.com/cart/46213687115833:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
@@ -23,12 +23,12 @@ The 2026 Florida Master Super Combo prepares you for the Florida master electric
 
 ## Key takeaways
 
-- Florida master Super Combo: $349.95, down from $395.00 (save 11%).
+- Florida master Super Combo: $359.95, down from $395.00 (save 9%).
 - 5 items in the box: Florida Master Electrician Study Guide; Electrician Calculations Study Guide; Master Electrician Exam Flash Cards; National Electrical Code paperback; Pre-printed NEC tabs.
 - 1 optional add-on can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Super Combo
 
@@ -61,7 +61,7 @@ The included 2026 NEC paperback with tabs is valuable for study because code fam
 - **2026 Florida Master Electrician Study Guide:** A Florida-focused study guide for candidates preparing for master-level electrical contractor exam topics, technical knowledge, safety concepts, and code-based review.
 - **2026 Electrician Calculations Study Guide:** A focused review resource for electrical math, formulas, load calculations, conductor sizing, motor calculations, transformer concepts, and other calculation-based exam topics.
 - **National Electrical Code 2026 Paperback with Tabs:** A paperback copy of the 2026 NEC with tabs for study, code navigation, article review, table practice, and exam preparation.
-- **2026 Master Electrician Flash Cards:** Flash cards for quick review of formulas, definitions, trade terms, code concepts, electrical theory, and master electrician exam preparation topics.
+- **2026 Master Electrician Flash Cards + Cram Sheet:** Flash cards + Cram Sheet for quick review of formulas, definitions, trade terms, code concepts, electrical theory, and master electrician exam preparation topics.
 
 ## Frequently asked questions
 
@@ -113,7 +113,7 @@ Yes. Flash cards are useful for repeated review of formulas, definitions, safety
 
 ## Other Florida Master packages
 
-[**Study Guide + Flash Cards** 2026 Florida Master Electrician Exam Prep and Study Guide + … $109.95](https://passyourmasterelectricianexam.com/florida/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Florida Master Electrician Study Guide & National Elect… $249.95](https://passyourmasterelectricianexam.com/florida/master/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Florida Master Electrician + Electrician Calculations S… $279.95](https://passyourmasterelectricianexam.com/florida/master/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 Florida Master Electrician Exam Prep Study Guides & Cod… $399.95](https://passyourmasterelectricianexam.com/florida/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/florida/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+[**Study Guide + Flash Cards** 2026 Florida Master Electrician Exam Prep and Study Guide + … $109.95](https://passyourmasterelectricianexam.com/florida/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Florida Master Electrician Study Guide & National Elect… $249.95](https://passyourmasterelectricianexam.com/florida/master/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Florida Master Electrician + Electrician Calculations S… $279.95](https://passyourmasterelectricianexam.com/florida/master/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 Florida Master Electrician Exam Prep Study Guides & Cod… $419.95](https://passyourmasterelectricianexam.com/florida/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/florida/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
 
 ### License guides
 [Florida master license requirements](https://passyourmasterelectricianexam.com/florida/master/) · [Florida electrician license overview](https://passyourmasterelectricianexam.com/florida/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Florida Electrical Contractors' Licensing Board (DBPR)](https://www2.myfloridalicense.com/electrical-contractors/)

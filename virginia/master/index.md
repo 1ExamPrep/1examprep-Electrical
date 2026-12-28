@@ -1,14 +1,14 @@
 ---
 title: Virginia Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/virginia/master/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a Virginia master electrician license: required experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Virginia](https://passyourmasterelectricianexam.com/virginia/) /Master
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Virginia master electrician license: requirements and exam
 
@@ -18,9 +18,9 @@ To become a master electrician in Virginia, you apply through the Virginia Depar
 
 - The current Virginia PSI candidate bulletin lists the Master Electrician portion as 90 items with 270 minutes to complete the portion.
 - The Virginia Master Electrician examination requires a passing score of 70 percent, which equals 63 correct answers.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Virginia master electrician license at a glance
@@ -46,7 +46,7 @@ Questions | The current Virginia PSI candidate bulletin lists the Master Electri
 Time allowed | The current Virginia PSI candidate bulletin lists 270 minutes for the Master Electrician exam.
 Passing score | The Virginia Master Electrician examination requires a passing score of 70 percent, which equals 63 correct answers.
 Code book | Virginia Master Electrician exam preparation should include open-book code navigation and reference-use practice.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the Virginia master electrician license?
 
@@ -110,8 +110,8 @@ Every Virginia master package below includes the 2026 study guide with 12 practi
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/virginia/master/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/virginia/master/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/virginia/master/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/virginia/master/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/virginia/master/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/virginia/master/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/virginia/master/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [Virginia master packages page](https://passyourmasterelectricianexam.com/virginia/master/2026/).
 

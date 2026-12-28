@@ -1,14 +1,14 @@
 ---
 title: Kansas Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/kansas/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Kansas: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Kansas
 
-Last updated December 14, 2026 5 min read
+Last updated December 28, 2026 5 min read
 
 # Kansas electrician license: journeyman and master
 
@@ -19,7 +19,7 @@ Electrician licenses in Kansas are issued through your city or county licensing 
 - Licensing authority: your city or county licensing office.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Kansas journeyman vs master electrician license
@@ -42,7 +42,7 @@ Experience | About 8,000 hours in most states | Usually 12,000 hours or years as
 Exam vendor | In the candidate bulletin | In the candidate bulletin
 Questions and time | A commonly listed Kansas Standard Journeyman Electrician exam format includes 80 questions. A commonly listed Kansas Standard Journeyman Electrician exam format includes a 4-hour time limit. | Question counts vary by jurisdiction and testing provider. A common ICC Master Electrician format uses 100 multiple-choice questions. Time limits vary by local authority. A common ICC Master Electrician format allows 5 hours.
 Passing score | A commonly listed Kansas Standard Journeyman Electrician exam format uses a 75% passing score. | Passing scores vary by jurisdiction and exam provider.
-Prep packages | $109.95 to $399.95 | $109.95 to $399.95
+Prep packages | $109.95 to $419.95 | $109.95 to $419.95
 
 ## Who regulates electricians in Kansas?
 
@@ -90,8 +90,8 @@ Licenses do not transfer automatically; each board decides which states it recog
 
 Every Kansas package includes the 2026 state study guide with 12 practice exams and 2 full-length final exams, built on the 2026 National Electrical Code.
 
-- [Kansas journeyman packages](https://passyourmasterelectricianexam.com/kansas/journeyman/2026/): 5 options from $109.95 to $399.95.
-- [Kansas master packages](https://passyourmasterelectricianexam.com/kansas/master/2026/): 5 options from $109.95 to $399.95.
+- [Kansas journeyman packages](https://passyourmasterelectricianexam.com/kansas/journeyman/2026/): 5 options from $109.95 to $419.95.
+- [Kansas master packages](https://passyourmasterelectricianexam.com/kansas/master/2026/): 5 options from $109.95 to $419.95.
 
 ## Kansas electrician license FAQ
 

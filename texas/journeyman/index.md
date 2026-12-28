@@ -1,14 +1,14 @@
 ---
 title: Texas Journeyman Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/texas/journeyman/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a Texas journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Texas](https://passyourmasterelectricianexam.com/texas/) /Journeyman
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Texas journeyman electrician license: requirements and exam
 
@@ -19,9 +19,9 @@ To become a journeyman electrician in Texas, you apply through the Texas Departm
 - Applicants must complete at least 7,000 hours of on-the-job training under the supervision of a Texas licensed Master Electrician to apply and test.
 - The Texas Journeyman Electrician exam is split into two portions.
 - The Texas Journeyman Electrician exam is commonly listed with a required passing score of 70%.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Texas journeyman electrician license at a glance
@@ -47,7 +47,7 @@ Questions | The Texas Journeyman Electrician exam is split into two portions. Th
 Time allowed | The NEC Knowledge portion allows 130 minutes. The Calculations portion allows 110 minutes. Time remaining from one portion does not roll over into the next portion.
 Passing score | The Texas Journeyman Electrician exam is commonly listed with a required passing score of 70%.
 Code book | The Texas Journeyman Electrician exam is based on the 2023 National Electrical Code.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the Texas journeyman electrician license?
 
@@ -113,8 +113,8 @@ Every Texas journeyman package below includes the 2026 study guide with 12 pract
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/texas/journeyman/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/texas/journeyman/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/texas/journeyman/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/texas/journeyman/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/texas/journeyman/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/texas/journeyman/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/texas/journeyman/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [Texas journeyman packages page](https://passyourmasterelectricianexam.com/texas/journeyman/2026/).
 

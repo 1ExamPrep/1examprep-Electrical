@@ -1,14 +1,14 @@
 ---
 title: Colorado Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/colorado/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Colorado: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Colorado
 
-Last updated December 14, 2026 5 min read
+Last updated December 28, 2026 5 min read
 
 # Colorado electrician license: journeyman and master
 
@@ -20,7 +20,7 @@ Electrician licenses in Colorado are issued through the Colorado State Electrica
 - The Colorado journeyman pathway includes 8,000 hours of experience earned in no less than four years, with 4,000 hours in commercial or industrial work.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Colorado journeyman vs master electrician license
@@ -43,7 +43,7 @@ Experience | The Colorado journeyman pathway includes 8,000 hours of experience 
 Exam vendor | The Colorado State Electrical Board has contracted with PSI Services LLC to conduct the state electrical examination program. | PSI Services LLC administers Colorado electrical licensing examinations for the Colorado State Electrical Board.
 Questions and time | The current Colorado PSI bulletin lists the Journeyman Wireman exam as 90 scored items with 240 minutes allowed, plus up to 10 non-scored items with 30 additional minutes. The Colorado Journeyman Wireman exam allows 270 minutes for the scored portion, with additional time added for non-scored items when included. | The Colorado Master Electrician exam includes 90 scored items with a time allowance of 240 minutes. The current Colorado Master Electrician exam outline lists 240 minutes for the scored portion, with additional time included for non-scored items.
 Passing score | The Colorado Journeyman Wireman exam is listed with a required score of 70%, which equals 63 correct scored items. | The passing standard is 70%, which equals 63 correct scored items out of 90 scored items.
-Prep packages | $109.95 to $399.95 | $109.95 to $399.95
+Prep packages | $109.95 to $419.95 | $109.95 to $419.95
 
 ## Who regulates electricians in Colorado?
 
@@ -93,8 +93,8 @@ Licenses do not transfer automatically; each board decides which states it recog
 
 Every Colorado package includes the 2026 state study guide with 12 practice exams and 2 full-length final exams, built on the 2026 National Electrical Code.
 
-- [Colorado journeyman packages](https://passyourmasterelectricianexam.com/colorado/journeyman/2026/): 5 options from $109.95 to $399.95.
-- [Colorado master packages](https://passyourmasterelectricianexam.com/colorado/master/2026/): 5 options from $109.95 to $399.95.
+- [Colorado journeyman packages](https://passyourmasterelectricianexam.com/colorado/journeyman/2026/): 5 options from $109.95 to $419.95.
+- [Colorado master packages](https://passyourmasterelectricianexam.com/colorado/master/2026/): 5 options from $109.95 to $419.95.
 
 ## Colorado electrician license FAQ
 

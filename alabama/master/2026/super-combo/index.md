@@ -1,7 +1,7 @@
 ---
 title: Alabama Master Super Combo (2026 NEC)
 url: https://passyourmasterelectricianexam.com/alabama/master/2026/super-combo/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: This 2026 Alabama Master Electrician Super Combo is designed for experienced electrical professionals who want a complete printed study package for.
 ---
@@ -13,7 +13,7 @@ Alabama · Master · 2026 NEC
 # Super Combo
 
 2026 Alabama Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
-$349.95 (was $395.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46213514952761:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
+$359.95 (was $395.00) Save 9% [Buy now — go to checkout](https://1examprep.com/cart/46213514952761:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
@@ -23,12 +23,12 @@ The 2026 Alabama Master Super Combo prepares you for the Alabama master electric
 
 ## Key takeaways
 
-- Alabama master Super Combo: $349.95, down from $395.00 (save 11%).
+- Alabama master Super Combo: $359.95, down from $395.00 (save 9%).
 - 5 items in the box: Alabama Master Electrician Study Guide; Electrician Calculations Study Guide; Master Electrician Exam Flash Cards; National Electrical Code paperback; Pre-printed NEC tabs.
 - 1 optional add-on can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Super Combo
 
@@ -62,8 +62,8 @@ An Alabama-focused master electrician preparation guide designed to help student
 A calculation-focused study guide for reviewing electrical formulas, math setup, load calculations, services, feeders, branch circuits, conductor sizing, motors, overcurrent protection, and other electrician exam calculation topics.
 - **National Electrical Code 2026 Paperback with Tabs**
 The 2026 NEC paperback with tabs for current-code study, article review, faster reference navigation, definitions, tables, wiring methods, grounding and bonding, overcurrent protection, services, feeders, branch circuits, special occupancies, and equipment rules.
-- **2026 Master Electrician Flash Cards**
-Flash cards designed for quick review of master electrician terminology, formulas, code concepts, safety rules, electrical theory, calculation reminders, and exam-style knowledge areas.
+- **2026 Master Electrician Flash Cards + Cram Sheet**
+Flash cards + Cram Sheet designed for quick review of master electrician terminology, formulas, code concepts, safety rules, electrical theory, calculation reminders, and exam-style knowledge areas.
 
 ## Frequently asked questions
 
@@ -131,7 +131,7 @@ Use the Alabama Master Electrician Study Guide to organize your review, the Elec
 
 ## Other Alabama Master packages
 
-[**Study Guide + Flash Cards** 2026 Alabama Master Electrician Exam Prep and Study Guide + … $109.95](https://passyourmasterelectricianexam.com/alabama/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Alabama Master Electrician Study Guide & National Elect… $249.95](https://passyourmasterelectricianexam.com/alabama/master/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Alabama Master Electrician + Electrician Calculations S… $279.95](https://passyourmasterelectricianexam.com/alabama/master/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 Alabama Master Electrician Exam Prep Study Guides & Cod… $399.95](https://passyourmasterelectricianexam.com/alabama/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/alabama/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+[**Study Guide + Flash Cards** 2026 Alabama Master Electrician Exam Prep and Study Guide + … $109.95](https://passyourmasterelectricianexam.com/alabama/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Alabama Master Electrician Study Guide & National Elect… $249.95](https://passyourmasterelectricianexam.com/alabama/master/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Alabama Master Electrician + Electrician Calculations S… $279.95](https://passyourmasterelectricianexam.com/alabama/master/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 Alabama Master Electrician Exam Prep Study Guides & Cod… $419.95](https://passyourmasterelectricianexam.com/alabama/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/alabama/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
 
 ### License guides
 [Alabama master license requirements](https://passyourmasterelectricianexam.com/alabama/master/) · [Alabama electrician license overview](https://passyourmasterelectricianexam.com/alabama/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Alabama Electrical Contractors Board](https://aecb.alabama.gov/)

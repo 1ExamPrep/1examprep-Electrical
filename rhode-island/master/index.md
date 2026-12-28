@@ -1,14 +1,14 @@
 ---
 title: Rhode Island Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/rhode-island/master/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a Rhode Island master electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Rhode Island](https://passyourmasterelectricianexam.com/rhode-island/) /Master
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Rhode Island master electrician license: requirements and exam
 
@@ -18,9 +18,9 @@ To become a master electrician in Rhode Island, you apply through the Rhode Isla
 
 - Rhode Island application instructions state that Electrical Contractor tests require verification of at least six years of experience in the respective trade and possession of a Rhode Island Journeyperson’s license.
 - Rhode Island requires applicants to obtain an average of at least 70% to obtain a license.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Rhode Island master electrician license at a glance
@@ -46,7 +46,7 @@ Questions | Listed in the candidate bulletin
 Time allowed | Listed in the candidate bulletin
 Passing score | Rhode Island requires applicants to obtain an average of at least 70% to obtain a license.
 Code book | Rhode Island identifies the current National Electrical Code book, latest state-approved edition, as recommended electrician exam study material. This combo uses the 2026 NEC for updated code-cycle study and code-navigation practice.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the Rhode Island master electrician license?
 
@@ -110,8 +110,8 @@ Every Rhode Island master package below includes the 2026 study guide with 12 pr
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/rhode-island/master/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/rhode-island/master/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/rhode-island/master/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/rhode-island/master/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/rhode-island/master/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/rhode-island/master/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/rhode-island/master/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [Rhode Island master packages page](https://passyourmasterelectricianexam.com/rhode-island/master/2026/).
 

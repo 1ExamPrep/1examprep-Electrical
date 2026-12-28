@@ -1,14 +1,14 @@
 ---
 title: Kentucky Journeyman Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/kentucky/journeyman/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a Kentucky journeyman electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Kentucky](https://passyourmasterelectricianexam.com/kentucky/) /Journeyman
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Kentucky journeyman electrician license: requirements and exam
 
@@ -19,9 +19,9 @@ To become a journeyman electrician in Kentucky, you apply through the Kentucky D
 - Kentucky’s electrician license checklist identifies proof of experience totaling 8,000 hours in the electrical trade since the applicant’s sixteenth birthday, along with the required application materials and passing exam results.
 - Some commonly used Kentucky approved provider formats list 80 questions for journeyman electrician testing. Candidates should follow the active bulletin for the exact exam format.
 - The Kentucky Journeyman Electrician exam is listed with a required passing score of 70%.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Kentucky journeyman electrician license at a glance
@@ -47,7 +47,7 @@ Questions | Some commonly used Kentucky approved provider formats list 80 questi
 Time allowed | Some commonly used Kentucky approved provider formats list a 4-hour time limit for journeyman electrician testing. Candidates should follow the active provider bulletin for the scheduled exam.
 Passing score | The Kentucky Journeyman Electrician exam is listed with a required passing score of 70%.
 Code book | Kentucky electrical examination information identifies the exams as open book and timed. Candidates should follow the current Kentucky and Prov rules for allowed references, tabs, notes, highlighting, calculators, and other test-day materials.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the Kentucky journeyman electrician license?
 
@@ -111,8 +111,8 @@ Every Kentucky journeyman package below includes the 2026 study guide with 12 pr
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/kentucky/journeyman/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/kentucky/journeyman/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/kentucky/journeyman/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/kentucky/journeyman/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/kentucky/journeyman/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/kentucky/journeyman/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/kentucky/journeyman/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [Kentucky journeyman packages page](https://passyourmasterelectricianexam.com/kentucky/journeyman/2026/).
 

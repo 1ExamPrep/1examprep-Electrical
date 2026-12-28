@@ -1,14 +1,14 @@
 ---
 title: Hawaii Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/hawaii/master/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a Hawaii master electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Hawaii](https://passyourmasterelectricianexam.com/hawaii/) /Master
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Hawaii master electrician license: requirements and exam
 
@@ -19,9 +19,9 @@ To become a master electrician in Hawaii, you apply through the Hawaii Board of 
 - Hawaii requires four years of experience as a licensed journey worker electrician or equivalent experience for the Supervising Electrician examination.
 - The current bulletin lists the Hawaii Supervising Electrician examination as 70 questions with 180 minutes of testing time and a 70% minimum passing score.
 - The minimum passing score for the Hawaii Supervising Electrician examination is 70%.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Hawaii master electrician license at a glance
@@ -47,7 +47,7 @@ Questions | The current bulletin lists the Hawaii Supervising Electrician examin
 Time allowed | The Hawaii Supervising Electrician examination has a time allowance of 180 minutes.
 Passing score | The minimum passing score for the Hawaii Supervising Electrician examination is 70%.
 Code book | The current Hawaii electrician candidate bulletin lists the National Electrical Code, 2020 edition, as the reference provided by the examination center for the Supervising Electrician and Supervising Industrial Electrician examinations.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the Hawaii master electrician license?
 
@@ -113,8 +113,8 @@ Every Hawaii master package below includes the 2026 study guide with 12 practice
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/hawaii/master/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/hawaii/master/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/hawaii/master/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/hawaii/master/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/hawaii/master/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/hawaii/master/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/hawaii/master/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [Hawaii master packages page](https://passyourmasterelectricianexam.com/hawaii/master/2026/).
 

@@ -1,14 +1,14 @@
 ---
 title: Maryland Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/maryland/master/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a Maryland master electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Maryland](https://passyourmasterelectricianexam.com/maryland/) /Master
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Maryland master electrician license: requirements and exam
 
@@ -19,9 +19,9 @@ To become a master electrician in Maryland, you apply through the Maryland State
 - An applicant must have at least seven years of regular and principal experience providing electrical services for all types of electrical equipment and apparatuses under the direction and supervision of a Maryland licensed master electrician or a similarly qualified employee of a governmental unit.
 - The Maryland Master Electrician exam is listed with 90 questions, scored as 100 points, with a 70 percent minimum passing score.
 - The minimum passing score for the Maryland Master Electrician exam is 70%.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Maryland master electrician license at a glance
@@ -47,7 +47,7 @@ Questions | The Maryland Master Electrician exam is listed with 90 questions, sc
 Time allowed | The Maryland Master Electrician exam is listed with 240 minutes of testing time.
 Passing score | The minimum passing score for the Maryland Master Electrician exam is 70%.
 Code book | The Maryland Master Electrician exam is identified as an open book examination.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the Maryland master electrician license?
 
@@ -107,8 +107,8 @@ Every Maryland master package below includes the 2026 study guide with 12 practi
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/maryland/master/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/maryland/master/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/maryland/master/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/maryland/master/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/maryland/master/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/maryland/master/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/maryland/master/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [Maryland master packages page](https://passyourmasterelectricianexam.com/maryland/master/2026/).
 

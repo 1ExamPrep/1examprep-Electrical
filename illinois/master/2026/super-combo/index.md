@@ -1,7 +1,7 @@
 ---
 title: Illinois Master Super Combo (2026 NEC)
 url: https://passyourmasterelectricianexam.com/illinois/master/2026/super-combo/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: The 2026 Illinois Master Electrician Super Combo is a complete study bundle for electrical professionals preparing for Illinois municipal electrical.
 ---
@@ -13,7 +13,7 @@ Illinois · Master · 2026 NEC
 # Super Combo
 
 2026 Illinois Master Electrician + Electrician Calculations Study Guides + Flash Cards & National Electrical Code + Tabs Super Combo
-$349.95 (was $395.00) Save 11% [Buy now — go to checkout](https://1examprep.com/cart/46213716639801:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
+$359.95 (was $395.00) Save 9% [Buy now — go to checkout](https://1examprep.com/cart/46213716639801:1?attributes%5BSite%5D=passyourmasterelectricianexam.com&ref=passyourmasterelectricianexam.com)
 
 - Secure checkout, fulfilled by 1 Exam Prep
 - Books ship from our fulfillment center; online kits arrive by email
@@ -23,12 +23,12 @@ The 2026 Illinois Master Super Combo prepares you for the Illinois master electr
 
 ## Key takeaways
 
-- Illinois master Super Combo: $349.95, down from $395.00 (save 11%).
+- Illinois master Super Combo: $359.95, down from $395.00 (save 9%).
 - 5 items in the box: Illinois Master Electrician Study Guide; Electrician Calculations Study Guide; Master Electrician Exam Flash Cards; National Electrical Code paperback; Pre-printed NEC tabs.
 - 1 optional add-on can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Super Combo
 
@@ -57,7 +57,7 @@ The included 2026 NEC paperback with tabs is useful for building reference famil
 - **2026 Illinois Master Electrician Study Guide:** An Illinois-focused study guide for advanced electrical licensing exam preparation, NEC review, trade knowledge, electrical safety, and master-level exam readiness.
 - **2026 Electrician Calculations Study Guide:** A focused calculation resource for reviewing formulas, electrical math, load calculations, conductor sizing, motor calculations, transformer concepts, and exam-style problem solving.
 - **National Electrical Code 2026 Paperback with Tabs:** A paperback copy of the 2026 NEC with tabs for study, article navigation, table review, and code familiarity during preparation.
-- **2026 Master Electrician Flash Cards:** Flash cards for quick review of master electrician concepts, formulas, definitions, NEC topics, electrical theory, and trade knowledge.
+- **2026 Master Electrician Flash Cards + Cram Sheet:** Flash cards + Cram Sheet for quick review of master electrician concepts, formulas, definitions, NEC topics, electrical theory, and trade knowledge.
 
 ## Frequently asked questions
 
@@ -105,7 +105,7 @@ Yes. Because Illinois electrical licensing is local, candidates should confirm t
 
 ## Other Illinois Master packages
 
-[**Study Guide + Flash Cards** 2026 Illinois Master Electrician Exam Prep and Study Guide +… $109.95](https://passyourmasterelectricianexam.com/illinois/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Illinois Master Electrician Study Guide & National Elec… $249.95](https://passyourmasterelectricianexam.com/illinois/master/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Illinois Master Electrician + Electrician Calculations … $279.95](https://passyourmasterelectricianexam.com/illinois/master/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 Illinois Master Electrician Exam Prep Study Guides & Co… $399.95](https://passyourmasterelectricianexam.com/illinois/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/illinois/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+[**Study Guide + Flash Cards** 2026 Illinois Master Electrician Exam Prep and Study Guide +… $109.95](https://passyourmasterelectricianexam.com/illinois/master/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Illinois Master Electrician Study Guide & National Elec… $249.95](https://passyourmasterelectricianexam.com/illinois/master/2026/study-guide-nec-tabs/) · [**Study Guide + Calculations + NEC** 2026 Illinois Master Electrician + Electrician Calculations … $279.95](https://passyourmasterelectricianexam.com/illinois/master/2026/study-guide-calculations-nec/) · [**Ultimate Combo** 2026 Illinois Master Electrician Exam Prep Study Guides & Co… $419.95](https://passyourmasterelectricianexam.com/illinois/master/2026/ultimate-combo/) [Looking for the Journeyman exam instead? →](https://passyourmasterelectricianexam.com/illinois/journeyman/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
 
 ### License guides
 [Illinois master license requirements](https://passyourmasterelectricianexam.com/illinois/master/) · [Illinois electrician license overview](https://passyourmasterelectricianexam.com/illinois/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [NFPA 70, National Electrical Code](https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70)

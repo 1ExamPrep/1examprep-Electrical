@@ -1,14 +1,14 @@
 ---
 title: Vermont Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/vermont/master/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a Vermont master electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Vermont](https://passyourmasterelectricianexam.com/vermont/) /Master
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Vermont master electrician license: requirements and exam
 
@@ -18,9 +18,9 @@ To become a master electrician in Vermont, you apply through the Vermont Divisio
 
 - Vermont law requires a master electrician applicant to have been licensed as a journeyman electrician for at least 2 years, or to have comparable experience and training acceptable to the Board, and to pass the required examination.
 - The Vermont Master Electrician exam outline used in exam-preparation materials lists 105 questions.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Vermont master electrician license at a glance
@@ -46,7 +46,7 @@ Questions | The Vermont Master Electrician exam outline used in exam-preparation
 Time allowed | The Vermont Master Electrician exam outline used in exam-preparation materials lists a 5-hour testing window.
 Passing score | Usually 70 to 75 percent
 Code book | The 2026 NEC is useful for updated code-cycle study, reference-navigation practice, calculations, and long-term electrical knowledge. Candidates should use the official NEC edition required for their scheduled exam.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the Vermont master electrician license?
 
@@ -108,8 +108,8 @@ Every Vermont master package below includes the 2026 study guide with 12 practic
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/vermont/master/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/vermont/master/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/vermont/master/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/vermont/master/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/vermont/master/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/vermont/master/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/vermont/master/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [Vermont master packages page](https://passyourmasterelectricianexam.com/vermont/master/2026/).
 

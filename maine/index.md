@@ -1,14 +1,14 @@
 ---
 title: Maine Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/maine/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Maine: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Maine
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Maine electrician license: journeyman and master
 
@@ -21,7 +21,7 @@ Electrician licenses in Maine are issued through the Maine Electricians' Examini
 - Maine requires at least 4,000 hours of service as a journeyman electrician or at least 12,000 hours of experience in electrical installations, along with completion of the required 576-hour program of study.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Maine journeyman vs master electrician license
@@ -44,7 +44,7 @@ Experience | A common Maine pathway requires at least 8,000 hours of service as 
 Exam vendor | Maine’s electrical examination program is administered through Prov. Candidates should follow the current Maine and Prov instructions for scheduling, test-day rules, reference materials, and score reporting. | In the candidate bulletin
 Questions and time | The current Maine candidate bulletin lists the Journeyman Electrician exam as 80 questions. The current Maine candidate bulletin lists a 3-hour time limit for the Journeyman Electrician exam. | Maine’s published information lists the Master Electrician exam as 100 multiple-choice questions. The current Maine candidate bulletin lists 4 hours for the Master Electrician exam.
 Passing score | The Maine Journeyman Electrician exam requires a score of 70% or higher to pass. | Candidates must score 70% correct to pass the Maine Master Electrician exam.
-Prep packages | $109.95 to $399.95 | $109.95 to $399.95
+Prep packages | $109.95 to $419.95 | $109.95 to $419.95
 
 ## Who regulates electricians in Maine?
 
@@ -96,8 +96,8 @@ Licenses do not transfer automatically; each board decides which states it recog
 
 Every Maine package includes the 2026 state study guide with 12 practice exams and 2 full-length final exams, built on the 2026 National Electrical Code.
 
-- [Maine journeyman packages](https://passyourmasterelectricianexam.com/maine/journeyman/2026/): 5 options from $109.95 to $399.95.
-- [Maine master packages](https://passyourmasterelectricianexam.com/maine/master/2026/): 5 options from $109.95 to $399.95.
+- [Maine journeyman packages](https://passyourmasterelectricianexam.com/maine/journeyman/2026/): 5 options from $109.95 to $419.95.
+- [Maine master packages](https://passyourmasterelectricianexam.com/maine/master/2026/): 5 options from $109.95 to $419.95.
 
 ## Maine electrician license FAQ
 

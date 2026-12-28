@@ -1,7 +1,7 @@
 ---
 title: Georgia Journeyman Study Guide + Calculations + NEC
 url: https://passyourmasterelectricianexam.com/georgia/journeyman/2026/study-guide-calculations-nec/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: The 2026 Georgia Journeyman Electrician + Electrician Calculations Study Guides & National Electrical Code Combo is designed for electricians who want a.
 ---
@@ -28,7 +28,7 @@ The 2026 Georgia Journeyman Study Guide + Calculations + NEC prepares you for th
 - 2 optional add-ons can be chosen at checkout, and the price updates when you pick one.
 - Online kits arrive by email; books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility, which comes from the state licensing board.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 
 ## What's in the Study Guide + Calculations + NEC
 
@@ -103,7 +103,7 @@ A strong study plan rotates between trade review, NEC navigation, and calculatio
 
 ## Other Georgia Journeyman packages
 
-[**Study Guide + Flash Cards** 2026 Georgia Journeyman Electrician Exam Prep and Study Guid… $109.95](https://passyourmasterelectricianexam.com/georgia/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Georgia Journeyman Electrician Study Guide & National E… $249.95](https://passyourmasterelectricianexam.com/georgia/journeyman/2026/study-guide-nec-tabs/) · [**Super Combo** 2026 Georgia Journeyman Electrician + Electrician Calculatio… $349.95](https://passyourmasterelectricianexam.com/georgia/journeyman/2026/super-combo/) · [**Ultimate Combo** 2026 Georgia Journeyman Electrician Exam Prep Study Guides &… $399.95](https://passyourmasterelectricianexam.com/georgia/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/georgia/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
+[**Study Guide + Flash Cards** 2026 Georgia Journeyman Electrician Exam Prep and Study Guid… $109.95](https://passyourmasterelectricianexam.com/georgia/journeyman/2026/study-guide-flash-cards/) · [**Study Guide + NEC with Tabs** 2026 Georgia Journeyman Electrician Study Guide & National E… $249.95](https://passyourmasterelectricianexam.com/georgia/journeyman/2026/study-guide-nec-tabs/) · [**Super Combo** 2026 Georgia Journeyman Electrician + Electrician Calculatio… $359.95](https://passyourmasterelectricianexam.com/georgia/journeyman/2026/super-combo/) · [**Ultimate Combo** 2026 Georgia Journeyman Electrician Exam Prep Study Guides &… $419.95](https://passyourmasterelectricianexam.com/georgia/journeyman/2026/ultimate-combo/) [Looking for the Master exam instead? →](https://passyourmasterelectricianexam.com/georgia/master/2026/) [Choose a different state →](https://passyourmasterelectricianexam.com/)
 
 ### License guides
 [Georgia journeyman license requirements](https://passyourmasterelectricianexam.com/georgia/journeyman/) · [Georgia electrician license overview](https://passyourmasterelectricianexam.com/georgia/) · [How to get an electrician license](https://passyourmasterelectricianexam.com/electrician-license/) · [Georgia State Board of Electrical Contractors (Secretary of State)](https://sos.ga.gov/)

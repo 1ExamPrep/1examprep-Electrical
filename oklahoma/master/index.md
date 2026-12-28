@@ -1,14 +1,14 @@
 ---
 title: Oklahoma Master Electrician License: Requirements & Exam
 url: https://passyourmasterelectricianexam.com/oklahoma/master/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get a Oklahoma master electrician license: the experience, the exam format, code book rules and prep packages for the 2026 NEC.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /[Oklahoma](https://passyourmasterelectricianexam.com/oklahoma/) /Master
 
-Last updated December 14, 2026 6 min read
+Last updated December 28, 2026 6 min read
 
 # Oklahoma master electrician license: requirements and exam
 
@@ -19,9 +19,9 @@ To become a master electrician in Oklahoma, you apply through the Oklahoma Const
 - Oklahoma requires 12,000 verifiable hours of on-the-job electrical construction experience, proof of 4,000 hours as a licensed Unlimited Electrical Journeyman, and 6,000 hours in commercial industrial work obtained while employed by a licensed Electrical Contractor.
 - The Oklahoma Unlimited Electrical Contractor examination is listed with 100 scored items.
 - The passing score is 70% correct.
-- Prep packages from $109.95 to $399.95, all built on the 2026 NEC.
+- Prep packages from $109.95 to $419.95, all built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Oklahoma master electrician license at a glance
@@ -47,7 +47,7 @@ Questions | The Oklahoma Unlimited Electrical Contractor examination is listed w
 Time allowed | The Oklahoma Unlimited Electrical Contractor examination is listed with 240 minutes of testing time.
 Passing score | The passing score is 70% correct.
 Code book | The current Oklahoma PSI bulletin lists the 2023 National Electrical Code, as revised and adopted by the Oklahoma Uniform Building Code Commission, for electrical code questions.
-Prep packages | 5 packages, $109.95 to $399.95, built on the 2026 NEC
+Prep packages | 5 packages, $109.95 to $419.95, built on the 2026 NEC
 
 ## Who issues the Oklahoma master electrician license?
 
@@ -111,8 +111,8 @@ Every Oklahoma master package below includes the 2026 study guide with 12 practi
 - [Study Guide + Flash Cards](https://passyourmasterelectricianexam.com/oklahoma/master/2026/study-guide-flash-cards/): $109.95
 - [Study Guide + NEC with Tabs](https://passyourmasterelectricianexam.com/oklahoma/master/2026/study-guide-nec-tabs/): $249.95
 - [Study Guide + Calculations + NEC](https://passyourmasterelectricianexam.com/oklahoma/master/2026/study-guide-calculations-nec/): $279.95
-- [Super Combo](https://passyourmasterelectricianexam.com/oklahoma/master/2026/super-combo/): $349.95
-- [Ultimate Combo](https://passyourmasterelectricianexam.com/oklahoma/master/2026/ultimate-combo/): $399.95
+- [Super Combo](https://passyourmasterelectricianexam.com/oklahoma/master/2026/super-combo/): $359.95
+- [Ultimate Combo](https://passyourmasterelectricianexam.com/oklahoma/master/2026/ultimate-combo/): $419.95
 
 Compare them side by side on the [Oklahoma master packages page](https://passyourmasterelectricianexam.com/oklahoma/master/2026/).
 

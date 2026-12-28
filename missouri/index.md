@@ -1,14 +1,14 @@
 ---
 title: Missouri Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/missouri/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Missouri: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Missouri
 
-Last updated December 14, 2026 5 min read
+Last updated December 28, 2026 5 min read
 
 # Missouri electrician license: journeyman and master
 
@@ -20,7 +20,7 @@ Electrician licenses in Missouri are issued through the Missouri Office of State
 - Missouri recognizes several qualifying pathways, including 12,000 verifiable practical hours installing equipment and associated wiring, reduced hour pathways with approved apprenticeship or education, a supervising experience pathway with an electrical engineering degree, and a qualifying local license history pathway.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Missouri journeyman vs master electrician license
@@ -43,7 +43,7 @@ Experience | About 8,000 hours in most states | Missouri recognizes several qual
 Exam vendor | In the candidate bulletin | The Missouri Office of Statewide Electrical Contractors contracts with PSI to conduct the NASCLA examination program.
 Questions and time | The ICC National Standard Journeyman Electrician exam includes 80 multiple-choice questions. The ICC National Standard Journeyman Electrician exam allows 4 hours of testing time. | The Missouri Master Electrician exam listed through Prov contains 51 questions. The Missouri Master Electrician exam listed through Prov allows 3 hours for completion.
 Passing score | Usually 70 to 75 percent | Missouri electrical exams listed through Prov are graded against a 70% passing score.
-Prep packages | $109.95 to $399.95 | $109.95 to $399.95
+Prep packages | $109.95 to $419.95 | $109.95 to $419.95
 
 ## Who regulates electricians in Missouri?
 
@@ -89,8 +89,8 @@ Licenses do not transfer automatically; each board decides which states it recog
 
 Every Missouri package includes the 2026 state study guide with 12 practice exams and 2 full-length final exams, built on the 2026 National Electrical Code.
 
-- [Missouri journeyman packages](https://passyourmasterelectricianexam.com/missouri/journeyman/2026/): 5 options from $109.95 to $399.95.
-- [Missouri master packages](https://passyourmasterelectricianexam.com/missouri/master/2026/): 5 options from $109.95 to $399.95.
+- [Missouri journeyman packages](https://passyourmasterelectricianexam.com/missouri/journeyman/2026/): 5 options from $109.95 to $419.95.
+- [Missouri master packages](https://passyourmasterelectricianexam.com/missouri/master/2026/): 5 options from $109.95 to $419.95.
 
 ## Missouri electrician license FAQ
 

@@ -1,14 +1,14 @@
 ---
 title: Georgia Electrician License: Journeyman & Master Guide
 url: https://passyourmasterelectricianexam.com/georgia/
-updated: 2026-12-14
+updated: 2026-12-28
 site: Pass Your Electrician Exam
 description: How to get an electrician license in Georgia: who issues it, journeyman and master experience, exam format, NEC edition, reciprocity and prep.
 ---
 
 [Home](https://passyourmasterelectricianexam.com/) /[Electrician license](https://passyourmasterelectricianexam.com/electrician-license/) /Georgia
 
-Last updated December 14, 2026 5 min read
+Last updated December 28, 2026 5 min read
 
 # Georgia electrician license: journeyman and master
 
@@ -19,7 +19,7 @@ Electrician licenses in Georgia are issued through the Georgia State Board of El
 - Licensing authority: Georgia State Board of Electrical Contractors.
 - Prep packages from $109.95, built on the 2026 NEC.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 28, 2026 · prices checked against the 1 Exam Prep store
 On this page
 
 1. Georgia journeyman vs master electrician license
@@ -42,7 +42,7 @@ Experience | About 8,000 hours in most states | Usually 12,000 hours or years as
 Exam vendor | In the candidate bulletin | PSI administers Georgia electrical contractor licensing examinations after the candidate is approved by the Board to sit for the exam.
 Questions and time | The ICC National Standard Journeyman Electrician exam includes 80 multiple-choice questions. The ICC National Standard Journeyman Electrician exam allows 4 hours of testing time. | Both Class I and Class II exams include 140 scored test questions. The examination is administered in two parts, with eight total hours allotted.
 Passing score | Georgia rules require a minimum score of 70 on the appropriate electrical contractor examination. | The minimum passing final scaled score for each Georgia electrical contractor examination is 70.
-Prep packages | $109.95 to $399.95 | $109.95 to $399.95
+Prep packages | $109.95 to $419.95 | $109.95 to $419.95
 
 ## Who regulates electricians in Georgia?
 
@@ -88,8 +88,8 @@ Licenses do not transfer automatically; each board decides which states it recog
 
 Every Georgia package includes the 2026 state study guide with 12 practice exams and 2 full-length final exams, built on the 2026 National Electrical Code.
 
-- [Georgia journeyman packages](https://passyourmasterelectricianexam.com/georgia/journeyman/2026/): 5 options from $109.95 to $399.95.
-- [Georgia master packages](https://passyourmasterelectricianexam.com/georgia/master/2026/): 5 options from $109.95 to $399.95.
+- [Georgia journeyman packages](https://passyourmasterelectricianexam.com/georgia/journeyman/2026/): 5 options from $109.95 to $419.95.
+- [Georgia master packages](https://passyourmasterelectricianexam.com/georgia/master/2026/): 5 options from $109.95 to $419.95.
 
 ## Georgia electrician license FAQ
 
